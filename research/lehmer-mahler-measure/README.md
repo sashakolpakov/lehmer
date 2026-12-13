@@ -1,5 +1,15 @@
 # Lehmer’s Mahler measure conjecture
 
+The finite cyclic group formulation asks for exponential growth of the subset sums of
+the first powers of a high-order multiplier. The [fixed graph of positive plastic
+expansions](how-many-prime-readings-of-positive-representations-of-one-detect-lehmer.md) shows that binary representations of one at the reciprocal
+plastic number already detect that growth. The [prime-circle Laplacian](the-prime-circle-laplacian-for-uniform-positive-plastic-expansions-of-one.md)
+compares the Fourier decay of their readings with an explicit sum of squared
+phase distances. The [small-phase estimate](how-small-phases-accumulate-along-positive-plastic-expansions.md) determines this decay to
+second order even when the total phase energy diverges. An exponential bound on
+the number of frequencies with low energy is still needed for the uniform gap.
+For [reductions of each fixed Salem number of measure below two](counting-decaying-fourier-coefficients-at-reductions-of-a-salem-number.md), the Fourier coefficients admit an asymptotic count in shrinking annuli, while a [lower bound near one prescribed wave](counting-prime-frequencies-near-one-prescribed-unit-circle-wave.md) applies under explicit hypotheses as the degree varies.
+
 [Counting subset sums with two prescribed histograms](counting-subset-sums-with-two-prescribed-histograms.md) gives an exponential endpoint count for almost every multiplier of each high order and counts eigenvalues near one in the associated graph. [Subset sums at longer widths](how-many-subset-sums-a-slow-multiplier-reaches-at-longer-widths.md) bounds how many endpoints a multiplier reaches when its initial set of sums grows slowly.
 
 Two finite-field estimates describe what subexponential growth of the ordinary binary subset sums would force. [Coding with two three-term subset sums](which-short-ordinary-subset-sums-give-independent-power-lists-at-a-slow-prime.md) gives the number of messages recoverable after errors in a Cayley-graph ball. [Distances in the same graph](when-powers-of-two-three-term-sums-reach-the-diameter-of-the-ordinary-endpoint-graph.md) gives the scale at which two binary messages reach its logarithmic diameter.
