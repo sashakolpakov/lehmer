@@ -31,7 +31,7 @@ The same holds with |Aₙ(a)|. On any marks with Eₙ≤(1−η)Q for fixed η>0
 
 where J is bounded by a fixed polynomial in n. This includes Eₙ=o(Q). Thus a fixed power saving for the positive part of (2), at any prescribed a=a(p,x)∈[0,1], is equivalent to a fixed power saving on the fair collision probability over the same high-order marks.
 
-The [physical-boundary trace estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-delayed-scattering-intensity-in-an-angular-window.md#removing-the-abel-regulator-at-the-physical-boundary) gives absolute constants C,c,B and a time Q≤T≤C Q(ln(2Q))ᴮ such that 1−ρ≤1/p, ‖D₀ᵀ‖≤1/2 on the nonconstant Fourier subspace, and, for j≥n,
+The [physical-boundary trace estimate](../../research/lehmer-mahler-measure/the-delayed-scattering-intensity-in-an-angular-window.md#removing-the-abel-regulator-at-the-physical-boundary) gives absolute constants C,c,B and a time Q≤T≤C Q(ln(2Q))ᴮ such that 1−ρ≤1/p, ‖D₀ᵀ‖≤1/2 on the nonconstant Fourier subspace, and, for j≥n,
 
     dⱼ°=dⱼ−1+ρʲ,       |dⱼ°|≤2j uₙ,       |dⱼ°|≤Cj exp(−cj/T).
 
@@ -39,7 +39,7 @@ Take J=⌈C₀TQ⌉ with C₀ sufficiently large. Uniformly in a≤1 the tail of
 
 At each finite prime this centered series equals Σ_{μ∈Spec D₀} fₐ(μⁿ)−Σ_{λ∈Spec K, λ≠ρ} fₐ(λⁿ), including at a=1 by absolute convergence. These eigenvalues lie strictly inside the unit disk by the cited spectral estimates. In Fourier coordinates D₀ is a contraction and a weighted permutation on cycles of length q, so its j-th trace vanishes unless q divides j. Summing only the contributing times bounds the full D₀ term by p Σ_{h≥1}2^{−⌊hq/T⌋}=O(p⁻³) since q>√p. This also covers q sharing factors with n.
 
-Put r₀=exp(1/n)/4 and M=#{λ∈Spec K: |λ|>r₀}. The [radial bulk estimate](../../solved-conjectures/research/lehmer-mahler-measure/which-annulus-of-punctured-resonances-determines-binary-collision-entropy.md#a-finite-bound-for-the-discarded-spectrum) gives M=p^{o(1)} uniformly. For |λ|≤1/2 one has |fₐ(λⁿ)|≤2|λ|ⁿ for every a≤1. The part up to r₀ therefore costs at most 2p r₀ⁿ≤2exp(1)/p, and the remainder up to 1/2 costs at most 2M/p. An absolute constant C₁ gives
+Put r₀=exp(1/n)/4 and M=#{λ∈Spec K: |λ|>r₀}. The [radial bulk estimate](../../research/lehmer-mahler-measure/which-annulus-of-punctured-resonances-determines-binary-collision-entropy.md#a-finite-bound-for-the-discarded-spectrum) gives M=p^{o(1)} uniformly. For |λ|≤1/2 one has |fₐ(λⁿ)|≤2|λ|ⁿ for every a≤1. The part up to r₀ therefore costs at most 2p r₀ⁿ≤2exp(1)/p, and the remainder up to 1/2 costs at most 2M/p. An absolute constant C₁ gives
 
     uₙ−C₁(J+1+M)/p ≤ Aₙ(a) ≤ 2J uₙ+C₁(1+M)/p.                             (5)
 
@@ -64,8 +64,8 @@ At x=2 the original binary sums before reduction are uniform on the integers 0,�
 
     uₙ=1/p+r(p−r)/(p4ⁿ),      1/p≤uₙ≤5/(4p)   at n=⌈log₂p⌉.
 
-Thus Eₙ=ln p+O(1) at every odd prime. Yet for the same K, let L=⌊log₂p⌋ and d(λ)=|1−λ|−1/2. For tⱼ=4^{−j}, j₀→∞, L2^{−j₁}→∞ and J′=j₁−j₀+1→∞, the [doubling annulus count, (1)–(2)](../../solved-conjectures/research/lehmer-mahler-measure/a-nonzero-sum-over-shrinking-annuli-for-the-punctured-doubling-walk.md) gives
+Thus Eₙ=ln p+O(1) at every odd prime. Yet for the same K, let L=⌊log₂p⌋ and d(λ)=|1−λ|−1/2. For tⱼ=4^{−j}, j₀→∞, L2^{−j₁}→∞ and J′=j₁−j₀+1→∞, the [doubling annulus count, (1)–(2)](../../research/lehmer-mahler-measure/a-nonzero-sum-over-shrinking-annuli-for-the-punctured-doubling-walk.md) gives
 
     Σ_{j=j₀}^{j₁} #{λ: tⱼ<d(λ)≤4tⱼ}/(J′ L√tⱼ) → √2/π.
 
-The same source's critical Abel sum (6) has logarithmic residue 1/(√2 π). Both limits coexist with the maximal normalized collision entropy Eₙ/ln p→1, including along [unbounded sequences with ordₚ(2)>√p](../../solved-conjectures/research/lehmer-mahler-measure/the-centered-gaussian-and-the-fair-binary-collision-near-a-power-of-two.md#obtaining-high-multiplicative-order-in-the-short-interval). These unsigned shells are centered at one and approach distance 1/2. Formula (3) measures the different, explicitly signed angular observable (6). A uniform power saving for it remains open.
+The same source's critical Abel sum (6) has logarithmic residue 1/(√2 π). Both limits coexist with the maximal normalized collision entropy Eₙ/ln p→1, including along [unbounded sequences with ordₚ(2)>√p](../../research/lehmer-mahler-measure/the-centered-gaussian-and-the-fair-binary-collision-near-a-power-of-two.md#obtaining-high-multiplicative-order-in-the-short-interval). These unsigned shells are centered at one and approach distance 1/2. Formula (3) measures the different, explicitly signed angular observable (6). A uniform power saving for it remains open.

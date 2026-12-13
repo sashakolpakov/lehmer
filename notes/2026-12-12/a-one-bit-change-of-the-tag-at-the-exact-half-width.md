@@ -5,7 +5,7 @@ Put $n=\lfloor\log_2 p\rfloor$, $j=\lfloor n/2\rfloor$, $b=\lfloor j/2\rfloor$. 
 - $|A|\ge e^{an}$.
 - Some element of $A$ belongs to both $P_n(x)A$ and $(P_n(x)+x^b)A$.
 
-The degree sum of the two tags is at most $n$ at even widths and at most $n-1$ at odd widths. Each pair differs at the prescribed middle digit. In proving the reverse implication it suffices to find infinitely many widths for each fixed source, because arbitrarily high-order reductions occur in **each** sufficiently large dyadic prime interval for a fixed source. The construction below uses that freedom. [Earlier binomial criterion](two-prescribed-binomial-steps-into-one-ordinary-endpoint.md) · [All-prime support criterion](../../solved-conjectures/research/lehmer-mahler-measure/lifting-small-binary-supports-at-logarithmic-width-at-every-prime.md#consequence-for-the-gap)
+The degree sum of the two tags is at most $n$ at even widths and at most $n-1$ at odd widths. Each pair differs at the prescribed middle digit. In proving the reverse implication it suffices to find infinitely many widths for each fixed source, because arbitrarily high-order reductions occur in **each** sufficiently large dyadic prime interval for a fixed source. The construction below uses that freedom. [Earlier binomial criterion](two-prescribed-binomial-steps-into-one-ordinary-endpoint.md) · [All-prime support criterion](../../research/lehmer-mahler-measure/lifting-small-binary-supports-at-logarithmic-width-at-every-prime.md#consequence-for-the-gap)
 
 ## Norm budget at the two ends
 

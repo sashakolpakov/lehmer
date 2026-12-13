@@ -22,7 +22,7 @@ For an integer width $w$, let $D_w$ be the largest number of ordered pairs of no
 ```math
  w=\left\lfloor c\,\frac{n(\log\log n)^3}{(\log n)^4}\right\rfloor
 ```
-and find a stride $h$ with $(w-1)h<n$ for which all the binary words of width $w$ are distinct at $x^h$. Indeed $\log p\gg w(\log(2w))^2$ and $\varphi(\mathop{\mathrm{ord}}_p x)\ge w$, and the theorem bounds $h$ by $O((\log(2w))^4/(\log\log(3w))^3)$. Its field-size and order conditions also hold with the weaker totient hypothesis in the statement. [Free-stride theorem and proof](../../solved-conjectures/research/lehmer-mahler-measure/one-stride-for-independent-binary-choices-in-a-prime-cycle.md)
+and find a stride $h$ with $(w-1)h<n$ for which all the binary words of width $w$ are distinct at $x^h$. Indeed $\log p\gg w(\log(2w))^2$ and $\varphi(\mathop{\mathrm{ord}}_p x)\ge w$, and the theorem bounds $h$ by $O((\log(2w))^4/(\log\log(3w))^3)$. Its field-size and order conditions also hold with the weaker totient hypothesis in the statement. [Free-stride theorem and proof](../../research/lehmer-mahler-measure/one-stride-for-independent-binary-choices-in-a-prime-cycle.md)
 
 At a maximizing formal product, take every pair of factors $U,V$ and evaluate at $x^h$. Each factor is an ordinary endpoint in $A_n(x)$, obtained by occupying positions divisible by $h$. Their product is common to all pairs. Their first factors are distinct, since their binary words are distinct, and neither factor evaluates to zero since the all-zero word is also included in the free-stride theorem. Thus one has the finite comparison
 ```math

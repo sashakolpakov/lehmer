@@ -57,7 +57,7 @@ To prove (3), write $`BY=2Q+R`$ with coordinate remainders in $`\{0,1\}`$. The p
  \mathsf H(X+BY)=\tfrac32 d\log2+
         \tfrac12\mathbb E_p I(K_p(Y);K_{1-p}(Y)).
 ```
-This parity identity also holds for nonsingular integral matrices of arbitrary determinant. [Entropy calculation for two binary bases](entropy-power-growth-from-independent-binary-bases.md)
+This parity identity also holds for nonsingular integral matrices of arbitrary determinant.
 
 Under the joint law the difference at coordinate $`i`$, oriented as $`K_0-K_1`$ at that coordinate, lies in $`\{0,1\}`$. Now use independent $`Y,Y'`$ for the two marginals and write their integer outputs on this coordinate as $`2a+r,2b+s`$. The two parity orientations give $`a+r-b`$ and $`b+s-a`$. Their difference is exactly $`(2a+r)-(2b+s)`$. If its absolute value is at least two, at most one orientation passes. Let $`v`$ be the number of these coordinates. Given $`Y,Y'`$, independence of the parity bits makes the probability of passing every coordinate at most $`2^{-v}`$.
 

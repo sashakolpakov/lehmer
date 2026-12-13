@@ -1,6 +1,6 @@
 # When the regularized scattering integral is small for the original binary word
 
-Let $`N=\lceil\log_2 p\rceil`$, $`n=N-1`$, and $`y\in\mathbb F_p^\times`$ at an odd prime. Let $`E`$ be minus the log collision probability of $`N`$ independent fair bits summed on $`1,y,\ldots,y^{N-1}`$. Write $`h=E/N`$ and $`b=\ln(1/h)`$. All logarithms are natural. Consider a sequence with $`h\to0`$. The integral monic unit polynomial $`D`$ given by the consecutive equal codimensions in the [modular collision construction](../../solved-conjectures/research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md#bounding-codimension-from-the-word-itself) satisfies
+Let $`N=\lceil\log_2 p\rceil`$, $`n=N-1`$, and $`y\in\mathbb F_p^\times`$ at an odd prime. Let $`E`$ be minus the log collision probability of $`N`$ independent fair bits summed on $`1,y,\ldots,y^{N-1}`$. Write $`h=E/N`$ and $`b=\ln(1/h)`$. All logarithms are natural. Consider a sequence with $`h\to0`$. The integral monic unit polynomial $`D`$ given by the consecutive equal codimensions in the [modular collision construction](../../research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md#bounding-codimension-from-the-word-itself) satisfies
 
 ```math
               \ln\det(T_D^*T_D)\le Cn/b .                              \tag{1}
@@ -13,7 +13,7 @@ Here $`T_D`$ has as columns the coefficient vectors of the consecutive shifts of
             \le Cn/b+2r\ln\|P\|_2 .                                   \tag{2}
 ```
 
-The norm in (2) is the Euclidean norm of the coefficient vector. The matrix and integral use the original width $`n`$ throughout. The spectral integral is the difference of two eigenvalue counts integrated against $`dt/(1-t)`$, evaluated at a radius strictly below one. [Definition and Gram determinant comparison, (11)–(12)](../../solved-conjectures/research/lehmer-mahler-measure/how-binary-occupancy-in-one-interval-controls-mahler-measure.md#retaining-the-spectral-cancellation)
+The norm in (2) is the Euclidean norm of the coefficient vector. The matrix and integral use the original width $`n`$ throughout. The spectral integral is the difference of two eigenvalue counts integrated against $`dt/(1-t)`$, evaluated at a radius strictly below one. [Definition and Gram determinant comparison, (11)–(12)](../../research/lehmer-mahler-measure/how-binary-occupancy-in-one-interval-controls-mahler-measure.md#retaining-the-spectral-cancellation)
 
 ## Counting wide native digits at the lattice smoothing scale
 
@@ -40,7 +40,7 @@ All sublattices of the scaled dual $`e^w M^*`$ in its real span have covolume at
            {(\sqrt{2\pi}\sigma)^{d_D}\det M}.
 ```
 
-The denominator of the first fraction is at least $`(\sqrt{2\pi}\sigma)^m`$ by one-dimensional Poisson summation. Every other output fiber is a translate of $`M`$ and has Gaussian mass at most the centered mass, by completing the square and using Poisson summation on the in-span shift. Thus $`-\ln g`$ is at most the Shannon entropy. The displayed error is $`o(n/b)`$ and yields $`\ln\det M\le C n/b`$. [Stable-lattice bound with the slope normalization](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#a-lattice-cutoff-from-the-measured-rank)
+The denominator of the first fraction is at least $`(\sqrt{2\pi}\sigma)^m`$ by one-dimensional Poisson summation. Every other output fiber is a translate of $`M`$ and has Gaussian mass at most the centered mass, by completing the square and using Poisson summation on the in-span shift. Thus $`-\ln g`$ is at most the Shannon entropy. The displayed error is $`o(n/b)`$ and yields $`\ln\det M\le C n/b`$. [Stable-lattice bound with the slope normalization](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#a-lattice-cutoff-from-the-measured-rank)
 
 At width $`m`$ the Gram determinant in (1) is $`(\det M)^2`$. To change width, note that successive squared Gram–Schmidt lengths of shifts of $`D`$ decrease: translating the preceding best approximation gives an admissible approximation to the next shift. They are at least one, since each new monic shift has a fresh leading coordinate. The log determinant is therefore nondecreasing and concave in the number of shifts, starting at zero. Replacing $`m-d_D`$ by $`n-d_D`$ increases the upper bound by a factor at most $`\max(1,(n-d_D)/(m-d_D))=1+O(h)`$. This proves (1).
 
@@ -72,7 +72,7 @@ Thus any failure of size $`\delta`$ in (3) already forces $`\ln G_r(P)\ge(2\delt
                          \ge(2\delta\ln2-o(1))n .                       \tag{5}
 ```
 
-Indeed $`rd/k=\max(r,d)=o(n)`$ and $`r\ln M(P)=o(n)`$. In the variable $`x=-\ln(1-t)`$ the integrand in (5) is the difference of the eigenvalue counts above $`1-e^{-x}`$ for the full scattering operator and its compression past the first $`r`$ coordinates. It lies between zero and $`k`$, by interlacing for a compression of codimension $`r`$ and the rank bound $`d`$. Hence at least $`(\delta\ln2-o(1))n`$ of this integral lies at $`x\ge(\delta\ln2)n/k`$. The full scattering operator at the radius $`e^{-1/k}`$ must have an eigenvalue at least $`1-\exp[-(2\delta\ln2-o(1))n/k]`$. This uses a section of size $`r`$ and a regularization radius determined by $`\min(r,d)`$; both $`r`$ and $`d`$ are $`o(n)`$. [Scattering integral and compression interlacing](../../solved-conjectures/research/lehmer-mahler-measure/how-binary-occupancy-in-one-interval-controls-mahler-measure.md#retaining-the-spectral-cancellation)
+Indeed $`rd/k=\max(r,d)=o(n)`$ and $`r\ln M(P)=o(n)`$. In the variable $`x=-\ln(1-t)`$ the integrand in (5) is the difference of the eigenvalue counts above $`1-e^{-x}`$ for the full scattering operator and its compression past the first $`r`$ coordinates. It lies between zero and $`k`$, by interlacing for a compression of codimension $`r`$ and the rank bound $`d`$. Hence at least $`(\delta\ln2-o(1))n`$ of this integral lies at $`x\ge(\delta\ln2)n/k`$. The full scattering operator at the radius $`e^{-1/k}`$ must have an eigenvalue at least $`1-\exp[-(2\delta\ln2-o(1))n/k]`$. This uses a section of size $`r`$ and a regularization radius determined by $`\min(r,d)`$; both $`r`$ and $`d`$ are $`o(n)`$. [Scattering integral and compression interlacing](../../research/lehmer-mahler-measure/how-binary-occupancy-in-one-interval-controls-mahler-measure.md#retaining-the-spectral-cancellation)
 
 ## Bounding the coefficient norm of the marked factor
 

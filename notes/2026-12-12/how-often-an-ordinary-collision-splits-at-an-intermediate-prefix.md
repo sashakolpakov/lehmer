@@ -19,7 +19,7 @@ At some high-order marks this probability is exponentially small at every balanc
 
 Read a word in ascending powers and let $f_j$ be the probability of the first positive zero prefix occurring at time $j$. After a zero prefix, the suffix starts afresh since multiplication by the power at the cut is invertible. Hence zero times form a renewal process and $\rho_j$ is its renewal sequence.
 
-Uniformly for $j\le2n$, distinctness of the powers gives $\rho_j\le1/p+C_0(1+j)^{-3/2}$. The last visit up to $2n$ gives $1=\sum_{j=0}^{2n}\rho_j(1-F_{2n-j})$ where $F_l=\sum_{t\le l}f_t$. The part $j>n$ is $O(n^{-1/2}+n/p)$ and the remaining part is at most $C_1(1-F_n)$. Thus $F_n\le1-\delta$ for large $p$, with absolute $\delta>0$. [Power-character estimate and last-exit argument](../../solved-conjectures/research/lehmer-mahler-measure/when-two-binary-affine-walks-first-meet-again.md)
+Uniformly for $j\le2n$, distinctness of the powers gives $\rho_j\le1/p+C_0(1+j)^{-3/2}$. The last visit up to $2n$ gives $1=\sum_{j=0}^{2n}\rho_j(1-F_{2n-j})$ where $F_l=\sum_{t\le l}f_t$. The part $j>n$ is $O(n^{-1/2}+n/p)$ and the remaining part is at most $C_1(1-F_n)$. Thus $F_n\le1-\delta$ for large $p$, with absolute $\delta>0$. [Power-character estimate and last-exit argument](../../research/lehmer-mahler-measure/when-two-binary-affine-walks-first-meet-again.md)
 
 On a collision at $n$ let $K$ count the positive zero times, including $n$. Having at least $k$ of these requires the first $k$ interarrival times all to be at most $n$, so
 ```math
@@ -108,10 +108,10 @@ The constants here are absolute. If $q=0$ the estimate is immediate; otherwise t
                    qL\le\sum_{j=0}^{L-1} U_j .                     \tag{6}
 ```
 
-Put $m=\lceil d/H\rceil$ and $B=d\ln(1/H)$. For $j\ge d$, write $k=\lfloor j/d\rfloor$. Each full block of $d$ powers is a lattice basis. Hölder's inequality applied on the character torus to the $k$ blocks gives $\rho_j\le[4^{-k}\binom{2k}{k}]^d$ after dropping remaining sites. This gives $E_m\ge B/2-O(d)$. For $j<d$, $U_j=(e^v/2)^j$. For $d\le j\le d/(4H)$, use $U_j\le e^{d/4}2^{-d}$. For $d/(4H)<j\le m$, the same block moment gives $U_j\le\exp[-B/2+O(d)]$. Here $v\le H$ follows from the ordinary support box. Dobrowolski's bound implies $\ln(1/H)=o(d)$ along any sequence with $H\to0$, so $\sum_{j<m} U_j=O(1)$ with an absolute constant for sufficiently small $H$. [Block moment calculation](../../solved-conjectures/research/lehmer-mahler-measure/how-much-collision-entropy-a-longer-binary-word-gains-over-its-prefix.md)
+Put $m=\lceil d/H\rceil$ and $B=d\ln(1/H)$. For $j\ge d$, write $k=\lfloor j/d\rfloor$. Each full block of $d$ powers is a lattice basis. Hölder's inequality applied on the character torus to the $k$ blocks gives $\rho_j\le[4^{-k}\binom{2k}{k}]^d$ after dropping remaining sites. This gives $E_m\ge B/2-O(d)$. For $j<d$, $U_j=(e^v/2)^j$. For $d\le j\le d/(4H)$, use $U_j\le e^{d/4}2^{-d}$. For $d/(4H)<j\le m$, the same block moment gives $U_j\le\exp[-B/2+O(d)]$. Here $v\le H$ follows from the ordinary support box. Dobrowolski's bound implies $\ln(1/H)=o(d)$ along any sequence with $H\to0$, so $\sum_{j<m} U_j=O(1)$ with an absolute constant for sufficiently small $H$. [Block moment calculation](../../research/lehmer-mahler-measure/how-much-collision-entropy-a-longer-binary-word-gains-over-its-prefix.md)
 
 The native consecutive-block estimate gives $E_j-E_m\ge (j-m)J-O(d)$ for $j\ge m$. In particular $v\ge J$, and
 ```math
              U_j\le\exp[-B/2+O(d)+j(v-J)]\qquad(j\ge m).
 ```
-If $v>J$ take $L=\lfloor B/(8(v-J))\rfloor$ in (6). Then $L\ge m$ for sufficiently small $H$, since $v-J\le C_0H^3$. The terms $m\le j<L$ are each at most $e^{-B/4}$. If $v=J$, let $L\to\infty$ instead. This proves (5). [Native adjacent-block slope](../../solved-conjectures/research/lehmer-mahler-measure/how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md)
+If $v>J$ take $L=\lfloor B/(8(v-J))\rfloor$ in (6). Then $L\ge m$ for sufficiently small $H$, since $v-J\le C_0H^3$. The terms $m\le j<L$ are each at most $e^{-B/4}$. If $v=J$, let $L\to\infty$ instead. This proves (5). [Native adjacent-block slope](../../research/lehmer-mahler-measure/how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md)

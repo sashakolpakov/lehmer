@@ -1,6 +1,6 @@
 # When one pair of binary words separates two prime cycles
 
-For a prime $p$ and $x\in\mathbb F_p^\times$, label each binary word of width $n$ by $\sum_{i<n}\epsilon_i x^i$ in the additive cycle $C_p$. Its partition identifies any two words with the same label. On the deterministic prime and multiplier sequence selected by short ordinary binary sums, let $K_n$ count the distinct labels. Define $r_n$ to be the smallest prime at which some multiplier gives exactly the same partition of the same words. The primary prime itself is admissible. The comparisons below use all $n$ original binary positions with their original order. A related least-prime result for triangular blocks uses an enlarged digit alphabet. [Ordinary input selection](one-ordinary-multiplier-per-width-with-half-the-bits-in-each-block.md#what-a-short-minimizer-guarantees-at-full-width) · [Triangular block result](../../solved-conjectures/research/lehmer-mahler-measure/the-smallest-prime-realizing-an-optimal-triangular-block-partition.md)
+For a prime $p$ and $x\in\mathbb F_p^\times$, label each binary word of width $n$ by $\sum_{i<n}\epsilon_i x^i$ in the additive cycle $C_p$. Its partition identifies any two words with the same label. On the deterministic prime and multiplier sequence selected by short ordinary binary sums, let $K_n$ count the distinct labels. Define $r_n$ to be the smallest prime at which some multiplier gives exactly the same partition of the same words. The primary prime itself is admissible. The comparisons below use all $n$ original binary positions with their original order. A related least-prime result for triangular blocks uses an enlarged digit alphabet. [Ordinary input selection](one-ordinary-multiplier-per-width-with-half-the-bits-in-each-block.md#what-a-short-minimizer-guarantees-at-full-width) · [Triangular block result](../../research/lehmer-mahler-measure/the-smallest-prime-realizing-an-optimal-triangular-block-partition.md)
 
 ## Bounds for the smallest prime with the same word partition
 
@@ -20,7 +20,7 @@ For small $H$ the native maximum-atom bound gives $\ln K_n\ge nH(1-Ce^{-c/H})$ w
 ```math
                          \frac{\ln r_n}{nH}\longrightarrow1.            \tag{3}
 ```
-Indeed $d\le\ln n$ and $1/H\ll(1+d)^2$ by Dobrowolski, so $d\ln n=o(nH)$. Thus (1) measures the amount of prime-cycle compression even if the exponent tends to zero. [Maximum-atom estimate](../../solved-conjectures/research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums) · [Dobrowolski's bound](https://doi.org/10.4064/aa-34-4-391-401)
+Indeed $d\le\ln n$ and $1/H\ll(1+d)^2$ by Dobrowolski, so $d\ln n=o(nH)$. Thus (1) measures the amount of prime-cycle compression even if the exponent tends to zero. [Maximum-atom estimate](../../research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums) · [Dobrowolski's bound](https://doi.org/10.4064/aa-34-4-391-401)
 
 ## A single collision in a second prescribed prime cycle
 

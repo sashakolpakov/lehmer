@@ -41,7 +41,7 @@ Take an odd integer $`q\ge3`$ and write $`W=A+qU`$, where each coordinate of $`A
 ```math
     \ln p\le H(\pi(A))+\sum_i H(U_i)\le\ln Y_d+b_d\ln(q-1)+\sum_iH(U_i).
 ```
-The last bound uses binary face compression for a digit box of side $`q`$. [Digit-box bound, equation (2)](../../solved-conjectures/research/lehmer-mahler-measure/how-binary-dissociation-controls-the-size-of-every-wider-digit-box.md)
+The last bound uses binary face compression for a digit box of side $`q`$. [Digit-box bound, equation (2)](../../research/lehmer-mahler-measure/how-binary-dissociation-controls-the-size-of-every-wider-digit-box.md)
 
 For $`u=q^2/(2L^2)\ge1`$ the rounding tail gives $`\Pr(|U_i|\ge j)\le2\exp(-u(2j-1)^2)`$ for $`j\ge1`$, hence $`\mathbb E|U_i|\le4e^{-u}`$. Comparing its law to the symmetric geometric distribution with weights $`\exp(-u|k|/2)`$ gives $`H(U_i)\le C_2e^{-u/2}`$ by nonnegativity of relative entropy. Taking the least odd $`q\ge4L\sqrt{\ln(ed/b_d)}`$ bounds the entropy sum by $`C_2b_d`$ and proves (3).
 

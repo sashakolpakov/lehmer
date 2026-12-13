@@ -12,7 +12,7 @@ Let $C$ be the probability that two independent fair binary sums on these same $
  C\le\left(\frac{1+Q_n^{1/(2n)}}{2}\right)^n.
  \tag{1}
 ```
-In particular an exponentially small normalized trace at time $n$ is equivalent to an exponentially small binary collision probability. The operator is a convolution on the prime cycle. A Fourier mode near an arbitrary point of the unit circle contributes through its modulus. The earlier lazy signed step gives another return criterion. [The lazy signed walk](../../solved-conjectures/research/lehmer-mahler-measure/which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md)
+In particular an exponentially small normalized trace at time $n$ is equivalent to an exponentially small binary collision probability. The operator is a convolution on the prime cycle. A Fourier mode near an arbitrary point of the unit circle contributes through its modulus. The earlier lazy signed step gives another return criterion. [The lazy signed walk](../../research/lehmer-mahler-measure/which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md)
 
 ## Passing from a nearly constant phase to the ordinary cube
 
@@ -65,7 +65,7 @@ Set $n=\lceil\log_2p\rceil$, restrict $\mathop{\rm ord}_p(x)>2n^2$, and let $Y_s
  \ge\frac94 .
  \tag{4}
 ```
-The arithmetic liminf is over nontorsion algebraic units. The statement includes $s=n$, giving the sharp coefficient at this scale for the scalar trace $-\ln Q_n$. The result for small-measure reductions of restricted degree was known in the working notes. [Walks with replacement at a marked unit](../../solved-conjectures/research/lehmer-mahler-measure/sampling-powers-at-a-prescribed-weight-in-the-prime-cycle.md)
+The arithmetic liminf is over nontorsion algebraic units. The statement includes $s=n$, giving the sharp coefficient at this scale for the scalar trace $-\ln Q_n$. The result for small-measure reductions of restricted degree was known in the working notes. [Walks with replacement at a marked unit](../../research/lehmer-mahler-measure/sampling-powers-at-a-prescribed-weight-in-the-prime-cycle.md)
 
 Fourier inversion bounds the largest endpoint probability by $\mathbb E R_h^s$. In (2) take $u=\min(1,s/(2n))$. Then $\mathbb E R_h^s\le e I_n(1-e^{-u},x)$ and $\theta f\to\infty$. The finite-group rank bound, mask projection and thinned native estimate for $I_n$ now apply without a conditioning cost. Explicitly, on any subsequence with $-\ln I_n=O(n/f)$ the finite-group estimate forces a dissociated rank $b=O(n/f)$. The marked unit obtained at this rank has degree at most $n$ and cutoff $W\gg f$. Projection costs $o(n/f)$ in $-\ln I_n$. For each fixed $0<A_0<\mathcal D$ use $A_0/f$ as the native lower bound on the logarithmic measure. The native estimate is at least $(A_0 n/f)(1-C_0 e^{-c_0\theta f/A_0})$. This proves the lower bound for the peak exponent, including divergence when $\mathcal D=+\infty$. [Rank, fiber and thinned scalar estimates](the-arithmetic-entropy-bound-for-balanced-labels-on-one-prime-power-list.md#thinning-and-the-cost-of-projection-to-the-prime)
 

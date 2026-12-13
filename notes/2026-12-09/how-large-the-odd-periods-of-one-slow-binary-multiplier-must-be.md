@@ -20,7 +20,7 @@ Let K=ℚ(α) and let K₀ be the eventual field in its descending chain of subf
 
 In particular the original law of Z is exactly the multiplicity-weighted law for P₀, including the labels themselves.
 
-Put G=1+max(0,ln D−D⁻¹ ln|disc P₀|). Write m_z for the multiplicity of z for P₀, so Pr(Z=z)=m_z/D. The [power-index inequality (1)](../../solved-conjectures/research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md) applies to β at every dyadic Q≥2. Using Γ≤2(D−1)H gives
+Put G=1+max(0,ln D−D⁻¹ ln|disc P₀|). Write m_z for the multiplicity of z for P₀, so Pr(Z=z)=m_z/D. The [power-index inequality (1)](../../research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md) applies to β at every dyadic Q≥2. Using Γ≤2(D−1)H gives
 
     D⁻¹ Σ_z (m_z−1) min(1,m_z/(Q−1))
        ≤ [2QH+G]/[(Q−1)ln 2].                                             (4)
@@ -35,7 +35,7 @@ Here is the integral upper bound needed at that same time j=tQ. If the kernel at
 
     (k/D)ln 2 ≤ ln a/(a−1) + (a+1)jH/(3D).                                (5)
 
-This is the [all-multiples determinant bound (9)](what-mixing-in-smaller-prime-rings-forces-on-the-original-binary-sites.md). Choose a depending only on δ so the first term is below δ ln 2/4. As k/D≥δ/2, we obtain tQH/D≥c'_δ. The upper bound Q≪_δ G proves (1) with G as claimed. The [everywhere-return bound (RO3)](../../solved-conjectures/research/lehmer-mahler-measure/ramification-weighted-residue-orders.md) controls the full period with its power of two. Here t sees only the orders of the geometric roots, and any fixed positive proportion of the primary degree suffices.
+This is the [all-multiples determinant bound (9)](what-mixing-in-smaller-prime-rings-forces-on-the-original-binary-sites.md). Choose a depending only on δ so the first term is below δ ln 2/4. As k/D≥δ/2, we obtain tQH/D≥c'_δ. The upper bound Q≪_δ G proves (1) with G as claimed. The [everywhere-return bound (RO3)](../../research/lehmer-mahler-measure/ramification-weighted-residue-orders.md) controls the full period with its power of two. Here t sees only the orders of the geometric roots, and any fixed positive proportion of the primary degree suffices.
 
 ## Signed returns on the original power sites
 

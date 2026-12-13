@@ -27,7 +27,7 @@ The every-prime refined inverse gives a nontorsion algebraic unit $`\alpha`$, wi
                    d\ll_\kappa nh/F(\ln(1/h)),\qquad H\ll_\kappa h.
 ```
 
-For the house $`R=\max_\sigma|\sigma\alpha|`$, the one-sided quadratic height inequality gives $`(6+10d\ln R)H\ge1`$. Taking $`h`$ small, we obtain $`\ln R\gg_\kappa F(\ln(1/h))/(nh^2)`$. [Refined inverse at every prime, equation (2)](how-many-high-order-multipliers-have-a-small-binary-set-at-one-prime.md#the-degree-and-height-of-a-factor-at-a-slow-multiplier) · [One-sided quadratic house bound](../../solved-conjectures/research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md).
+For the house $`R=\max_\sigma|\sigma\alpha|`$, the one-sided quadratic height inequality gives $`(6+10d\ln R)H\ge1`$. Taking $`h`$ small, we obtain $`\ln R\gg_\kappa F(\ln(1/h))/(nh^2)`$. [Refined inverse at every prime, equation (2)](how-many-high-order-multipliers-have-a-small-binary-set-at-one-prime.md#the-degree-and-height-of-a-factor-at-a-slow-multiplier) · [One-sided quadratic house bound](../../research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md).
 
 Suppose a word on $`s\ge2`$ of the separated sites gives a nontrivial return. Trim its signed difference $`W`$ by an initial monomial. From (1) its number of terms satisfies $`s\le1+n/\Delta\le1+C_\kappa^{-1}F(\ln(1/h))/h^2`$. In particular $`\ln s\ll\ln(1/h)`$ for small $`h`$. If $`W(\alpha)`$ is nonzero its norm is a nonzero integer divisible by $`p`$ and has logarithm at most
 

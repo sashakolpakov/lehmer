@@ -15,7 +15,7 @@ For an integral ideal $I$, call a character modulo $I$ primitive here if its ann
   \sum_I\sum_{\chi\ {\rm primitive}} |\widehat\nu_I(\chi)|^2
         \le C^d(V+|\Delta_K|Y^2)\sum_z|\nu(z)|^2.                     \tag{1}
 ```
-Indeed every such character gives a class in $I^{-1}\mathfrak D^{-1}/\mathfrak D^{-1}$, where $\mathfrak D$ is the different. Different conductors give distinct classes. For two distinct frequencies with conductors $I,J$, every representative of their difference is nonzero and lies in $(IJ\mathfrak D)^{-1}$. Its absolute norm is at least $1/(4|\Delta_K|Y^2)$. This is the separation used by the rectangular sieve, and the same product test function and duality give (1). No count of all the ideals in the dyad enters the bound. [Rectangular sieve and its Poisson summation proof](../../solved-conjectures/research/lehmer-mahler-measure/simultaneous-pointwise-mixing-at-prime-reductions-of-small-measure-units.md#a-rectangular-large-sieve-with-the-discriminant-visible)
+Indeed every such character gives a class in $I^{-1}\mathfrak D^{-1}/\mathfrak D^{-1}$, where $\mathfrak D$ is the different. Different conductors give distinct classes. For two distinct frequencies with conductors $I,J$, every representative of their difference is nonzero and lies in $(IJ\mathfrak D)^{-1}$. Its absolute norm is at least $1/(4|\Delta_K|Y^2)$. This is the separation used by the rectangular sieve, and the same product test function and duality give (1). No count of all the ideals in the dyad enters the bound. [Rectangular sieve and its Poisson summation proof](../../research/lehmer-mahler-measure/simultaneous-pointwise-mixing-at-prime-reductions-of-small-measure-units.md#a-rectangular-large-sieve-with-the-discriminant-visible)
 
 Let $\mu$ be the native fair-word law. Suppose first that $\ln Y\le B/4$ and $\ln Y\ge c B/\ln n$ for fixed $c>0$. Take two consecutive independent blocks each of length $s=\lceil(7/4)\ln Y/H\rceil$. They fit at all large widths. Each normalized block has $V\le s^d e^{sH}=Y^{7/4+o(1)}$ and squared mass at most $\exp[-s(1-e^{-2H})/2]\le Y^{-1.20}$ by the native maximum-atom estimate. The common power $\alpha^s$ in the second block permutes the primitive characters at each ideal. By Cauchy–Schwarz over all $(I,\chi)$ and (1),
 ```math
@@ -30,7 +30,7 @@ Suppose instead $H\to0$. Now (2), with right side $\exp[-c_{a,\epsilon} B]$, hol
             |\widehat\lambda_{i,I}(\chi)|^r
                 \le e^{o(B)}(Y^{-1}+Ye^{-B}).
 ```
-Hölder with exponent $r$ over the common weighted list $(I,\chi)$ gives this same bound for the absolute amplitude of the full word. It is exponentially small in the indicated interior range. [Native strip factorization and high convolution moments](../../solved-conjectures/research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
+Hölder with exponent $r$ over the common weighted list $(I,\chi)$ gives this same bound for the absolute amplitude of the full word. It is exponentially small in the indicated interior range. [Native strip factorization and high convolution moments](../../research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
 
 ## Prime counts for a prescribed endpoint
 

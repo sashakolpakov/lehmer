@@ -2,7 +2,7 @@
 
 Let \(\alpha\) be a nontorsion algebraic unit of degree \(d\), minimal polynomial \(P\), and positive log Mahler measure \(H\). For an ordinary fair binary tape \(A(T)=\sum_{i<n}A_iT^i\), use the derivative coordinate \(D_\alpha A=\alpha A'(\alpha)\). If two tapes with the same endpoint at \(\alpha\) have different derivative coordinates, their signed difference is divisible by \(P\) exactly once.
 
-Write \(I(t)=z\operatorname{arctanh}z-t\), \(z=(1-e^{-2t})^{1/2}\). The native atom bound for a polynomial of log measure \(t\) is \(\exp[-nI(t)]\), including repeated factors. We use \(I(t)=t-\tfrac23t^2+O(t^3)\) and \(I(2t)>t\) through \(0<t\le\ln\sqrt3\). This already gives existence of a simple signed multiple without sparsity. [Native atom bound](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Earlier simple signed multiple](../../solved-conjectures/research/lehmer-mahler-measure/three-subsets-with-one-prime-sum-and-no-common-prime-power-lift.md)
+Write \(I(t)=z\operatorname{arctanh}z-t\), \(z=(1-e^{-2t})^{1/2}\). The native atom bound for a polynomial of log measure \(t\) is \(\exp[-nI(t)]\), including repeated factors. We use \(I(t)=t-\tfrac23t^2+O(t^3)\) and \(I(2t)>t\) through \(0<t\le\ln\sqrt3\). This already gives existence of a simple signed multiple without sparsity. [Native atom bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Earlier simple signed multiple](../../research/lehmer-mahler-measure/three-subsets-with-one-prime-sum-and-no-common-prime-power-lift.md)
 
 ## Editing a typical binary tape while keeping its endpoint
 

@@ -30,7 +30,7 @@ The trace-dual lattice lower bound, valid for any marked monic unit polynomial i
 ```math
              |B_v(r/2)|\ge p e^{-nH}(C/(dK))^d                       \tag{3}
 ```
-for absolute $C>0$. Both uses allow growing degree. The factor two in the radius only changes the constants to the power $d$. There are at most $\exp(O(f^2))=p^{o(1)}$ active $x$ by the coefficient bound $`\|P\|_1\le2^dM(P)`$. Their recurrence is nontorsion because $\varphi(\mathop{\rm ord}_p(x))\ge\sqrt{n/2}\gg f$. [Single-survivor determinant](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial) · [Packing and trace-dual lower bound](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#counting-all-starts-in-the-same-box) · [Narrower radius and degree bound](counting-long-geometric-progressions-on-one-modular-hyperbola.md#how-many-ratios-occur)
+for absolute $C>0$. Both uses allow growing degree. The factor two in the radius only changes the constants to the power $d$. There are at most $\exp(O(f^2))=p^{o(1)}$ active $x$ by the coefficient bound $`\|P\|_1\le2^dM(P)`$. Their recurrence is nontorsion because $\varphi(\mathop{\rm ord}_p(x))\ge\sqrt{n/2}\gg f$. [Single-survivor determinant](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial) · [Packing and trace-dual lower bound](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#counting-all-starts-in-the-same-box) · [Narrower radius and degree bound](counting-long-geometric-progressions-on-one-modular-hyperbola.md#how-many-ratios-occur)
 
 Let $P,Q$ be the respective recurrences at $x,x^q$. For $qf=o(n)$ a nonzero resultant would be divisible by $p$ yet satisfy
 ```math
@@ -44,7 +44,7 @@ If $q/f\to c>0$, the field extension $\mathbb Q(\alpha)/\mathbb Q(\beta)$ has de
 ```math
                        h_\beta+(q/f)d_\beta\le1+o(1).                \tag{4}
 ```
-The error here is $O(f\ln(2f)/n)$ uniformly, since $q d_\beta=O(f)$ and $|n\ln2-L|\le\ln2$. In particular $d_\beta=O_c(1)$, and $Q$ is drawn from a finite list independent of $p$. [Norm argument for prime powers](../../solved-conjectures/research/lehmer-mahler-measure/prime-strides-with-nearly-all-binary-positions-independent.md#the-exceptional-prime-strides-of-a-single-unit) · [Dobrowolski's theorem](https://doi.org/10.4064/aa-34-4-391-401)
+The error here is $O(f\ln(2f)/n)$ uniformly, since $q d_\beta=O(f)$ and $|n\ln2-L|\le\ln2$. In particular $d_\beta=O_c(1)$, and $Q$ is drawn from a finite list independent of $p$. [Norm argument for prime powers](../../research/lehmer-mahler-measure/prime-strides-with-nearly-all-binary-positions-independent.md#the-exceptional-prime-strides-of-a-single-unit) · [Dobrowolski's theorem](https://doi.org/10.4064/aa-34-4-391-401)
 
 ## The extremal unit and the prime construction
 

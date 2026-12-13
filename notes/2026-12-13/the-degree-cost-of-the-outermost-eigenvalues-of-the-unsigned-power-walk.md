@@ -10,7 +10,7 @@ Fix any schedule $g=g(n)\to\infty$ with $g^2=o(n)$. Put $\delta=\exp(-n/g)$ and 
        \left(n\ln M(P)+\frac{n\deg P}{2g}\right)\right\}\right|
        \le Cg\ln(2n).                                                 \tag{1}
 ```
-Here $C$ is absolute and the infimum ranges over monic irreducible nontorsion unit polynomials over the integers. A missing candidate gives an infinite infimum. The threshold for sufficiently large $n$ can depend on the schedule. The factor of one half comes from the squared angular deviation in the modulus condition. The logarithmic cost at a fixed mark follows from integer recurrences and a lattice count. Earlier results give the centered-coordinate count at precision $\exp(\sqrt{\ln p})$ and the unsigned-walk count at polynomial precision. [Integer recurrence at square-root precision](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md) · [Unsigned-walk eigenvalues](a-fixed-time-return-for-the-unsigned-walk-on-the-original-powers.md#counting-the-eigenvalues-in-one-shrinking-outer-annulus)
+Here $C$ is absolute and the infimum ranges over monic irreducible nontorsion unit polynomials over the integers. A missing candidate gives an infinite infimum. The threshold for sufficiently large $n$ can depend on the schedule. The factor of one half comes from the squared angular deviation in the modulus condition. The logarithmic cost at a fixed mark follows from integer recurrences and a lattice count. Earlier results give the centered-coordinate count at precision $\exp(\sqrt{\ln p})$ and the unsigned-walk count at polynomial precision. [Integer recurrence at square-root precision](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md) · [Unsigned-walk eigenvalues](a-fixed-time-return-for-the-unsigned-walk-on-the-original-powers.md#counting-the-eigenvalues-in-one-shrinking-outer-annulus)
 
 ## One nonconstant frequency determines a marked unit
 
@@ -26,7 +26,7 @@ For a nonzero counted frequency let $R$ be its primitive minimal recurrence with
 ```math
  M(R)^{m-2r+1}\le p\,(2\sqrt r\,S/p)^r.                             \tag{2}
 ```
-The inequality allows any sup norm. It follows from the determinant pencil of the first and last size-$`r`$ Hankel matrices. Its coefficients are divisible by $p^{r-1}$, and its primitive part has Mahler measure $M(R)^{m-2r+1}$. [Proof of the Hankel inequality](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
+The inequality allows any sup norm. It follows from the determinant pencil of the first and last size-$`r`$ Hankel matrices. Its coefficients are divisible by $p^{r-1}$, and its primitive part has Mahler measure $M(R)^{m-2r+1}$. [Proof of the Hankel inequality](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
 
 With $S/p\le\rho$ we obtain
 ```math

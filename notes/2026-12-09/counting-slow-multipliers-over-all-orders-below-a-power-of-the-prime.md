@@ -5,7 +5,7 @@ Fix C>0 and 0<η<1. Put n=⌈C ln p⌉ and Sₙ(x)={∑ eⱼxʲ : eⱼ∈{0,1}, 
     #{x∈Fₚ× : (log₂ p)² ≤ ord(x) ≤ p^(1−η), |Sₙ(x)| ≤ p^δ}
         ≤ (ln p)(ln ln p)^(ln 2 + o(1)).                               (1)
 
-This counts all the indicated orders together. It also holds in the norm-one group of order p+1 with cutoff (log₂(p²))², under either the ordinary binary test or the binary test on xʲ+x⁻ʲ for j=1,…,n. The input is the [count in any single subgroup of size at most a fixed power of p](../../solved-conjectures/research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md).
+This counts all the indicated orders together. It also holds in the norm-one group of order p+1 with cutoff (log₂(p²))², under either the ordinary binary test or the binary test on xʲ+x⁻ʲ for j=1,…,n. The input is the [count in any single subgroup of size at most a fixed power of p](../../research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md).
 
 Suppose a conjugacy-stable family of nontorsion algebraic units is given. Let λ be the Haar probability that the units fixed by a random absolute Galois automorphism have logarithmic Mahler measures arbitrarily close to zero. For each δ,η>0 with η<1 and each fixed positive integer J, the lower natural density of primes admitting at least J distinct residues x with
 
@@ -34,7 +34,7 @@ For each 2≤k≤R put tₖ=1−3/(2(k+1)). The number of primes admitting k ind
 
     X^[kΓ+(1+1/k)tₖ+o(1)] = X^[1−1/(2k)+kΓ+o(1)].
 
-Indeed the (V+1)^k products with exponents between 0 and V=⌈(2X)^(tₖ/k)⌉ yield two equal reductions. A nontrivial ratio minus one is a nonzero algebraic integer with logarithmic absolute norm O(V X^o(1)) in the compositum, as k is fixed. Sum over Oₖ(V^k) difference vectors and all tuples of labels. The total across these k is o(X/ln X). [Subgroup sieve](../../solved-conjectures/research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md#a-sieve-for-independent-algebraic-generators) · [Pappalardi on orders of reduced groups](https://doi.org/10.1006/jnth.1996.0044)
+Indeed the (V+1)^k products with exponents between 0 and V=⌈(2X)^(tₖ/k)⌉ yield two equal reductions. A nontrivial ratio minus one is a nonzero algebraic integer with logarithmic absolute norm O(V X^o(1)) in the compositum, as k is fixed. Sum over Oₖ(V^k) difference vectors and all tuples of labels. The total across these k is o(X/ln X). [Subgroup sieve](../../research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md#a-sieve-for-independent-algebraic-generators) · [Pappalardi on orders of reduced groups](https://doi.org/10.1006/jnth.1996.0044)
 
 Choose R independent labels from Lₚ, put Iᵢ=m/ord(xᵢ), with m=p−1, and for each prime ℓ|m write
 
@@ -77,7 +77,7 @@ on all but o(X/ln X) primes the total count over orders satisfies
     #{x∈Fₚ× : K₀B<ord(x)≤p^(1−C₂h^(1/12)), bₙ(x)≤B}
        ≪ (D/√D₀) τ_{≤D/D₀}(p−1).                                      (5)
 
-Here τ_{≤U}(m) counts divisors of m at most U. For D<D₀ the catalogue is empty. In particular any bound |Sₙ(x)|≤2ᴮ implies the rank test in (5). The divisor factor is at most (ln ln p)^(ln 2+o(1)) on a density-one set by the [truncated divisor estimate](../../solved-conjectures/research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md#counting-generators-and-summing-over-orders).
+Here τ_{≤U}(m) counts divisors of m at most U. For D<D₀ the catalogue is empty. In particular any bound |Sₙ(x)|≤2ᴮ implies the rank test in (5). The divisor factor is at most (ln ln p)^(ln 2+o(1)) on a density-one set by the [truncated divisor estimate](../../research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md#counting-generators-and-summing-over-orders).
 
 Set T=⌊κh^(−1/12)⌋, with small fixed κ>0. Outside o(X/ln X) primes every subgroup of size at most p^(1−4/T) has labels of rank at most T. Inside such a subgroup and stable-degree band u≤d<2u, with u≥D₀, the cited packing bound gives at most
 

@@ -63,6 +63,6 @@ It takes values in $[0,1]$, vanishes off $A_x$, has mean $\mu=|D_0|/p$, and its 
 ```math
        J_p(y)\ge (p-1)\mu^2-2\sqrt p .
 ```
-This comparison uses the classical Weil bound; the residue $y$ can be chosen after all returning sets have been counted. [Weil's bound and the Fourier expansion](../../solved-conjectures/research/lehmer-mahler-measure/how-the-original-binary-support-bounds-low-loss-frequency-counts.md#individual-frequencies-and-every-prescribed-nonzero-product)
+This comparison uses the classical Weil bound; the residue $y$ can be chosen after all returning sets have been counted. [Weil's bound and the Fourier expansion](../../research/lehmer-mahler-measure/how-the-original-binary-support-bounds-low-loss-frequency-counts.md#individual-frequencies-and-every-prescribed-nonzero-product)
 
 Given any proposed $c>0$, choose a fixed unit with $\log_2M<\min(c/3,1/5)$. Then the last bound exceeds $p^{1-c}$ at every $y$ on a positive relative proportion of primes. This contradicts the asserted density-one bound for the smallest $J_p(y)$ and proves the equivalence. Obtaining this power saving for one residue remains open.

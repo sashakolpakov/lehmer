@@ -57,7 +57,7 @@ The minimal polynomial of $`\alpha`$ annihilates $`A`$. Rescale an ordinary diff
  V_0=\eta I,\quad V_i=A V_{i-1}A^t+(\eta+e_i)uu^t,\qquad
               \eta=\sqrt H,\quad e_i=\boldsymbol1_{\text{lane active}} .
 ```
-In fact $`V_i=\eta I+\sum_{j\le i}e_j A^{i-j}uu^t(A^{i-j})^t`$, so it stays above $`\eta I`$. Adaptation of these reference Gaussians to previous site colors leaves the digit law unchanged. [Stable companion construction](../../solved-conjectures/research/lehmer-mahler-measure/binary-entropy-at-small-mahler-measure.md#stable-companion-and-entropy)
+In fact $`V_i=\eta I+\sum_{j\le i}e_j A^{i-j}uu^t(A^{i-j})^t`$, so it stays above $`\eta I`$. Adaptation of these reference Gaussians to previous site colors leaves the digit law unchanged. [Stable companion construction](../../research/lehmer-mahler-measure/binary-entropy-at-small-mahler-measure.md#stable-companion-and-entropy)
 
 Before revealing the color at site $`i`$ put $`g=u^t(AV_{i-1}A^t)^{-1}u`$. Since $`V_{i-1}\ge\eta I`$ and $`AA^t\ge e^{-2H}I`$,
 ```math

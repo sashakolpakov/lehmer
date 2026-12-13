@@ -23,13 +23,13 @@ The initial lattice remainder has at most $`\exp(O_T(d\ln(2d)))`$ choices by (2)
 ```math
  \ln K_n\ge\ln\mathrm{vol}(Z_n)-O_T\big((d+\ln D_n)\ln(2d)\big).
 ```
-[Polynomial growth of dilated binary boxes](../../solved-conjectures/research/lehmer-mahler-measure/polynomial-growth-and-rectification-of-binary-subset-sums.md)
+[Polynomial growth of dilated binary boxes](../../research/lehmer-mahler-measure/polynomial-growth-and-rectification-of-binary-subset-sums.md)
 
 To compare volumes, set $`l=\lfloor n/d\rfloor`$. The $`l`$ consecutive power-basis blocks in $`Z_n`$ give $`\mathrm{vol}(Z_n)\ge 2^d\prod_\sigma U_l(|\sigma\alpha|^d)`$ by the volume inequality for sums of powers of a diagonalizable linear map applied to $`Z_d`$. Splitting a length-$`n`$ geometric sum into $`d`$-site blocks gives
 ```math
   U_n(r)\le U_d(r) U_{l+1}(r^d)\le 2d\max(1,r)^{2d} U_l(r^d).
 ```
-Hence $`\ln\mathrm{vol}(Z_n)\ge\sum_\sigma\ln U_n(|\sigma\alpha|)-O_T(d\ln(2d))`$. Together with the upper bound in (2) this proves (1). [Volume of sums of power-basis blocks](../../solved-conjectures/research/lehmer-mahler-measure/adaptive-doubling-of-power-zonotopes.md#lower-bound-from-the-conjugate-moduli) · [Conlon and Lim, Theorem 3.1](https://arxiv.org/abs/2508.18586)
+Hence $`\ln\mathrm{vol}(Z_n)\ge\sum_\sigma\ln U_n(|\sigma\alpha|)-O_T(d\ln(2d))`$. Together with the upper bound in (2) this proves (1). [Volume of sums of power-basis blocks](../../research/lehmer-mahler-measure/adaptive-doubling-of-power-zonotopes.md#lower-bound-from-the-conjugate-moduli) · [Conlon and Lim, Theorem 3.1](https://arxiv.org/abs/2508.18586)
 
 ## Neutral and near-neutral conjugates at the fourth power
 
@@ -37,7 +37,7 @@ For a prime $`p`$, let $`n=\lfloor\log_2p\rfloor`$ and let $`y`$ have order exce
 ```math
                \Delta=\ln\frac{K_n(y)^4}{K_n(y^4)} .
 ```
-If $`\Delta\le c n/\ln n`$ for a sufficiently small absolute $`c>0`$, the finite inequalities and the all-prime inverse theorem supply, at every sufficiently large prime, a marked nontorsion unit $`\alpha`$ of bounded measure and degree $`d\ll 1+\Delta`$. Its full binary and ternary partitions agree with the respective prime partitions. Indeed $`K_n(y)\le(2^n e^\Delta)^{1/4}\le p^{1/2}`$, and (6) of the powered-word argument gives doubling at most $`e^\Delta`$. [Powered-word doubling bound](how-much-a-powered-binary-word-forces-at-the-original-multiplier.md#an-original-growth-estimate-at-every-sufficiently-large-prime) · [All-prime inverse](../../solved-conjectures/research/lehmer-mahler-measure/an-all-prime-inverse-for-binary-power-supports-with-growing-doubling.md)
+If $`\Delta\le c n/\ln n`$ for a sufficiently small absolute $`c>0`$, the finite inequalities and the all-prime inverse theorem supply, at every sufficiently large prime, a marked nontorsion unit $`\alpha`$ of bounded measure and degree $`d\ll 1+\Delta`$. Its full binary and ternary partitions agree with the respective prime partitions. Indeed $`K_n(y)\le(2^n e^\Delta)^{1/4}\le p^{1/2}`$, and (6) of the powered-word argument gives doubling at most $`e^\Delta`$. [Powered-word doubling bound](how-much-a-powered-binary-word-forces-at-the-original-multiplier.md#an-original-growth-estimate-at-every-sufficiently-large-prime) · [All-prime inverse](../../research/lehmer-mahler-measure/an-all-prime-inverse-for-binary-power-supports-with-growing-doubling.md)
 
 Let $`e=[\mathbb Q(\alpha):\mathbb Q(\alpha^4)]`$, $`H=\ln M(\alpha)`$, and let $`u`$ count conjugates of modulus one. Write $`r_\sigma=|\sigma\alpha|`$ and $`t_\sigma=\min(r_\sigma,r_\sigma^{-1})`$. Then
 ```math
@@ -108,4 +108,4 @@ For $`3H<\ln2`$ and any integer $`L=L(n)\to\infty`$ with $`\ln L=o(n)`$, all thr
 ```math
        \frac{A_{3n,L} A_{n,L}}{A_{2n,L}^2}\longrightarrow(3/4)^u .
 ```
-Rounding its logarithm divided by $`\ln(3/4)`$ recovers $`u`$ eventually. For the limiting Salem volume in its customary conjugate coordinates see the separate derivation. [Salem volume constant](../../solved-conjectures/research/lehmer-mahler-measure/the-exact-volume-constant-and-missing-binary-words-at-a-salem-number.md)
+Rounding its logarithm divided by $`\ln(3/4)`$ recovers $`u`$ eventually. For the limiting Salem volume in its customary conjugate coordinates see the separate derivation. [Salem volume constant](../../research/lehmer-mahler-measure/the-exact-volume-constant-and-missing-binary-words-at-a-salem-number.md)

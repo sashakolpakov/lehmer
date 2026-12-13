@@ -26,7 +26,7 @@ Work in a dyad $`X=2^n\le p<2X`$. Put $`B=n^3`$. At a positive lag $`j<n`$, reco
        \left(1-\frac jn\right)\frac{\epsilon_j}{|u|v}+o(1).               \tag{2}
 ```
 
-This follows from orthogonality of cosine harmonics. At a rational hit the matching harmonic frequencies have absolute values $`l|u|,lv`$. Their signed coefficient products sum to the corresponding term of (2). [Logarithmic Fourier spectrum, equation (1)](../../solved-conjectures/research/lehmer-mahler-measure/the-logarithmic-fourier-spectrum-of-binary-power-sums-in-a-prime-cycle.md).
+This follows from orthogonality of cosine harmonics. At a rational hit the matching harmonic frequencies have absolute values $`l|u|,lv`$. Their signed coefficient products sum to the corresponding term of (2). [Logarithmic Fourier spectrum, equation (1)](../../research/lehmer-mahler-measure/the-logarithmic-fourier-spectrum-of-binary-power-sums-in-a-prime-cycle.md).
 
 Consider every pair of signed reduced rationals $`r,t`$ of heights at most $`B`$, and $`1\le j,k<n`$. Discard the primes dividing the numerator of $`r^k-t^j`$ when that difference is nonzero. There are $`O(B^4 n^2)`$ choices, and each cleared numerator has log magnitude $`O(n\ln(2B))`$. This discards $`O(B^4 n^2\ln(2B))`$ primes in the dyad, a vanishing relative fraction. Consequently every pair of recorded lags satisfies $`r_j^k=r_k^j`$ over the rationals.
 

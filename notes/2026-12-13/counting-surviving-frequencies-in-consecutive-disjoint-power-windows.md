@@ -44,7 +44,7 @@ On the shortened interval of length $L=m-a-b$, choose $d$ independent such initi
                  H=\ln M(P)\le\frac{\ln p+O(1)}{kn-2r}
                          \le\frac{\ln2+o(1)}{5-1.76}<0.215.                    \tag{4}
 ```
-Therefore $P$ has unit leading and constant coefficients and can be made monic. No marked cyclotomic factor is possible under the order condition, since its degree would be at least $\varphi(\mathop{\rm ord}(x))>n-2$. [Primitive Hankel pencil and its power resultant](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
+Therefore $P$ has unit leading and constant coefficients and can be made monic. No marked cyclotomic factor is possible under the order condition, since its degree would be at least $\varphi(\mathop{\rm ord}(x))>n-2$. [Primitive Hankel pencil and its power resultant](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
 
 ## Counting with a maximal determinant
 

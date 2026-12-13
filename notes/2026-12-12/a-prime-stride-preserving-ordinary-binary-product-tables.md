@@ -21,7 +21,7 @@ Indeed every distinct first factor of a maximizing polynomial survives as a dist
  \qquad \zeta(\rho)=2,\qquad \rho=1.72864\ldots .
 ```
 
-Here $\log w/\log n\to1$ and the construction gives $\liminf\log D_w/\log w\ge1+\rho$. The factorization criterion for the Lehmer gap asks for $\exp(cn/\log n)$ at the remaining marks with slow ordinary support growth. [Free binary stride](../../solved-conjectures/research/lehmer-mahler-measure/one-stride-for-independent-binary-choices-in-a-prime-cycle.md) · [Formal mixed-radix factorizations](how-many-ordinary-binary-factorizations-can-be-polynomial-identities.md) · [The finite criterion](the-largest-multiplicative-fiber-of-the-ordinary-salem-subset-sums.md)
+Here $\log w/\log n\to1$ and the construction gives $\liminf\log D_w/\log w\ge1+\rho$. The factorization criterion for the Lehmer gap asks for $\exp(cn/\log n)$ at the remaining marks with slow ordinary support growth. [Free binary stride](../../research/lehmer-mahler-measure/one-stride-for-independent-binary-choices-in-a-prime-cycle.md) · [Formal mixed-radix factorizations](how-many-ordinary-binary-factorizations-can-be-polynomial-identities.md) · [The finite criterion](the-largest-multiplicative-fiber-of-the-ordinary-salem-subset-sums.md)
 
 ## Comparing integer polynomial values after taking a power
 

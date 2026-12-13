@@ -52,7 +52,7 @@ There is a downset $`\mathcal D`$ of $`Y`$ sets of dissociated sites, independen
      p\le e^{4z}\sum_{I\in\mathcal D}\prod_{j\in I}(q_j-1).                 \tag{3}
 ```
 
-This retains the individual coordinate variances, even when a few large eigenvalues point mostly away from dissociated sites. [Proof of the box bounds](../../solved-conjectures/research/lehmer-mahler-measure/how-binary-dissociation-controls-the-size-of-every-wider-digit-box.md#counting-the-binary-faces-of-a-representative-family)
+This retains the individual coordinate variances, even when a few large eigenvalues point mostly away from dissociated sites. [Proof of the box bounds](../../research/lehmer-mahler-measure/how-binary-dissociation-controls-the-size-of-every-wider-digit-box.md#counting-the-binary-faces-of-a-representative-family)
 
 Take $`z=b`$ and the smallest admissible widths. Then $`(q_j-1)^2\le 1+16t d_j`$. For any set $`J`$ of $`b`$ sites, writing $`e_i=v_i^*/\|v_i^*\|_2`$, we have
 

@@ -65,7 +65,7 @@ Write $\bar F$ for the bitwise complements of the words in $F$. For any family $
     \Pr(W\in F,\ \mathop{\mathrm{dist}}(W,\bar F)>a)
                           \le \exp(-a^2/(2b)).
 ```
-In fact the bad set and its own complement image have equal mass and Hamming distance greater than $a$. The bounded-differences inequality for distance to the bad set bounds that common mass by the displayed quantity. [Two separated cube sets](../../solved-conjectures/research/lehmer-mahler-measure/how-a-binary-collision-decomposes-into-short-returns.md#covering-almost-every-nonzero-site-of-the-collision)
+In fact the bad set and its own complement image have equal mass and Hamming distance greater than $a$. The bounded-differences inequality for distance to the bad set bounds that common mass by the displayed quantity. [Two separated cube sets](../../research/lehmer-mahler-measure/how-a-binary-collision-decomposes-into-short-returns.md#covering-almost-every-nonzero-site-of-the-collision)
 
 Apply this with $a=3b\sqrt H$. For every retained $F_e$, its density is at least $\exp(-(1+\delta)bH)$, so a proportion $1-o(1)$ of its words have a partner in the same fiber differing on at least $(1-3\sqrt H)b$ bits. Thus at least $|F_e|/3$ distinct unordered pairs per complete block are available for all sufficiently large primes. Choosing one such pair on every complete block and one fixed word in the trailing fiber specifies a cube. Each of the at least $2^r/Y_r$ choices of trailing word is counted, and stays fixed only inside its own cube. Distinct choices give distinct cubes as sets of binary words, by projection on each block. The preceding product count now loses at most a factor $3^q$, whose logarithm is $o(wH)$ since $bH\to\infty$. This proves the last assertion.
 

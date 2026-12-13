@@ -43,7 +43,7 @@ Let $\rho_{n,\lambda}$ denote the ordinary collision probability for two indepen
       \rho_{n,\lambda}=\sum_t\|T_{\sqrt s}{\bf1}_{F_t}\|_2^2
         \le\sum_t\mu_t^{2/(1+s)}\le \rho_n^{(1-s)/(1+s)} .             \tag{5}
 ```
-The second inequality is interpolation between moments one and two. [Noise inequality for these fibers](../../solved-conjectures/research/lehmer-mahler-measure/how-much-fair-binary-collision-mass-stays-away-from-the-fourier-zeros.md#visits-to-the-antipode-under-the-collision-law)
+The second inequality is interpolation between moments one and two. [Noise inequality for these fibers](../../research/lehmer-mahler-measure/how-much-fair-binary-collision-mass-stays-away-from-the-fourier-zeros.md#visits-to-the-antipode-under-the-collision-law)
 
 Write $a=|A|$ and $b=|B|$. On the exact-partition prime set, as $u\to0$ the marked reciprocal unit has degree $d<n$ and every centered match satisfies $|a+b-2k|\ll n\sqrt{\ln(2d)/d}$ for fixed $q$ and large $n$. To check that the errors are negligible relative to $u$, the fair dissociated rank is at most $nu/\ln2$, and Sauer–Shelah on the lexicographically first representatives gives the support rate $h=n^{-1}\ln|S_n(x)|\ll u\ln(e/u)$. At these orders the label is nontorsion, and $h\gg(\ln\ln(4+d)/\ln(4+d))^3$ by the native atom estimate and Dobrowolski. Thus $d$ exceeds every fixed power of $1/u$ eventually. Since $n\ge d$, both $\sqrt{\ln(2d)/d}$ and $\ln(n+1)/n$ are $o(u^j)$ for every fixed $j>0$. [Exact degree and weight estimates (10) and (12)](when-one-pair-of-centered-subset-sums-uses-many-sites.md#the-whole-profile-under-translation-by-an-integer-multiple-of-the-drift)
 

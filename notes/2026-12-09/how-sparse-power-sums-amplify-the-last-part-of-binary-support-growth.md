@@ -10,7 +10,7 @@ All bounds below hold at the indicated prime and multiplier, including repeated 
   v\ \ge\ \frac{cD}{\ln\bigl(2+D/\ln(2+d/D)\bigr)},\qquad
   S_{\lceil Cb(1+D/\ln(2+d/D))\rceil}(x)=\mathbb F_p .                \tag{1}
 \]
-In particular \(v\gg_L D\) and full coverage takes \(O_L(b)\) sites whenever \(D\le L\ln(2+d)\), for each fixed \(L>0\) as \(d\to\infty\). At the binary width \(b=\lceil\log_2p\rceil\), under \(D=o(b)\) the elementary Sauer bound \(a\le\sum_{j\le d}\binom bj\) gives \(d\gg b\). Thus (1) applies there with \(b\) in place of \(d\) inside the logarithm. For example a deficit \(D\asymp\ln b\,(\ln\ln b)^L\), \(L>0\) fixed, gives a gain \(\gg_L D/\ln\ln\ln b\). The earlier all-width result gave a term \(D/\ln(2+D)\). Its degree and Mahler alternatives remain relevant farther from full support. [Earlier local gain and binary-box chaining](what-one-slow-doubling-determines-about-all-binary-collisions.md) · [Sauer bound for the actual sites](../../solved-conjectures/research/lehmer-mahler-measure/growth-between-consecutive-layers-of-prime-cycle-subset-sums.md)
+In particular \(v\gg_L D\) and full coverage takes \(O_L(b)\) sites whenever \(D\le L\ln(2+d)\), for each fixed \(L>0\) as \(d\to\infty\). At the binary width \(b=\lceil\log_2p\rceil\), under \(D=o(b)\) the elementary Sauer bound \(a\le\sum_{j\le d}\binom bj\) gives \(d\gg b\). Thus (1) applies there with \(b\) in place of \(d\) inside the logarithm. For example a deficit \(D\asymp\ln b\,(\ln\ln b)^L\), \(L>0\) fixed, gives a gain \(\gg_L D/\ln\ln\ln b\). The earlier all-width result gave a term \(D/\ln(2+D)\). Its degree and Mahler alternatives remain relevant farther from full support. [Earlier local gain and binary-box chaining](what-one-slow-doubling-determines-about-all-binary-collisions.md) · [Sauer bound for the actual sites](../../research/lehmer-mahler-measure/growth-between-consecutive-layers-of-prime-cycle-subset-sums.md)
 
 ## The slope average at one prime
 
@@ -31,7 +31,7 @@ Choose a dissociated sublist \(B\) of size \(d\). For \(1\le k\le d\), its nonem
 \[
         C v\ln(2k)\ \ge\ D-\ln(1+\Delta_b^2/N_k).                    \tag{4}
 \]
-[Polynomial growth estimate (1)](../../solved-conjectures/research/lehmer-mahler-measure/polynomial-growth-and-rectification-of-binary-subset-sums.md)
+[Polynomial growth estimate (1)](../../research/lehmer-mahler-measure/polynomial-growth-and-rectification-of-binary-subset-sums.md)
 
 When \(a>p/2\) we have \(S_{2b}=\mathbb F_p\) directly by the two-set pigeonhole principle, so \(v=D\). Otherwise \(D\ge\ln2\). If \(D\le cd\), take \(k=\lceil8D/\ln(2+d/D)\rceil\), decreasing the absolute \(c\) as needed. This choice gives \(k\le d\) and \((d/(32k))^k\ge e^{4D}\). Indeed, when \(k=1\) we have \(\ln(2+d/D)\ge8D\), and the claim follows for \(d/D\) sufficiently large. For \(k\ge2\), \(k\le16D/\ln(2+d/D)\), so \(\ln(d/(32k))\ge\frac12\ln(2+d/D)\) once \(d/D\) is sufficiently large. In particular \(N_k\ge(d/k)^k\ge e^{4D}\). Equation (4) gives the first part of (1).
 

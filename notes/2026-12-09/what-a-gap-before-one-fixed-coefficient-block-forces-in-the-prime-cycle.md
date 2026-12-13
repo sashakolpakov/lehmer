@@ -4,7 +4,7 @@ Fix a nonzero integral polynomial A. Write F(T)=T^(s+g)A(T)+B(T), with s≥max(0
 
     g ≤ C_A d H ln(2K/H).                                                   (1)
 
-The lower exponents, their number, the coefficient magnitudes and the total degree of F are free. The dependence on B is through its coefficient one-norm. The fixed upper polynomial may have zeros on either side of the unit circle and on the circle itself. An earlier estimate allowed the upper block to vary over sparse cyclotomic products. [Earlier sparse leading-block estimate](../../solved-conjectures/research/lehmer-mahler-measure/a-jensen-bound-for-small-factors-and-separated-leading-terms.md)
+The lower exponents, their number, the coefficient magnitudes and the total degree of F are free. The dependence on B is through its coefficient one-norm. The fixed upper polynomial may have zeros on either side of the unit circle and on the circle itself. An earlier estimate allowed the upper block to vary over sparse cyclotomic products. [Earlier sparse leading-block estimate](../../research/lehmer-mahler-measure/a-jensen-bound-for-small-factors-and-separated-leading-terms.md)
 
 ## The exterior radial second moment
 
@@ -12,7 +12,7 @@ Take η_A<min(1/6,ln2). The factor P must be a monic unit polynomial up to sign 
 
     E u = H,             E u² ≥ (1−3H)²/10 ≥ 1/40.
 
-The second inequality is the disk and radial slit capacity estimate for nontorsion units. A sequence with H→0 has d→∞ by bounded-degree finiteness. [One-sided quadratic capacity estimate and proof](../../solved-conjectures/research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md)
+The second inequality is the disk and radial slit capacity estimate for nontorsion units. A sequence with H→0 has d→∞ by bounded-degree finiteness. [One-sided quadratic capacity estimate and proof](../../research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md)
 
 For each exterior conjugate the root equation gives exp(λu_i)|A(z_i)|≤K. All exterior radii are in [1,exp H], so by decreasing η_A they stay a fixed positive distance from every zero of A off the unit circle. Let Z be the multiset of its unit-circle zeros, of size l. If l>0, then |A(z)|≥c_A min(1,dist(z,Z))^l on this annulus. If l=0 use a fixed positive lower bound. Only exterior z with u_i≥t_0=1/(200H) need consideration, since E[u²;u<t_0]≤t_0 H=1/200. Take H small enough that t_0≥1. On that event |z_i−ζ|≥|z_i|−1≥1/d at each ζ∈Z. Therefore
 
@@ -32,6 +32,6 @@ Fix κ>0. Put n=ceil(log₂ p), take x of order at least κn, and let v be minus
 
     g/n ≤ C_(A,κ) v² ln(2K/v),        g/deg F ≤ C_(A,κ) v ln(2K/v).      (3)
 
-Indeed the native lift gives a marked nontorsion monic unit of degree d≪_κ vn and logarithmic measure H≪_κ v. For the degree, the first min(d,n) powers are binary independent at that unit, and the all-mask transfer gives collision exponent at least (ln2−o(1))min(d,n) at the prime. If F(α)≠0 its integral norm is a nonzero multiple of p, since P and F have the common reduction root x. But its log absolute norm is at most d ln(‖A‖₁+K)+nH<ln p under the constants above. Thus P|F and d≤deg F. Substitute these two degree upper bounds in (1) and use the monotonicity of H ln(2K/H) at small H. [The single marked unit and transfer on every mask](../../solved-conjectures/research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md)
+Indeed the native lift gives a marked nontorsion monic unit of degree d≪_κ vn and logarithmic measure H≪_κ v. For the degree, the first min(d,n) powers are binary independent at that unit, and the all-mask transfer gives collision exponent at least (ln2−o(1))min(d,n) at the prime. If F(α)≠0 its integral norm is a nonzero multiple of p, since P and F have the common reduction root x. But its log absolute norm is at most d ln(‖A‖₁+K)+nH<ln p under the constants above. Thus P|F and d≤deg F. Substitute these two degree upper bounds in (1) and use the monotonicity of H ln(2K/H) at small H. [The single marked unit and transfer on every mask](../../research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md)
 
 In particular fix A as above and positive K₀,κ,η, and suppose K≤K₀. One such relation at x with g≥η deg F already implies exp(c n) distinct binary subset sums in the original window, with c>0 depending only on these fixed data. Use (3) if v is small, and use ln(support)≥nv in all cases. The finitely many small primes are covered by reducing c. For a binary collision its signed coefficient polynomial has coefficients in {0,±1}. The lower exponents of the relation may vary arbitrarily with the prime. No argument here forces such a relation to exist at every eligible multiplier.

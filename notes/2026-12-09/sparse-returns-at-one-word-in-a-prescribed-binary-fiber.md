@@ -58,7 +58,7 @@ Let $\Pi$ be the archived orthogonal projection at a padded width below $2n$, an
 $$
  \sum_u a_u a_{u+g}\le Z_0 e^{-\|g\|^2/2}.
 $$
-Write $T_\Gamma=\sum_{g\in\Gamma}e^{-\|g\|^2/4}$. The same weakly stable lattice estimate, now at Gaussian parameter squared $4\pi$, gives $\ln T_\Gamma\ll n\exp[-c\exp(c'/v)]=o(r)$. Both facts and the kernel description are in the [projected atom and Gaussian lattice estimates (2)–(4)](../../solved-conjectures/research/lehmer-mahler-measure/when-a-modular-binary-collision-is-already-an-algebraic-collision.md#bounding-each-projected-atom-relative-to-the-zero-atom).
+Write $T_\Gamma=\sum_{g\in\Gamma}e^{-\|g\|^2/4}$. The same weakly stable lattice estimate, now at Gaussian parameter squared $4\pi$, gives $\ln T_\Gamma\ll n\exp[-c\exp(c'/v)]=o(r)$. Both facts and the kernel description are in the [projected atom and Gaussian lattice estimates (2)–(4)](../../research/lehmer-mahler-measure/when-a-modular-binary-collision-is-already-an-algebraic-collision.md#bounding-each-projected-atom-relative-to-the-zero-atom).
 
 Set $A=e^{-E-s}$ with $s>0$. For each fixed $g$, the sum restricted to $a_u<A$ is also bounded by $A\sum_u a_{u+g}\le A$. Taking the geometric mean of the two bounds and summing over $\Gamma$ proves
 $$

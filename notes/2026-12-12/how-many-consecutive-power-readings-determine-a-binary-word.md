@@ -9,7 +9,7 @@ Take a single word $F(T)=\sum_{i=0}^{n-1}e_iT^i$, with $`e_i\in\{0,1\}`$. Given 
 
 Conversely, if $Ht(t+1)/2<\log2$, collisions occur at every sufficiently large width. Thus if Salem numbers approach one, the number of consecutive readings needed for exact recovery grows on the scale $H^{-1/2}$. At Lehmer's degree-ten Salem number the exact answer is three. With two readings the first collision occurs at width 24. Both conclusions about this example hold in a prime cycle throughout the range specified below.
 
-Previous work obtained near-full joint entropy from the measures of the distinct powers. The argument here recovers every bit using a linear functional and gives an explicit criterion for the Salem gap in terms of exact injectivity at prime reductions. Common zeros of signed power series at several contractions also arise in the study of self-affine sets. [Earlier entropy bound](../../solved-conjectures/research/lehmer-mahler-measure/recovering-one-binary-word-from-the-first-powers-of-a-connected-multiplier.md) · [Shmerkin and Solomyak](https://arxiv.org/abs/math/0504545)
+Previous work obtained near-full joint entropy from the measures of the distinct powers. The argument here recovers every bit using a linear functional and gives an explicit criterion for the Salem gap in terms of exact injectivity at prime reductions. Common zeros of signed power series at several contractions also arise in the study of self-affine sets. [Earlier entropy bound](../../research/lehmer-mahler-measure/recovering-one-binary-word-from-the-first-powers-of-a-connected-multiplier.md) · [Shmerkin and Solomyak](https://arxiv.org/abs/math/0504545)
 
 ## A finite matrix gives an all-length decoder
 

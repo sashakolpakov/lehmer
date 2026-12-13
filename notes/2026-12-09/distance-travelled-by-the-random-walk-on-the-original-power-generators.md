@@ -19,7 +19,7 @@ All arguments apply to any list of $n$ generators of a finite abelian group. Wri
        K\le\sum_{j=0}^b \binom nj .
 ```
 
-The Fourier eigenvalues of $P$ are nonnegative by laziness, so $P^n(0,0)$ is also the maximum endpoint probability. [Fourier proof and the sharp finite-rank version](../../solved-conjectures/research/lehmer-mahler-measure/which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md)
+The Fourier eigenvalues of $P$ are nonnegative by laziness, so $P^n(0,0)$ is also the maximum endpoint probability. [Fourier proof and the sharp finite-rank version](../../research/lehmer-mahler-measure/which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md)
 
 Put $D_t=d(0,X_t)$. Changing one independent step changes $D_t$ by at most two, since translation is an isometry and the group is abelian. The bounded-differences inequality implies $P^n(0,0)\le\exp(-(\mathbb E D_n)^2/(2n))$. Consequently
 
@@ -38,7 +38,7 @@ There is an explicit lower bound short of constant speed. Combining the prime ra
                   \ n\,\frac{(\ln\ln n)^2}{(\ln n)^3}.
 ```
 
-Here are the losses in this estimate. The finite-rank source theorem at width $n+1=\lceil\log_2p\rceil$ says that either the dissociated rank there is at least a fixed positive fraction of $n$, or there is a nontorsion algebraic unit of degree at most $n+1$ and logarithmic Mahler measure at most $C(b+1)/n$. Adding one site increases the rank by at most one. Dobrowolski's theorem gives a lower bound of order $(\ln\ln n/\ln n)^3$ on that measure, allowing a fixed positive minimum at bounded degrees. Hence $b\gg n(\ln\ln n/\ln n)^3$ in both cases. [Finite-rank source estimate, equation (1)](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md) · [Dobrowolski's degree bound](https://doi.org/10.4064/aa-34-4-391-401)
+Here are the losses in this estimate. The finite-rank source theorem at width $n+1=\lceil\log_2p\rceil$ says that either the dissociated rank there is at least a fixed positive fraction of $n$, or there is a nontorsion algebraic unit of degree at most $n+1$ and logarithmic Mahler measure at most $C(b+1)/n$. Adding one site increases the rank by at most one. Dobrowolski's theorem gives a lower bound of order $(\ln\ln n/\ln n)^3$ on that measure, allowing a fixed positive minimum at bounded degrees. Hence $b\gg n(\ln\ln n/\ln n)^3$ in both cases. [Finite-rank source estimate, equation (1)](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md) · [Dobrowolski's degree bound](https://doi.org/10.4064/aa-34-4-391-401)
 
 For $u=\lfloor c_0 b/\ln(2n/b)\rfloor$, the ball estimate $\binom{2n+u}{u}\le(e(2n+u)/u)^u$ is at most $\exp(c_1 b/2)$ for sufficiently small absolute $c_0$, where $c_1=-\ln((1+e^{-1})/2)>0$. The point-mass bound $e^{-c_1 b}$ then gives $\Pr(D_n\le u)\le e^{-c_1 b/2}$. Substitution of the rank lower bound proves the displayed estimate and gives the same travel scale with probability tending to one. The factor multiplying $n$ still tends to zero.
 

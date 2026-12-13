@@ -71,4 +71,4 @@ If $`A(1)=0`$, write $`m\ge1`$ for the multiplicity and $`c=|A^{(m)}(1)/(m! B(1)
        a\ln\beta=m\ln a-m\ln\ln a-m\ln m-\ln c+o(1).
 ```
 
-Any fixed pair of profiles violating both alternatives gives a uniform gap for its positive Salem factors, and (4) of the division-line comparison transfers this gap to their radicals. The two asymptotic conditions are necessary; existence of a Salem factor in either surviving regime remains open. For signed trinomial seeds there are more precise mass and real-root estimates. [Six-term real-root theorem](../../solved-conjectures/research/lehmer-mahler-measure/the-real-exterior-root-in-a-six-term-salem-factor.md).
+Any fixed pair of profiles violating both alternatives gives a uniform gap for its positive Salem factors, and (4) of the division-line comparison transfers this gap to their radicals. The two asymptotic conditions are necessary; existence of a Salem factor in either surviving regime remains open. For signed trinomial seeds there are more precise mass and real-root estimates. [Six-term real-root theorem](../../research/lehmer-mahler-measure/the-real-exterior-root-in-a-six-term-salem-factor.md).

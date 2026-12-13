@@ -17,7 +17,7 @@ Cauchy–Schwarz gives $`K_2\le K`$. On **one set of primes of relative density 
 ```
   Thus a covariance discrepancy $`\delta`$ detected by any unit vector of weights implies $`K(y)\ge K_2(y)\ge c\delta p/n^{10}`$. This remains informative when the discrepancy decreases as a power of $`p`$.
 
-Here the notation $`t/p`$ represents division of a residue representative by $`p`$ and passage to the circle. The Fourier coefficient of the binary law, evaluated at $`\xi`$, has modulus $`2^{-n}\exp(\sum_{i<n}f_p(\xi y^i))`$. An earlier all-prime variance formula shows that a fixed discrepancy in the equal-weight test forces a positive exponential support rate. Bound (1) gives the exponent one, up to logarithmic factors, for fixed discrepancy on the stated prime set, and applies to all weights at once. [Earlier variance formula](../../solved-conjectures/research/lehmer-mahler-measure/the-logarithmic-fourier-spectrum-of-binary-power-sums-in-a-prime-cycle.md)
+Here the notation $`t/p`$ represents division of a residue representative by $`p`$ and passage to the circle. The Fourier coefficient of the binary law, evaluated at $`\xi`$, has modulus $`2^{-n}\exp(\sum_{i<n}f_p(\xi y^i))`$. An earlier all-prime variance formula shows that a fixed discrepancy in the equal-weight test forces a positive exponential support rate. Bound (1) gives the exponent one, up to logarithmic factors, for fixed discrepancy on the stated prime set, and applies to all weights at once. [Earlier variance formula](../../research/lehmer-mahler-measure/the-logarithmic-fourier-spectrum-of-binary-power-sums-in-a-prime-cycle.md)
 
 ## The cost of a rational reading at any lag
 

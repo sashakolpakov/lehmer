@@ -12,7 +12,7 @@ This holds for every $k$ with the same constants. Filling the unused sites gives
  |S_{km+(k-1)g}|\ \ge
       \ \rho_m^{-k}\left(1+C_y e^{-c_y G^{2/d}}\right)^{-(k-1)} .
 ```
-In particular, as $gH-(u/2)\ln m\to+\infty$, the extra collision entropy lost per boundary tends to zero. If $k$ varies, the stronger condition $gH-(u/2)\ln m-(d/2)\ln\ln(k+2)\to+\infty$ makes the whole ratio tend to one. Conditional on a collision, the probability that all $k$ corresponding block sums agree then tends to one. For Salem numbers below the plastic number, making every distinct tuple of block sums distinguishable already requires $gH\ge u\ln m+O_y(1)$ for two blocks. [Exact spacer for block supports](../../solved-conjectures/research/lehmer-mahler-measure/independent-binary-blocks-and-the-saturation-width-at-salem-primes.md)
+In particular, as $gH-(u/2)\ln m\to+\infty$, the extra collision entropy lost per boundary tends to zero. If $k$ varies, the stronger condition $gH-(u/2)\ln m-(d/2)\ln\ln(k+2)\to+\infty$ makes the whole ratio tend to one. Conditional on a collision, the probability that all $k$ corresponding block sums agree then tends to one. For Salem numbers below the plastic number, making every distinct tuple of block sums distinguishable already requires $gH\ge u\ln m+O_y(1)$ for two blocks. [Exact spacer for block supports](../../research/lehmer-mahler-measure/independent-binary-blocks-and-the-saturation-width-at-salem-primes.md)
 
 The finite-width error in the ordinary fair collision exponent satisfies
 ```math

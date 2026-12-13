@@ -56,7 +56,7 @@ Fix $`C>0`$, put $`n=\lfloor C\ln p\rfloor`$, and let $`N_p(C,\delta)`$ count mu
        d_0\ll_C \frac{\delta\ln p}{F(\ln(1/\delta))}.
 ```
 
-At $`n=\lfloor\log_2p\rfloor`$ the same estimates hold for order at least $`\kappa n`$, with constants depending on fixed $`\kappa>0`$. [Every-prime lift and the height comparison](../../solved-conjectures/research/lehmer-mahler-measure/lifting-small-binary-supports-at-logarithmic-width-at-every-prime.md) · [All-unit estimate for the native peak](using-powers-of-a-congruence-ideal-to-bound-every-binary-atom.md) · [The linear-order threshold at the standard width](how-many-high-order-multipliers-have-a-small-binary-set-at-one-prime.md#the-degree-and-height-of-a-factor-at-a-slow-multiplier)
+At $`n=\lfloor\log_2p\rfloor`$ the same estimates hold for order at least $`\kappa n`$, with constants depending on fixed $`\kappa>0`$. [Every-prime lift and the height comparison](../../research/lehmer-mahler-measure/lifting-small-binary-supports-at-logarithmic-width-at-every-prime.md) · [All-unit estimate for the native peak](using-powers-of-a-congruence-ideal-to-bound-every-binary-atom.md) · [The linear-order threshold at the standard width](how-many-high-order-multipliers-have-a-small-binary-set-at-one-prime.md#the-degree-and-height-of-a-factor-at-a-slow-multiplier)
 
 Each possible minimal polynomial is squarefree and contributes at most $`d_0`$ roots. Applying (1) at the displayed degree cutoff, with $`H=C'\delta`$, and taking $`p\to\infty`$ first gives
 

@@ -62,6 +62,6 @@ Let \(N(s)\) count roots with modulus at most \(s\). Since \(P(0)=1\), applying 
 \[
                        N(s)\ll n\min(s,s^2/\delta)\quad(s>0).          \tag{7}
 \]
-[Signed-return bound on every mask](../../solved-conjectures/research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#counting-signed-returns-on-a-prescribed-mask)
+[Signed-return bound on every mask](../../research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#counting-signed-returns-on-a-prescribed-mask)
 
 The contribution of \(|\rho|>Bt\) to \({\cal A}\) is \(O(1/B)\) by (7) and dyadic summation. On compact sets the zero-count formula and (6) give the line integral against \(1/(1+y^2)\). This holds uniformly along varying \(t\in(0,1/2]\), by passing to a convergent subsequence if needed. The full integral is \(2/(1+2t)\), by elementary partial fractions, with continuity at \(2t=1\). For \(t\le\delta\) apply (7) below \(t\), in dyadic shells up to \(\delta\), and beyond \(\delta\). Each middle shell contributes \(O(t/\delta)\). This gives (2).

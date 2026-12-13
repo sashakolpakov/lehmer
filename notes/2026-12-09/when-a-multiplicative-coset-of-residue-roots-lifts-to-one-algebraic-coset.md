@@ -79,4 +79,4 @@ Let \(R=m\). Every nonempty normalized class \(w\) has the same cardinality
 
 This contradicts the strict hypothesis of (2). Thus \(c=1\) and \(e=m\). All \(m\) roots in the coset are simple. Finally \(P\) divides \(P_{\alpha^m}(T^m)\) over \(\mathbb Q\), and their degrees are equal. The stated order of magnitude of \(V\) follows from \(\ln|\Delta|\le d\ln d+(2d-2)H\).
 
-The source may vary with \(p\) in these finite inequalities. The conclusion concerns a multiplicative coset of roots of the **same** polynomial. [Power-order discriminants and residue multiplicities](../../solved-conjectures/research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md)
+The source may vary with \(p\) in these finite inequalities. The conclusion concerns a multiplicative coset of roots of the **same** polynomial. [Power-order discriminants and residue multiplicities](../../research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md)

@@ -27,7 +27,7 @@ Initially $H=\log M(\alpha)\le(\log u)/2$ by the coefficient $\ell^2$ Mahler bou
 ```math
                     H\le\tfrac12\log(10/3)<\log2.                         \tag{4}
 ```
-Now $nH+d\log n<\log p$ for all sufficiently large $n$. The norm test promotes the agreement of all binary word partitions to the full width $n$, independently of the particular lift chosen. [Native binary-fiber estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Now $nH+d\log n<\log p$ for all sufficiently large $n$. The norm test promotes the agreement of all binary word partitions to the full width $n$, independently of the particular lift chosen. [Native binary-fiber estimate](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 The polynomials compared in (2) have degree at most $N=2w(m+1)k_t$, and the absolute sum of coefficients of their difference is at most $4^{k_t}+N$. Its native norm, if nonzero, has logarithm at most $HN+d\log(4^{k_t}+N)=\exp(O(u\log(2u)))=o(\log p)$, uniformly over the menu. Thus every successful prime reading in (2) gives a genuine native equality with ordinary digits.
 

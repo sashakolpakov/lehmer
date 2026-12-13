@@ -25,7 +25,7 @@ Let \(O=\mathbb Z[\beta]\). For an order point \(y\) and a word of width \(N\), 
 \]
 where \(\sigma_-(\beta)=\eta\) and \(\sigma_+(\beta)=\beta\). For binary sums both are in \([0,R]\). Write \(v(y)\) for the other embedding coordinates, one per conjugate pair.
 
-We use the following consequence of the native binary window. For any compact interval \(J\subset(0,R)\) there is \(c_\beta>0\) such that for all sufficiently large \(N\), every \(y\in O\) with \(r_-(y),r_+(y)\in J\) and \(\|v(y)\|\le c_\beta N\) has a binary representation on the \(N\) sites. The starting width may depend on \(J\). [Native window, display (5), and finite real mesh](../../solved-conjectures/research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md)
+We use the following consequence of the native binary window. For any compact interval \(J\subset(0,R)\) there is \(c_\beta>0\) such that for all sufficiently large \(N\), every \(y\in O\) with \(r_-(y),r_+(y)\in J\) and \(\|v(y)\|\le c_\beta N\) has a binary representation on the \(N\) sites. The starting width may depend on \(J\). [Native window, display (5), and finite real mesh](../../research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md)
 
 First take an odd width \(N=2m+1\). Multiplying the native box on \([-m,m]\) by \(\beta^m\) gives fixed real center \(C_0\) and positive radius \(a\) in **each** normalized coordinate and neutral radius \(c m\). Shrink the radii if necessary. To reach other compact normalized real intervals, reserve \(k\) bits at each end. For each \(x\in J\), the lower end can realize a polynomial \(E_k\) with
 \[

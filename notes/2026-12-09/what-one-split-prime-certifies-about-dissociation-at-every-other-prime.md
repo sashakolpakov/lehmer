@@ -21,7 +21,7 @@ at every natural-width prime with \(q\ge b_*(n)\). No prime is excluded. For sma
 
 ## From one native source to the actual rank
 
-If \(h\) is below a sufficiently small absolute constant, the [full plateau theorem (1)–(2)](../../solved-conjectures/research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md) supplies an integral monic unit polynomial \(D\) vanishing at \(x\) modulo \(p\). Choose an irreducible factor \(P\) marked at \(x\), with root \(\alpha\). The theorem's one relation space and same projection apply to all masks \(J\), simultaneously. The actual collision entropy obeys
+If \(h\) is below a sufficiently small absolute constant, the [full plateau theorem (1)–(2)](../../research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md) supplies an integral monic unit polynomial \(D\) vanishing at \(x\) modulo \(p\). Choose an irreducible factor \(P\) marked at \(x\), with root \(\alpha\). The theorem's one relation space and same projection apply to all masks \(J\), simultaneously. The actual collision entropy obeys
 \[
                 E_x(J)\ge E_\alpha(J)-\xi |J|,
              \qquad \xi=C\exp[-c\exp(c'/h)] .
@@ -53,7 +53,7 @@ Write \(\Pi\) for the orthogonal projection off the rational plateau subspace af
  \sum_{z\in\Gamma}e^{-s\|z\|^2}\le (1-e^{-c e^{2w}s})^{-m},
  \qquad s>0. 
 \]
-These are the projection and Gaussian estimates in the [observed-atom construction](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom), also used for the full plateau. Within one projected fiber there are at most \(e^{B_M}\) signed digit words. For \(z=\Pi W\), \(\|z\|^2\le M^2|\operatorname{supp}W|\). Therefore the *true* weight enumerator of modular returns in \([-M,M]^J\) satisfies
+These are the projection and Gaussian estimates in the [observed-atom construction](../../research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom), also used for the full plateau. Within one projected fiber there are at most \(e^{B_M}\) signed digit words. For \(z=\Pi W\), \(\|z\|^2\le M^2|\operatorname{supp}W|\). Therefore the *true* weight enumerator of modular returns in \([-M,M]^J\) satisfies
 \[
     Z(e^{-u})\le e^{B_M}(1-e^{-c u e^{2w}/M^2})^{-m}.
 \]
@@ -98,6 +98,6 @@ On a lower proportion at least \(c/d\) of all primes, these \(z\) exist and \(\g
 
 Use \(x_b=z^{\,b^{-1}\bmod q}\). These are distinct for \(1\le b\le n<q\), all of order \(q\), and \(x_b^b=z\). Partition the \(n\) sites first modulo \(b\), then into consecutive blocks of at most \(U\) sites in each lane. There are at most \(n/U+b\) such blocks. A fully dissociated sublist restricts on each block to a native dissociated sublist at \(\alpha\), since native equalities survive reduction. Thus \(b_n(x_b)\le(n/U+b)r\). Take \(B=\lfloor\delta n/U\rfloor\) for (7).
 
-For the support assertion it suffices to treat \(r/U\) below a small absolute constant; otherwise the binary count is already at most \(2^n\). The native rank lower bound \(r\gg U\min(1,\ln M(\alpha))\) then gives \(H=\ln M(\alpha)\ll r/U\). The integral [zonotope estimate (3)](../../solved-conjectures/research/lehmer-mahler-measure/how-long-the-full-binary-partition-lifts-at-a-slow-prime-multiplier.md#when-the-degree-and-discriminant-remove-the-logarithmic-loss), using \(|\operatorname{disc}P|\ge1\), gives \(\ln|S_l(\alpha)|\le lH+d\ln(Cl)\) for \(l\ge d\). For \(l\ge C' U\ln(2U)\), this is at most \(Cl r/U\). Take \(B=\lfloor n/[2C'U\ln(2U)]\rfloor\). Multiplying native sizes on the \(b\) lanes bounds the actual prime support and proves the claim.
+For the support assertion it suffices to treat \(r/U\) below a small absolute constant; otherwise the binary count is already at most \(2^n\). The native rank lower bound \(r\gg U\min(1,\ln M(\alpha))\) then gives \(H=\ln M(\alpha)\ll r/U\). The integral [zonotope estimate (3)](../../research/lehmer-mahler-measure/how-long-the-full-binary-partition-lifts-at-a-slow-prime-multiplier.md#when-the-degree-and-discriminant-remove-the-logarithmic-loss), using \(|\operatorname{disc}P|\ge1\), gives \(\ln|S_l(\alpha)|\le lH+d\ln(Cl)\) for \(l\ge d\). For \(l\ge C' U\ln(2U)\), this is at most \(Cl r/U\). Take \(B=\lfloor n/[2C'U\ln(2U)]\rfloor\). Multiplying native sizes on the \(b\) lanes bounds the actual prime support and proves the claim.
 
 In particular \(B_0=\lim_{U\to\infty} b_*(U)/U=\inf_{U\ge1}b_*(U)/U\) exists. Indeed the same single minimizing label gives \(b_*(N)\le\lceil N/U\rceil b_*(U)\) for every \(N\). For each fixed \(\epsilon>0\), (7) supplies a positive lower dyadic proportion with a linear-sized packet of generators of one order \(>\sqrt p\) and rank at most \(n(B_0+\epsilon)\), by first choosing a finite \(U\) and then \(\delta\). Conversely (1) bounds the rank of every mark of those orders below by \(c n B_0\).

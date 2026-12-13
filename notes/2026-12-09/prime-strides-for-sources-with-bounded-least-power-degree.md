@@ -41,7 +41,7 @@ There is a separate elementary bound when one demands that $`\mathbb Q(\beta^q)=
           \le \ln d+O(1/\ln U).
 ```
 
-This last assertion uses no restriction on the least power degree. [Norm argument for prime degree drops](../../solved-conjectures/research/lehmer-mahler-measure/one-stride-for-independent-binary-choices-in-a-prime-cycle.md#degree-preserving-primes)
+This last assertion uses no restriction on the least power degree. [Norm argument for prime degree drops](../../research/lehmer-mahler-measure/one-stride-for-independent-binary-choices-in-a-prime-cycle.md#degree-preserving-primes)
 
 ## Transferring the simultaneously free strides to the prime
 

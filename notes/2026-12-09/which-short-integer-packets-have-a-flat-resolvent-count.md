@@ -36,7 +36,7 @@ Multiplication by \(B\) is isometric by its unit circle modulus. Its range is th
  K^{(\infty)}_{ij}=\mathbf1_{i=j}
        -\sum_{s=0}^{\min(i,j)} b_{i-s}\overline{b_{j-s}} .
 \]
-The use of Blaschke factors for continuation between two full degree-length windows appears in the archive. Here the contracting factor gives the limiting covariance of specified sites at the left end. [Outer factors and adjacent recurrence windows](../../solved-conjectures/research/lehmer-mahler-measure/how-the-outer-factor-controls-adjacent-windows-of-the-original-recurrence.md)
+The use of Blaschke factors for continuation between two full degree-length windows appears in the archive. Here the contracting factor gives the limiting covariance of specified sites at the left end. [Outer factors and adjacent recurrence windows](../../research/lehmer-mahler-measure/how-the-outer-factor-controls-adjacent-windows-of-the-original-recurrence.md)
 
 One has \(b_0=e^{-H}\). With \(h_\lambda=-\ln|\lambda|\), the coefficient of \(z^k\) in the formal logarithm of \(B/b_0\) is
 \[

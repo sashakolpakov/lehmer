@@ -9,7 +9,7 @@ As \(h\to0\), at every such prime, uniformly in \(a\),
  \frac1{nY}\sum_{j<n}|T_a\cap(T_a+x^j)|=O(h).
  \tag{1}
 \]
-Thus for all but \(O(\sqrt h)n\) original positions, adding that binary digit to \(T_a\) gives at least \((2-O(\sqrt h))|T_a|\) points. The ordinary support has the opposite edge statistic. Writing \(e_i=|(A+x^i)\setminus A|/Y\), its average escape is at most \(h/(2\ln2)\) by the [binary support cut bound](../../solved-conjectures/research/lehmer-mahler-measure/the-binary-support-itself-is-a-small-cut-in-the-power-cayley-graph.md).
+Thus for all but \(O(\sqrt h)n\) original positions, adding that binary digit to \(T_a\) gives at least \((2-O(\sqrt h))|T_a|\) points. The ordinary support has the opposite edge statistic. Writing \(e_i=|(A+x^i)\setminus A|/Y\), its average escape is at most \(h/(2\ln2)\) by the [binary support cut bound](../../research/lehmer-mahler-measure/the-binary-support-itself-is-a-small-cut-in-the-power-cayley-graph.md).
 
 There is also a bound for the product at each specified middle power. For fixed \(0<\delta<1\), every integer \(\delta n\le s\le(2-\delta)n\), all \(a,b\in\mathbb F_p\), and either sign,
 \[

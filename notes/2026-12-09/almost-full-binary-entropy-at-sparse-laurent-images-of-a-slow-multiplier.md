@@ -8,7 +8,7 @@ There is a density-one set of primes with the following property. Fix an integer
 
 The source, exponents and coefficients may be selected after the prime. In particular every bounded-sparsity choice throughout $|a_i|\le d$ qualifies because $H=o(1)$. This includes all polynomials of fixed degree with the stated coefficient bound, except zero and signed monomials. The binary support of the image has at least $\exp E_n(f(x))$ elements.
 
-The archived theorem gives nearly full growth for each fixed nonsigned-monomial Laurent polynomial and every finite family. Varying coefficients and widely separated moving exponents require uniform control of the conjugate phases. [Fixed Laurent images](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-at-the-sum-and-difference-of-a-multiplier-and-its-inverse.md#images-of-a-slow-original-multiplier) · [Native source and catalogue](dissociated-original-sites-from-several-prime-directions.md#counting-small-rank-multipliers-at-a-prime-and-across-a-dyad)
+The archived theorem gives nearly full growth for each fixed nonsigned-monomial Laurent polynomial and every finite family. Varying coefficients and widely separated moving exponents require uniform control of the conjugate phases. [Fixed Laurent images](../../research/lehmer-mahler-measure/binary-growth-at-the-sum-and-difference-of-a-multiplier-and-its-inverse.md#images-of-a-slow-original-multiplier) · [Native source and catalogue](dissociated-original-sites-from-several-prime-directions.md#counting-small-rank-multipliers-at-a-prime-and-across-a-dyad)
 
 ## A large conjugate
 

@@ -1,6 +1,6 @@
 # Which other block lengths can return to the same binary affine vertex?
 
-Let $S_m(x)$ be the subset sums of $1,x,\ldots,x^{m-1}$. The binary maps $z\mapsto xz$ and $z\mapsto xz+1$ have a length-$m$ loop at exactly the points of $C_m(x)=S_m(x)/(1-x^m)$ whenever $x^m\ne1$. Repeating a word gives $C_m(x)\subset C_{jm}(x)$. The converse question asks whether other lengths can return to the same vertex using arbitrary binary words. [Closed walks and the ordinary support](../../solved-conjectures/research/lehmer-mahler-measure/closed-binary-walks-and-the-spectral-radius-on-small-sets.md)
+Let $S_m(x)$ be the subset sums of $1,x,\ldots,x^{m-1}$. The binary maps $z\mapsto xz$ and $z\mapsto xz+1$ have a length-$m$ loop at exactly the points of $C_m(x)=S_m(x)/(1-x^m)$ whenever $x^m\ne1$. Repeating a word gives $C_m(x)\subset C_{jm}(x)$. The converse question asks whether other lengths can return to the same vertex using arbitrary binary words. [Closed walks and the ordinary support](../../research/lehmer-mahler-measure/closed-binary-walks-and-the-spectral-radius-on-small-sets.md)
 
 Let $\alpha$ be a nontorsion algebraic unit of degree $d$ with $H=\ln M(\alpha)$. For any nonempty collection of positive lengths $m_i\le N$, put $g=\gcd_i m_i$. An absolute constant $C$ satisfies
 
@@ -28,7 +28,7 @@ $$
        \le N(CN^2)^d\exp\bigl(mH/q-mI(H)\bigr). \tag{2}
 $$
 
-For a prime $m$ the first measure term is just $H$. Outside this event precisely the multiples of $m$ through $N$ occur as return lengths at $Z_m$. There is no restriction on the number or placement of the nonzero coefficients of either returning word. [Finite maximum-atom estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+For a prime $m$ the first measure term is just $H$. Outside this event precisely the multiples of $m$ through $N$ occur as return lengths at $Z_m$. There is no restriction on the number or placement of the nonzero coefficients of either returning word. [Finite maximum-atom estimate](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 For a prime reduction $x$ with order above $N$, (2) holds at $x$ if all signed equalities through width $m+N$ lift to $\alpha$. Indeed a length-$m$ word $u$ and length-$\ell$ word $v$ have the same closed start exactly when their affine maps commute. Comparing the two concatenated binary words $uv$ and $vu$ tests that equality by an ordinary signed difference at width $m+\ell$. Thus even the event for each individual $u$ transfers. A sufficient condition is $(m+N)^d\exp[(m+N-1)H]<p$, by the integer norm of each nonzero difference.
 

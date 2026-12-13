@@ -35,7 +35,7 @@ At \(1,k\) themselves the entire binary equality partitions lift. At \(k\) this 
 
 ## One radical at the same prime
 
-On \(X<p\le2X\) choose a prime \(k\sim(\log_2 X)/\sqrt{\ln\ln X}\) by the prime number theorem. This \(k\) works throughout the dyad. A positive proportion of primes have a reduction \(z\) of the fixed \(\alpha\) of order \(>\sqrt p\). One may split completely in the normal closure and exclude small orders using the norm-product and shifted-prime divisor-interval estimates. Primes \(p\equiv1\bmod k\) number \(o(X/\ln X)\) by Brun–Titchmarsh. At the remaining primes raising to \(k\) is an automorphism of \(\mathbb F_p^\times\), so \(x\) is uniquely specified and has the same order as \(z\). All subsequent exceptional sets are \(o(X/\ln X)\). [High-order prime reductions](../../solved-conjectures/research/lehmer-mahler-measure/isospectral-binary-affine-walks-with-different-logarithmic-growth.md#a-positive-proportion-at-orders-above-the-square-root)
+On \(X<p\le2X\) choose a prime \(k\sim(\log_2 X)/\sqrt{\ln\ln X}\) by the prime number theorem. This \(k\) works throughout the dyad. A positive proportion of primes have a reduction \(z\) of the fixed \(\alpha\) of order \(>\sqrt p\). One may split completely in the normal closure and exclude small orders using the norm-product and shifted-prime divisor-interval estimates. Primes \(p\equiv1\bmod k\) number \(o(X/\ln X)\) by Brun–Titchmarsh. At the remaining primes raising to \(k\) is an automorphism of \(\mathbb F_p^\times\), so \(x\) is uniquely specified and has the same order as \(z\). All subsequent exceptional sets are \(o(X/\ln X)\). [High-order prime reductions](../../research/lehmer-mahler-measure/isospectral-binary-affine-walks-with-different-logarithmic-growth.md#a-positive-proportion-at-orders-above-the-square-root)
 
 Let \(P_a\) be the monic minimal polynomial of \(\alpha^a\). For \(k\nmid j\) the polynomial \(P_j(T^k)\) is irreducible over \(\mathbb Q\) for all sufficiently large dyads, simultaneously in \(j\). The fixed unit \(\alpha\) cannot be a \(k\)-th power in its own field for primes \(k\) tending to infinity, by the finitely generated unit group. If \(\alpha^j\) were a \(k\)-th power in \(\mathbb Q(\alpha^j)\), Bezout and \((j,k)=1\) would make \(\alpha\) a \(k\)-th power in \(\mathbb Q(\alpha)\). For a prime \(k\), a root of \(T^k-\alpha^j\) of relative degree \(d'<k\) would give \(\alpha^{j d'}\) a \(k\)-th root in the base field by the norm, implying \(\alpha^j\) is a \(k\)-th power there. Hence the relative degree is \(k\), proving the assertion.
 
@@ -70,7 +70,7 @@ The two golden-ratio support cardinalities can also be given exactly. With \(n=k
 \[
  Y_n(x)=(F_{m+3}-1)^{k-r}(F_{m+4}-1)^r,\qquad Y_n(z)=F_{n+3}-1 .
 \]
-This follows from the native Fibonacci count on each lane and the exact lift. [Native count by the carrying rule](../../solved-conjectures/research/lehmer-mahler-measure/counting-eigenvalues-at-the-edge-of-the-binary-affine-walk.md#a-pair-that-the-directed-spectrum-cannot-distinguish)
+This follows from the native Fibonacci count on each lane and the exact lift. [Native count by the carrying rule](../../research/lehmer-mahler-measure/counting-eigenvalues-at-the-edge-of-the-binary-affine-walk.md#a-pair-that-the-directed-spectrum-cannot-distinguish)
 
 ## Varying the prime exponent while keeping the binary support rate
 

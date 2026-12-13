@@ -44,7 +44,7 @@ For the sum of (3) over prescribed pairs, let $F_j=\sum_{a,b}F_j^{ab}$, let $T_j
                  4\chi_j=F_j-T_j-2J_j .                                   \tag{4}
 ```
 
-Indeed the loss in (3), summed over the four choices, counts missing pairs that use two individually feasible coordinates. The full product of the two coordinate projections is filled at a singleton, an adjacent pair or all four pairs. An opposite pair misses two points of that product and a triple misses one. The quantity $J_j$ also counts the endpoints whose two classes of representations cannot be connected by replacements on shorter intervals. [Proper-interval replacements and opposite outer pairs](../../solved-conjectures/research/lehmer-mahler-measure/binary-endpoint-relations-and-the-growth-of-geometric-subset-sums.md)
+Indeed the loss in (3), summed over the four choices, counts missing pairs that use two individually feasible coordinates. The full product of the two coordinate projections is filled at a singleton, an adjacent pair or all four pairs. An opposite pair misses two points of that product and a triple misses one. The quantity $J_j$ also counts the endpoints whose two classes of representations cannot be connected by replacements on shorter intervals. [Proper-interval replacements and opposite outer pairs](../../research/lehmer-mahler-measure/binary-endpoint-relations-and-the-growth-of-geometric-subset-sums.md)
 
 ## How often a positive fraction of endpoints determines both bits
 

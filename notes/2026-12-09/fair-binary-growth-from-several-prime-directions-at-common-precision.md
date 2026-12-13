@@ -57,7 +57,7 @@ Finally Shannon entropy of the sum of independent variables is a monotone submod
 
 ## Original prime degree ceiling
 
-At n=ceil(log₂p) and ordₚ(x)>√p let E be the original fair collision exponent and v=E/n→0. On the full plateau determined by the [all-prime inverse](../../solved-conjectures/research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md), each nontorsion irreducible factor of degree d then satisfies
+At n=ceil(log₂p) and ordₚ(x)>√p let E be the original fair collision exponent and v=E/n→0. On the full plateau determined by the [all-prime inverse](../../research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md), each nontorsion irreducible factor of degree d then satisfies
 
     d ≪ E √ln ln(1/v) / [ln(1/v)]^{3/2}.                               (6)
 

@@ -31,7 +31,7 @@ $$
  Z_J(s)=\int\prod_{i\in J}\frac{1+s\Re\chi(x^i)}{1+s}\,d\chi .
 $$
 
-For clarity, the [translated dissociated-mask estimate, proof of (6)](../../solved-conjectures/research/lehmer-mahler-measure/how-two-original-binary-returns-isolate-their-common-algebraic-factor.md#from-sparse-activity-to-the-full-fair-bridge) gives
+For clarity, the [translated dissociated-mask estimate, proof of (6)](../../research/lehmer-mahler-measure/how-two-original-binary-returns-isolate-their-common-algebraic-factor.md#from-sparse-activity-to-the-full-fair-bridge) gives
 $$
        -\ln Z_J(s)\ge cN\min(s,b_n/n),\qquad 0\le s\le1.                  \tag{3}
 $$
@@ -39,7 +39,7 @@ For a direct verification translate one largest dissociated mask by all $2n-1$ d
 $$
  \ln[(1+s)^N Z_J(s)]\le (2n-1)N s^2/(2b_n).
 $$
-Use monotonicity of $Z_J$ and apply this inequality at $\min(s,b_n/(4n))$, proving (3). The [native rank bound, (5)](../../solved-conjectures/research/lehmer-mahler-measure/how-two-original-binary-returns-isolate-their-common-algebraic-factor.md#from-sparse-activity-to-the-full-fair-bridge) proves the height form of (2).
+Use monotonicity of $Z_J$ and apply this inequality at $\min(s,b_n/(4n))$, proving (3). The [native rank bound, (5)](../../research/lehmer-mahler-measure/how-two-original-binary-returns-isolate-their-common-algebraic-factor.md#from-sparse-activity-to-the-full-fair-bridge) proves the height form of (2).
 
 For a fixed small native source the fair binary entropy exponent at width $n$ lies between $cnH$ and $nH+O_\alpha(\ln(2n))$. The lower follows already by Fourier thinning at fair bias or by the native dissociated rank. The upper follows from the algebraic lattice bound on the binary support. All signed binary equalities at this source transfer in both directions to all sufficiently large degree-one primes at $n=\lceil\log_2p\rceil$ when $H<\ln2$: a nonzero signed native value has absolute norm at most $n^d\exp((n-1)H)<p$, where $d$ is the fixed degree. For a prescribed site signing, differences of two sums from the same list still have signed coefficients. Thus the full colored record collision and (2) transfer to the prime as well. If Lehmer fails, arbitrarily small heights occur on fixed finite lists with at least one eligible reduction of order $>\sqrt p$ on a positive lower proportion of large dyads, by the [fixed-list near-full-order reduction](testing-lehmer-only-at-orders-above-any-fixed-power-of-the-prime.md). The width threshold is chosen after the list.
 

@@ -39,7 +39,7 @@ For the leading $r$ by $r$ integer Hankel matrix $U$ of the shortened list $p v_
 ```math
                     M(R)^{N'-2r+1}\le p(2\sqrt E)^r \lt p.                      \tag{3}
 ```
-[Integer Hankel-pencil argument](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
+[Integer Hankel-pencil argument](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
 
 Choose an irreducible factor $P$ of $R$ vanishing at $x$ modulo $p$. If $P$ were cyclotomic of index $q$, the order of $x$ would divide $q$. But $\varphi(q)\ge\sqrt{q/2}>n$, by the prime-power formula, while $\deg P\le n$. Thus the survivor forces a nontorsion unit of degree at most $n$ with
 ```math

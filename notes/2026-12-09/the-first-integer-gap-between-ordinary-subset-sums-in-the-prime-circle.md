@@ -15,7 +15,7 @@ Here and below $C$ can be taken absolute. The upper bound holds at every prime. 
     \ln K-O(\ln(2n)) \ \le\ \ln(p/T)
       \ \le\ (1+\log_2 3)\ln K+O(\ln(2n)).                              \tag{2}
 ```
-The last inequality uses $1/c_n\le K$ and the binary support inequality $B\le K^{\log_2 3}$. The elementary $B\le K^2$ also gives (2) with coefficient three. [Signed-difference bound, equation (6)](../../solved-conjectures/research/lehmer-mahler-measure/how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md#how-many-signed-differences-a-binary-support-can-have)
+The last inequality uses $1/c_n\le K$ and the binary support inequality $B\le K^{\log_2 3}$. The elementary $B\le K^2$ also gives (2) with coefficient three. [Signed-difference bound, equation (6)](../../research/lehmer-mahler-measure/how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md#how-many-signed-differences-a-binary-support-can-have)
 
 It follows that the following two assertions are equivalent, allowing different absolute positive constants and density-one sets.
 

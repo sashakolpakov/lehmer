@@ -9,7 +9,7 @@ Let $R$ be the maximum number of the $n$ sites on which all binary sums are dist
 ```
 Thus a measured lower bound on simultaneous splitting proves the original support bound $\ln |S|\ge n\ln2+\ln P_r-n\ln(1+e^{-c\delta r})$. If $\delta r\to\infty$, the error divided by $n$ tends to zero. If $c\delta r-\ln n\to+\infty$, the error in the **total** logarithm tends to zero. In the latter regime, with probability tending to one over the cuts, the original endpoint and the $r$ cut endpoints together distinguish every binary word.
 
-When $`\mathop{\mathrm{ord}}_p(x)\ge n`$, the all-prime rank bound gives $\delta\gg(\ln\ln n/\ln n)^3$. In particular $O((\ln n)^4/(\ln\ln n)^3)$ random middle cuts suffice for full separation at every such prime, with a sufficiently large absolute constant. For a fixed positive rank fraction the answer is $O(\ln n)$ and some fixed algebraic sources require logarithmically many. [All-prime rank bound on the original sites](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md)
+When $`\mathop{\mathrm{ord}}_p(x)\ge n`$, the all-prime rank bound gives $\delta\gg(\ln\ln n/\ln n)^3$. In particular $O((\ln n)^4/(\ln\ln n)^3)$ random middle cuts suffice for full separation at every such prime, with a sufficiently large absolute constant. For a fixed positive rank fraction the answer is $O(\ln n)$ and some fixed algebraic sources require logarithmically many. [All-prime rank bound on the original sites](../../research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md)
 
 ## A single cut of a prescribed difference
 

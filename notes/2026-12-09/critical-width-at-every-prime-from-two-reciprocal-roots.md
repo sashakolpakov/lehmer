@@ -75,7 +75,7 @@ Indeed the first term of (4) at \(t=e^{-\delta}\) is at most \(q/2\), since \(J-
           2(d-1)H+d(d-1)(1-t')+d\ln(1/(1-t'))
             \ll d[1+\ln(2+d/H)] .
 \]
-This follows by expanding the logarithm and separating the diagonal. For distinct roots \(z,w\), the distance divided by \(\max(1,|z|)\max(1,|w|)\) is at most \(2|1-t'u(z)\overline{u(w)}|/(1+t')\). The product of squared root differences is \(\Delta\ge1\). Thus the tail at \(t\) is at most \(e^{-m\delta/2}\) times the last bound, which is at most \(q/2\) by \(d\le q\) and the choice of \(c_0\). This trace test concerns the reflected algebraic conjugates of \(P\). [Reflected-root discriminant estimate](../../solved-conjectures/research/lehmer-mahler-measure/separating-the-factors-of-a-short-signed-recurrence-at-a-prime.md#a-mixed-resultant-from-two-root-sets)
+This follows by expanding the logarithm and separating the diagonal. For distinct roots \(z,w\), the distance divided by \(\max(1,|z|)\max(1,|w|)\) is at most \(2|1-t'u(z)\overline{u(w)}|/(1+t')\). The product of squared root differences is \(\Delta\ge1\). Thus the tail at \(t\) is at most \(e^{-m\delta/2}\) times the last bound, which is at most \(q/2\) by \(d\le q\) and the choice of \(c_0\). This trace test concerns the reflected algebraic conjugates of \(P\). [Reflected-root discriminant estimate](../../research/lehmer-mahler-measure/separating-the-factors-of-a-short-signed-recurrence-at-a-prime.md#a-mixed-resultant-from-two-root-sets)
 
 ## Lower bounds for the actual first widths
 

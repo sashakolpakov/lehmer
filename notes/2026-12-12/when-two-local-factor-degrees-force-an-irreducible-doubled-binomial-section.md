@@ -20,7 +20,7 @@ $$
                 M(\alpha)\ge1+\frac{0.31m}{24N}.                      \tag{2}
 $$
 
-Thus all such roots have a common positive measure gap whenever $m/N$ has a positive lower bound. The combined order condition in (1) can hold when each individual order is less than two percent of its prime. Previous all-exponent estimates bound the measure using the two normalized orders separately. [Order bound at two](../../solved-conjectures/research/lehmer-mahler-measure/which-spans-of-the-weighted-four-term-relation-force-binary-growth.md) · [Order bound at three](../../solved-conjectures/research/lehmer-mahler-measure/how-reduction-modulo-three-detects-growth-in-the-four-term-family.md)
+Thus all such roots have a common positive measure gap whenever $m/N$ has a positive lower bound. The combined order condition in (1) can hold when each individual order is less than two percent of its prime. Previous all-exponent estimates bound the measure using the two normalized orders separately. [Order bound at two](../../research/lehmer-mahler-measure/which-spans-of-the-weighted-four-term-relation-force-binary-growth.md) · [Order bound at three](../../research/lehmer-mahler-measure/how-reduction-modulo-three-detects-growth-in-the-four-term-family.md)
 
 ## Which factor contains the branch at three
 
@@ -93,7 +93,7 @@ $$
       a\ln M(f)=k_f\ln2+O(k_f\,2^{-g}).                              \tag{3}
 $$
 
-The constant is absolute. There are exactly $a$ exterior roots in the entire polynomial. Thus in the irreducible cases of (1), for $g\ge8$ the nontorsion factor captures all of them and $\ln M(Q)=\ln2+O(2^{-g})$. This refines the whole-polynomial estimate in this binomial family and applies factor by factor. [General reciprocal end-block estimates](../../solved-conjectures/research/lehmer-mahler-measure/periods-and-exterior-roots-of-reciprocal-end-blocks.md) · [Pole limit for a Salem root](../../solved-conjectures/research/lehmer-mahler-measure/a-pisot-generator-and-the-exponent-ratio-for-four-term-salem-witnesses.md)
+The constant is absolute. There are exactly $a$ exterior roots in the entire polynomial. Thus in the irreducible cases of (1), for $g\ge8$ the nontorsion factor captures all of them and $\ln M(Q)=\ln2+O(2^{-g})$. This refines the whole-polynomial estimate in this binomial family and applies factor by factor. [General reciprocal end-block estimates](../../research/lehmer-mahler-measure/periods-and-exterior-roots-of-reciprocal-end-blocks.md) · [Pole limit for a Salem root](../../research/lehmer-mahler-measure/a-pisot-generator-and-the-exponent-ratio-for-four-term-salem-witnesses.md)
 
 For an exterior root $x$, put $z=x^a$ and $r=|z|>1$. Its equation reads
 

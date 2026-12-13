@@ -8,7 +8,7 @@ Let $\alpha$ be a nonzero root of infinite multiplicative order of a polynomial 
 
 The bound is uniform over all exponents of the defining trinomial or quadrinomial and over the degree and conjugate moduli of $\alpha$. For example, the positive roots of $X^m-X-1$ have largest conjugate modulus tending to one. If $R$ is the modulus of any exterior root then $R^m\le R+1$, and the positive root gives equality. The same constant in (1) applies throughout this family.
 
-At the original prime width, (1) gives the random sampling law below for every eligible mark whose shortest signed return has three or four sites, on one set of primes of relative density one. The argument gives a positive binary support exponent in those two cases. The sharp native binary growth rate at trinomial roots was previously obtained by a different method. [Native growth at trinomial roots](../../solved-conjectures/research/lehmer-mahler-measure/why-signed-trinomials-attain-the-mahler-rate-for-binary-sums.md)
+At the original prime width, (1) gives the random sampling law below for every eligible mark whose shortest signed return has three or four sites, on one set of primes of relative density one. The argument gives a positive binary support exponent in those two cases. The sharp native binary growth rate at trinomial roots was previously obtained by a different method. [Native growth at trinomial roots](../../research/lehmer-mahler-measure/why-signed-trinomials-attain-the-mahler-rate-for-binary-sums.md)
 
 ## A uniform bound for the coefficients of a quotient
 

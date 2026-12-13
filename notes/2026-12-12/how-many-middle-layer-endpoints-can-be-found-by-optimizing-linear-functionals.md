@@ -61,7 +61,7 @@ Indeed, in block $`i`$ put one bit in its first pair, and fix the remaining $`k_
              \asymp_{\beta,k}|S_{km}(x)|.
 ```
 
-The primes admitting $`x=1`$ divide the fixed nonzero norm of $`\beta-1`$. Their full supports have bounded size, so the same positive-fraction statement holds there after decreasing its constant. Lehmer's polynomial takes value $`-1`$ at one. The same comparison also holds natively by the corresponding native count. [All-prime Salem count below the square root of two](../../solved-conjectures/research/lehmer-mahler-measure/many-distinct-binary-sums-at-every-prime-reduction-of-a-salem-number-below-the-square-root-of-two.md) · [Adjacent-pair encoding for prescribed counts](../2026-12-09/how-many-prime-subset-sums-survive-exact-local-hamming-weights.md#adjacent-swaps-and-their-translates)
+The primes admitting $`x=1`$ divide the fixed nonzero norm of $`\beta-1`$. Their full supports have bounded size, so the same positive-fraction statement holds there after decreasing its constant. Lehmer's polynomial takes value $`-1`$ at one. The same comparison also holds natively by the corresponding native count. [All-prime Salem count below the square root of two](../../research/lehmer-mahler-measure/many-distinct-binary-sums-at-every-prime-reduction-of-a-salem-number-below-the-square-root-of-two.md) · [Adjacent-pair encoding for prescribed counts](../2026-12-09/how-many-prime-subset-sums-survive-exact-local-hamming-weights.md#adjacent-swaps-and-their-translates)
 
 ## Allowing every linear optimum and every set of cuts
 

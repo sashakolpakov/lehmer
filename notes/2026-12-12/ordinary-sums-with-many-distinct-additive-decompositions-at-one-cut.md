@@ -54,7 +54,7 @@ Indeed the collision probability is an integral over the character torus of $\ma
  2h_m-h_{2m}\ge h_b+h_m-h_{b+m}
  \ge -d\log\left(4^{-t}\binom{2t}t\right)-\frac{td}{m}\log K_m .
 ```
-Use $m=d^3$, $t=\lfloor1/(2H)\rfloor$ and Stirling's formula. The first term divided by $d$ is $\tfrac12\log(\pi t)+o(1)$, and the second divided by $d$ has magnitude at most $1/2+o(1)$. This proves the second bound. Monotonicity transfers it to longer joins. [Entropy increment](../../solved-conjectures/research/lehmer-mahler-measure/how-much-information-the-next-binary-power-adds.md#a-test-using-larger-digits) · [Finite independent-bases Fourier estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-finite-horizon-for-independent-binary-blocks-in-a-repeating-basis.md#a-collision-estimate-with-a-finite-number-of-independent-bases)
+Use $m=d^3$, $t=\lfloor1/(2H)\rfloor$ and Stirling's formula. The first term divided by $d$ is $\tfrac12\log(\pi t)+o(1)$, and the second divided by $d$ has magnitude at most $1/2+o(1)$. This proves the second bound. Monotonicity transfers it to longer joins. [Entropy increment](../../research/lehmer-mahler-measure/how-much-information-the-next-binary-power-adds.md#a-test-using-larger-digits) · [Finite independent-bases Fourier estimate](../../research/lehmer-mahler-measure/the-finite-horizon-for-independent-binary-blocks-in-a-repeating-basis.md#a-collision-estimate-with-a-finite-number-of-independent-bases)
 
 ## Many rich targets in the original set
 

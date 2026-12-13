@@ -21,7 +21,7 @@ For an algebraic unit $u$ let $d_u=[\mathbb Q(u):\mathbb Q]$, $h(u)$ be the abso
 ```math
  I(H)=\tfrac12\bigl((1+t)\log(1+t)+(1-t)\log(1-t)\bigr).
 ```
-The maximal probability of a length-$`m`$ atom at $u$ is at most $e^{-m I(H)}$. This also bounds $C_m(u)$, since the probabilities sum to one. The function $I$ increases from zero to $\log 2$. [Finite-word atom estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber).
+The maximal probability of a length-$`m`$ atom at $u$ is at most $e^{-m I(H)}$. This also bounds $C_m(u)$, since the probabilities sum to one. The function $I$ increases from zero to $\log 2$. [Finite-word atom estimate](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber).
 
 Choose $B>0$ with $I(B)>(1-\varepsilon/4)\log 2$. The theorem on short multiplicative relations gives $0<\eta\le\min(B,1)$ such that if $\alpha,\beta$ are multiplicatively independent units with $H(\alpha),H(\beta)<\eta$, then every unit $\gamma$ with $\gamma^s=\alpha^a\beta^b$, $ab\ne0$ and $s\ge1$ satisfies $H(\gamma)>B$. Indeed the three classes form a minimally dependent triple modulo roots of unity. If $H(\gamma)\le B$, all three would be in the bounded-measure family of such triples, for which the positive measures are bounded away from zero. [Bounded Mahler measure in short multiplicative relations](bounded-mahler-measure-in-short-multiplicative-relations.md).
 

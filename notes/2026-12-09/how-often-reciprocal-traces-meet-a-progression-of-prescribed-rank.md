@@ -32,7 +32,7 @@ For the retained marks and \(U=\lceil q^{3/4}\rceil,\ V\le(2K+1)^r\), the right-
 
 ## A volume threshold for all original slow marks
 
-Let \(n=\lceil\log_2p\rceil\) and let \(h\) be minus the logarithm of the largest atom of the \(n\)-bit word, divided by \(n\). For \(h\le h_0(r,D)\) the marked units of the [all-prime inverse theorem](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom) obey the native bound above. Indeed the torsion case was proved directly. In the nontorsion case \(H\ll h\), and \(v_*\le r\) would give a nontorsion norm unit of degree at most \(2r\) and the same log measure, impossible at sufficiently small \(h\) by Northcott. Here \(r=0\) needs only nontorsion itself.
+Let \(n=\lceil\log_2p\rceil\) and let \(h\) be minus the logarithm of the largest atom of the \(n\)-bit word, divided by \(n\). For \(h\le h_0(r,D)\) the marked units of the [all-prime inverse theorem](../../research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom) obey the native bound above. Indeed the torsion case was proved directly. In the nontorsion case \(H\ll h\), and \(v_*\le r\) would give a nontorsion norm unit of degree at most \(2r\) and the same log measure, impossible at sufficiently small \(h\) by Northcott. Here \(r=0\) needs only nontorsion itself.
 
 Write \(B(n,h)=nh^2/[\ln(1/h)\ln\ln(1/h)]\) in this small range. For every fixed \(A>0\), outside \(O_{A,r,D}(X/(\ln X)^A)\) primes on \(X<p\le2X\), the sparse observation in (1) forces
 

@@ -27,7 +27,7 @@ Conversely any common divisor of all differences of sites in each primitive sign
 
 ## The exact period at small Mahler measure
 
-Write $H=\log M(\beta)$ and let $d$ be its degree. Assume $I(2H)>H$, where $`I(s)=r\mathop{\mathrm{arctanh}}(r)-s`$, $r=\sqrt{1-e^{-2s}}$. The previously proved ordinary word atom bound gives $h(\gamma)\ge I(\log M(\gamma))$ for the support growth rate $h(\gamma)=\lim_t t^{-1}\log|A_t(\gamma)|$ at every integral unit. It also gives $I(2H)>H$ for $0<2H\le\log3$. The opposite bound $h(\beta)\le H$ follows by enclosing all conjugate values in the usual word box. [Atom bound and the explicit inequality](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Write $H=\log M(\beta)$ and let $d$ be its degree. Assume $I(2H)>H$, where $`I(s)=r\mathop{\mathrm{arctanh}}(r)-s`$, $r=\sqrt{1-e^{-2s}}$. The previously proved ordinary word atom bound gives $h(\gamma)\ge I(\log M(\gamma))$ for the support growth rate $h(\gamma)=\lim_t t^{-1}\log|A_t(\gamma)|$ at every integral unit. It also gives $I(2H)>H$ for $0<2H\le\log3$. The opposite bound $h(\beta)\le H$ follows by enclosing all conjugate values in the usual word box. [Atom bound and the explicit inequality](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Suppose first that $\beta$ has minimal degree among $\zeta\beta$ with $\zeta$ a root of unity. Then
 ```math

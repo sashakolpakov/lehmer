@@ -40,7 +40,7 @@ Choose $`q`$ among the successive powers of two. At each doubling, $`e`$ stays c
 ```math
                L_\alpha(\{0\})\le (226/735)H^3+O(H^4).
 ```
-[Fair collision estimate](../../solved-conjectures/research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md)
+[Fair collision estimate](../../research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md)
 
 For (2), a fixed bound $`b`$ on the contracting dimension persists at every positive power. At such a unit of small log measure $`u`$, the stable-coordinate estimate gives $`h\ge u-C_b e^{-c_b/u}`$. More explicitly, observe the first sign of a long word through its stationary contracting projection smoothed by a Gaussian with scalar standard deviation $`e^{-a/(bu)}`$. Self-similarity makes the sign information $`u`$ minus the differential entropy gain from enlarging the noise covariance by the inverse stable map. The Fisher bound gives an error $`O_b(e^{-c_b/u})`$. Data processing and the limit of the decreasing endpoint entropy increments give the claimed lower bound on $`h`$. Substitution into (3), using $`t/v\le1/2`$, proves (2). [Stable-coordinate Fisher estimate and prefix information](../2026-12-09/when-a-slow-multiplier-has-many-indistinguishable-binary-prefixes.md#recovering-the-finite-prefix-law)
 
@@ -56,7 +56,7 @@ For a fixed unit with no conjugates on the unit circle the information in one in
 ```math
        c_\alpha=|\sin(\pi u_a)|\prod_{j\ne a}|\cos(\pi u_j)|>0
 ```
-is well defined by the exponential tail bounds. At a site $`i`$ of a finite interval, the correlation of $`2B_i-1`$ with the character $`\exp(2\pi i u(\alpha^{a-i}Y))`$ has modulus at least $`c_\alpha`$ by independence. If $`f(Y)=\mathbb E(2B_i-1\mid Y)`$ then $`\mathbb E f(Y)^2\ge c_\alpha^2`$. Binary relative entropy against the fair law is at least $`f^2/2`$, giving $`L_\alpha(\{0\})\ge c_\alpha^2/2`$. [Two-sided partial-trace construction](../../solved-conjectures/research/lehmer-mahler-measure/when-one-frequency-predicts-the-first-bit-at-several-multipliers.md#the-graph-criterion)
+is well defined by the exponential tail bounds. At a site $`i`$ of a finite interval, the correlation of $`2B_i-1`$ with the character $`\exp(2\pi i u(\alpha^{a-i}Y))`$ has modulus at least $`c_\alpha`$ by independence. If $`f(Y)=\mathbb E(2B_i-1\mid Y)`$ then $`\mathbb E f(Y)^2\ge c_\alpha^2`$. Binary relative entropy against the fair law is at least $`f^2/2`$, giving $`L_\alpha(\{0\})\ge c_\alpha^2/2`$. [Two-sided partial-trace construction](../../research/lehmer-mahler-measure/when-one-frequency-predicts-the-first-bit-at-several-multipliers.md#the-graph-criterion)
 
 On an $`N\times N`$ fair binary array let $`R_i,C_j`$ be the $`\alpha`$-weighted sums of row $`i`$ and column $`j`$. Given their shared bit, $`R_i,C_j`$ are independent. Relative to the product of their marginal laws their joint density equals $`1+f(R_i)g(C_j)`$, where $`f,g`$ are the corresponding posterior sign means. Both have symmetric laws by complementing each word. Pairing the signs of $`fg`$ and using binary relative entropy gives $`I(R_i;C_j)\ge \tfrac12\mathbb E f^2\mathbb E g^2\ge c_\alpha^4/2`$. Since the row variables are mutually independent and so are the column variables, two applications of the entropy chain rule give
 ```math

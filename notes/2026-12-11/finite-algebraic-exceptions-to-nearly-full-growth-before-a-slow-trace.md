@@ -110,7 +110,7 @@ Put $\Theta(t)=\sum_{j\in\mathbb Z}e^{-t j^2}$. The native scalar Gaussian inequ
  >\frac{4(4/11+4/57)}{9/5}.
 ```
 
-Indeed $\Theta(1)\le1+2(q+q^4/(1-q^5))<9/5$ at $q=7/19>e^{-1}$, and $e^{251/250}<11/4$, $e^{4\cdot251/250}<57$. For the last two use $e<68/25$ and $e^v\le1/(1-v)$ for $0<v<1$. The same upper bound on $e$ gives $(68/25)^{27}<15^{10}$ as used above. Consequently $S(H_0)>918/653125>7/5000>(\ln2)/500$. This strict margin contradicts native collision probability at least $1/(2p^{1/500})$ for large $p$, proving the explicit exponent. [Native scalar inequality, formula (3) with one group](../../solved-conjectures/research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
+Indeed $\Theta(1)\le1+2(q+q^4/(1-q^5))<9/5$ at $q=7/19>e^{-1}$, and $e^{251/250}<11/4$, $e^{4\cdot251/250}<57$. For the last two use $e<68/25$ and $e^v\le1/(1-v)$ for $0<v<1$. The same upper bound on $e$ gives $(68/25)^{27}<15^{10}$ as used above. Consequently $S(H_0)>918/653125>7/5000>(\ln2)/500$. This strict margin contradicts native collision probability at least $1/(2p^{1/500})$ for large $p$, proving the explicit exponent. [Native scalar inequality, formula (3) with one group](../../research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
 
 ## Return probability of the affine walk
 

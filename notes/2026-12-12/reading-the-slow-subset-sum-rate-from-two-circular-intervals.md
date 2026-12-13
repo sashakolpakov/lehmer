@@ -48,7 +48,7 @@ In the remaining case $P$ defines an algebraic unit. The finite binary fiber bou
         I(H)=\tfrac12\big[(1+b)\log(1+b)+(1-b)\log(1-b)\big].
 ```
 
-This function is positive for $H>0$ and $I(H)=H+O(H^2)$ as $H\downarrow0$. Convolution with the remaining $m-n$ independent digits cannot increase the largest atom. Dobrowolski's bound for $H$, together with $d\le D\le3X/A$, proves (1). The finitely many bounded degrees can be absorbed into the absolute constant. [Proof of the finite fiber bound](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md) · [Dobrowolski's degree-dependent bound](https://doi.org/10.4064/aa-34-4-391-401)
+This function is positive for $H>0$ and $I(H)=H+O(H^2)$ as $H\downarrow0$. Convolution with the remaining $m-n$ independent digits cannot increase the largest atom. Dobrowolski's bound for $H$, together with $d\le D\le3X/A$, proves (1). The finitely many bounded degrees can be absorbed into the absolute constant. [Proof of the finite fiber bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md) · [Dobrowolski's degree-dependent bound](https://doi.org/10.4064/aa-34-4-391-401)
 
 ## Recovering the leading rate
 

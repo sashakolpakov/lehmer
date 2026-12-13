@@ -16,7 +16,7 @@ Let F be the compositum of ℚ(ζℓ) for primes in this dyad with ζℓ∈ℚ(�
 
     ∏_{ζℓ∈ℚ(α), r≤ℓ≤2r}(ℓ−1) ≤ C H (ln(2d))¹³.                         (2)
 
-This is the [archived bound for the cyclotomic part of a unit field](../../solved-conjectures/research/lehmer-mahler-measure/how-many-small-ramified-fields-represent-residues-at-one-prime.md). If the count of available primes fell below m, the prime number theorem would put the logarithm of the product in (2) above cr, since m=O(ln r). At bounded H this contradicts r/ln ln(5d)→∞. This proves (1).
+This is the [archived bound for the cyclotomic part of a unit field](../../research/lehmer-mahler-measure/how-many-small-ramified-fields-represent-residues-at-one-prime.md). If the count of available primes fell below m, the prime number theorem would put the logarithm of the product in (2) above cr, since m=O(ln r). At bounded H this contradicts r/ln ln(5d)→∞. This proves (1).
 
 ## The original prime with and without an exceptional set
 

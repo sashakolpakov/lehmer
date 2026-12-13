@@ -24,7 +24,7 @@ Take a nonzero $G$ agreeing at all the positive readings and outside $E_p(G,G)$.
         D=\prod_{j=0}^{k-1}P_j\mid G,\qquad
                       \ln M(D)=\sum_{j=0}^{k-1}\ln M(P_j)\ge k h_0.  \tag{2}
 ```
-For a second positive collision $H$ outside $E_p(G,H)$, the same $D$ divides $H$. For any fixed such $D$ the binary fiber estimate gives $\Pr[D\mid H]\le\exp[-n I(\ln M(D))]$, with $`I(t)=v\,\mathrm{arctanh}(v)-t`$, $v=\sqrt{1-e^{-2t}}$. This follows by conditioning on the first of the two words making up $H$. Since $I(\ln2)\ge3/8$, this probability is at most $b=e^{-3n/8}$. [Fiber bound for a reducible unit polynomial](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+For a second positive collision $H$ outside $E_p(G,H)$, the same $D$ divides $H$. For any fixed such $D$ the binary fiber estimate gives $\Pr[D\mid H]\le\exp[-n I(\ln M(D))]$, with $`I(t)=v\,\mathrm{arctanh}(v)-t`$, $v=\sqrt{1-e^{-2t}}$. This follows by conditioning on the first of the two words making up $H$. Since $I(\ln2)\ge3/8$, this probability is at most $b=e^{-3n/8}$. [Fiber bound for a reducible unit polynomial](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Writing $q=q_{p,k}(x)$, averaging over the first collision gives
 ```math

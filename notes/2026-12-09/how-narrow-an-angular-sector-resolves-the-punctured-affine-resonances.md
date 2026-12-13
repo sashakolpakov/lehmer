@@ -2,7 +2,7 @@
 
 On `Fₚ` consider the actual difference walk `v↦xv+B−B′` for independent fair bits. Write `Dₓ` for its transition matrix and `Kₓ` for the principal submatrix obtained by deleting zero. We count the eigenvalues of `Kₓ` with algebraic multiplicity.
 
-Use the common dyadic good-prime set of the [scaled spectral theorem, equations (3)–(5)](../../solved-conjectures/research/lehmer-mahler-measure/the-scaled-punctured-spectrum-in-the-small-measure-limit.md). More explicitly, put `Q=ln X` on `X<p≤2X`. Prescribe `D=o(Q/ln(2Q))`, and take any marked nontorsion irreducible factor `P` of a nonzero signed polynomial of degree below `D` with nonzero constant coefficient and `P(x)=0 mod p`. Let `H=ln M(P)`, and write
+Use the common dyadic good-prime set of the [scaled spectral theorem, equations (3)–(5)](../../research/lehmer-mahler-measure/the-scaled-punctured-spectrum-in-the-small-measure-limit.md). More explicitly, put `Q=ln X` on `X<p≤2X`. Prescribe `D=o(Q/ln(2Q))`, and take any marked nontorsion irreducible factor `P` of a nonzero signed polynomial of degree below `D` with nonzero constant coefficient and `P(x)=0 mod p`. Let `H=ln M(P)`, and write
 
     b = max((ln(2Q))^(−1/4), sqrt(D ln(2Q)/Q)),       e = H^(1/4)+b.
 
@@ -65,7 +65,7 @@ At the original eigenvalues this gives a quantitative count in a physical sector
 
     |1−λ|<3H,        1−Re λ < Im λ < 2(1−Re λ)
 
-contains `Q/(2π)+O(Q√e)` punctured eigenvalues along the small-`H` regimes above. Indeed `(1−λ)/H=w+O(H)` on the relevant compact set, and its sector corresponds near `Re w=1` to `−2<Im w<−1`. The circle of radius three contains that entire segment with positive margin. Discarding `|Re w−1|>√e` costs `O(Q√e)` by (1), and the two angular endpoints move by at most `O(√e+H)` on the remaining tube. Apply (2) to the enlarged and shortened intervals, taking its smoothing parameter proportional to `√e`. All eigenvalues in the physical disk admit the indicated local logarithm. This gives an error estimate on the sector counts that witness failure if units with `H→0` exist. Establishing the fixed-radius universal upper bound of `ln p/(4π)` in the [Lehmer sector criterion](../../solved-conjectures/research/lehmer-mahler-measure/the-scaled-punctured-spectrum-in-the-small-measure-limit.md#a-test-using-one-angular-sector) remains open.
+contains `Q/(2π)+O(Q√e)` punctured eigenvalues along the small-`H` regimes above. Indeed `(1−λ)/H=w+O(H)` on the relevant compact set, and its sector corresponds near `Re w=1` to `−2<Im w<−1`. The circle of radius three contains that entire segment with positive margin. Discarding `|Re w−1|>√e` costs `O(Q√e)` by (1), and the two angular endpoints move by at most `O(√e+H)` on the remaining tube. Apply (2) to the enlarged and shortened intervals, taking its smoothing parameter proportional to `√e`. All eigenvalues in the physical disk admit the indicated local logarithm. This gives an error estimate on the sector counts that witness failure if units with `H→0` exist. Establishing the fixed-radius universal upper bound of `ln p/(4π)` in the [Lehmer sector criterion](../../research/lehmer-mahler-measure/the-scaled-punctured-spectrum-in-the-small-measure-limit.md#a-test-using-one-angular-sector) remains open.
 
 ## The rate on a prescribed bounded sector
 

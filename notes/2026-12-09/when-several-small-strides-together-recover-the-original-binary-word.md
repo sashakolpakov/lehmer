@@ -8,7 +8,7 @@ For any finite set of primes $`\mathcal Q`$ such that $`\mathbb Q(\alpha^{\prod_
  W=1+\sum_{q\in\mathcal Q}(q-1).
 ```
 
-For nonempty $`\mathcal Q`$ the largest probability of any value of $`\mathcal O`$ for a fair original word is at most $`\exp[-n I(WH)]`$. Here $`I`$ is the increasing binary peak function tending to $`\ln2`$ in the [finite fiber bound for any monic unit polynomial](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber). If $`dW\ge m`$ or $`WH>\tfrac12\ln m`$, then every one of the $`2^n`$ words has a distinct joint observation.
+For nonempty $`\mathcal Q`$ the largest probability of any value of $`\mathcal O`$ for a fair original word is at most $`\exp[-n I(WH)]`$. Here $`I`$ is the increasing binary peak function tending to $`\ln2`$ in the [finite fiber bound for any monic unit polynomial](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber). If $`dW\ge m`$ or $`WH>\tfrac12\ln m`$, then every one of the $`2^n`$ words has a distinct joint observation.
 
 ## The measure accumulates across the tests
 

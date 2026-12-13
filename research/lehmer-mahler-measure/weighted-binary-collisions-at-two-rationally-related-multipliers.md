@@ -69,7 +69,7 @@ The specified hit admits a stronger direct estimate on the entire original word.
  \le \frac{(L-1)(h\log2+\log(|a|+|b|))}{\log X}.                    \tag{5}
 ```
 
-Summing (5) over $`L\le N`$ and $`1\le h\le J`$ costs $`O_{C,q}((1+J)^2\log X)`$. Outside $`O_{C,q}(X/(\log X)^4)`$ primes every such hit therefore has $`E_L(x)\le(1+J)^2(\log X)^5/X`$. For $`J=X^{o(1)}`$ the collision entropy and log support equal $`\min(L\log2,\log p)+o(\log p)`$, simultaneously at all those marks and widths. The sharper one-word estimate and its growing-rational-target version were proved earlier. The two-multiplier bound (1) applies without a prescribed hit. [Binary sums when a power hits a small rational](binary-sum-growth-when-a-power-hits-a-small-rational.md#counting-collisions-at-rational-targets)
+Summing (5) over $`L\le N`$ and $`1\le h\le J`$ costs $`O_{C,q}((1+J)^2\log X)`$. Outside $`O_{C,q}(X/(\log X)^4)`$ primes every such hit therefore has $`E_L(x)\le(1+J)^2(\log X)^5/X`$. For $`J=X^{o(1)}`$ the collision entropy and log support equal $`\min(L\log2,\log p)+o(\log p)`$, simultaneously at all those marks and widths. Estimate (1) also applies when the rational multiplier has no known power representation.
 
 Replacing the random difference in (5) by the $`3^{L-1}`$ normalized differences gives a full triangular product on **consecutive original sites**, even for growing $`h`$. For $`J\ge1`$ the number of pairs $`(p,x)`$ in the dyad with some $`h\le J`$ satisfying $`x^h=q`$ and some collision of width $`L`$ is at most
 

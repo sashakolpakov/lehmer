@@ -27,7 +27,7 @@ For the proof take $b$ independent uniform additive characters $\chi_c$ of $C_p$
                 f_i=\left|b^{-1}\sum_c \chi_c(y^i)\right|.
 ```
 
-Changing the sign of a site conjugates its Fourier factor. The intersections $J$ of the occupied sites with the translates of $A$ cover each site exactly $r$ times when one takes all $n+w-1$ possible shifts of its enclosing interval, including empty intersections. Each $J$ is dissociated because a shift multiplies all readings by the same nonzero scalar. Hölder bounds the integral by the geometric mean of $\int\prod_{i\in J}f_i^M$ over those shifts. [Translation and Hölder for scalar power sums](../../solved-conjectures/research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md)
+Changing the sign of a site conjugates its Fourier factor. The intersections $J$ of the occupied sites with the translates of $A$ cover each site exactly $r$ times when one takes all $n+w-1$ possible shifts of its enclosing interval, including empty intersections. Each $J$ is dissociated because a shift multiplies all readings by the same nonzero scalar. Hölder bounds the integral by the geometric mean of $\int\prod_{i\in J}f_i^M$ over those shifts. [Translation and Hölder for scalar power sums](../../research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md)
 
 For any complex $v$, averaging $`|\mathop{\mathrm{Re}}(e^{i\phi}v)|^M`$ over $\phi$ gives $|v|^M\mathbb E|\cos\phi|^M$. For fixed $\phi_i$ let $`u_{ic}=\mathop{\mathrm{Re}}(e^{i\phi_i}\chi_c(y^i))`$. The convex function $|b^{-1}\sum_c u_{ic}|^M$ lies below its multilinear interpolation on the sign cube. Its interpolant is
 

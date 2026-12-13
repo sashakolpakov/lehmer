@@ -11,7 +11,7 @@ In particular, for $0<\eta\le1$, the probability at **each** residue is within $
 ```
 This gives pointwise cutoff at $\log_2 q$ uniformly over moving exponents with $k\ln(2k)=o(\ln q)$, along every sequence of admissible moduli and roots. Below $(1-\epsilon)\log_2q$ the support count $2^N$ gives total variation distance at least $1-q^{-\epsilon}$.
 
-Earlier lattice estimates give full coverage with $\tfrac12 k\log_2\ln(2k)+O(k)$ additional sites and an original-width support bound $q\exp(-O(k))$. Estimate (1) controls the relative error of the probability at each individual residue. [Earlier binary support and covering estimates](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-at-moving-roots-of-two-in-a-prime-cycle.md)
+Earlier lattice estimates give full coverage with $\tfrac12 k\log_2\ln(2k)+O(k)$ additional sites and an original-width support bound $q\exp(-O(k))$. Estimate (1) controls the relative error of the probability at each individual residue. [Earlier binary support and covering estimates](../../research/lehmer-mahler-measure/binary-growth-at-moving-roots-of-two-in-a-prime-cycle.md)
 
 ## The digit box and its relation lattice
 
@@ -55,7 +55,7 @@ The earlier sup-norm covering-radius estimate also sharpens the dimension factor
       \max_z|q\mu_N(z)-1|
         \le \big(1+C'\sqrt{\ln(2k)}(q/2^N)^{1/k}\big)^k-1.
 ```
-In particular, $\log_2 q+k\log_2(C''k\sqrt{\ln(2k)}/\eta)$ sites suffice with absolute constants. The index and irreducibility argument for that covering estimate applies to the finite quotients above. [Dual stability and the covering radius](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-at-moving-roots-of-two-in-a-prime-cycle.md#counting-and-covering-the-digit-box)
+In particular, $\log_2 q+k\log_2(C''k\sqrt{\ln(2k)}/\eta)$ sites suffice with absolute constants. The index and irreducibility argument for that covering estimate applies to the finite quotients above. [Dual stability and the covering radius](../../research/lehmer-mahler-measure/binary-growth-at-moving-roots-of-two-in-a-prime-cycle.md#counting-and-covering-the-digit-box)
 
 ## Finite arithmetic check
 

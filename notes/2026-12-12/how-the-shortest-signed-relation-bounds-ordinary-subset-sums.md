@@ -43,7 +43,7 @@ The absolute Fourier transform of the fair-bit sum is $\prod_i|\cos(\pi t_i)|\le
 ```math
                  \rho\le p^{-1}+\frac C N\sqrt{h/n}+e^{-2u}.            \tag{5}
 ```
-This level-set argument uses the Fourier transform of the uniform distribution on the original, distinct $h$-site sums. The finite-field method of Halász and its distinct-coefficient application are described by Tao and Vu. [Tao and Vu, Lemma 7.15](https://math.bme.hu/~gabor/oktatas/SztoM/TaoVu.AddComb.pdf#page=306) · [Finite-field proof at one site per sample](../../solved-conjectures/research/lehmer-mahler-measure/three-fixed-block-constructions-for-every-prime-cycle.md)
+This level-set argument uses the Fourier transform of the uniform distribution on the original, distinct $h$-site sums. The finite-field method of Halász and its distinct-coefficient application are described by Tao and Vu. [Tao and Vu, Lemma 7.15](https://math.bme.hu/~gabor/oktatas/SztoM/TaoVu.AddComb.pdf#page=306) · [Finite-field proof at one site per sample](../../research/lehmer-mahler-measure/three-fixed-block-constructions-for-every-prime-cycle.md)
 
 The half-power improvement is uniform up to $h\le c\sqrt n$ for an absolute $c>0$. For all sufficiently large $n$ in this range,
 ```math

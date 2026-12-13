@@ -35,7 +35,7 @@ At width $s$ use the half-word inverse with repetition count $2(\Delta_s-1)$. Bo
 ```
 This also proves $H/(\ln2)=(1-\theta)/(1-\theta/2)+O(m^{-2/3}\ln m)$. [Half-width and full-width inverses](the-ordinary-binary-support-when-repeated-half-words-miss-one-residue.md#a-single-missed-residue-supplies-the-polynomial) · [Resultant comparison](when-repeated-binary-words-fill-a-prime-cycle-at-growing-radical-degree.md#the-two-thresholds-without-a-coefficient-restriction)
 
-Some embedding has $\ln|\alpha_i|\ge H/d$. Dobrowolski's degree bound gives $H\gg (\ln\ln(4+d)/\ln(4+d))^3$; hence $sH/d\to\infty$ uniformly. In this embedding $|\alpha_i^s|\ge2$, so **all** binary words at $\alpha^s$ are distinct, at every length. The last changed term in a signed difference dominates the earlier terms, including when its modulus equals two. [Degree-dependent lower bound](../../solved-conjectures/research/lehmer-mahler-measure/the-degree-forced-by-the-entropy-of-binary-differences.md)
+Some embedding has $\ln|\alpha_i|\ge H/d$. Dobrowolski's degree bound gives $H\gg (\ln\ln(4+d)/\ln(4+d))^3$; hence $sH/d\to\infty$ uniformly. In this embedding $|\alpha_i^s|\ge2$, so **all** binary words at $\alpha^s$ are distinct, at every length. The last changed term in a signed difference dominates the earlier terms, including when its modulus equals two. [Degree-dependent lower bound](../../research/lehmer-mahler-measure/the-degree-forced-by-the-entropy-of-binary-differences.md)
 
 ## Concentration of a native binary fiber
 
@@ -67,4 +67,4 @@ More precisely, if $\theta\to1$ along the good primes in (1), then the greatest 
 ```math
                     W-m\sim 2m(1-\theta).
 ```
-Indeed $H\to0$, and $I(H)\le h\le H$ with $I(H)/H\to1$ from the ordinary binary atom bound. Formula (4) gives $H/\ln2\sim2(1-\theta)$ because the error $m^{-2/3}\ln m$ is $o(H)$ by Dobrowolski. The interval of width $O(a_m)$ in (2) is $o(mH)$. Thus there are eligible widths above $m$ on the lower side of the transition and none past its upper side. The estimates do not establish any fixed positive overhead as $\theta$ approaches one. [Finite ordinary binary atom bound](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Indeed $H\to0$, and $I(H)\le h\le H$ with $I(H)/H\to1$ from the ordinary binary atom bound. Formula (4) gives $H/\ln2\sim2(1-\theta)$ because the error $m^{-2/3}\ln m$ is $o(H)$ by Dobrowolski. The interval of width $O(a_m)$ in (2) is $o(mH)$. Thus there are eligible widths above $m$ on the lower side of the transition and none past its upper side. The estimates do not establish any fixed positive overhead as $\theta$ approaches one. [Finite ordinary binary atom bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)

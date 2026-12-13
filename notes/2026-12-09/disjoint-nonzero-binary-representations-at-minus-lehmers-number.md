@@ -14,7 +14,7 @@ Here the exponents are Laurent exponents and every selected coefficient is posit
 
 Put $\gamma=\lambda^2$, $A=\mathbb Z[\gamma]$, and $d=[\mathbb Q(\lambda):\mathbb Q]$. Then $\gamma$ is Salem and generates the same field, since any second conjugate with the square of the unique expanding conjugate would also be expanding. Both orders contain the inverses of their generating units. We have $O=A+\lambda A$, and $A$ and $\lambda A$ are full lattices in the same embedding space. Write $u=d-2$ for the number of neutral real dimensions.
 
-We use the following exact consequence of the [native density theorem and its proof, (4)](../../solved-conjectures/research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md#density-in-a-centered-window). There are constants $C,b,c>0$ for $\gamma$ such that on the box
+We use the following exact consequence of the [native density theorem and its proof, (4)](../../research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md#density-in-a-centered-window). There are constants $C,b,c>0$ for $\gamma$ such that on the box
 $$
  D_m:\quad |z_+-C\gamma^m|,|z_--C\gamma^m|\le b\gamma^m,\qquad \|z_0\|\le cm
 $$

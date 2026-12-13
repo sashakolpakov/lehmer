@@ -40,7 +40,7 @@ since the norm is a nonzero integer. Each of these fiber measures is at most $\l
 
 ## The common factor at the original section
 
-Now assume $P$ is reciprocal of degree $d=2u\ge4$. For $N\ge u$ take the [canonical section](../../solved-conjectures/research/lehmer-mahler-measure/every-reciprocal-unit-as-a-factor-of-a-separated-quadratic-section.md)
+Now assume $P$ is reciprocal of degree $d=2u\ge4$. For $N\ge u$ take the [canonical section](../../research/lehmer-mahler-measure/every-reciprocal-unit-as-a-factor-of-a-separated-quadratic-section.md)
 \[
  S_N(T)=T^{2N}-T^N C_N(T+T^{-1})+1,
 \]
@@ -56,7 +56,7 @@ For **every** $N\ge u$ one additional coefficient position suffices to obtain an
 Indeed $\|P\|_2\le\|P\|_1\le2^d e^H$. The two-variable fiber at $\alpha$ is unchanged. Thus exact isolation at every $N$ also has optimal limiting slope $H/d$ when a $T$-width of $d$ is allowed.
 
 For inputs with no root-of-unity ratios between distinct conjugates, the original equation from (1) already isolates $P$ at $T$-width $<d$ for all sufficiently large primes $N$ (threshold depending on $P$). The $Y$-resultant of $A-YB$ and the canonical quadratic is
-$A^2-C_N(T+T^{-1})AB+B^2$. It is nonzero because the canonical quadratic is absolutely irreducible at these primes, and its Laurent width is at most $2(d-1)+2(u-1)=3d-4$. Any common irreducible factor of the two specializations divides this resultant up to a Laurent unit, including if $A$ and $B$ share a root. The [bounded-degree exclusion](../../solved-conjectures/research/lehmer-mahler-measure/every-reciprocal-unit-as-a-factor-of-a-separated-quadratic-section.md#isolating-the-prescribed-factor-by-degree) leaves only $P$, simple in $S_N$, at threshold $3d$. Earlier [consecutive canonical sections](../../solved-conjectures/research/lehmer-mahler-measure/isolating-a-reciprocal-polynomial-by-consecutive-trace-sections.md) give a different exact gcd construction.
+$A^2-C_N(T+T^{-1})AB+B^2$. It is nonzero because the canonical quadratic is absolutely irreducible at these primes, and its Laurent width is at most $2(d-1)+2(u-1)=3d-4$. Any common irreducible factor of the two specializations divides this resultant up to a Laurent unit, including if $A$ and $B$ share a root. The [bounded-degree exclusion](../../research/lehmer-mahler-measure/every-reciprocal-unit-as-a-factor-of-a-separated-quadratic-section.md#isolating-the-prescribed-factor-by-degree) leaves only $P$, simple in $S_N$, at threshold $3d$. Earlier [consecutive canonical sections](../../research/lehmer-mahler-measure/isolating-a-reciprocal-polynomial-by-consecutive-trace-sections.md) give a different exact gcd construction.
 
 For a fixed Salem input, $H=\ln\max_i|\alpha_i|$ and the archived canonical construction has middle coefficient height of exponential rate $H$. Its two-variable measure has the same slope: Jensen in $Y$ bounds the measure above by $\ln(2+\|C_N(T+T^{-1})\|_1)$ and below by $m(C_N(T+T^{-1}))-\ln2$, with the latter within $O_P(1)$ of the log of the largest middle coefficient by the one-variable coefficient bound. The archive's comparison at a maximal-modulus root and its interpolation upper give this last log as $NH+O_P(1)$. The linear equation (3) therefore isolates the same factor with $1/d$ of that slope. The estimates do not give a uniform lower bound for $H$ when $d$ varies.
 

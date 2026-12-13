@@ -37,7 +37,7 @@ This comparison at the first nonnative width holds at every reducing prime for a
           \ln K_m(y)\ge (m-1)I(H)
                 \ge \frac{I(H)}{H}(\ln p-d\ln w).                         \tag{3}
 ```
-[Finite native maximum-atom inequality](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+[Finite native maximum-atom inequality](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 For dense words the reflected resultant estimate gives
 ```math
@@ -49,4 +49,4 @@ Along a slow sequence with $d\ln n=O(\ln p)$ this proves
        \frac{\ln K_m(y)}{\ln p}
               \ge 1-\frac{d\ln n}{2\ln p}-o(1).                           \tag{4}
 ```
-Indeed if $(m-1)H\ge\ln p$, use the first inequality in (3). Otherwise Dobrowolski's bound at degree $d\le n+1$ implies $m\ll n(\ln(2n))^3$, so $\ln m\le\ln n+O(\ln\ln(3n))$. The last term of the reflected estimate is $O(d\ln(2+n/d)+d\ln\ln(3n))=o(n)$ when $d=O(n/\ln n)$. Now use $I(H)/H\to1$. In particular (4) gives a larger exponent than $\log_3 2$ whenever $\limsup d\ln n/\ln p<2(1-\log_3 2)$. [Reflected resultant estimate (3)](../../solved-conjectures/research/lehmer-mahler-measure/exact-word-relations-from-a-reflected-resultant-bound.md#evaluating-a-bounded-word-on-a-full-conjugacy-class) · [Dobrowolski's lower bound](https://doi.org/10.4064/aa-34-4-391-401)
+Indeed if $(m-1)H\ge\ln p$, use the first inequality in (3). Otherwise Dobrowolski's bound at degree $d\le n+1$ implies $m\ll n(\ln(2n))^3$, so $\ln m\le\ln n+O(\ln\ln(3n))$. The last term of the reflected estimate is $O(d\ln(2+n/d)+d\ln\ln(3n))=o(n)$ when $d=O(n/\ln n)$. Now use $I(H)/H\to1$. In particular (4) gives a larger exponent than $\log_3 2$ whenever $\limsup d\ln n/\ln p<2(1-\log_3 2)$. [Reflected resultant estimate (3)](../../research/lehmer-mahler-measure/exact-word-relations-from-a-reflected-resultant-bound.md#evaluating-a-bounded-word-on-a-full-conjugacy-class) · [Dobrowolski's lower bound](https://doi.org/10.4064/aa-34-4-391-401)

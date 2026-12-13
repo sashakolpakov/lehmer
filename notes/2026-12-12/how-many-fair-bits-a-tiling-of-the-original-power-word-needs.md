@@ -14,7 +14,7 @@ Work first over $O=\mathbb Z[y]$. For a Haar character $\chi$ of its additive gr
  \exp\!\left[-t\sum_{j\lt N}(1-\cos\theta_j)\right]d\chi
  \le -H+CH e^{-ct/H}.                                                   \tag{1}
 ```
-The same integral results on replacing every angle by twice that angle, since doubling preserves Haar probability on the torus. [Proof of the pressure estimate, equation (6)](../../solved-conjectures/research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#a-relative-error-bound-independent-of-the-degree)
+The same integral results on replacing every angle by twice that angle, since doubling preserves Haar probability on the torus. [Proof of the pressure estimate, equation (6)](../../research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#a-relative-error-bound-independent-of-the-degree)
 
 Partition $N$ sites into any groups of size at most $l$, where $l\ge2$. For one group $G$ the Fourier collision factor of a prescribed complementary pattern pair is $\cos^2(\tfrac12\sum_{j\in G}\epsilon_j\theta_j)$ with $`\epsilon_j\in\{-1,1\}`$. The sign vector specifies the pair up to global reversal. Averaging uniformly over the pairs gives exactly
 ```math
@@ -29,7 +29,7 @@ Constants $c,C$ may change by absolute factors. In particular (2) applies to adj
 
 For completeness the ordinary endpoint support has size at most $\exp[NH+O_y(\ln(N+2))]$. Indeed its conjugate coordinates lie in discs or intervals of radii at most $N\max(1,|\sigma y|^{N-1})$. Counting translates of a fixed fundamental cell for the archimedean lattice of $O$ in the enlarged box gives the bound. Every subcube has collision probability at least the reciprocal of this same bound. If $H<\ln2$, a signed difference $D$ of two original words has $|N_{\mathbb Q(y)/\mathbb Q}(D)|\le N^{[\mathbb Q(y):\mathbb Q]}e^{NH}<p$ for large $p$ and $N\le n$. Vanishing modulo a reducing prime therefore implies $D=0$. This transfers every word collision here exactly and simultaneously, including collisions after the pattern pairs have been specified.
 
-For uniform original words the random pattern pair in each group is exactly the information obtained by revealing all parities with one anchored bit. Shannon entropy is at least collision entropy, so Jensen's inequality and (2) bound the mutual information of the endpoint with these revealed parities by $NCH e^{-c/(lH)}+o(N)$. The entropy upper bound used here is the ordinary support estimate. [Previous bounds under parity constraints](../../solved-conjectures/research/lehmer-mahler-measure/how-much-binary-endpoint-information-survives-parity-constraints.md)
+For uniform original words the random pattern pair in each group is exactly the information obtained by revealing all parities with one anchored bit. Shannon entropy is at least collision entropy, so Jensen's inequality and (2) bound the mutual information of the endpoint with these revealed parities by $NCH e^{-c/(lH)}+o(N)$. The entropy upper bound used here is the ordinary support estimate. [Previous bounds under parity constraints](../../research/lehmer-mahler-measure/how-much-binary-endpoint-information-survives-parity-constraints.md)
 
 ## Uniform random pooling of the matched pairs
 
@@ -75,7 +75,7 @@ Every deterministic pattern satisfies
 ```math
  -N^{-1}\ln\rho\ge\tfrac12H(1-Ce^{-c/H}).                              \tag{5}
 ```
-Indeed let $e=[\mathbb Q(y):\mathbb Q(z)]$, so $`e\in\{1,2\}`$ and $H_z=\ln M(z)=2H/e$. For every finite set $I$, the signed difference of two fair $I$-endpoints at $z$ has largest atom at zero, by Cauchy–Schwarz. Its zero probability is at most $\exp[-|I|H_z(1-Ce^{-c/H_z})]$ by the native bound on arbitrary masks. [Arbitrary-mask estimate, equation (3) and its small-measure consequence](../../solved-conjectures/research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
+Indeed let $e=[\mathbb Q(y):\mathbb Q(z)]$, so $`e\in\{1,2\}`$ and $H_z=\ln M(z)=2H/e$. For every finite set $I$, the signed difference of two fair $I$-endpoints at $z$ has largest atom at zero, by Cauchy–Schwarz. Its zero probability is at most $\exp[-|I|H_z(1-Ce^{-c/H_z})]$ by the native bound on arbitrary masks. [Arbitrary-mask estimate, equation (3) and its small-measure consequence](../../research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
 
 For $e=1$, condition on the signed difference for the smaller of $I_+,I_-$. The larger has at least $N/4$ sites and its coefficient $1\pm y$ is nonzero. Since $H_z=2H$, the resulting bound proves (5). For $e=2$, write $D_+,D_-$ for the two independent signed differences in $\mathbb Q(z)$. A collision requires $(D_++D_-)+y(D_+-D_-)=0$. Linear independence of $1,y$ over $\mathbb Q(z)$ implies $D_+=D_-=0$. The two exact collision probabilities multiply, $|I_+|+|I_-|=N/2$, and $H_z=H$. This proves (5) in the other case.
 

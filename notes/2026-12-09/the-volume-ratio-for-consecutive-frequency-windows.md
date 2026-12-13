@@ -30,7 +30,7 @@ To see the bijection between successful starts at lag t+1 and lattice points in 
 
 ## A family with an explicit eigenvalue scale
 
-Let φ = (1+√5)/2. Suppose that y is retained, y^(2b)−y^b−1 = 0 modulo p, and d = 2b ≤ m. The polynomial T²ᵇ−Tᵇ−1 is irreducible over ℚ. The [radical decomposition](../../solved-conjectures/research/lehmer-mahler-measure/the-exact-fibonacci-minimum-for-radicals-of-totally-real-and-cm-units.md) also gives the exact native binary support in all these degrees. Use its recurrence with the measured radius at y. It separates the observations into b ordinary Fibonacci recurrences indexed by their times modulo b. For j ≥ 4b let n_a(j) be the number of indices in [0,j) congruent to a modulo b. With F₀ = 0 and F₁ = 1 the exact real volume is
+Let φ = (1+√5)/2. Suppose that y is retained, y^(2b)−y^b−1 = 0 modulo p, and d = 2b ≤ m. The polynomial T²ᵇ−Tᵇ−1 is irreducible over ℚ. The [radical decomposition](../../research/lehmer-mahler-measure/the-exact-fibonacci-minimum-for-radicals-of-totally-real-and-cm-units.md) also gives the exact native binary support in all these degrees. Use its recurrence with the measured radius at y. It separates the observations into b ordinary Fibonacci recurrences indexed by their times modulo b. For j ≥ 4b let n_a(j) be the number of indices in [0,j) congruent to a modulo b. With F₀ = 0 and F₁ = 1 the exact real volume is
 
     V_j = ∏_(a=0)^(b−1) 4/F_(n_a(j)−1).                                    (2)
 

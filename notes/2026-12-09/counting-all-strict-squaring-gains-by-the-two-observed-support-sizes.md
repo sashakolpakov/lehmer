@@ -36,7 +36,7 @@ Here \(2\ln |U|\le q+D\), and \(a\) can be decreased after fixing \(C_1\). Thus 
 \[
                    (n-2j-1)\ln M(G)+wj\le q.
 \]
-Since \(n\ln2\ge q\) and \(wj>(2j+1)\ln2\), \(M(G)<2\). A monic irreducible factor marked at \(x\) has \(d\ll D\) and \(H<\ln2\ll u\). Only the full-rank exclusion above changes in the cited determinant argument. [Prefix atom estimate](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom) · [Stationary determinant, (4)](the-digit-alphabet-needed-to-cover-every-multiplier-above-an-order-cutoff.md#a-cube-covering-bound-in-the-finite-inverse)
+Since \(n\ln2\ge q\) and \(wj>(2j+1)\ln2\), \(M(G)<2\). A monic irreducible factor marked at \(x\) has \(d\ll D\) and \(H<\ln2\ll u\). Only the full-rank exclusion above changes in the cited determinant argument. [Prefix atom estimate](../../research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#lifting-with-the-observed-atom) · [Stationary determinant, (4)](the-digit-alphabet-needed-to-cover-every-multiplier-above-an-order-cutoff.md#a-cube-covering-bound-in-the-finite-inverse)
 
 In both support ranges the nontorsion labels again satisfy \(dH\ll t\) with an absolute upper bound on \(H\). The same degreewise count applies with this upper bound. A cyclotomic factor can now occur, but its order \(s\) satisfies \(\varphi(s)=d\ll q\). Since \(s\le2\varphi(s)^2\), even the sum of the degrees of all these factors is \(O((1+q)^4)\), absorbed by (1) in the present range of \(t\). Enlarging \(C\) handles bounded primes.
 

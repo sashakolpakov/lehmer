@@ -71,7 +71,7 @@ Indeed, retaining all zeros of $F$ only increases the left side, $F(0)=1$, and t
 
 For the series substitute $v=e^{-2s}$ and expand the difference of the logarithms. With $u=k^{-2}$ the series without the factor $1/2$ is $`\int_0^u[-\log t/(1-t)]\,dt=u(1-\log u)+O(u^2(1+|\log u|))`$ as $u\downarrow0$. The same estimates apply to the positive expanding logarithms by using the inverse list under the lift hypothesis above. A bound on the sum of squares does not bound the first-power sum uniformly in degree.
 
-The hypotheses of (3) to (5) specify just $k$ disjoint relations. If one knows instead that the complete native binary support is small, the existing maximum-atom estimate already controls the sum of all expanding logarithms, hence also their sum of squares. [Full native maximum-atom bound](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+The hypotheses of (3) to (5) specify just $k$ disjoint relations. If one knows instead that the complete native binary support is small, the existing maximum-atom estimate already controls the sum of all expanding logarithms, hence also their sum of squares. [Full native maximum-atom bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 ## A local annular count in each angular sector
 

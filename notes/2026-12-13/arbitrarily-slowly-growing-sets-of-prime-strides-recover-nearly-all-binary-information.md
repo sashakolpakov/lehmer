@@ -68,7 +68,7 @@ The function increases to $`\ln2`$. The fair collision probability modulo $`G`$ 
        \exp\big(O(F^2\ln m+\ln m)-m I(L_k)\big)=p^{-1+o(1)} .
 ```
 
-The error terms are uniform, since $`F^2\ln m=o(m)`$ and $`I(L_k)\to\ln2`$. Cauchy–Schwarz gives the support bound. Shannon entropy is at least the negative log collision probability and at most $`m\ln2`$. [Native maximum-atom inequality](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+The error terms are uniform, since $`F^2\ln m=o(m)`$ and $`I(L_k)\to\ln2`$. Cauchy–Schwarz gives the support bound. Shannon entropy is at least the negative log collision probability and at most $`m\ln2`$. [Native maximum-atom inequality](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Finally $`\min_{q\mid D}q\to\infty`$ and $`\sum_{q\mid D}1/q\le k/k^6+1/q_0=o(1)`$. Together with $`m\lt D<2m`$, these verify all hypotheses of the fixed-source divisor-stride construction. For any fixed nontorsion unit $`\alpha`$ it supplies centers where each of the $`k`$ marginal supports has size $`p^{s(\alpha)+o(1)}`$, uniformly in the selected prime divisor, while the joint collision estimate above holds. Taking fixed $`\alpha`$ with $`s(\alpha)<\sigma+\epsilon`$ gives the asserted marginal examples. [Exact marginal rates at the divisor strides](binary-subset-sums-at-all-strides-of-one-fast-multiplier.md#a-construction-giving-the-complete-list-of-growth-rates)
 

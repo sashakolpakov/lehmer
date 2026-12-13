@@ -20,7 +20,7 @@ Indeed the reversal zⁿ⁻¹W(1/z) is 1−zᵏ−z²ᵏ plus a tail bounded by 
 
 For every integral monic factor P of W with logarithmic Mahler measure O(h), all these visible roots belong to W/P once h is small. In fact each has log modulus asymptotic to m/k and kh → 0, whereas every single root of P has log modulus at most its log measure. The assertion also holds for the Salem subclass. To require the same marked P for the whole event, apply the entropy argument directly to the fair native word at that algebraic unit, and reduce its equalities to the prime. In the original high-order, small-support setting the native support rate is at most h+o(h) by the per-fiber comparison, so the exponent in (1) is preserved. [Native support transfer](isolating-a-single-highest-site-in-a-fair-prime-word.md)
 
-A modular return is a path from zero to zero in the original affine difference walk. The exterior roots just located are zeros of its signed digit polynomial. To compare eigenvalue counts of the punctured walk, the archived spectral criterion uses the return generating function in a separate variable. [Punctured affine spectrum](../../solved-conjectures/research/lehmer-mahler-measure/the-scaled-punctured-spectrum-in-the-small-measure-limit.md)
+A modular return is a path from zero to zero in the original affine difference walk. The exterior roots just located are zeros of its signed digit polynomial. To compare eigenvalue counts of the punctured walk, the archived spectral criterion uses the return generating function in a separate variable. [Punctured affine spectrum](../../research/lehmer-mahler-measure/the-scaled-punctured-spectrum-in-the-small-measure-limit.md)
 
 ## Removing the annular mass with a second return in the same fiber
 

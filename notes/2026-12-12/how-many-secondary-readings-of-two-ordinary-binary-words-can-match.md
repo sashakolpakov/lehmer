@@ -11,7 +11,7 @@ Suppose that after seeing $U$ one specifies a list of $L$ distinct nonzero secon
                                                                         \qquad(1)
 ```
 
-For instance, when $`\mathop{\mathrm{ord}}_p(x)\ge m`$ the list may consist of $x,x^2,\ldots,x^m$. A fixed positive fraction of agreements averaged over these powers forces exponential growth of the *original* ordinary subset sums at $x$. Individual secondary marks may break some ordinary collisions. The previous exact-preservation criterion requires every collision to persist at each of its marks. [Exact collision-preserving marks](../../solved-conjectures/research/lehmer-mahler-measure/how-many-multipliers-can-preserve-the-same-binary-collisions.md)
+For instance, when $`\mathop{\mathrm{ord}}_p(x)\ge m`$ the list may consist of $x,x^2,\ldots,x^m$. A fixed positive fraction of agreements averaged over these powers forces exponential growth of the *original* ordinary subset sums at $x$. Individual secondary marks may break some ordinary collisions. The previous exact-preservation criterion requires every collision to persist at each of its marks. [Exact collision-preserving marks](../../research/lehmer-mahler-measure/how-many-multipliers-can-preserve-the-same-binary-collisions.md)
 
 ## Consecutive blocks at arbitrary roots
 

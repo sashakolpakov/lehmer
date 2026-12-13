@@ -43,7 +43,7 @@ For the upper bound take $`k_0=\lceil2\log(2m)\rceil`$. The character sum tests 
        \qquad \Theta(t)=\sum_{a\in\mathbb Z}e^{-2\pi^2ta^2}.                \tag{3}
 ```
 
-For $`s\le0.33`$ and $`N\le4m`$, its theta correction contributes $`O(1)`$ to the logarithm, since $`\pi^2 e^{-0.66}>5`$. The strict norm condition holds uniformly in (1), using $`f\le2d`$, $`s\le0.204`$ and $`N\le4m`$. [Native fair-convolution comparison, formula (6)](../../solved-conjectures/research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
+For $`s\le0.33`$ and $`N\le4m`$, its theta correction contributes $`O(1)`$ to the logarithm, since $`\pi^2 e^{-0.66}>5`$. The strict norm condition holds uniformly in (1), using $`f\le2d`$, $`s\le0.204`$ and $`N\le4m`$. [Native fair-convolution comparison, formula (6)](../../research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
 
 For $`j=1`$ use the $`m`$ sites of $`y`$. For $`j\ge2`$ take $`z=x`$ and $`N=2m+j-2`$. The union of the observed sites is exactly the first $`N`$ powers of $`x`$, since each translated window has site indices $`a,a+2,\ldots,a+2(m-1)`$. At a surviving start, every individual sine square is at most $`1/m`$, and their sum on the union is at most $`j/m\le2`$. Thus $`F_N(h)\ge e^{-4}`$ for large $`m`$, using $`\log(1-v)\ge-2v`$ on $`[0,1/2]`$. The same lower bound holds on the single window. Inequality (3) now bounds $`Z_j/p`$ above by $`e^{-Ns+O(\log m)}`$.
 

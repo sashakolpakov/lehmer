@@ -6,7 +6,7 @@ Let \(n=\lceil\log_2p\rceil\). Color the first \(n\) positions at \(x\in\mathbb 
 \]
 This covers every position simultaneously. The argument uses Dobrowolski's degree-dependent measure bound. If all nontorsion algebraic units have logarithmic Mahler measure at least \(h>0\), the same construction gives \(O((1+1/h)\ln n)\) colors. In the opposite direction, any uniform constant upper bound \(k\) in (1) would give at least \(2^{n/k}\) distinct sums since one color has at least \(n/k\) positions. [Exact coloring for a Salem or Pisot source](how-many-colors-make-each-binary-subset-sum-unique.md) · [Dobrowolski's lower bound](https://doi.org/10.4064/aa-34-4-391-401)
 
-The order of magnitude in (1) can also be obtained by repeatedly extracting a dissociated subset from the remaining mask using the earlier arbitrary-mask bound. The construction here gives (2) in terms of a particular factor's expanding and contracting conjugates, and uses periodic groups of residue classes on explicitly bounded intervals. [Earlier arbitrary-mask bound](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md)
+The order of magnitude in (1) can also be obtained by repeatedly extracting a dissociated subset from the remaining mask using the earlier arbitrary-mask bound. The construction here gives (2) in terms of a particular factor's expanding and contracting conjugates, and uses periodic groups of residue classes on explicitly bounded intervals. [Earlier arbitrary-mask bound](../../research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md)
 
 ## How many colors an algebraic model needs
 

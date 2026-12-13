@@ -4,7 +4,7 @@ Fix a primitive irreducible G∈ℤ[T,Y] with a=deg_T G≥1, b=deg_Y G≥1, and 
 
     D m(P)/d = S/b + O_G(ln(2d)/√d).                                       (1)
 
-The error is independent of the factor’s degree share. There is no assumption that P is monic, reciprocal, or a unit polynomial. For a fixed G the earlier fixed-curve gap proof already bounds d/D below on nontorsion factors. Formula (1) identifies the limiting proportionality constant and supplies its error without using that degree bound. If the input curves vary with bounded a,b,S, the constants remain uniform. [Prior fixed-curve factor and degree bounds](../../solved-conjectures/research/lehmer-mahler-measure/a-factorwise-mahler-gap-for-every-fixed-curve-section.md)
+The error is independent of the factor’s degree share. There is no assumption that P is monic, reciprocal, or a unit polynomial. For a fixed G the earlier fixed-curve gap proof already bounds d/D below on nontorsion factors. Formula (1) identifies the limiting proportionality constant and supplies its error without using that degree bound. If the input curves vary with bounded a,b,S, the constants remain uniform. [Prior fixed-curve factor and degree bounds](../../research/lehmer-mahler-measure/a-factorwise-mahler-gap-for-every-fixed-curve-section.md)
 
 The underlying fiber statement applies to any α of degree d with H=m(P) bounded. For every root β of G(α,Y),
 

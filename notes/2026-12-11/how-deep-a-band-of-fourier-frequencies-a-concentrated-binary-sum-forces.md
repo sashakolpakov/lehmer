@@ -16,7 +16,7 @@ In particular, along every sequence with $`h\to0`$, for each fixed $`0<c<\ln2`$,
        N\!\left(\exp\left[-\frac{c\ln(1/h)}h\right]\right)
              \ge p^{\,1-c/\ln2-o(1)}.                                  \tag{2}
 ```
-This includes high-order multipliers at every prime. For the ordinary count $`K=|\mathrm{supp}(\mu_n)|`$, (2) holds with $`h=(\ln K)/n`$ along every sequence where this tends to zero. Indeed $`A\le\ln K`$ and the cutoff increases when $`h`$ increases near zero. At the ordinary support rate, using only the binary expansion of wider digits gives a cutoff of order $`\exp(-c/h)`$. The extra factor $`\ln(1/h)`$ in the exponent follows from consecutive shifts of the same set of digit positions. [Earlier sine-digit count](../../solved-conjectures/research/lehmer-mahler-measure/the-spectral-gap-and-the-height-of-all-additive-relations.md#how-many-almost-invariant-characters-a-small-binary-set-forces)
+This includes high-order multipliers at every prime. For the ordinary count $`K=|\mathrm{supp}(\mu_n)|`$, (2) holds with $`h=(\ln K)/n`$ along every sequence where this tends to zero. Indeed $`A\le\ln K`$ and the cutoff increases when $`h`$ increases near zero. At the ordinary support rate, using only the binary expansion of wider digits gives a cutoff of order $`\exp(-c/h)`$. The extra factor $`\ln(1/h)`$ in the exponent follows from consecutive shifts of the same set of digit positions. [Earlier sine-digit count](../../research/lehmer-mahler-measure/the-spectral-gap-and-the-height-of-all-additive-relations.md#how-many-almost-invariant-characters-a-small-binary-set-forces)
 
 ## How many sites can have distinct wider-digit sums?
 
@@ -49,7 +49,7 @@ For $`L\le2B`$ split each digit into binary places, giving $`Y_L(m)\le K^{\lceil
              Y_L(m)\le K^{1+\lceil\log_2 B\rceil}
                             \sum_{j=0}^{b}\binom{m}{j}L^j .
 ```
-The binomial sum without the weights has logarithm $`O(A(1+w))`$ by $`b\le A/\ln2`$ and $`w`$ large. Equation (3) yields (5). The same coefficient of $`\ln L`$ follows from the general digit-box comparison. [Comparison from any smaller box](../../solved-conjectures/research/lehmer-mahler-measure/how-the-dissociated-rank-changes-with-the-digit-width.md)
+The binomial sum without the weights has logarithm $`O(A(1+w))`$ by $`b\le A/\ln2`$ and $`w`$ large. Equation (3) yields (5). The same coefficient of $`\ln L`$ follows from the general digit-box comparison. [Comparison from any smaller box](../../research/lehmer-mahler-measure/how-the-dissociated-rank-changes-with-the-digit-width.md)
 
 Fix $`t\ge0`$ and use $`L=\lceil C_1 w e^{t/2}\rceil`$. Give the independent digits $`0,\ldots,L-1`$ masses proportional to $`\sin^2(\pi(j+1)/(L+1))`$. Denote their output law at width $`i`$ by $`\nu_i`$. In counting measure let $`f=\sqrt{\nu_n}`$, a unit vector. Translating a single digit has affinity $`\cos(\pi/(L+1))`$, the overlap of the first sine vector on the interval with its unit translate. Pushing forward by summation increases affinity by Cauchy–Schwarz on each fiber. The expected lazy Laplacian energy of $`f`$ is consequently at most $`(1-\cos(\pi/(L+1)))/2`$. For sufficiently large absolute $`C_1`$ its squared norm on the modes of energy above $`e^{-t}`$ is at most $`1/w^2`$.
 
@@ -87,7 +87,7 @@ Apply it first at $`H=2^j`$, $`L=2H`$, $`s=\lfloor H/(1+\ln H)\rfloor`$. The fir
         \ln Y_L\le \ln K+2A\ln(1+\min(\ln L,w))+O(A)
                   +\frac{2A(\ln L-w)_+}{w-C_3}.
 ```
-To see the last term, take the one remaining digit-box step from the stopped width $`H`$ with $`s=\lfloor H/2\rfloor`$. The logarithm of the expansion factor is at most $`\ln(L/H)+O(1)`$. The preliminary bound $`b_s\ll A/w`$ gives $`J/(2b_s)\gg e^w`$, since $`Z\le w`$. A second use of the same central binomial estimate therefore gives the denominator $`w-C_3`$. [Digit-box comparison and proof](../../solved-conjectures/research/lehmer-mahler-measure/how-the-dissociated-rank-changes-with-the-digit-width.md#redistributing-weight-in-the-smaller-box)
+To see the last term, take the one remaining digit-box step from the stopped width $`H`$ with $`s=\lfloor H/2\rfloor`$. The logarithm of the expansion factor is at most $`\ln(L/H)+O(1)`$. The preliminary bound $`b_s\ll A/w`$ gives $`J/(2b_s)\gg e^w`$, since $`Z\le w`$. A second use of the same central binomial estimate therefore gives the denominator $`w-C_3`$. [Digit-box comparison and proof](../../research/lehmer-mahler-measure/how-the-dissociated-rank-changes-with-the-digit-width.md#redistributing-weight-in-the-smaller-box)
 
 Finally use $`L=\lceil C_1 Z e^{t/2}\rceil`$. The entropy projection now yields $`W\le(1+O(1/Z))\ln Y_L+O(\ln Z)`$, and $`\ln L=t/2+O(\ln Z)`$. The $`O(\ln Z)`$ term is absorbed in $`O(A)`$: Hölder on the $`n`$ single sites gives $`e^{-A}\le p^{-1}\sum_a|\cos(\pi a/p)|^n\ll n^{-1/2}+1/p`$ by comparison with a Gaussian integral on the centered interval. Substitution proves (7).
 

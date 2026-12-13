@@ -18,7 +18,7 @@ Consequently a density-one lower bound $`|A_m(z)|\ge p^\delta`$ for some $`\delt
 
 ## Why the lower bound has the exact exponent
 
-Native growth is at most Mahler measure, so $`\sigma\le B`$ by using $`\tau`$. If $`|A_m(x)|>p^B`$ the claim follows. Otherwise the existing partition-lifting estimate through the Lehmer-number threshold supplies, outside the stated exceptional set of primes, a nontorsion unit $`\beta`$ whose binary words of width $`m`$ have exactly the same partition by endpoint as at $`x`$. Hence $`|A_m(x)|=|A_m(\beta)|\ge 2^{m\sigma}\ge p^\sigma`$. [Complete partition lift at natural width](../../solved-conjectures/research/lehmer-mahler-measure/how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md)
+Native growth is at most Mahler measure, so $`\sigma\le B`$ by using $`\tau`$. If $`|A_m(x)|>p^B`$ the claim follows. Otherwise the existing partition-lifting estimate through the Lehmer-number threshold supplies, outside the stated exceptional set of primes, a nontorsion unit $`\beta`$ whose binary words of width $`m`$ have exactly the same partition by endpoint as at $`x`$. Hence $`|A_m(x)|=|A_m(\beta)|\ge 2^{m\sigma}\ge p^\sigma`$. [Complete partition lift at natural width](../../research/lehmer-mahler-measure/how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md)
 
 ## Transferring a fixed finite binary block
 

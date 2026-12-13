@@ -19,7 +19,7 @@ $$
  2v_\ell([\mathbf Z[\gamma]:\mathbf Z[\gamma^m]])
  \ge 2\sum_{i=0}^{d-1}\lfloor i/r\rfloor\ge d(d/r-1).
 $$
-The last difference equals $s(1-s/r)$ for $s=d\bmod r$. Sum over $\ell$ and apply the power-basis discriminant identity and Remak's upper bound to the conjugates of $\gamma^m$. [Power-order discriminant estimate, (1)](../../solved-conjectures/research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md)
+The last difference equals $s(1-s/r)$ for $s=d\bmod r$. Sum over $\ell$ and apply the power-basis discriminant identity and Remak's upper bound to the conjugates of $\gamma^m$. [Power-order discriminant estimate, (1)](../../research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md)
 
 In particular, the $m$ spaces $x^j\mathbf F_\ell[x^m]$, $0\le j<m$, form a direct sum spanning $A_\ell$ precisely when $d=mr_\ell(m)$. They always span and each has dimension $r_\ell(m)$ because $x$ is a unit. Equivalently $\bar S(T)$ is a polynomial in $T^m$: the minimal relation on $x^m$ gives an annihilator of $x$ of degree $mr_\ell(m)$, and conversely a monic relation in $T^m$ bounds $r_\ell(m)$ by $d/m$. Nested exact decompositions at a single prime give an exact decomposition at their product stride, by expanding the direct sums. If the product stride is $b$ and $2H<\ln\ell$, (2) gives $b(\ln\ell-2H)\le \ln d-d^{-1}\ln|\operatorname{disc}S|+\ln\ell$. The construction below makes $r_\ell(m)=d$ at every tested pair.
 

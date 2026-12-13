@@ -45,7 +45,7 @@ Take $`t=x^j`$ and choose $`s=t a/b`$ with at most the mean number of collisions
 
 If $`M<p`$, the Cartesian direction theorem of Di Benedetto, Solymosi and White, with horizontal and vertical directions removed, gives $`K\ge M-\min(|A|,|B|)>(|A|-1)(|B|-1)`$. Both sets contain $`0`$ and $`1`$. If $`M>p`$, pigeonholing $`u+sv`$ shows $`R=\mathbb F_p^\times`$. In this case $`(|A|-1)(|B|-1)/(p-1)<M/p`$, since $`p(|A|+|B|-1)>M`$. Equation (3) exceeds $`pM/(p+M)>p/2`$. The equality $`M=p`$ is impossible because $`p`$ is prime and the factors are at least two. This proves (1). For $`j=N`$ in the case $`M>p`$, the sets $`S_{2N}(x)`$ and $`x^{2N}S_{2N}(x)`$ each occupy more than half the field, so their sum covers it. [Di Benedetto, Solymosi and White, Theorem 1](https://arxiv.org/abs/2001.06994)
 
-An earlier coverage argument also averages projections for $`M>p`$. It clears the resulting signed coefficients using distinct root-of-unity multiples of the product generators. Here the positions $`mk+i`$ and their delayed copies give binary digits at one prescribed multiplier. [Coverage with distinct products](../../solved-conjectures/research/lehmer-mahler-measure/full-prime-field-coverage-from-exceptional-binary-multipliers.md#covering-with-distinct-products)
+An earlier coverage argument also averages projections for $`M>p`$. It clears the resulting signed coefficients using distinct root-of-unity multiples of the product generators. Here the positions $`mk+i`$ and their delayed copies give binary digits at one prescribed multiplier. [Coverage with distinct products](../../research/lehmer-mahler-measure/full-prime-field-coverage-from-exceptional-binary-multipliers.md#covering-with-distinct-products)
 
 ## One pair for successive delays
 

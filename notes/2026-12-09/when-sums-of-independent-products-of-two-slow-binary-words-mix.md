@@ -51,7 +51,7 @@ For each t≠0 multiplication by t permutes all possible values of D in the fiel
 
 once K₀>2C₁+1. Fourier inversion conditional on D bounds the pointwise relative error in (2) by the quantity inside the expectation, since the four independent copies have transform ν̂(t)²ν̂(Dt)². Taking expectation or Markov proves the two assertions of (2), including possible D=0 in the averaged law.
 
-For comparison, [products at one fixed native source](../../solved-conjectures/research/lehmer-mahler-measure/multiplicative-products-of-binary-power-sums.md) concern products of a fixed number of support points. Here the collision law uses sums of products at two distinct prescribed prime powers, allows r to grow, and counts the cost of a shared binary multiplier for pointwise mixing.
+For comparison, [products at one fixed native source](../../research/lehmer-mahler-measure/multiplicative-products-of-binary-power-sums.md) concern products of a fixed number of support points. Here the collision law uses sums of products at two distinct prescribed prime powers, allows r to grow, and counts the cost of a shared binary multiplier for pointwise mixing.
 
 ## One fair tape at each multiplier
 

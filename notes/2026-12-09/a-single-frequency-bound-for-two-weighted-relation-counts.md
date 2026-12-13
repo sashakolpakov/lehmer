@@ -83,7 +83,7 @@ Here is a finite-volume estimate at large \(s\). Put \(\delta=1/(3\|P\|_1)\) and
 \[
  Z_n(s)\le C_P'e^{-nH}(1+D_Pe^{-s b_0})^n .                           \tag{5}
 \]
-The carry bound is also valid with unit-circle conjugates, by using the initial bounded coordinates for those conjugates. [Carry strings and their Haar mass](../../solved-conjectures/research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#the-first-order-term-at-the-endpoint)
+The carry bound is also valid with unit-circle conjugates, by using the initial bounded coordinates for those conjugates. [Carry strings and their Haar mass](../../research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#the-first-order-term-at-the-endpoint)
 
 Let \(\Delta=B_P^{-1}\ln(1+e^{-C_P})\) from (3). Choose \(s>1\) large enough that \(\ln(1+D_Pe^{-s b_0})<\Delta/2\). Jensen under the original tilt gives
 \[
@@ -100,4 +100,4 @@ The lower constant in (4) depends on the fixed unit. In the other direction ther
  A(H)=\max_{r\ge1,\ r\in\mathbb Z}8rH e^{-2rH}\longrightarrow 4/\mathrm e .
                                                                     \tag{6}
 \]
-The inequality uses \(g(P)\le H\) from the native support bound. For small \(H\) set \(t=t_0-H/A(H)>0\). Under the original tilt Jensen bounds \((t_0-t)\sum\mathbb E_\chi e\) by the logarithm of the ratio of the heat integral at \(t\) to \(Z_n(1)\), since \(V-(t_0-t)e\ge t e\). The heat estimate and \(g(P)\le H\) bound the limiting mean deficit by \(C\exp[-A(H)t_0/H]\), with an absolute constant. This upper also holds at deep sites, by the same symmetric-window argument, and on their reducing primes for fixed \(H<\ln2\). [Heat-pressure estimate, (6)](../../solved-conjectures/research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#a-relative-error-bound-independent-of-the-degree)
+The inequality uses \(g(P)\le H\) from the native support bound. For small \(H\) set \(t=t_0-H/A(H)>0\). Under the original tilt Jensen bounds \((t_0-t)\sum\mathbb E_\chi e\) by the logarithm of the ratio of the heat integral at \(t\) to \(Z_n(1)\), since \(V-(t_0-t)e\ge t e\). The heat estimate and \(g(P)\le H\) bound the limiting mean deficit by \(C\exp[-A(H)t_0/H]\), with an absolute constant. This upper also holds at deep sites, by the same symmetric-window argument, and on their reducing primes for fixed \(H<\ln2\). [Heat-pressure estimate, (6)](../../research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#a-relative-error-bound-independent-of-the-degree)

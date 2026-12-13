@@ -15,7 +15,7 @@ Each observed cardinality uses digits from zero through one or zero through two.
 
 ## Why the whole unit-circle contribution can be separated
 
-The all-prime inverse theorem at width $`n`$ gives an irreducible marked polynomial preserving both partitions in the full window. Zero padding gives the same at $`m`$. The recovered degree satisfies $`d\le\ln D_n/\ln(3/2)`$, and $`H\le(1+o(1))(\ln p)/n`$. Since $`K_n<2^n`$ there is a signed collision. Trimming the ends makes it monic up to sign with unit constant coefficient, so its irreducible marked factor is a unit polynomial. High order excludes every cyclotomic possibility. [All-prime inverse and transfer](../../solved-conjectures/research/lehmer-mahler-measure/an-all-prime-inverse-for-binary-power-supports-with-growing-doubling.md)
+The all-prime inverse theorem at width $`n`$ gives an irreducible marked polynomial preserving both partitions in the full window. Zero padding gives the same at $`m`$. The recovered degree satisfies $`d\le\ln D_n/\ln(3/2)`$, and $`H\le(1+o(1))(\ln p)/n`$. Since $`K_n<2^n`$ there is a signed collision. Trimming the ends makes it monic up to sign with unit constant coefficient, so its irreducible marked factor is a unit polynomial. High order excludes every cyclotomic possibility. [All-prime inverse and transfer](../../research/lehmer-mahler-measure/an-all-prime-inverse-for-binary-power-supports-with-growing-doubling.md)
 
 For $`U_j(t)=1+t+\cdots+t^{j-1}`$ and $`\rho_\sigma=|\sigma\alpha|`$, the native binary radial estimate gives
 ```math

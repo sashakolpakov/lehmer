@@ -53,7 +53,7 @@ If an order point has a real nonnegative representation of cost $`L`$ on $`[1,N]
 
 ## Concentrating positive site weights on the maximizing circle
 
-Every nonzero multiplicative relation among the $`w_h`$ up to a root of unity is impossible. Send a chosen $`w_h`$ to $`-\beta`$ by an automorphism of the normal closure. None of the other chosen neutral representatives can go to either real conjugate, since their preimages are precisely $`w_h,w_h^{-1}`$. Absolute values force the chosen exponent to vanish. [Independence of the Salem angles](../../solved-conjectures/research/lehmer-mahler-measure/many-distinct-binary-sums-at-every-prime-reduction-of-a-salem-number-below-the-square-root-of-two.md#a-finite-pattern-in-the-compact-coordinates)
+Every nonzero multiplicative relation among the $`w_h`$ up to a root of unity is impossible. Send a chosen $`w_h`$ to $`-\beta`$ by an automorphism of the normal closure. None of the other chosen neutral representatives can go to either real conjugate, since their preimages are precisely $`w_h,w_h^{-1}`$. Absolute values force the chosen exponent to vanish. [Independence of the Salem angles](../../research/lehmer-mahler-measure/many-distinct-binary-sums-at-every-prime-reduction-of-a-salem-number-below-the-square-root-of-two.md#a-finite-pattern-in-the-compact-coordinates)
 
 For the finite frequencies needed below there is an elementary bound
 

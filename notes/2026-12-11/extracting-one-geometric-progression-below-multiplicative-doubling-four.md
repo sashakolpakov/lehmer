@@ -53,7 +53,7 @@ For each full-list sum take its lexicographically first representing binary word
             \le (2n-1)\ln |S_I(y)|.
 ```
 
-Taking $`C=2C_1`$ and $`c=1/C_1`$ proves the theorem. [Arbitrary-mask subset-sum inequality and its proof](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md).
+Taking $`C=2C_1`$ and $`c=1/C_1`$ proves the theorem. [Arbitrary-mask subset-sum inequality and its proof](../../research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md).
 
 ## A complete two-dimensional rectangle at doubling four
 

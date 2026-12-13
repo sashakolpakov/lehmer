@@ -6,7 +6,7 @@ Let p be prime, x in the multiplicative group of its field, q the order of x, an
 
 different powers y=x^k satisfy b_n(y)≤2T b_n(x) and ord(y)≥q/T. The o(1) tends to zero as T→∞ uniformly in q. The estimate requires no prime distribution hypothesis about q. For example, small prime divisors of q can prevent taking inverses of many prospective denominators modulo q. The count below includes all the solutions furnished by those denominators.
 
-Previous results compare a mark to its positive integral powers and, for reductions of a fixed algebraic source, produce large families of slow power preimages at selected primes. Here the starting multiplier is any single given field element. The certificate uses only covers of the original positions by multiplicative translates of the original n-site list. [Integer-stride comparison, (3)](../../solved-conjectures/research/lehmer-mahler-measure/the-total-width-of-signed-tests-covering-many-slow-power-preimages.md#what-the-elementary-returns-determine-at-an-arbitrary-mark)
+Previous results compare a mark to its positive integral powers and, for reductions of a fixed algebraic source, produce large families of slow power preimages at selected primes. Here the starting multiplier is any single given field element. The certificate uses only covers of the original positions by multiplicative translates of the original n-site list. [Integer-stride comparison, (3)](../../research/lehmer-mahler-measure/the-total-width-of-signed-tests-covering-many-slow-power-preimages.md#what-the-elementary-returns-determine-at-an-arbitrary-mark)
 
 ## The cost of covering a powered word
 

@@ -42,7 +42,7 @@ For any fixed real Salem number $1<\beta<\sqrt2$ of degree $d$, let $y$ be any r
 $$
  T_p(y)\ge (\ln p-(d-2)\ln\ln p)/\ln\beta-O_\beta(1).
 $$
-For the inversion one may restrict to $w\le2\ln p/\ln\beta$, since larger widths already satisfy the lower bound. The matching upper bound follows from the complete-coverage estimate for ordinary binary sums at every degree-one reduction of a fixed Salem number in this range. [Coverage at the volume threshold, equation (1)](../../solved-conjectures/research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md)
+For the inversion one may restrict to $w\le2\ln p/\ln\beta$, since larger widths already satisfy the lower bound. The matching upper bound follows from the complete-coverage estimate for ordinary binary sums at every degree-one reduction of a fixed Salem number in this range. [Coverage at the volume threshold, equation (1)](../../research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md)
 
 For $\beta=\tau$ write
 $$

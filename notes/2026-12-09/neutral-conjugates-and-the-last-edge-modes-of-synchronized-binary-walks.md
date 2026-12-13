@@ -12,7 +12,7 @@ In particular the mean-zero band is empty if \(A<1/C_P\). The physically punctur
 \[
       \frac{\ln p-\tfrac32 u\ln\ln p}{H}+O_P(1).                       \tag{2}
 \]
-Every sufficiently large prime admitting the given reduction is included. For a degree-\(d\) Salem number \(u=d-2\). Previous estimates for the symmetric fair walk at a fixed unit gave the leading scale and left an \(O_P(\ln n)\) error in the log count. The per-coordinate width \(n^{-3/2}\) in (1) comes from the energy of a Dirichlet sine wave close to its critical length. [Earlier fixed-unit edge estimate](../../solved-conjectures/research/lehmer-mahler-measure/counting-eigenvalues-at-the-edge-of-the-binary-affine-walk.md#counting-long-arcs-at-a-fixed-algebraic-multiplier) · [All-prime extremal law for the difference walk](the-sharp-worst-edge-count-at-the-binary-width.md)
+Every sufficiently large prime admitting the given reduction is included. For a degree-\(d\) Salem number \(u=d-2\). Previous estimates for the symmetric fair walk at a fixed unit gave the leading scale and left an \(O_P(\ln n)\) error in the log count. The per-coordinate width \(n^{-3/2}\) in (1) comes from the energy of a Dirichlet sine wave close to its critical length. [Earlier fixed-unit edge estimate](../../research/lehmer-mahler-measure/counting-eigenvalues-at-the-edge-of-the-binary-affine-walk.md#counting-long-arcs-at-a-fixed-algebraic-multiplier) · [All-prime extremal law for the difference walk](the-sharp-worst-edge-count-at-the-binary-width.md)
 
 ## One common binary word evaluated at several residues
 

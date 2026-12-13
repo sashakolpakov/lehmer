@@ -25,7 +25,7 @@ $$
 
 In particular $d\le (2+o(1))R/L$ and $H\le(1+o(1))R/n$. The relative error here is measured against $R$ even if $R=o(E)$.
 
-Use the degree-sensitive transfer polynomial, for which $H\ll E/n$ and $d\ll E/\ln(n/E)$. Its construction works at the stated order: the requirement on order in the proof excludes a marked cyclotomic factor via $\deg\Phi_a\ge\sqrt{\operatorname{ord}_p(y)/2}>d$; the projected lattice construction itself applies to $T-y$. The source uses a ceiling for the width. Applying it at $\lceil\log_2p\rceil$ changes the terminal entropy by at most $\ln2$ and leaves all comparisons through our $n$ available. We have $b\to\infty$ by the shortest-relation estimate, $b\le E/\ln2$ and $w\le C E=o(n)$. [Degree-sensitive modular transfer](../../solved-conjectures/research/lehmer-mahler-measure/how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial)
+Use the degree-sensitive transfer polynomial, for which $H\ll E/n$ and $d\ll E/\ln(n/E)$. Its construction works at the stated order: the requirement on order in the proof excludes a marked cyclotomic factor via $\deg\Phi_a\ge\sqrt{\operatorname{ord}_p(y)/2}>d$; the projected lattice construction itself applies to $T-y$. The source uses a ceiling for the width. Applying it at $\lceil\log_2p\rceil$ changes the terminal entropy by at most $\ln2$ and leaves all comparisons through our $n$ available. We have $b\to\infty$ by the shortest-relation estimate, $b\le E/\ln2$ and $w\le C E=o(n)$. [Degree-sensitive modular transfer](../../research/lehmer-mahler-measure/how-much-an-added-block-reduces-collision-at-a-slow-prime-multiplier.md#paying-for-the-degree-of-the-selected-polynomial)
 
 Set $U=E_n-E_w\le R$. The rank increment for $w\ge d$ gives $U\ge (d/2)\ln(n/w)-Cd$. Thus $d=o(R)$ and $R\to\infty$. The Mahler increment gives $U\ge(n-w)(H-CH^3)-Cd$, so $nH=O(R)$. Now use the simultaneous increment bound
 
@@ -34,7 +34,7 @@ $$
        -C\big[nH^3+d+d\ln(1+nH/d)\big].
 $$
 
-The error is $o(R)$ because $H=o(1)$, $d=o(R)$ and $nH=O(R)$. Also $wH=o(R)$. This proves (2). The elementary degree bound follows from $\ln(n/w)\ge L-O(1)$. [Rank and Mahler increments, equations (1) and (3)](../../solved-conjectures/research/lehmer-mahler-measure/how-much-collision-entropy-a-longer-binary-word-gains-over-its-prefix.md#the-rank-and-mahler-contributions-at-the-same-prime)
+The error is $o(R)$ because $H=o(1)$, $d=o(R)$ and $nH=O(R)$. Also $wH=o(R)$. This proves (2). The elementary degree bound follows from $\ln(n/w)\ge L-O(1)$. [Rank and Mahler increments, equations (1) and (3)](../../research/lehmer-mahler-measure/how-much-collision-entropy-a-longer-binary-word-gains-over-its-prefix.md#the-rank-and-mahler-contributions-at-the-same-prime)
 
 ## What the injective prefix forces in characteristic zero
 

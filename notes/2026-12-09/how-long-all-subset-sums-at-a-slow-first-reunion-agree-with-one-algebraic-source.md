@@ -54,7 +54,7 @@ For a factor \(P\) let \(J(P)\) be the first width with \(Y_{J(P)}(\alpha_P)\ge 
                           u_i\in\{-1,0,1\}\right\}\right|
                           \le (2X^\theta)^{\log_2 3}.
 \]
-This is the three-digit case of the compression inequality. Shifting the digit interval preserves the size. [Subset-sum compression for wider digits](../../solved-conjectures/research/lehmer-mahler-measure/how-binary-dissociation-controls-the-size-of-every-wider-digit-box.md)
+This is the three-digit case of the compression inequality. Shifting the digit interval preserves the size. [Subset-sum compression for wider digits](../../research/lehmer-mahler-measure/how-binary-dissociation-controls-the-size-of-every-wider-digit-box.md)
 
 Choose one signed representative for every nonzero value in this last set. If any nonzero native value merges with zero at a reducing mark, the representative also merges there. Thus (3) and a union bound show that the prime-mean total weight \(\sum_x g\sum_P q_P\) on failing factor-mark pairs is at most \(X^{-1+\theta\log_2 3+o(1)}\). This tests the entire difference box, including all earlier widths by zero padding. An affected majority label at any selected mark costs at least \(X^{-\kappa}/2\). Combining with (2) proves the first assertion. The modular crossing cannot precede the native one since reduction is surjective on endpoints. Exact agreement at the native crossing gives equality of the two stopping times.
 

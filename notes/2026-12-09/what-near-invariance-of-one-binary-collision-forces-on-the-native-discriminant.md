@@ -55,7 +55,7 @@ Put \(\epsilon=1-r_m\). On the additive dual torus the squared Fourier product h
  c_j-2c_{j+1}+c_{j+2}
            =\int (1-F_{-1})(1-F_j)\prod_{0\le i<j}F_i\ge0 .
 \]
-In particular every later absolute drop is at most \(\epsilon c_m\). This is the [two-ended convexity identity](../../solved-conjectures/research/lehmer-mahler-measure/the-fair-binary-collision-at-one-physical-scattering-frequency.md#convexity-in-the-delay).
+In particular every later absolute drop is at most \(\epsilon c_m\). This is the [two-ended convexity identity](../../research/lehmer-mahler-measure/the-fair-binary-collision-at-one-physical-scattering-frequency.md#convexity-in-the-delay).
 
 Set \(A=1/4,\ t=\lfloor A/h\rfloor,\ j=m+t\). It suffices to consider a subsequence where \(\epsilon/h\to k\le0.531\). We have \(c_j\ge (1-t\epsilon)c_m\), and \(1-r_j\le\epsilon/(1-t\epsilon)\). In the common-endpoint bridge at width \(j\), the probability \(p_s\) of agreement at site \(j-s\) satisfies, for \(1\le s\le t\),
 \[

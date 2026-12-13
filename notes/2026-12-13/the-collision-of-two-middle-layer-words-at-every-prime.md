@@ -6,7 +6,7 @@ For any list $g_1,\ldots,g_n$ in an odd prime cycle, let $C$ be the probability 
                          \frac{3}{20}C\le B\ll\sqrt n\,C.              \tag{1}
 ```
 
-The upper order is achieved by genuine consecutive powers at the original width $n=\lceil\log_2p\rceil$, with multiplicative order greater than $2n^2$. In particular the two negative log probabilities differ by at most $\tfrac12\ln n+O(1)$. The lower bound applies in every abelian group. Here the two chosen subsets may intersect. The probability of an equal sum for two *disjoint* prescribed subsets is a different experiment. [Disjoint balanced relations](../../solved-conjectures/research/lehmer-mahler-measure/one-balanced-subset-sum-count-for-the-cube-collision.md)
+The upper order is achieved by genuine consecutive powers at the original width $n=\lceil\log_2p\rceil$, with multiplicative order greater than $2n^2$. In particular the two negative log probabilities differ by at most $\tfrac12\ln n+O(1)$. The lower bound applies in every abelian group. Here the two chosen subsets may intersect. The probability of an equal sum for two *disjoint* prescribed subsets is a different experiment. [Disjoint balanced relations](../../research/lehmer-mahler-measure/one-balanced-subset-sum-count-for-the-cube-collision.md)
 
 Let $D$ be the weight of the first fair word minus the weight of the second, and write $P_0=\Pr(D=0\mid\text{equal sums})$. In fact $`B/C\asymp\sqrt n\,P_0`$ with absolute constants. For arbitrary abelian groups along any sequence with $-\ln C=o(n)$ there is a relative formula
 

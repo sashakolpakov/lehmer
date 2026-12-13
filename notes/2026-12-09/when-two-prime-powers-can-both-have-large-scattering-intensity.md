@@ -12,7 +12,7 @@ For a nontorsion algebraic unit β of degree d, put E_j(β)=−ln U_j(β) and in
 
     E_t(β) > (t/1000) ln 2     for every real 0<t≤T.                     (2)
 
-Suppose E_t/t≤h ln 2 for some t>0. Write H=ln M(β), where M is the Mahler measure, and s=√(1−e^(−2H)). The maximum binary atom at integer width j is at most exp(−j I(H)), where I(H)=((1+s)ln(1+s)+(1−s)ln(1−s))/2. Collision probability is a weighted mean of atom probabilities. Hence E_t/t≥I(H)≥s²/2 also after interpolation, with the last inequality following by integrating arctanh(s)≥s. In particular H≤−ln(1−2h ln 2)/2<0.0007. [Maximum-atom inequality and proof](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Suppose E_t/t≤h ln 2 for some t>0. Write H=ln M(β), where M is the Mahler measure, and s=√(1−e^(−2H)). The maximum binary atom at integer width j is at most exp(−j I(H)), where I(H)=((1+s)ln(1+s)+(1−s)ln(1−s))/2. Collision probability is a weighted mean of atom probabilities. Hence E_t/t≥I(H)≥s²/2 also after interpolation, with the last inequality following by integrating arctanh(s)≥s. In particular H≤−ln(1−2h ln 2)/2<0.0007. [Maximum-atom inequality and proof](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Voutier's explicit lower bound for H is (ln ln d/ln d)³/4. On 4≤d≤3,000,000,000 the minimum of this expression occurs at an endpoint, since ln(y)/y has a unique maximum. The endpoint bounds exceed 0.00327 and 0.0007049, respectively. For d=2,3 Voutier’s Corollary 2 gives H>2/(ln(3d))³. Degree one has no nontorsion algebraic units. Thus d>3,000,000,000. [Voutier, theorem and Corollary 2](https://arxiv.org/pdf/1211.3110#page=3)
 
@@ -24,11 +24,11 @@ because 4(q+1)²(3q+1)−(2q+1)²(3q+4)=q. Adding an independent digit weakly de
 
     E_t/t ≥ ln(3q+1)/(2(q+1)) > (ln 2)/1000.
 
-The sign of the derivative of ln(3q+1)/(q+1) is the sign of 3(q+1)/(3q+1)−ln(3q+1), a strictly decreasing function. The ratio therefore takes its minimum over [1,7000] at an endpoint. The two endpoint values including the factor 1/2 exceed 0.34657 and 0.00071077, respectively, each greater than (ln 2)/1000. Thus every putative witness has t>7000d>T. This proves (2). [Fourier integral for successive power bases](../../solved-conjectures/research/lehmer-mahler-measure/coupling-degree-and-shannon-entropy-in-the-count-of-small-binary-supports.md#an-entropy-inequality-for-one-algebraic-unit)
+The sign of the derivative of ln(3q+1)/(q+1) is the sign of 3(q+1)/(3q+1)−ln(3q+1), a strictly decreasing function. The ratio therefore takes its minimum over [1,7000] at an endpoint. The two endpoint values including the factor 1/2 exceed 0.34657 and 0.00071077, respectively, each greater than (ln 2)/1000. Thus every putative witness has t>7000d>T. This proves (2). [Fourier integral for successive power bases](../../research/lehmer-mahler-measure/coupling-degree-and-shannon-entropy-in-the-count-of-small-binary-supports.md#an-entropy-inequality-for-one-algebraic-unit)
 
 ## Transferring the bound to the two prime powers
 
-If Uₙ(x)≥p^(−h), a dissociated sublist of k sites gives Uₙ(x)≤2^(−k) by convolution with the uniform law on its distinct sums. Hence k≤h log₂p. Taking one lexicographically least representative for each endpoint gives a binary family of shattering dimension at most k, where k is now the maximum dissociated size. A shattered set admits no colliding patterns because replacing a later pattern by an earlier one preserves the endpoint. Sauer's bound now gives |Sₙ(x)|≤∑_{i≤k} binom(n,i)≤2^(n H₂(h)), where H₂ is binary entropy in bits. As H₂(1/1000)<0.012, the support is at most p^(1/50) for sufficiently large p. [Dissociation and the support bound](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#testing-a-largest-native-dissociated-set)
+If Uₙ(x)≥p^(−h), a dissociated sublist of k sites gives Uₙ(x)≤2^(−k) by convolution with the uniform law on its distinct sums. Hence k≤h log₂p. Taking one lexicographically least representative for each endpoint gives a binary family of shattering dimension at most k, where k is now the maximum dissociated size. A shattered set admits no colliding patterns because replacing a later pattern by an earlier one preserves the endpoint. Sauer's bound now gives |Sₙ(x)|≤∑_{i≤k} binom(n,i)≤2^(n H₂(h)), where H₂ is binary entropy in bits. As H₂(1/1000)<0.012, the support is at most p^(1/50) for sufficiently large p. [Dissociation and the support bound](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#testing-a-largest-native-dissociated-set)
 
 Suppose both collision probabilities are at least p^(−h). Exact partition transfer at the support cutoff 1/50 and the common-unit theorem give nontorsion algebraic labels α_u,α_v and γ=α_uᵛ=α_vᵘ, with relative degrees v,u over ℚ(γ). Splitting the n fair bits at α_u according to their positions modulo v gives v independent coordinates. If n=mv+r their lengths are m and m+1, the latter occurring r times. Equality of endpoints requires equality in every coordinate. The exact partition at gᵘ therefore gives
 
@@ -54,13 +54,13 @@ For the binary walk v↦xv+B with the zero vertex removed, write S_j for its deg
 
     𝒟ₙ(x;r) = ∑_{j≥1} j r^(2j) ‖S_{n+j}‖²_HS.
 
-The critical-radius identity gives 𝒟ₙ(x;r)=p Uₙ(x)−1+o(1) uniformly over the orders in (1). In particular (1) gives min(𝒟ₙ(gᵘ;r),𝒟ₙ(gᵛ;r))<p^(1−h) at the same pairs and sufficiently large primes. [Critical Abel radius, equation (1)](../../solved-conjectures/research/lehmer-mahler-measure/the-critical-abel-radius-of-the-binary-scattering-integral.md)
+The critical-radius identity gives 𝒟ₙ(x;r)=p Uₙ(x)−1+o(1) uniformly over the orders in (1). In particular (1) gives min(𝒟ₙ(gᵘ;r),𝒟ₙ(gᵛ;r))<p^(1−h) at the same pairs and sufficiently large primes. [Critical Abel radius, equation (1)](../../research/lehmer-mahler-measure/the-critical-abel-radius-of-the-binary-scattering-integral.md)
 
 There is also an annular eigenvalue estimate for the difference walk v↦xv+B−B′ punctured at zero. Assume each powered residue has order >√p. Write ℛ(x) for its eigenvalues outside |λ|=1/2 after removing the Perron eigenvalue, with algebraic multiplicity. The trace defect differs from −∑_{λ∈ℛ(x)}λⁿ by at most p^(−1+o(1)), and lies in [Uₙ(x),n Uₙ(x)]. Hence (1) implies
 
     min_{x∈{gᵘ,gᵛ}} |∑_{λ∈ℛ(x)} λⁿ| ≤ n p^(−h) + p^(−1+o(1)).          (4)
 
-When F→∞, one replaces p^(−h) on the right of (4) by exp(−(1−o(1))n V(F)) using (3). The positive Abel intensity divided by p obeys the same upper bound at the selected input. The outstanding step is to obtain a fixed power saving for unbounded F, in particular for the first two primes above √n. [Annular moment and trace-defect comparison, equation (3)](../../solved-conjectures/research/lehmer-mahler-measure/which-annulus-of-punctured-resonances-determines-binary-collision-entropy.md#a-finite-bound-for-the-discarded-spectrum)
+When F→∞, one replaces p^(−h) on the right of (4) by exp(−(1−o(1))n V(F)) using (3). The positive Abel intensity divided by p obeys the same upper bound at the selected input. The outstanding step is to obtain a fixed power saving for unbounded F, in particular for the first two primes above √n. [Annular moment and trace-defect comparison, equation (3)](../../research/lehmer-mahler-measure/which-annulus-of-punctured-resonances-determines-binary-collision-entropy.md#a-finite-bound-for-the-discarded-spectrum)
 
 ## The exact worst pair at a fixed common width
 

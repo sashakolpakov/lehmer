@@ -18,7 +18,7 @@ $$
  \quad L\ge L_0 \quad\Longrightarrow\quad B\in S_L.                  \tag{2}
 $$
 
-First take $L=2h+1$. Both real coordinates of $\beta^{-h} A_L$ equal $(\beta^{h+1}-\beta^{-h})/(\beta-1)$. The native inner box centered at $C\beta^{h+1}$ in both coordinates, with $C=\beta/[2(\beta^2-1)]$, contains **every order point** satisfying its three coordinate bounds. Multiplication by $\beta^h$ turns its symmetric words into ordinary words. This proves (2) for odd $L$ and some interval $J$ around $t_0=C(\beta-1)=\beta/[2(\beta+1)]$. [Native inner box, equation (5) and its completion argument](../../solved-conjectures/research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md#completing-an-arbitrary-residue-class)
+First take $L=2h+1$. Both real coordinates of $\beta^{-h} A_L$ equal $(\beta^{h+1}-\beta^{-h})/(\beta-1)$. The native inner box centered at $C\beta^{h+1}$ in both coordinates, with $C=\beta/[2(\beta^2-1)]$, contains **every order point** satisfying its three coordinate bounds. Multiplication by $\beta^h$ turns its symmetric words into ordinary words. This proves (2) for odd $L$ and some interval $J$ around $t_0=C(\beta-1)=\beta/[2(\beta+1)]$. [Native inner box, equation (5) and its completion argument](../../research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md#completing-an-arbitrary-residue-class)
 
 For general $I,L$, reserve $K$ bottom and $s\in\{K,K+1\}$ top digits so $b=L-K-s$ is odd. Given $a=B/A_L$, choose bottom and top words $D\in S_K$ and $U\in S_s$, and set $E=\beta^{-K}(B-D-\beta^{L-s}U)\in O$. If $D^{\rm rev}$ is the bottom word read backwards, summing the geometric series at the two real embeddings gives
 
@@ -27,7 +27,7 @@ $$
  (E/A_b)_-=\beta^K a_--(\beta-1)D^{\rm rev}_++o(1).
 $$
 
-The errors tend uniformly to zero as $L\to\infty$ with $K$ fixed. The real binary mesh approximates $(\beta^s a_+-t_0)/(\beta-1)$ and $(\beta^K a_--t_0)/(\beta-1)$ to any fixed accuracy once $K$ is large. Indeed both targets stay at distance $\gg_I\beta^s$ or $\gg_I\beta^K$ from either endpoint of their respective ranges. Choose $U$ and $D^{\rm rev}$ independently so that both residuals lie in $J$. Rotations at the complex places give $\|v(E)\|\le\|v(B)\|+O_\beta(K+1)$. Reducing $c$ and increasing $L_0$ now gives $E\in S_b$ by the odd-length case, proving (2). [Finite real mesh from Feng's gap theorem](../../solved-conjectures/research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md#a-real-mesh-inside-the-native-covering)
+The errors tend uniformly to zero as $L\to\infty$ with $K$ fixed. The real binary mesh approximates $(\beta^s a_+-t_0)/(\beta-1)$ and $(\beta^K a_--t_0)/(\beta-1)$ to any fixed accuracy once $K$ is large. Indeed both targets stay at distance $\gg_I\beta^s$ or $\gg_I\beta^K$ from either endpoint of their respective ranges. Choose $U$ and $D^{\rm rev}$ independently so that both residuals lie in $J$. Rotations at the complex places give $\|v(E)\|\le\|v(B)\|+O_\beta(K+1)$. Reducing $c$ and increasing $L_0$ now gives $E\in S_b$ by the odd-length case, proving (2). [Finite real mesh from Feng's gap theorem](../../research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md#a-real-mesh-inside-the-native-covering)
 
 ## The common divisor and its unit-circle angles
 

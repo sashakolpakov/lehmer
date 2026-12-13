@@ -20,7 +20,7 @@ The result transfers unchanged at width $n$ to any prime reduction with $n^d\bet
 
 ## A spaced set of original powers valid in every signature
 
-Let $\alpha$ be any nontorsion algebraic unit of degree $d$ with $H=\ln M(\alpha)>0$. For $v>0$ put $z=\sqrt{1-e^{-2v}}$ and $I(v)=z\operatorname{arctanh}(z)-v$. A fair binary word of any length $w$ at a unit of log measure $v$ has maximum endpoint probability at most $e^{-w I(v)}$, and $I(v)=v-\tfrac23v^2+O(v^3)$ at zero. [Stable companion estimate and proof](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Let $\alpha$ be any nontorsion algebraic unit of degree $d$ with $H=\ln M(\alpha)>0$. For $v>0$ put $z=\sqrt{1-e^{-2v}}$ and $I(v)=z\operatorname{arctanh}(z)-v$. A fair binary word of any length $w$ at a unit of log measure $v$ has maximum endpoint probability at most $e^{-w I(v)}$, and $I(v)=v-\tfrac23v^2+O(v^3)$ at zero. [Stable companion estimate and proof](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Choose any odd integer $t\ge k+1$ and any power of two $L\ge t$. At every width there is one explicit periodic mask $J$ with all gaps at least $k+1$ such that the negative logarithm of the largest fair endpoint probability on $J$ is at least
 $$

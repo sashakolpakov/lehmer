@@ -12,7 +12,7 @@ Write $`H_*=\inf_\alpha\log M(\alpha)`$ over nontorsion algebraic units. Then
  \lim_{t\to\infty}\ \min_{\substack{p>2^{4t^3}\\ \mathop{\mathrm{ord}}_p(x)>2t^2}} c_t(x)=2H_* .       \tag{1}
 ```
 
-The factor two comes from $`1+\cdots+t=t(t+1)/2`$. In particular a single positive constant allowing this product at every eligible mark for all sufficiently large $`t`$ is equivalent to Lehmer's conjecture. The choices are finite and use only the prime field. The same sharp limit holds when block $`j`$ is prescribed to occupy power sites $`(j-1)^2`$ through $`j^2-1`$, independently of the mark. The stopping argument below gives the additional measured-degree gain (5) when the cuts can vary. [One-list Mahler infimum and finite digit estimates](the-mahler-infimum-from-one-binary-list-in-a-prime-field.md#a-finite-test-and-its-degree-correction)
+The factor two comes from $`1+\cdots+t=t(t+1)/2`$. In particular a single positive constant allowing this product at every eligible mark for all sufficiently large $`t`$ is equivalent to Lehmer's conjecture. The choices are finite and use only the prime field. The same sharp limit holds when block $`j`$ is prescribed to occupy power sites $`(j-1)^2`$ through $`j^2-1`$, independently of the mark. The stopping argument below gives the additional measured-degree gain (5) when the cuts can vary. [Finite digit estimates](#volume-bounds-for-the-finite-digit-support)
 
 ## Stopping the blocks on the original bits
 
@@ -56,6 +56,22 @@ For the lower bound on $`|A|`$, center the digit intervals and translate the out
 
 Each point of $`(D-2R-1)Z_M+hL_M`$ is within one unit cell of such a translated lattice point. Its volume thus bounds $`|A|`$ below. Dilating this lower body by $`(3D+1)/(D-2R-1)`$ contains the upper body for $`3A`$, proving (4). The same bound holds after reduction wherever the original prefix support size is preserved, since reduction can only decrease its tripling numerator.
 
+## Volume bounds for the finite digit support
+
+Let $`s_{k,D}(\alpha)`$ count the distinct values of length-$`k`$ words with digits from zero through $`D`$. Write $`C`$ for multiplication by $`\alpha`$ in the integral power basis of $`\mathbb Z[\alpha]`$, and $`Z`$ for the image of the centered unit cube in $`\mathbb R^k`$ under the linear map whose columns are the coordinates of $`1,\alpha,\ldots,\alpha^{k-1}`$ in that basis. Normalize volume so that the coordinate unit cube in $`\mathbb R^d`$ has volume one. For any $`k\ge2d`$ and $`D>R+2`$ there are uniform bounds
+```math
+ (D-R-2)^d\,M(P)^{k-d}
+ \le (D-R-2)^d\,\mathrm{vol}(Z)
+ \le s_{k,D}(\alpha)
+ \le (D+1)^d\,\mathrm{vol}(Z).                                       \tag{V}
+```
+
+For the lower count, each integer point in $`(D-R-1)Z`$ has a real polynomial representative $`F`$ of degree less than $`k`$ and coefficient magnitudes at most $`(D-R-1)/2`$. Its integral representative $`g`$ of degree less than $`d`$ satisfies $`g-F=PQ`$ by polynomial division in power-basis coordinates. Rounding the coefficients of $`Q`$ changes those of $`PQ`$ by at most $`R/2`$. The integer word $`g-P\,\mathrm{round}(Q)`$ still represents the same point and has coefficients bounded by $`(D-1)/2`$. One fixed translation puts all such words in the digit box. Every point of $`(D-R-2)Z`$ rounds coordinatewise to one of the indicated integer points because $`Z`$ contains the coordinate unit cube, from its first $`d`$ powers. The unit cells have volume one. In the other direction the digit words lie in a translate of $`DZ`$, and their distinct lattice points have disjoint unit cells up to boundaries, all inside a translate of $`(D+1)Z`$.
+
+The first and last $`d`$ power columns show that $`Z`$ contains the Minkowski sum of the unit cube and its image under $`C^{k-d}`$. The zonotope volume formula sums the absolute determinants of all selections of $`d`$ columns. For the last Minkowski sum these include, with one term for every choice of rows and columns, all the absolute minors of $`C^{k-d}`$. For each order $`j`$ their sum bounds the spectral radius of the $`j`$th exterior power of that matrix. Maximizing over $`0\le j\le d`$ gives the product of the eigenvalue moduli above one, namely $`M(P)^{k-d}`$. This proves the lower bound.
+
+An independent upper bound is $`s_{k,D}\le(1+2kD)^d M(P)^{k-1}`$. In the embedding coordinates, scale each radius by $`\max(1,|\sigma\alpha|^{k-1})^{-1}`$. The integer norm bounds the separation between distinct scaled word values below by $`M(P)^{-(k-1)/d}`$ in maximum norm. Comparing the disjoint balls of half this radius with the enlarged digit box proves the bound, using complex dimension with weight two.
+
 ## Slow and fast marks
 
 If all $`2^n`$ ordinary binary words at $`1,x,\ldots,x^{n-1}`$ are distinct, those $`n`$ actual bits are dissociated. A dissociated sublist of $`b`$ ordered bits realizes any targets with $`\sum_j\lceil\log_2 q_j\rceil\le b`$ by grouping the bits consecutively. Equivalently, targets $`|Y_j|\ge e^{cj}`$ use at most $`c\,t(t+1)/(2\log2)+t`$ of these bits. In particular $`b\ge t^2/2-O(t)`$ gives $`c_t(x)\ge\log2-O(1/t)`$.
@@ -69,13 +85,13 @@ Otherwise there is a signed collision of width $`n`$. Trim initial zeros and nor
 
 Thus the *entire* digit partition lifts, including the cardinalities at partial bit prefixes. This argument uses the signed collision even if the full digit count is at least $`2^n`$.
 
-**Slow marks.** If $`B<2^n`$, independence of the first $`d`$ power sites gives $`d<t/2`$. The order condition excludes cyclotomic $`\alpha`$ since $`\varphi(m)\ge\sqrt{m/2}`$. Write $`H=\log M(\alpha)`$. The one-list bounds give $`H<\log2`$, $`R\le 2^d t`$, and
+**Slow marks.** If $`B<2^n`$, independence of the first $`d`$ power sites gives $`d<t/2`$. The order condition excludes cyclotomic $`\alpha`$ since $`\varphi(m)\ge\sqrt{m/2}`$. Write $`H=\log M(\alpha)`$. The coefficient bound is $`R\le 2^d M(\alpha)\le2^d t`$ by the product formula for the coefficients. At full width $`n`$, (V) gives
 
 ```math
                 B\ge (D-R-2)^d e^{(n-d)H}.
 ```
 
-For $`K`$ from (4), $`t\log K=td\log3+o(1)`$ uniformly, because $`R/D\le t2^{-3t/2}(1+o(1))`$. Insert these estimates in (3) to obtain
+Since $`D-R-2>M(\alpha)`$ for large $`t`$, this also gives $`H<\log2`$. For $`K`$ from (4), $`t\log K=td\log3+o(1)`$ uniformly, because $`R/D\le t2^{-3t/2}(1+o(1))`$. Insert these estimates in (3) to obtain
 
 ```math
             c_t(x)\ge 2H+\frac{2d}{t}\log(4/3)-O(1/t).                \tag{5}
@@ -85,7 +101,7 @@ The constants are absolute for all sufficiently large $`t`$. If the right side b
 
 **Fast marks.** Suppose $`B\ge2^n`$. The dissociated ordinary case was handled above. For a signed lift with $`d\ge t/4`$, the first $`d`$ full power sites contain $`2td\ge t^2/2`$ independent bits by the partition transfer. If $`d<t/4`$, apply (3)–(4), now using only $`B\ge 2^{t^2}`$ and $`R\le t2^{t/4}`$. This gives $`c_t(x)\ge 2\log2-(\log3)/2-O(1/t)>\log2`$ for large $`t`$. Thus every fast mark has rate at least $`\log2-O(1/t)`$.
 
-Since the plastic unit, the positive root of $`T^3-T-1`$, has measure below $`\sqrt2`$, the fast-mark bound exceeds $`2H_*`$ eventually. Equation (5) proves the lower limit in (1). Conversely fix any nontorsion algebraic unit $`u`$ with $`H_u=\log M(u)`$. At each $`t`$, Schur's prime-divisor theorem gives arbitrarily large primes with a linear reduction $`x`$ of $`u`$. Only finitely many have order $`\le2t^2`$ at such a reduction, by the nonzero norms of $`u^j-1`$. A native embedding box gives $`\log B\le t^2 H_u+O_u(t+\log t)`$ at every such reduction. The product in the definition requires $`c_t(x)t(t+1)/2\le\log B`$. Taking the upper limit and then the infimum over $`u`$ proves (1). [Fixed-source embedding bound and elementary prime-divisor argument](the-mahler-infimum-from-one-binary-list-in-a-prime-field.md#recovering-the-infimum)
+Since the plastic unit, the positive root of $`T^3-T-1`$, has measure below $`\sqrt2`$, the fast-mark bound exceeds $`2H_*`$ eventually. Equation (5) proves the lower limit in (1). Conversely fix any nontorsion algebraic unit $`u`$ with $`H_u=\log M(u)`$. At each $`t`$, Schur's prime-divisor theorem gives arbitrarily large primes with a linear reduction $`x`$ of $`u`$. Only finitely many have order $`\le2t^2`$ at such a reduction, by the nonzero norms of $`u^j-1`$. A native embedding box gives $`\log B\le t^2 H_u+O_u(t+\log t)`$ at every such reduction. The product in the definition requires $`c_t(x)t(t+1)/2\le\log B`$. Taking the upper limit and then the infimum over $`u`$ proves (1). [Fixed-source embedding bound](#volume-bounds-for-the-finite-digit-support)
 
 ## The sharp rate with all block boundaries prescribed
 

@@ -33,6 +33,6 @@ For the leading eigenvalue the diagonal cofactor is \(1/p+(1-z)V_x(z)\) after di
 \[
                     p(1-\rho_x)=1/V_x(1)+O(T^2/p).
 \]
-The error is \(o(4^{-k})\). Subtract the corresponding expressions at \(x,y\), use \(V_x(1)-V_y(1)=(2/3+o(1))4^{-k}\), and divide by \(V_x(1)V_y(1)\to4\). This proves the second line of (1). [Diagonal cofactor and leading pole](../../solved-conjectures/research/lehmer-mahler-measure/what-the-leading-eigenvalue-remembers-after-deleting-one-affine-state.md)
+The error is \(o(4^{-k})\). Subtract the corresponding expressions at \(x,y\), use \(V_x(1)-V_y(1)=(2/3+o(1))4^{-k}\), and divide by \(V_x(1)V_y(1)\to4\). This proves the second line of (1). [Diagonal cofactor and leading pole](../../research/lehmer-mahler-measure/what-the-leading-eigenvalue-remembers-after-deleting-one-affine-state.md)
 
 The example quantifies the precision lost by using just this pole or a bounded Abel measurement of the time distribution. A bound for non-Perron resonances in a shrinking angular window remains a separate possible source of a uniform exponential growth estimate.

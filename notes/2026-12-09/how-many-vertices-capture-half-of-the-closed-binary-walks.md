@@ -10,7 +10,7 @@ $$
  h_n-O(\sqrt{h_n+1})\le \ln k_{1/2}
  \le h_n+O\big(\sqrt{h_n\ln(2n)}+\ln(2n)\big).
 $$
-In particular at $n=\lfloor\log_2p\rfloor$, uniformly over every $y$ of order greater than $p^{1/3}$, $\ln k_{1/2}=(1+o(1))h_n$. Here the every-prime independent-position estimate gives $h_n\gg n(\ln\ln n/\ln n)^3$ by conditioning on the other sites. The conjectural positive lower bound for $h_n/n$ at every eligible multiplier on a density-one set is equivalently a fixed exponential lower bound on the number of vertices needed to retain half the closed tapes. Indeed $h_n\le\ln|S_n|$. Conversely a fixed exponential support implies linearly many dissociated sites by Sauer–Shelah on lexicographically first representatives and hence linear entropy. [Independent positions at every prime, equation (4)](../../solved-conjectures/research/lehmer-mahler-measure/gaussian-spectral-moments-of-short-geometric-progressions-in-every-prime-field.md#a-tail-estimate-from-a-dissociated-subset) · [Finite-field criterion](https://arxiv.org/pdf/1810.13363#page=3)
+In particular at $n=\lfloor\log_2p\rfloor$, uniformly over every $y$ of order greater than $p^{1/3}$, $\ln k_{1/2}=(1+o(1))h_n$. Here the every-prime independent-position estimate gives $h_n\gg n(\ln\ln n/\ln n)^3$ by conditioning on the other sites. The conjectural positive lower bound for $h_n/n$ at every eligible multiplier on a density-one set is equivalently a fixed exponential lower bound on the number of vertices needed to retain half the closed tapes. Indeed $h_n\le\ln|S_n|$. Conversely a fixed exponential support implies linearly many dissociated sites by Sauer–Shelah on lexicographically first representatives and hence linear entropy. [Independent positions at every prime, equation (4)](../../research/lehmer-mahler-measure/gaussian-spectral-moments-of-short-geometric-progressions-in-every-prime-field.md#a-tail-estimate-from-a-dissociated-subset) · [Finite-field criterion](https://arxiv.org/pdf/1810.13363#page=3)
 
 ## The trace threshold at a single multiplier
 
@@ -18,7 +18,7 @@ A uniform binary tape with these $n$ letters has exactly one closed starting poi
 $$
  1-n(1-Q_n(s))\le L_n(s)\le Q_n(s).
 $$
-The upper bound tests just the initial vertex. For the lower bound take the $s$ heaviest vertices and sum escape probabilities over the $n$ visits. At trace one the smallest possible set is exactly $Z_n$. [Closed walks and full trace](../../solved-conjectures/research/lehmer-mahler-measure/closed-binary-walks-and-the-spectral-radius-on-small-sets.md)
+The upper bound tests just the initial vertex. For the lower bound take the $s$ heaviest vertices and sum escape probabilities over the $n$ visits. At trace one the smallest possible set is exactly $Z_n$. [Closed walks and full trace](../../research/lehmer-mahler-measure/closed-binary-walks-and-the-spectral-radius-on-small-sets.md)
 
 The information $F=-\ln\mu(X)$ has mean $h=h_n$. The concentration inequality for independent fair binary sums in an abelian group gives $\Pr(|F-h|>t)\le2\exp[-c\min(t^2/h,t)]$ with an absolute $c>0$. Endpoint scaling preserves this law. For $t>0$ write $b(t)=2\exp[-c\min(t^2/h,t)]$, decreasing $c$ if necessary to allow weak tail inequalities. If $\ln s\le h-2t$, then any $s$ vertices have mass at most $b(t)+e^{-t}$, by splitting at $F=h-t$. If $\ln s\ge h+t$, the vertices with $F\le h+t$ fit and carry mass at least $1-b(t)$. Consequently
 $$
@@ -38,7 +38,7 @@ $$
  \tfrac12\sum_b D(\mu_b\Vert\mu)
  =\tfrac12\sum_b D(T_b\mu_b\Vert\mu)=\Delta_n.
 $$
-Here $D$ denotes relative entropy and $T_b$ on measures denotes push-forward. Pinsker's inequality, Jensen and the triangle inequality give $\sum_b\|T_b\mu-\mu\|_1\le4\sqrt{2\Delta_n}$. Also $\Delta_n\le h_n/n$ since the successive entropy increments decrease by data processing. [Stationary cyclic edge law](../../solved-conjectures/research/lehmer-mahler-measure/closed-binary-walks-and-the-spectral-radius-on-small-sets.md#the-forward-walk-killed-on-leaving-a-set)
+Here $D$ denotes relative entropy and $T_b$ on measures denotes push-forward. Pinsker's inequality, Jensen and the triangle inequality give $\sum_b\|T_b\mu-\mu\|_1\le4\sqrt{2\Delta_n}$. Also $\Delta_n\le h_n/n$ since the successive entropy increments decrease by data processing. [Stationary cyclic edge law](../../research/lehmer-mahler-measure/closed-binary-walks-and-the-spectral-radius-on-small-sets.md#the-forward-walk-killed-on-leaving-a-set)
 
 For $B_u=\{z:\mu(z)\ge u\}$ one has $\int |B_u|\,du=1$ over positive levels, and $\int\partial B_u\,du=\sum_b\|T_b\mu-\mu\|_1$. Let $a=C\sqrt{h+1}$ for a sufficiently large absolute $C$. The levels $u<e^{-h-a}$ carry at most $\Pr(F>h+a/2)+e^{-a/2}$ of the first integral. This follows from $\sum_z\min(\mu(z),e^{-h-a})$ by separating the at most $e^{h+a/2}$ points carrying the larger masses. The levels with $|B_u|<e^{h-2a}$ carry at most the total measure of the $\lfloor e^{h-2a}\rfloor$ heaviest points, hence at most $b(a)+e^{-a}$. Their union has integral below $1/2$. Averaging on the remaining levels supplies the boundary inequality; their sizes are between $e^{h-2a}$ and $e^{h+a}$. This estimate concerns the boundary of a level set. The initial trace threshold controls the full closed trajectories.
 

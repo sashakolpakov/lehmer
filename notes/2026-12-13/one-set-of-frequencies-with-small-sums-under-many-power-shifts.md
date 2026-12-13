@@ -36,7 +36,7 @@ With $v=e^{-2u}$ this implies
  K:=1+\ln\frac p{|B_{2n}(e^{-2u})|}\ll Lu.                            \tag{2}
 ```
 
-Indeed, $z\ln(2\mathrm e n/z)$ increases on $0<z\le 2n$. Thus both $\ln Y_{2n}$ and $b_{2n}\ln\ln(4n/b_{2n})$ are at most $O(L\ln(\mathrm e n/L))$, also when $L$ is a positive fraction of $n$. [Full-window Fourier test, formula (1)](../../solved-conjectures/research/lehmer-mahler-measure/many-independent-frequencies-put-every-power-in-one-short-arc.md)
+Indeed, $z\ln(2\mathrm e n/z)$ increases on $0<z\le 2n$. Thus both $\ln Y_{2n}$ and $b_{2n}\ln\ln(4n/b_{2n})$ are at most $O(L\ln(\mathrm e n/L))$, also when $L$ is a positive fraction of $n$. [Full-window Fourier test, formula (1)](../../research/lehmer-mahler-measure/many-independent-frequencies-put-every-power-in-one-short-arc.md)
 
 ## Choosing the window and radius together
 

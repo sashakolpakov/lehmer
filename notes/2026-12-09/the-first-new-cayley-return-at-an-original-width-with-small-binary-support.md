@@ -29,7 +29,7 @@ Thus all shortest-path distances from zero through radius $\lfloor(J-1)/2\rfloor
 
 ## The sieve on word balls
 
-Use the finite catalogue of marked units for slow multipliers, with $d\le C(\ln K+1)$, $H\le C(\ln K+1)/n$. In a dyad $X=2^n<p<2X$ group the candidates by $d$ and $h=\lceil dH\rceil$. There are $O(n^2)$ cells, each containing at most $\exp(C_0(1+h))$ candidates as in the degree and measure count for digit boxes. [Finite-rank source](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md) · [Catalogue grouped by degree and measure](one-algebraic-factor-controls-every-digit-box-before-its-signed-support-fills-the-prime.md#the-first-cap-with-a-new-modular-zero)
+Use the finite catalogue of marked units for slow multipliers, with $d\le C(\ln K+1)$, $H\le C(\ln K+1)/n$. In a dyad $X=2^n<p<2X$ group the candidates by $d$ and $h=\lceil dH\rceil$. There are $O(n^2)$ cells, each containing at most $\exp(C_0(1+h))$ candidates as in the degree and measure count for digit boxes. [Finite-rank source](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md) · [Catalogue grouped by degree and measure](one-algebraic-factor-controls-every-digit-box-before-its-signed-support-fills-the-prime.md#the-first-cap-with-a-new-modular-zero)
 
 In one cell put $W=\lfloor Xn^{-10}\exp(-2C_0(1+h))\rfloor$. This is at least a fixed positive power of $X$ after shrinking $c$. For a given candidate choose the last radius $u$ with $|B_\alpha(u)|\le W$. It exists and $u\le W$, since one generator is $1$. For every element of $B_\alpha(u)$ choose a representative. The nonzero ones can vanish at a reducing prime only if that prime divides their norms. More generally any nonzero native value of a word of cost at most $2(u+1)$ has log norm at most $d\ln(2u+2)+(n-1)H$. Each costs $O(n)$ dyadic primes.
 
@@ -37,7 +37,7 @@ Also choose $\min(2W,|B_\alpha(u+1)|)$ distinct native elements from the next ba
 
 ## A radius bound intrinsic to the prime graph
 
-For $1/3\le z<1$ the Cayley growth series on any list with binary support $K$ satisfies $\sum_x z^{d(0,x)}\le((1+z)/(1-z))^r$. For $t\ge r$ set $z=\exp(-r/t)$ to get $|B_y(t)|\le(Ct/r)^r$ with absolute $C$. For $t<r$ the bound at $t=r$ applies. Since $\ln V\gg n$ and $r\le c n/\ln2$, taking $c$ small forces $J>r$ and proves the first bound. [Growth-series inequality](../../solved-conjectures/research/lehmer-mahler-measure/cayley-balls-and-the-binary-subset-sum-growth-series.md)
+For $1/3\le z<1$ the Cayley growth series on any list with binary support $K$ satisfies $\sum_x z^{d(0,x)}\le((1+z)/(1-z))^r$. For $t\ge r$ set $z=\exp(-r/t)$ to get $|B_y(t)|\le(Ct/r)^r$ with absolute $C$. For $t<r$ the bound at $t=r$ applies. Since $\ln V\gg n$ and $r\le c n/\ln2$, taking $c$ small forces $J>r$ and proves the first bound. [Growth-series inequality](../../research/lehmer-mahler-measure/cayley-balls-and-the-binary-subset-sum-growth-series.md)
 
 On a subexponential sequence write $h_0=\ln K/n$. The catalogue bounds give $dH=O(1+n h_0^2)$, so $\ln V/n=\ln2-o(1)$. Since $r/n=h_0/\ln2$, the first estimate gives $\liminf h_0\ln(J/n)\ge(\ln2)^2$. For the distance comparison, any two words of cost at most $\lfloor(J-1)/2\rfloor$ differ by a word of cost less than $J$.
 

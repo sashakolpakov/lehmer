@@ -80,7 +80,7 @@ If another word difference $H$ succeeds and $E_p(G,H)$ fails, the same resultant
        I(t)=v\mathop{\mathrm{arctanh}}v-t,\qquad v=\sqrt{1-e^{-2t}}.
 ```
 
-The bound applies to reducible polynomials. Conditioning on one of the two words gives the same upper bound on the probability of a collision. The function $I$ increases from zero to $\ln2$. [Binary fiber bound and its proof](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+The bound applies to reducible polynomials. Conditioning on one of the two words gives the same upper bound on the probability of a collision. The function $I$ increases from zero to $\ln2$. [Binary fiber bound and its proof](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Let $h_0$ be a lower bound for the positive log measure of algebraic units of degree at most $\lfloor(n-1)/k\rfloor$ and put $u=\exp(-nI((2^k-1)h_0))$. When this degree bound is zero no successful $G$ can escape $E_p(G,G)$, and we may put $u=0$. Integrating over the first successful $G$ for which $E_p(G,G)$ fails gives
 

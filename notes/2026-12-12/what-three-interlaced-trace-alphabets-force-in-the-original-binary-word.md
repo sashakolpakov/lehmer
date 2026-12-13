@@ -14,7 +14,7 @@ In particular the growth of one trace set under multiplication by $t$ contribute
  \frac{|S_N(y)|}{|A|^2}\ge
   \max\left\{(3/2)^D,\;2^D |A|^{-1/k}\right\}.                          \tag{2}
 ```
-For $q=3$ and $\mathbb Q(y^3)=\mathbb Q(y)$, on every sequence of reciprocal marks at the single-annulus cutoff with $H\to0$ this gives a factor $2^{d/2-o(d)}$ over the two independent trace alphabets. The finite test and transfer are detailed below. For comparison, the fixed-source limit of the trace support rate on its own is the ordinary rate at $y^q$. [Binary subset sums of reciprocal trace powers](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-of-the-reciprocal-trace-powers.md)
+For $q=3$ and $\mathbb Q(y^3)=\mathbb Q(y)$, on every sequence of reciprocal marks at the single-annulus cutoff with $H\to0$ this gives a factor $2^{d/2-o(d)}$ over the two independent trace alphabets. The finite test and transfer are detailed below. For comparison, the fixed-source limit of the trace support rate on its own is the ordinary rate at $y^q$. [Binary subset sums of reciprocal trace powers](../../research/lehmer-mahler-measure/binary-subset-sums-of-the-reciprocal-trace-powers.md)
 
 ## The determinant and the original positions
 
@@ -45,7 +45,7 @@ For $\beta=y^q$, each fiber of the trace on $\beta S_r(\beta)$ has at most $(2r+
  \ln |A_p|\ge 3rH(1-Ce^{-c/(3H)})-\tfrac d2\ln(2r+1),\qquad
  \ln |A_p|\le 3rH+O(d\ln(2r)).
 ```
-The lower estimate also follows by applying the native collision bound and Cauchy–Schwarz. [Native pressure bound, equation (6)](../../solved-conjectures/research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#a-relative-error-bound-independent-of-the-degree) · [Trace fiber packing](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-of-the-reciprocal-trace-powers.md#how-many-native-sums-have-one-trace)
+The lower estimate also follows by applying the native collision bound and Cauchy–Schwarz. [Native pressure bound, equation (6)](../../research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#a-relative-error-bound-independent-of-the-degree) · [Trace fiber packing](../../research/lehmer-mahler-measure/binary-subset-sums-of-the-reciprocal-trace-powers.md#how-many-native-sums-have-one-trace)
 
 Consequently, along any such sequence with $H\to0$,
 ```math

@@ -5,7 +5,7 @@ Let \(\alpha\) be a nontorsion algebraic unit of degree \(d\) and logarithmic Ma
  K=\#\operatorname{supp}W,\qquad B=\max_{|z|=1}|W(z)|,\qquad
  R=L/d,\qquad \delta=R-1 .
 \]
-Here \(1\le R\) and \(\sqrt K\le B\le K\), by Parseval and the triangle inequality. All estimates hold for each choice of \(W\) in the first width. The coefficient-length estimate in the archive already gives \(RH\max\{K,R\ln^2(2R)\}\gg1\). The refinement below uses the actual circle norm, which can be substantially smaller than \(K\). [Arity and relative width, (1)–(5)](../../solved-conjectures/research/lehmer-mahler-measure/how-many-signs-a-relation-of-bounded-relative-width-must-use.md) · [The two first-repeat traces](recovering-the-full-mahler-infimum-from-the-first-binary-repeat-in-a-prime-cycle.md)
+Here \(1\le R\) and \(\sqrt K\le B\le K\), by Parseval and the triangle inequality. All estimates hold for each choice of \(W\) in the first width. The coefficient-length estimate in the archive already gives \(RH\max\{K,R\ln^2(2R)\}\gg1\). The refinement below uses the actual circle norm, which can be substantially smaller than \(K\). [Arity and relative width, (1)–(5)](../../research/lehmer-mahler-measure/how-many-signs-a-relation-of-bounded-relative-width-must-use.md) · [The two first-repeat traces](recovering-the-full-mahler-infimum-from-the-first-binary-repeat-in-a-prime-cycle.md)
 
 ## How many Frobenius tests can vanish
 
@@ -28,7 +28,7 @@ Indeed a shortest relation has no nonempty proper zero subsum: one of that subsu
         \sum_{p\in\mathcal P}\frac1{e_p}
           \ge\frac{m^2}{m+K-2}
 \]
-by Cauchy–Schwarz. This contradicts the premise in (1). [Joint power-degree lemma and its connected-tensor proof](../../solved-conjectures/research/lehmer-mahler-measure/how-many-signs-a-relation-of-bounded-relative-width-must-use.md#normalization-and-degrees-of-powers)
+by Cauchy–Schwarz. This contradicts the premise in (1). [Joint power-degree lemma and its connected-tensor proof](../../research/lehmer-mahler-measure/how-many-signs-a-relation-of-bounded-relative-width-must-use.md#normalization-and-degrees-of-powers)
 
 At a surviving prime, \(f(\gamma^p)\) belongs to \(p\mathcal O_{\mathbb Q(\gamma)}\) and is nonzero. Its norm has absolute value at least \(p^{d'}\). The maximum modulus principle on \(f\) in the disk and on its reversal outside gives \(|f(z)|\le B\max(1,|z|)^N\). Thus this norm is at most \(B^{d'}\exp(pNH')\), proving (1).
 

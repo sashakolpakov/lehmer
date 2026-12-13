@@ -20,7 +20,7 @@ Write $H=\log M(\alpha)$ and $d=[\mathbb Q(\alpha):\mathbb Q]$. The endpoint sup
 ```math
              2 I(H)\le\lambda_3(\alpha)\le 2H .
 ```
-In particular the infimum in the theorem is positive exactly when the Mahler gap is positive. Algebraic integers of nonunit norm have Mahler measure at least two. [Support estimate](which-factor-two-ordinary-binary-collisions-recover.md#counting-the-factors-that-a-second-collision-can-keep) · [Largest binary remainder bound](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+In particular the infimum in the theorem is positive exactly when the Mahler gap is positive. Algebraic integers of nonunit norm have Mahler measure at least two. [Support estimate](which-factor-two-ordinary-binary-collisions-recover.md#counting-the-factors-that-a-second-collision-can-keep) · [Largest binary remainder bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 ## Finding two signed relations at the infimum
 

@@ -47,7 +47,7 @@ For a fixed sufficiently small $\epsilon>0$, take $m=\lceil(1+\epsilon)L\rceil$ 
  \sup_z \Pr_z(X_m\in A)\le\sqrt{k\exp[-m(H-O(H^3))]}\le p^{-c_\epsilon}.
  \tag{1}
 ```
-For any greater time apply this to its last $m$ transitions. At $x=2$ the fair word is uniform on $2^m$ consecutive integers, distinct modulo $p$ at this width. The bound there is $k/2^m$. [Biased native collision estimate, equation (1)](../../solved-conjectures/research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md)
+For any greater time apply this to its last $m$ transitions. At $x=2$ the fair word is uniform on $2^m$ consecutive integers, distinct modulo $p$ at this width. The bound there is $k/2^m$. [Biased native collision estimate, equation (1)](../../research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md)
 
 For a homogeneous bias, start the walk uniformly on the field. Its law is stationary. Conditional on $X_0\in A$, the probability of any exit by time $m$ is at most $mb_q$, by bounding every exit-edge probability before conditioning by $(|A|/p)b_q$. Equation (1) makes that probability at least $1-p^{-c_\epsilon}$. Sending $\epsilon$ to zero gives $\liminf Lb_q\ge1$. If $|A|\le k^{1-2\epsilon}$ on a subsequence, one uses $m=\lceil(1-\epsilon)L\rceil$ in the same argument, with $|A|$ in place of $k$ in (1). This precludes $Lb_{1/2}\to1$. Finally $`b_{q_*}`$ and $`b_{1-q_*}`$ average to $b_{1/2}$. Both achieve the lower bound on a fair near-minimizer, so solving the two linear equations yields $L b_i(A)\to1$ for $i=0,1$.
 

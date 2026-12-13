@@ -13,7 +13,7 @@ Let $`\beta`$ be a nontorsion algebraic unit satisfying $`U(\beta)=-\beta^b V(\b
           \min\left\{1,\left(\frac D{b-D}\right)^{1/[100(s+1)^2]}\right\}.     \tag{1}
 ```
 
-The locations within both blocks can vary independently. In particular (1) holds for every factor of a reflected pair $`U(T)\pm T^b U^*(T)`$ which does not divide the seed. Earlier work gives additional information on the distribution of the Mahler mass for the special case of signed trinomials. [Reciprocal trinomial pairs](../../solved-conjectures/research/lehmer-mahler-measure/the-mahler-mass-of-each-factor-in-reciprocal-trinomial-pairs.md).
+The locations within both blocks can vary independently. In particular (1) holds for every factor of a reflected pair $`U(T)\pm T^b U^*(T)`$ which does not divide the seed. Earlier work gives additional information on the distribution of the Mahler mass for the special case of signed trinomials. [Reciprocal trinomial pairs](../../research/lehmer-mahler-measure/the-mahler-mass-of-each-factor-in-reciprocal-trinomial-pairs.md).
 
 For a reciprocal unit $`\beta`$ annihilating two separated blocks with no autocorrelation assumption, there is an alternative directly at $`\beta`$. Either (1) holds, or $`\beta`$ already annihilates a nonzero integer relation with exponent span at most $`2D`$, at most $`2s^2`$ terms, and coefficients bounded by $`2sC^2`$. Indeed conjugating to $`\beta^{-1}`$ gives the vanishing of $`UU^\iota-VV^\iota`$. If this is not identically zero it is the shorter relation after a Laurent shift. If one block itself vanishes it supplies the shorter relation directly. This alternative does not require the word itself to be reciprocal.
 

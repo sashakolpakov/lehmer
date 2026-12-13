@@ -16,7 +16,7 @@ If |B∩y⁻¹B|>exp(Cd ln(2d)) for a sufficiently large absolute C, every nonze
 
     #{y∈𝔽ₚ× : |B∩y⁻¹B|≥|B|p^(−δ)} = p^(2δ+o(1)).                       (2)
 
-The error tends to zero uniformly over the retained marks. The [earlier height formula for exceptional dilations](../../solved-conjectures/research/lehmer-mahler-measure/the-exceptional-dilations-of-a-slow-binary-endpoint-law.md) concerns projections of pairs of binary endpoints. Here the set consists of additive characters, has measured size near √p, and a small nonzero number of surviving pairs can occupy different lines.
+The error tends to zero uniformly over the retained marks. The [earlier height formula for exceptional dilations](../../research/lehmer-mahler-measure/the-exceptional-dilations-of-a-slow-binary-endpoint-law.md) concerns projections of pairs of binary endpoints. Here the set consists of additive characters, has measured size near √p, and a small nonzero number of surviving pairs can occupy different lines.
 
 ## A lower bound for each lift
 
@@ -67,7 +67,7 @@ For smaller overlaps the logarithm is already O(d ln(2d)). Combining both cases 
 
 ## Counting the rich multipliers
 
-For w=O(q), the number of θ∈K× with d h(θ)≤w is at most exp(2w+O(d ln(2q))). The [denominator-ideal count and archimedean packing](../../solved-conjectures/research/lehmer-mahler-measure/the-exceptional-dilations-of-a-slow-binary-endpoint-law.md#counting-all-exceptional-scalars) is uniform in K: sum over NJ≤exp(w) using ζ_K(1+1/q)≤ζ(1+1/q)ᵈ, then partition each maximum embedding modulus into dyadic intervals and pack the possible elements of J⁻¹. Formula (1) yields the upper in (2).
+For w=O(q), the number of θ∈K× with d h(θ)≤w is at most exp(2w+O(d ln(2q))). The [denominator-ideal count and archimedean packing](../../research/lehmer-mahler-measure/the-exceptional-dilations-of-a-slow-binary-endpoint-law.md#counting-all-exceptional-scalars) is uniform in K: sum over NJ≤exp(w) using ζ_K(1+1/q)≤ζ(1+1/q)ᵈ, then partition each maximum embedding modulus into dyadic intervals and pack the possible elements of J⁻¹. Formula (1) yields the upper in (2).
 
 For the lower bound fix 0<λ<δ and set w=λq. In O_K take all nonzero elements with |σa|≤exp(w/d). Translating a half-sized box and subtracting a point gives at least exp(w−O(d ln(2d))) such elements for large p, since |disc K|≤|disc P|. Each pair ratio a/b has d h(a/b)≤Σσ ln max(|σa|,|σb|)≤w. Both elements are units at 𝔭 since their nonzero norms have modulus at most exp(w)<p.
 

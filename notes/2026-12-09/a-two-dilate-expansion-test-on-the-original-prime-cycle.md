@@ -26,7 +26,7 @@ Thus \(|Q|>|A|^2\) implies (1) with \(\kappa=1/(4r-7)\). [Consecutive-dilate est
 
 ## What a sequence of small units forces at actual primes
 
-Let \(H=\ln M(\alpha)>0\) for a nontorsion algebraic unit. We may replace it by a unit of the same \(H\) for which all positive powers generate its field. In the set of distinct conjugates identify two if their ratio is a root of unity. Galois symmetry gives every class the same size. The products of the members of the respective classes are conjugate algebraic units. The ratio of two different products cannot be torsion, since it is the corresponding class-representative ratio raised to the class size times a root of unity. Their absolute values give the same total logarithmic Mahler measure as the original conjugates. Choose one product as the new \(\alpha\). Now \(\ln M(\alpha^r)=rH\). [Power-field reduction](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#simultaneous-power-substitutions-and-units-on-the-same-rational-line)
+Let \(H=\ln M(\alpha)>0\) for a nontorsion algebraic unit. We may replace it by a unit of the same \(H\) for which all positive powers generate its field. In the set of distinct conjugates identify two if their ratio is a root of unity. Galois symmetry gives every class the same size. The products of the members of the respective classes are conjugate algebraic units. The ratio of two different products cannot be torsion, since it is the corresponding class-representative ratio raised to the class size times a root of unity. Their absolute values give the same total logarithmic Mahler measure as the original conjugates. Choose one product as the new \(\alpha\). Now \(\ln M(\alpha^r)=rH\). [Power-field reduction](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#simultaneous-power-substitutions-and-units-on-the-same-rational-line)
 
 For a fixed such unit of degree \(d\), the norm packing bound gives \(|S_{rm}(\alpha)|\le e^{rmH}(C rm)^d\). Indeed the embedding box has coordinate radii \(rm\max(1,|\sigma\alpha|)^{rm-1}\), with each pair of complex coordinates counted twice, and a nonzero integral difference has absolute norm at least one. At the same time
 \[
@@ -38,7 +38,7 @@ This follows from the finite binary peak bound on the powered unit. In particula
     |S_{rm}(\alpha)|<|S_m(\alpha^r)|^{1+\kappa}
                        \qquad\text{for all sufficiently large }m .         \tag{3}
 \]
-The square inequality already holds strictly when \(0<rH\le\ln3\). [Finite peak estimate and explicit bound at \(\ln3\)](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+The square inequality already holds strictly when \(0<rH\le\ln3\). [Finite peak estimate and explicit bound at \(\ln3\)](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Take primes splitting completely in the fixed field's normal closure, a positive proportion by Chebotarev. At \(H<\ln2\), a nonzero signed difference has norm at most \((rm)^d e^{(rm-1)H}<p\) for all sufficiently large \(p\). Thus the whole binary partition survives at each marked root. For \(p\in[X,2X]\), a marked root of order at most \(p^{1/3}\) would force \(p\) to divide one of the nonzero norms of \(\alpha^j-1\), \(j\le(2X)^{1/3}\). The logarithm of the product of their absolute values is \(O_\alpha(X^{2/3})\), since each is at most \(2^d e^{jH}\). Removing those primes leaves a positive proportion in every large dyadic interval. At all remaining primes (3) contradicts (1), since \(A+xA\subseteq Q\). A failure of Lehmer supplies such a fixed small unit for each proposed \(r,\kappa\). Monic polynomials with nonunit constant and primitive nonmonic polynomials already have \(M\ge2\).
 
@@ -75,13 +75,13 @@ For the first bound work at the lift. Since \(\alpha^r\) has degree \(d\), the s
 \[
         |A+V+C_t|^{1/t}\ge a^{1/t}+|V|^{1/t}\ge(3/2)a^{1/t}.
 \]
-Here \(A\) denotes the first native lane. For the second bound apply (2) at the lift to bound the full native support on \(rm\) sites by \(aK^{4r-7}\), and apply the finite binary peak estimate at \(\alpha\) for the lower bound on that support. Only the two observed lanes need faithful reduction. [Cube inequality, (4)](../../solved-conjectures/research/lehmer-mahler-measure/bounded-binary-doubling-recovers-every-native-quinary-relation.md#the-degree-cost-of-doubling)
+Here \(A\) denotes the first native lane. For the second bound apply (2) at the lift to bound the full native support on \(rm\) sites by \(aK^{4r-7}\), and apply the finite binary peak estimate at \(\alpha\) for the lower bound on that support. Only the two observed lanes need faithful reduction. [Cube inequality, (4)](../../research/lehmer-mahler-measure/bounded-binary-doubling-recovers-every-native-quinary-relation.md#the-degree-cost-of-doubling)
 
 In particular if \(K\le a^\kappa\) with \(\kappa<\log_2(3/2)\), this individual source has \(d\le\kappa m/\log_2(3/2)\). Also \(I(H)\le(1+(4r-7)\kappa)(\ln2)/r\). For instance take \(\kappa=e^{-r}\). For sufficiently large \(r\), monotonicity and the small-\(H\) expansion of \(I\) first give \(H=O(1/r)\). The uniform native binary support bound then gives \(\ln |S_{rm}(\alpha)|/(rm)\ge H-Ce^{-c/H}\). Substitution into the second argument of (6) yields the sharper necessary condition
 \[
                          H\le \frac{\ln2}{r}+C'e^{-c'r}.                  \tag{7}
 \]
-These bounds apply to each surviving failure on the same prime. The upper degree bound still grows with \(p\) at a fixed stride. [Uniform binary support bound](../../solved-conjectures/research/lehmer-mahler-measure/feedback-signs-and-exponential-recovery-of-prescribed-factors.md)
+These bounds apply to each surviving failure on the same prime. The upper degree bound still grows with \(p\) at a fixed stride. [Uniform binary support bound](../../research/lehmer-mahler-measure/feedback-signs-and-exponential-recovery-of-prescribed-factors.md)
 
 For a concrete instance take \(r=5\), \(\kappa=1/5000\). Outside at most \(X^{0.835+o(1)}\) primes in \([X,2X]\), any \(x\) of order \(>p^{1/3}\) for which
 \[

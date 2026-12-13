@@ -16,7 +16,7 @@ Set $R=B/U$ and $\delta=\xi\eta$. On the circle $\overline R=\delta R$, away fro
 
 $$\int g\ge b_0=\ln(11/4)/12,\qquad \int\ln^+(|R|/2)=\int\ln\cosh g\ge\gamma=\ln\cosh(b_0)>0. \tag{2}$$
 
-The last inequality uses convexity. The fiber integrals are finite even at zeros of $U$. [Partial-degree Frobenius gap and cyclotomic exception](../../solved-conjectures/research/lehmer-mahler-measure/a-mahler-gap-for-growing-blocks-in-arbitrary-reciprocal-signatures.md#a-frobenius-resultant-in-the-variable-of-bounded-degree)
+The last inequality uses convexity. The fiber integrals are finite even at zeros of $U$. [Partial-degree Frobenius gap and cyclotomic exception](../../research/lehmer-mahler-measure/a-mahler-gap-for-growing-blocks-in-arbitrary-reciprocal-signatures.md#a-frobenius-resultant-in-the-variable-of-bounded-degree)
 
 Let $s_j,u_j$ be the power sums of the roots of $F,U$ respectively, counted with multiplicity. The root multisets are invariant under inversion and conjugation, making both sums even in $j$ and real. Their difference at zero is $2D$. For $0<j<2(D-W)$, the formal logarithm at the origin gives
 
@@ -64,4 +64,4 @@ Let $P$ be monic reciprocal of degree $2D$ with power sums $s_j=1-(-1)^j$ for $1
 
 $$k\le cD,\quad m(P)>0\quad\Longrightarrow\quad m(P)\ge\tfrac18\ln\cosh\big(\ln(11/4)/12\big).$$
 
-The earlier $D/\ln D$ range retains a larger explicit measure constant at that smaller width. [Newton identity](../../solved-conjectures/research/lehmer-mahler-measure/a-mahler-gap-for-growing-blocks-in-arbitrary-reciprocal-signatures.md#applying-the-transfer-to-the-prescribed-newton-sums) · [Earlier packet-width bound](how-wide-the-packets-of-a-small-mahler-irreducible-can-be.md)
+The earlier $D/\ln D$ range retains a larger explicit measure constant at that smaller width. [Newton identity](../../research/lehmer-mahler-measure/a-mahler-gap-for-growing-blocks-in-arbitrary-reciprocal-signatures.md#applying-the-transfer-to-the-prescribed-newton-sums) · [Earlier packet-width bound](how-wide-the-packets-of-a-small-mahler-irreducible-can-be.md)

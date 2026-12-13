@@ -31,7 +31,7 @@ Write $h_K(Z)=\ln NJ+\sum_\sigma\ln^+|\sigma Z|$ for the height in question, wit
 ```math
                   d\ln D_z\ge\ln p-sH-h_K(Z)-O(d\ln m).                 \tag{3}
 ```
-This uses $\mathcal O_K+Z\mathcal O_K=J^{-1}$ by ideal valuations. [Ideal box and fiber bounds](../../solved-conjectures/research/lehmer-mahler-measure/the-exceptional-dilations-of-a-slow-binary-endpoint-law.md#a-collision-identifies-the-slope-at-the-same-prime)
+This uses $\mathcal O_K+Z\mathcal O_K=J^{-1}$ by ideal valuations. [Ideal box and fiber bounds](../../research/lehmer-mahler-measure/the-exceptional-dilations-of-a-slow-binary-endpoint-law.md#a-collision-identifies-the-slope-at-the-same-prime)
 
 In fact $h_{\mathfrak p}(z)\le\tfrac12\ln p+O(d\ln m)$ uniformly. The ring of integers in Minkowski space has covolume at most $|\mathrm{disc}(P)|^{1/2}$. Its box of equal radii $e^{u/d}$ has at least $e^{u-O(d\ln m)}$ elements by averaging translates of the half-sized box and taking differences. Choose $u=\tfrac12\ln p+C d\ln m$ with a sufficiently large absolute $C$ so that the number of ordered pairs exceeds $p$. Two pairs have equal $a-zb$ modulo $\mathfrak p$. Differences of their coordinates have norms less than $p$, since their log norms are at most $u+d\ln2$. Thus a nontrivial pair of differences gives a ratio of nonzero elements of $\mathfrak p$-valuation zero reducing to $z$. The ratio has $h_K$ at most $u+d\ln2$ by the denominator-ideal formula. Finiteness for bounded height (also proved below) ensures the least height exists. In particular (3) gives $\ln D_z\gg m/d\gg\ln m$ uniformly, since $sH\le(1/3+o(1))m\ln2$.
 

@@ -42,7 +42,7 @@ Let $`C_0`$ be the real companion matrix of the monic factor formed by all stric
  CC^{\mathsf T}=1-(1-a^2)vv^{\mathsf T}.
 ```
 
-Here $`1`$ denotes the identity matrix. The minimal polynomial of $`\gamma`$ annihilates $`C`$. Thus two integer words with equal values at $`\gamma`$ give equal vector sums when $`\gamma^i`$ is replaced by $`C^iv`$. [Stable companion construction](../../solved-conjectures/research/lehmer-mahler-measure/binary-entropy-at-small-mahler-measure.md#stable-companion-and-entropy)
+Here $`1`$ denotes the identity matrix. The minimal polynomial of $`\gamma`$ annihilates $`C`$. Thus two integer words with equal values at $`\gamma`$ give equal vector sums when $`\gamma^i`$ is replaced by $`C^iv`$. [Stable companion construction](../../research/lehmer-mahler-measure/binary-entropy-at-small-mahler-measure.md#stable-companion-and-entropy)
 
 Let $`Z`$ be standard Gaussian in this real space with density $`\phi`$, and let $`J`$ be uniform on the $`q`$ centered digits $`j=-(q-1)/2,\ldots,(q-1)/2`$, independent of $`Z`$. If $`f`$ is the density of $`CZ+hJv`$ and $`t=\langle y,v\rangle`$, the rank-one covariance identity and completion of the square give
 

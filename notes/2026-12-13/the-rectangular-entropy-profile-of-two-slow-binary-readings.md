@@ -68,7 +68,7 @@ Put $`H=\ln M(\alpha)`$. For all $`n`$, the number of distinct sums at $`\alpha`
     J_2\ge 2H-\frac{113}{2940}(2H)^3+O(H^4)\qquad (H\downarrow0).
 ```
 
-Here the comparison theorem's error constant is absolute, and no degree bound on the product is needed. [Seven-site fair collision estimate](../../solved-conjectures/research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md#a-sharp-coefficientwise-moment-bound-for-one-fair-layer)
+Here the comparison theorem's error constant is absolute, and no degree bound on the product is needed. [Seven-site fair collision estimate](../../research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md#a-sharp-coefficientwise-moment-bound-for-one-fair-layer)
 
 Since $`J_0\ge J_1\ge J_2`$, the limiting mutual information and the deficit in the joint support compared with the product of the two marginal sizes satisfy
 

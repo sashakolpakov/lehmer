@@ -24,7 +24,7 @@ Indeed $E\le\ln |S_n(y)|$, and $|D_{m,1}(y)|=|S_m(y)-S_m(y)|\le |S_m(y)|^{\log_2
    \lceil m/n\rceil\log_2(2r+1)\ln K
                    < \ln p-C[\ln(2n)+E^2/n]
 ```
-suffices at each $m,r$. Earlier results give an exact binary partition at the original width and a probabilistic comparison for fixed observations on the collision bridge. [Exact binary partition and the size of signed sumsets](../../solved-conjectures/research/lehmer-mahler-measure/how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md) · [Conditional bridge comparisons](../../solved-conjectures/research/lehmer-mahler-measure/when-the-entire-binary-collision-bridge-lifts-at-the-original-width.md)
+suffices at each $m,r$. Earlier results give an exact binary partition at the original width and a probabilistic comparison for fixed observations on the collision bridge. [Exact binary partition and the size of signed sumsets](../../research/lehmer-mahler-measure/how-many-multipliers-can-have-binary-support-below-the-lehmer-number-threshold.md) · [Conditional bridge comparisons](../../research/lehmer-mahler-measure/when-the-entire-binary-collision-bridge-lifts-at-the-original-width.md)
 
 ## Counting primes at the first cap of a given length
 
@@ -52,7 +52,7 @@ This uses $|F(z)|\le 2Vm\max(1,|z|)^{m-1}$ at each conjugate. For $d\le n+1$, $H
 
 ## One source for each slow mark
 
-The finite-rank source theorem at width $n+1=\lceil\log_2p\rceil$ supplies the deterministic catalogue. More precisely, for $1\le e\le c(n+1)+1$ the marks of fair collision cost $E\le e$ are covered by a list of at most $\exp(C_0(1+e^2/n))$ monic irreducible nontorsion unit polynomials of degree $O(e+1)$ and $H=O((e+1)/n)$. Indeed the dissociated rank $b_n$ is at most $E/\ln2$ by conditioning on the other bits, and adding one position increases the rank by at most one. The source theorem requires order at least $(\log_2p)^2$, which follows from the order hypothesis for large $p$. Shrink $c$ so all the stated catalogue bounds apply, including $d\le n+1$. [Finite-rank theorem and construction of the catalogue](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#one-native-witness-per-source)
+The finite-rank source theorem at width $n+1=\lceil\log_2p\rceil$ supplies the deterministic catalogue. More precisely, for $1\le e\le c(n+1)+1$ the marks of fair collision cost $E\le e$ are covered by a list of at most $\exp(C_0(1+e^2/n))$ monic irreducible nontorsion unit polynomials of degree $O(e+1)$ and $H=O((e+1)/n)$. Indeed the dissociated rank $b_n$ is at most $E/\ln2$ by conditioning on the other bits, and adding one position increases the rank by at most one. The source theorem requires order at least $(\log_2p)^2$, which follows from the order hypothesis for large $p$. Shrink $c$ so all the stated catalogue bounds apply, including $d\le n+1$. [Finite-rank theorem and construction of the catalogue](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#one-native-witness-per-source)
 
 For each integer $e$ in this range take
 ```math
@@ -66,7 +66,7 @@ For the refined threshold, group the polynomials in the union of the original ca
 ```math
                \ln(p/V)=O(\ln(2n)+dH).
 ```
-The catalogue bounds also give $dH=O(1+E^2/n)$ for the selected polynomial. [Uniform polynomial count and absorption of the degree error](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#testing-a-largest-native-dissociated-set)
+The catalogue bounds also give $dH=O(1+E^2/n)$ for the selected polynomial. [Uniform polynomial count and absorption of the degree error](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#testing-a-largest-native-dissociated-set)
 
 For $m\ge d$, let $R_m$ be the least cap with a polynomial vanishing modulo $p$ at $y$ and nonzero at $\alpha$. Let $\rho_m(Q)$ be the least nonnegative cap $r$ with $|D_{m,r}(\alpha)|>Q$. These are computed on the original monomials, using the coefficient maximum norm. Write $a=\lceil(p/V)^{1/d}\rceil$. Then simultaneously at every such width,
 ```math

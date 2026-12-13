@@ -20,7 +20,7 @@ for sufficiently small absolute \(c,c_0>0\). The same assertion holds for \(P\).
 
 ## A common annulus and the small-weight coefficients
 
-Put \(q=(2n-1)/b\). For \(0\le u\le1/2\), the [translated dissociated-mask estimate](../../solved-conjectures/research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#counting-signed-returns-on-a-prescribed-mask) gives
+Put \(q=(2n-1)/b\). For \(0\le u\le1/2\), the [translated dissociated-mask estimate](../../research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#counting-signed-returns-on-a-prescribed-mask) gives
 \[
                          \ln Z(u)\le 2nqu^2.                            \tag{3}
 \]
@@ -28,7 +28,7 @@ Indeed its Fourier integrand is \(\prod_j(1+2u\cos\theta_j)\), with \(\theta_j=2
 
 Jensen at \(2t\), together with coefficient positivity, now gives \(N(t)\le 8nqt^2/\ln2\) when \(t\le1/4\). On the other hand \(F(t)-F(t/2)\ge c_1t\) there, with absolute \(c_1>0\). Thus every \(0<t\le c_2 b/n\) gives a shortage of at least half the reference count on this annulus, for a fixed small \(c_2\). At every original-width multiplier of order above \(\sqrt p\), the [rank-sensitive lift and the all-prime rank lower bound](how-small-binary-rank-prevents-any-extra-return-at-the-original-prime.md#comparing-every-word-by-its-norm) give \(b\gg n(\ln\ln n/\ln n)^3\). This proves (1). It uses the rank scale directly and saves a factor of order \(\ln\ln n\) compared with applying the general disk inverse only to the known fair entropy lower bound.
 
-For (2), there are no one- or two-site signed returns under the order hypothesis. At size \(3\le s\le g\) the number of primitive signed returns, with positions and signs retained, is at most \(n\exp(C s^5\ln(2s))\). Fix the least occupied site and its sign. The other entries give a nondegenerate signed sum at a prescribed nonzero target in an interval of length \(n\). The factor for its length in the prime-field theorem is exponential in \(s\) and is absorbed in the displayed estimate. [Prescribed sums, formula (4)](../../solved-conjectures/research/lehmer-mahler-measure/how-much-two-minimal-signed-relations-can-overlap.md#a-prescribed-sum-of-powers)
+For (2), there are no one- or two-site signed returns under the order hypothesis. At size \(3\le s\le g\) the number of primitive signed returns, with positions and signs retained, is at most \(n\exp(C s^5\ln(2s))\). Fix the least occupied site and its sign. The other entries give a nondegenerate signed sum at a prescribed nonzero target in an interval of length \(n\). The factor for its length in the prime-field theorem is exponential in \(s\) and is absorbed in the displayed estimate. [Prescribed sums, formula (4)](../../research/lehmer-mahler-measure/how-much-two-minimal-signed-relations-can-overlap.md#a-prescribed-sum-of-powers)
 
 Take \(r=c\sqrt{bg}/n\). Since \(r\le n^{-1/2+o(1)}\), choosing \(c_0\) small ensures
 \[

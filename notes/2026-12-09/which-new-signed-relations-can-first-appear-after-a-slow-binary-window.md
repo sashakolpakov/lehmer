@@ -32,4 +32,4 @@ There is a separate bound on the number s′ₙ of distinct length-n residues mo
 
 At a first width n with sₙ≤exp(hn) and sⱼ≥exp(hj) for all smaller j, the ratio s′ₙ/sₙ is at most 1+sₖ(1−exp(−2kh)). Thus, for example, if h→0 one can trim k=floor((1−ε)log₂(1/h)) sites with fixed 0<ε<1 at either end in defining the common relations, yet lifting to the resulting presentation leaves all but an Oε(h^ε ln(1/h)) fraction of the observed full fibers unsplit, whenever 1≤k and 2k≤n. The two shorter windows overlap when 2k<n. The fair-law budget (1) allows unrestricted later widths and gives a different conclusion about the new generators.
 
-[Connected returns and proper sumsets](../../solved-conjectures/research/lehmer-mahler-measure/connected-binary-relations-in-a-prime-cycle.md) · [Monotone information increments](../../solved-conjectures/research/lehmer-mahler-measure/how-much-information-the-next-binary-power-adds.md)
+[Connected returns and proper sumsets](../../research/lehmer-mahler-measure/connected-binary-relations-in-a-prime-cycle.md) · [Monotone information increments](../../research/lehmer-mahler-measure/how-much-information-the-next-binary-power-adds.md)

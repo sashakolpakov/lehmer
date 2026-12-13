@@ -29,7 +29,7 @@ For the symmetric additive walk with steps \(\pm x^i\), its normalized Laplacian
  \frac Yp \#\{t:\ell_t\le s\}
       \ \ge\ \frac{(1-\Phi/s)_+^2}{\Lambda_A}.                        \tag{2}
 \]
-Indeed at least \((1-\Phi/s)_+\) of the Fourier probability lies in this band. Cauchy–Schwarz proves (2). Since \(\Phi\le h/(2\ln2)\), the band \(\ell_t\le h/\ln2\) contains at least \(pG(h)/(4Y)\) modes. [Boundary of the actual support](../../solved-conjectures/research/lehmer-mahler-measure/the-binary-support-itself-is-a-small-cut-in-the-power-cayley-graph.md)
+Indeed at least \((1-\Phi/s)_+\) of the Fourier probability lies in this band. Cauchy–Schwarz proves (2). Since \(\Phi\le h/(2\ln2)\), the band \(\ell_t\le h/\ln2\) contains at least \(pG(h)/(4Y)\) modes. [Boundary of the actual support](../../research/lehmer-mahler-measure/the-binary-support-itself-is-a-small-cut-in-the-power-cayley-graph.md)
 
 ## Singular values of the full punctured affine evolution
 

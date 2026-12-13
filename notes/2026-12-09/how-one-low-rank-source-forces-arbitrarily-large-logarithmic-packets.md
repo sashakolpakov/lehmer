@@ -12,7 +12,7 @@ As \(T\to\infty\) this lower proportion is at least
 \]
 The threshold in \(X\) can depend on \(T,\delta,\alpha\). The seed \(\alpha\) stays fixed as \(T\) increases. In particular, (1) holds unconditionally whenever \(\delta>\log_2(1.176280818\ldots)\), using Lehmer's degree-ten unit.
 
-The qualitative unboundedness of the normalized packet for primitive seeds also follows from the [earlier prime-mean limit law](../../solved-conjectures/research/lehmer-mahler-measure/the-exact-prime-mean-of-binary-power-preimages.md). The coefficient in (2) is sharp even for the full family of roots of a single fixed seed. [Matching upper tail and raw moments](the-sharp-prime-tail-for-all-short-power-preimages-of-a-fixed-unit.md)
+The qualitative unboundedness of the normalized packet for primitive seeds also follows from the [earlier prime-mean limit law](../../research/lehmer-mahler-measure/the-exact-prime-mean-of-binary-power-preimages.md). The coefficient in (2) is sharp even for the full family of roots of a single fixed seed. [Matching upper tail and raw moments](the-sharp-prime-tail-for-all-short-power-preimages-of-a-fixed-unit.md)
 
 Consequently Lehmer is equivalent to the existence of \(\delta>0,C<\infty\) and a density-one set of primes such that \(N_\delta(p)\le C\lceil\log_2p\rceil\) on that set. There is also a sufficient condition in terms of averaged truncated moments below. Under Lehmer the finite-field growth theorem gives \(N_\delta=0\) on density-one primes for sufficiently small \(\delta\). Under its failure, for every \(\delta>0\) a fixed unit meets the hypothesis of (1), contradicting any such logarithmic upper bound. [Finite-field equivalence and prime quantifiers](https://arxiv.org/abs/1810.13363)
 

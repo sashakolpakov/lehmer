@@ -29,7 +29,7 @@ At a conjugate of $`\alpha^k`$ of modulus above four all three images have modul
 
 ## A numerical threshold for the three maps
 
-The small-height claim holds at $`\kappa=4\cdot10^{-7}`$ using the one-sided quadratic house bound $`(6+10D\ln r)H\ge1`$ for a unit of degree $`D`$, house $`r`$ and log measure $`H`$. Indeed $`\ln r\le H=Dh`$, so $`6Dh+10D^3h^2\ge1`$. For $`D\le7000`$ and $`h\le\kappa`$ the left side is at most $`0.5656`$, hence all units under consideration have $`D>7000`$. [Quadratic house bound](../../solved-conjectures/research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md)
+The small-height claim holds at $`\kappa=4\cdot10^{-7}`$ using the one-sided quadratic house bound $`(6+10D\ln r)H\ge1`$ for a unit of degree $`D`$, house $`r`$ and log measure $`H`$. Indeed $`\ln r\le H=Dh`$, so $`6Dh+10D^3h^2\ge1`$. For $`D\le7000`$ and $`h\le\kappa`$ the left side is at most $`0.5656`$, hence all units under consideration have $`D>7000`$. [Quadratic house bound](../../research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md)
 
 Let $`u_i`$ be the conjugates folded into the unit disk by inversion in the circle, and $`v_i`$ their unit phases. With $`b_j=D^{-1}\sum_i u_i^j`$ and $`V=(\ln(2D)+1/2)/D+2h`$, the folded discriminant at radius one gives
 

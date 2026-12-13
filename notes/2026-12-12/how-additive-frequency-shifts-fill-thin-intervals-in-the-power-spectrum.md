@@ -36,7 +36,7 @@ Averaging translates of this box over Haar measure gives a translate with at lea
 
 ## A source-uniform upper cost for a tail away from the mean
 
-Put $r=\lceil(\ln2)/H\rceil$. There is an integer $e$ with $e=[\mathbb Q(y):\mathbb Q(y^{re})]$, and $z=y^{re}$ has $M(z)=e^{rH}\ge2$. Indeed iteration from $k=r$ of the rule $k\mapsto r[\mathbb Q(y):\mathbb Q(y^k)]$ produces an increasing divisibility chain bounded by $rd$. Partition the residues modulo $re$ into $r$ consecutive groups of $e$ residues each. On one group the $e$ native lanes split over $\mathbb Q(z)$ by independence of $1,y,\ldots,y^{e-1}$. [Power-field decomposition and Hölder across the groups](../../solved-conjectures/research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
+Put $r=\lceil(\ln2)/H\rceil$. There is an integer $e$ with $e=[\mathbb Q(y):\mathbb Q(y^{re})]$, and $z=y^{re}$ has $M(z)=e^{rH}\ge2$. Indeed iteration from $k=r$ of the rule $k\mapsto r[\mathbb Q(y):\mathbb Q(y^k)]$ produces an increasing divisibility chain bounded by $rd$. Partition the residues modulo $re$ into $r$ consecutive groups of $e$ residues each. On one group the $e$ native lanes split over $\mathbb Q(z)$ by independence of $1,y,\ldots,y^{e-1}$. [Power-field decomposition and Hölder across the groups](../../research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
 
 For a parameter $\lambda>0$ let $a_\lambda=(1+e^{-\lambda})/2$, $b_\lambda=(1-e^{-\lambda})/4$ and $q_\lambda=b_\lambda/a_\lambda$. The chord bound for the exponential on $[0,1]$ gives
 ```math
@@ -48,7 +48,7 @@ On a group, expand the product of chord bounds. It has Fourier coefficients supp
         \le \left[a_\lambda\left(1+2\sum_{j\ge1}q_\lambda^{4j^2}\right)\right]^m
         =D_\lambda^m ,
 ```
-where $\Lambda$ is the full integral lattice of relations on the powers of $z$. The triangular Gaussian bound applies because $M(z)^2\ge4$, and the rank of the relation lattice is at most $m$. The native group integral factors over its lanes. Hölder over the $r$ groups gives $\mathbb E_h\exp[-\lambda E(h)/r]\le D_\lambda^{n/r}$. [Triangular Gaussian sum, equation (3)](../../solved-conjectures/research/lehmer-mahler-measure/an-outer-factor-bound-for-signed-relations-and-dissociated-powers.md#a-triangular-gaussian-sum)
+where $\Lambda$ is the full integral lattice of relations on the powers of $z$. The triangular Gaussian bound applies because $M(z)^2\ge4$, and the rank of the relation lattice is at most $m$. The native group integral factors over its lanes. Hölder over the $r$ groups gives $\mathbb E_h\exp[-\lambda E(h)/r]\le D_\lambda^{n/r}$. [Triangular Gaussian sum, equation (3)](../../research/lehmer-mahler-measure/an-outer-factor-bound-for-signed-relations-and-dissociated-powers.md#a-triangular-gaussian-sum)
 
 Since $\ln D_\lambda=-\lambda/2+O(\lambda^2)$ at zero, the upper bound at $\alpha<1/2$ follows by taking a small fixed $\lambda$ with $\alpha\lambda+\ln D_\lambda<0$. At the quarter band one can use $\lambda=1$. For example $e>27/10$ gives $a_1<0.686$, and $e<3$ gives $q_1<1/4$. Then $D_1<0.686(1+2/255)<0.692$, so the count at $|E-n/4|\le w/2$ is at most
 ```math

@@ -8,7 +8,7 @@ There are absolute constants $c,K>0$ and one set of primes of relative density o
 ```
 In particular, whenever $b=o(n)$ and $k\le p^{o(1)}$, all these walks have collision entropy $(1-o(1))\ln p$. Their ordinary binary sums cover at least $p^{1-o(1)}$ residues. This includes **every** pair of distinct positions in the original word. Its two-term sums already belong to its ordinary binary sumset. The successive powers of such a sum define a new walk. The result leaves open whether the original powers themselves have an absolute positive subset-sum exponent.
 
-A previous density-one bound treated additive neighbors $x+a$ for $\mathop{\rm ord}_p(x)>\sqrt p$. The polynomial $T^k\pm T^l$ can have either exponent comparable to the full word length, and its coefficients fit in the original word for the plus sign. The local marked-unit and counting arguments below allow the cutoff $2n^2$ and retain the measured rank in the loss. [Earlier full-width estimate for integer translations](../../solved-conjectures/research/lehmer-mahler-measure/why-a-fast-neighbor-cannot-supply-a-geometric-lane-at-a-slow-multiplier.md#original-width-growth-at-every-neighbor-of-a-slow-mark)
+A previous density-one bound treated additive neighbors $x+a$ for $\mathop{\rm ord}_p(x)>\sqrt p$. The polynomial $T^k\pm T^l$ can have either exponent comparable to the full word length, and its coefficients fit in the original word for the plus sign. The local marked-unit and counting arguments below allow the cutoff $2n^2$ and retain the measured rank in the loss. [Earlier full-width estimate for integer translations](../../research/lehmer-mahler-measure/why-a-fast-neighbor-cannot-supply-a-geometric-lane-at-a-slow-multiplier.md#original-width-growth-at-every-neighbor-of-a-slow-mark)
 
 ## Binary independence at the algebraic source for arbitrary exponents
 
@@ -35,7 +35,7 @@ One may take $H_0=10^{-24}$. In the remaining range $k-l,l<12d$ above, write $u=
  \le 2u+\frac{\ln D+2}{D},\qquad
  \frac1D\sum_i|w_i^j-s_i^j|\le 2ju .
 ```
-For the first inequality the product over the off-diagonal pairs in the squared Vandermonde determinant is at least one. At each pair use $|z_i-z_l|\le\max(1,|z_i|)\max(1,|z_l|)|1-w_i\overline w_l|$, and smooth the final factor using $|1-v|\le 2|1-\rho v|/(1+\rho)$ in the disk. The diagonal terms cost at most $D\ln D$. Expanding the logarithm gives the displayed sum; the radial factors cost $2D(D-1)u$ before division by $D^2$. For the second bound use $1-e^{-j|\ln|z_i||}\le j|\ln|z_i||$ and the unit norm. [Discriminant energy estimate with its smoothing factors](../../solved-conjectures/research/lehmer-mahler-measure/when-neighboring-multipliers-both-pass-the-binary-prefix-test.md#an-explicit-gap-from-one-neighboring-collision)
+For the first inequality the product over the off-diagonal pairs in the squared Vandermonde determinant is at least one. At each pair use $|z_i-z_l|\le\max(1,|z_i|)\max(1,|z_l|)|1-w_i\overline w_l|$, and smooth the final factor using $|1-v|\le 2|1-\rho v|/(1+\rho)$ in the disk. The diagonal terms cost at most $D\ln D$. Expanding the logarithm gives the displayed sum; the radial factors cost $2D(D-1)u$ before division by $D^2$. For the second bound use $1-e^{-j|\ln|z_i||}\le j|\ln|z_i||$ and the unit norm. [Discriminant energy estimate with its smoothing factors](../../research/lehmer-mahler-measure/when-neighboring-multipliers-both-pass-the-binary-prefix-test.md#an-explicit-gap-from-one-neighboring-collision)
 
 For a chosen sign target $`\xi\in\{1,-1\}`$ use the Fejér kernel $K_J(z)=J^{-1}|\sum_{v=0}^{J-1}z^v|^2$ on the unit circle with $J=2048$. Expanding and applying Cauchy–Schwarz to the energy gives
 ```math
@@ -46,7 +46,7 @@ Here $\rho^{-J}<2$ and $\sum_{j<J} j(1-j/J)^2\rho^{-j}\le J^2$, with positive in
 
 ## Uniform reduction over the possible sources and exponents
 
-In the dyad $2^{n-1}<p<2^n$, the measured-rank lift at every eligible mark with $b\le r\le cn$ supplies a monic irreducible nontorsion unit polynomial $P$ of degree $d\le n$, reducing to zero at $x$, and $H=\ln M(P)\ll b/n$. Its source catalogue depends on $n,r$ alone and has at most $\exp(K(1+r^2/n))$ polynomials. Reduce the absolute $c$ until all the labels used satisfy $H<H_0$, and retain only these labels in the catalogue. [Measured-rank lift and polynomial count](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md)
+In the dyad $2^{n-1}<p<2^n$, the measured-rank lift at every eligible mark with $b\le r\le cn$ supplies a monic irreducible nontorsion unit polynomial $P$ of degree $d\le n$, reducing to zero at $x$, and $H=\ln M(P)\ll b/n$. Its source catalogue depends on $n,r$ alone and has at most $\exp(K(1+r^2/n))$ polynomials. Reduce the absolute $c$ until all the labels used satisfy $H<H_0$, and retain only these labels in the catalogue. [Measured-rank lift and polynomial count](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md)
 
 Let $W$ be the signed difference polynomial of two fair $n$-bit words. It is identically zero with probability $2^{-n}$. Fix a source root $\alpha$, both exponents, and the sign. For every nonzero $W$ the preceding theorem makes $W(\beta)$ nonzero. Its norm is a nonzero rational integer satisfying
 ```math

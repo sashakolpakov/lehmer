@@ -4,7 +4,7 @@ Write S_n(x) for the binary subset sums of 1,x,…,x^(n−1) in the prime field 
 
     #{x ∈ F_p : ord_p(x)=(p−1)/2 and |S_n(x)|≤p^δ} > M ln p.              (1)
 
-The lower proportion may depend on M. The argument uses several algebraic units simultaneously at the chosen order, and gives actual original-width generators. The earlier Coxeter-family result gave divergence over all orders unconditionally. Neither a divergence of the same-order mean nor a conclusion for δ arbitrarily close to zero follows from (1). [Previous all-order count and its uniform Coxeter bound (2)](../../solved-conjectures/research/lehmer-mahler-measure/when-the-mean-number-of-small-binary-supports-exceeds-log-p.md)
+The lower proportion may depend on M. The argument uses several algebraic units simultaneously at the chosen order, and gives actual original-width generators. The earlier Coxeter-family result gave divergence over all orders unconditionally. Neither a divergence of the same-order mean nor a conclusion for δ arbitrarily close to zero follows from (1). [Previous all-order count and its uniform Coxeter bound (2)](../../research/lehmer-mahler-measure/when-the-mean-number-of-small-binary-supports-exceeds-log-p.md)
 
 ## An unconditional same-order upper test for fixed sources
 

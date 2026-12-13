@@ -25,7 +25,7 @@ where the functional acts on $T$. Lagrange interpolation gives
                  s_j=\mathop{\mathrm{Tr}}_{F/\mathbb Q}
                      (w_a\alpha^j/P'(\alpha))\qquad (0\le j\lt n).
 ```
-Indeed the equality for $j<d$ follows by evaluating the power basis in the Lagrange representation. Both sequences then satisfy the same monic recurrence throughout the word. Reduction of the defining polynomial gives $W_a(S)\equiv aP(S)/(S-x)\bmod p$. [Common recurrence for every surviving start](../../solved-conjectures/research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
+Indeed the equality for $j<d$ follows by evaluating the power basis in the Lagrange representation. Both sequences then satisfy the same monic recurrence throughout the word. Reduction of the defining polynomial gives $W_a(S)\equiv aP(S)/(S-x)\bmod p$. [Common recurrence for every surviving start](../../research/lehmer-mahler-measure/recovering-a-common-integer-recurrence-from-one-narrow-orbit.md#one-survivor-supplies-the-polynomial)
 
 For a conjugate $\alpha_i$, the coefficients of $P(T)/(T-\alpha_i)$ have sum of absolute values at most $2^{d-1}M(P)$. Applying the interpolation identity to the first and last $d$ readings gives
 ```math

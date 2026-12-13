@@ -14,7 +14,7 @@ In particular fix \(C_0,\kappa>0\), let \(n\le C_0\ln p\) and let \(\operatornam
        \frac{n}{\ln(2n)}
        \left(\frac{\ln\ln(5n)}{\ln(2n)}\right)^3.                    \tag{2}
 \]
-Indeed the every-prime dissociated rank bound gives \(r\gg_{C_0} n(\ln\ln(5n)/\ln(2n))^3\) when the order is at least \(n\). Otherwise apply it to the initial \(\operatorname{ord}_p(x)\ge\kappa n\) sites. Equal residues at different labeled sites are allowed throughout (1). [Original rank bound at logarithmic widths](../../solved-conjectures/research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#consequences-at-logarithmic-widths)
+Indeed the every-prime dissociated rank bound gives \(r\gg_{C_0} n(\ln\ln(5n)/\ln(2n))^3\) when the order is at least \(n\). Otherwise apply it to the initial \(\operatorname{ord}_p(x)\ge\kappa n\) sites. Equal residues at different labeled sites are allowed throughout (1). [Original rank bound at logarithmic widths](../../research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#consequences-at-logarithmic-widths)
 
 ## Covering all sites by large dissociated classes
 
@@ -34,7 +34,7 @@ If \(A,B\) are disjoint \(m\)-site sets, each separately dissociated, there are 
 \[
                   Z(t)\le(1+4t^2)^m,\qquad 0\le t\le1/2.               \tag{3}
 \]
-On the compact dual integrate the product of \(1+2t\operatorname{Re}\chi(a_i)\). Cauchy–Schwarz separates \(A\) and \(B\). In each integral bound the squared single factor at \(u=\operatorname{Re}\chi(a_i)\) by its affine chord \(1+4t^2+4tu\). The chord is nonnegative on \([-1,1]\), and dissociation makes the integral of its product exactly \((1+4t^2)^m\). This is the two-class case of the [signed generating-function and deletion argument](../../solved-conjectures/research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#counting-signed-returns-on-a-prescribed-mask).
+On the compact dual integrate the product of \(1+2t\operatorname{Re}\chi(a_i)\). Cauchy–Schwarz separates \(A\) and \(B\). In each integral bound the squared single factor at \(u=\operatorname{Re}\chi(a_i)\) by its affine chord \(1+4t^2+4tu\). The chord is nonnegative on \([-1,1]\), and dissociation makes the integral of its product exactly \((1+4t^2)^m\). This is the two-class case of the [signed generating-function and deletion argument](../../research/lehmer-mahler-measure/randomly-selecting-geometric-powers-with-almost-no-erasures.md#counting-signed-returns-on-a-prescribed-mask).
 
 Sample each site independently at a fixed small probability \(\theta>0\). Remove whole disjoint nonempty signed zero supports from the sample until its remainder is dissociated. If at least \(s\) sites are removed, their union supports one signed zero word of size at least \(s\). Thus the probability is at most \(2^{-s}Z(2\theta)\le 2^{-s}e^{16m\theta^2}\). Take \(s=\lceil\theta m/4\rceil\) and \(0<\theta<(\ln2)/128\). With probability tending to one each side initially contributes at least \(\theta m/2\) sites and fewer than \(s\) sites are removed altogether. Trim the two surviving portions to equal cardinality. This proves the assertion.
 

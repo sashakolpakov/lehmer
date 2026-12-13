@@ -40,7 +40,7 @@ Use the integer power basis in the order $`\mathbb Z[X]/P`$, and let $`A`$ have 
 ```
 
 For an index set $`I=\{j_1,\dots,j_d\}`$, its determinant, up to sign, is the Schur polynomial
-$`s_I(z)=\det(z_i^{j_l})/\prod_{i\lt j}(z_j-z_i)`$ evaluated at the roots. Indeed multiplication by the ordinary Vandermonde matrix evaluates power-basis columns at these roots. Divisibility of the alternating numerator by the Vandermonde makes this polynomial holomorphic even at repeated nodes. [Power-basis minors as Schur polynomials](../../solved-conjectures/research/lehmer-mahler-measure/how-binary-occupancy-in-one-interval-controls-mahler-measure.md#finite-bounds-from-traces-of-roots)
+$`s_I(z)=\det(z_i^{j_l})/\prod_{i\lt j}(z_j-z_i)`$ evaluated at the roots. Indeed multiplication by the ordinary Vandermonde matrix evaluates power-basis columns at these roots. Divisibility of the alternating numerator by the Vandermonde makes this polynomial holomorphic even at repeated nodes. [Power-basis minors as Schur polynomials](../../research/lehmer-mahler-measure/how-binary-occupancy-in-one-interval-controls-mahler-measure.md#finite-bounds-from-traces-of-roots)
 
 Independently perturb the roots to $`z_i=\alpha_i+\epsilon e^{it_i}`$, with uniform angles. Iterated subharmonicity gives $`\ln|s_I(\boldsymbol\alpha)|\le\mathbb E\ln|s_I(\mathbf z)|`$ whenever the left side is finite. The boundary logarithms of a nonzero polynomial on these product circles are integrable by iterated one-variable Jensen. Alternatively one may regularize the submean by $`\ln(|s_I|+\delta)`$ and take $`\delta\downarrow0`$. Hadamard bounds the log numerator by $`(d/2)\ln d+(n-1)\sum_i\ln^+|z_i|`$. Each summand is at most $`\ln^+|\alpha_i|+\epsilon`$. For the denominator one-variable Jensen first at $`i`$ and then at $`j`$ gives
 
@@ -108,7 +108,7 @@ Now take $`n=\lfloor\log_2p\rfloor`$, let $`h`$ be $`n^{-1}`$ times the log numb
           d/n\ll h\sqrt{\ln v}/v^{3/2}.                                  \tag{4}
 ```
 
-For height, use the native bound $`I(H)\le -n^{-1}\ln\max_z\mu_{P,n}(z)`$ with increasing $`I`$ satisfying $`I(H)\sim H`$ at zero, and bound the peak exponent by log support. For degree, apply the native primary-factor estimate to $`P`$. [Height from a native binary atom](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Native degree at a small-support mark](how-binary-support-controls-the-directed-and-undirected-additive-diameters.md#what-a-high-order-sequence-attaining-the-leading-coefficient-must-retain)
+For height, use the native bound $`I(H)\le -n^{-1}\ln\max_z\mu_{P,n}(z)`$ with increasing $`I`$ satisfying $`I(H)\sim H`$ at zero, and bound the peak exponent by log support. For degree, apply the native primary-factor estimate to $`P`$. [Height from a native binary atom](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Native degree at a small-support mark](how-binary-support-controls-the-directed-and-undirected-additive-diameters.md#what-a-high-order-sequence-attaining-the-leading-coefficient-must-retain)
 
 In particular suppose $`\ln(1+C)=o(v^{3/2}/(h\sqrt{\ln v}))`$. This includes the order of diameter growth attained by the short-period examples. For every $`\omega\to\infty`$, (1), (2) and (4) force, simultaneously for every such marked factor,
 

@@ -8,8 +8,6 @@ Let $`\alpha`$ be a nontorsion algebraic unit of degree $`d`$ and let $`H=\log M
 
 In particular, for fixed $`R_0\ge1`$, every signed relation of width at most $`R_0d`$ uses at least $`c_{R_0}/H`$ nonzero coefficients. This holds at every such width for the same unit. Two different binary words of the same value therefore differ in at least that many positions. Earlier sparse-factor bounds give positive gaps at fixed term count and relative width even for unbounded coefficients. The estimate here quantifies how the coefficient length must grow. [Dobrowolski, Lemma 1](https://www.impan.pl/shop/publication/transaction/download/product/83526#page=3). [The division-line bound for sparse relations](a-sparse-division-line-gap-without-field-torsion-bounds.md).
 
-The minimum-distance bound also controls random words. A word of small expected weight can be decoded with high probability in a wider range than the one guaranteed by minimum distance. [Recovery of random binary words](recovering-random-binary-words-from-an-algebraic-unit.md)
-
 ## Normalization and degrees of powers
 
 Choose an inclusion-minimal vanishing subsum of $`F`$, retaining its coefficients. Shift its lowest exponent to zero and divide all exponents by their greatest common divisor $`g`$. Write $`f`$ for the result, $`k`$ for its number of terms, $`\beta=\alpha^g`$, $`D=[\mathbb Q(\beta):\mathbb Q]`$ and $`N=\deg f`$. We have $`k\le s`$, $`f(\beta)=0`$, and no proper nonempty subsum vanishes at $`\beta`$. The exponents include zero and have gcd one. Since $`[\mathbb Q(\alpha):\mathbb Q(\beta)]\le g`$ and absolute logarithmic height multiplies by $`g`$, we have

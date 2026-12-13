@@ -55,7 +55,7 @@ Let $I=\ker(O\to\mathbb F_p)$ at the reduction. Prime characters form $I^\vee/O^
 
  \end{aligned} \tag{6}
 ```
-Here $r_2$ counts complex places. The last spacing follows by using $O$ in place of $I$. Minkowski's second theorem with the first lower bound in (6) gives a covering radius at most $e^{CD^2}r_p$ for $SI^\vee$: the product of successive minima is at most $(C\sqrt d)^d r_p^d$, and the independent vectors at the last minimum span a sublattice with covering radius at most $d$ times that minimum. Minkowski's first theorem also gives a nonzero vector with $`\|Su\|\le C\sqrt d\,r_p`$. By the last bound in (6) and $p^{1/d}\ge2^{N/d}$ this vector is nonprincipal. [The trace-dual prime grid and its covering argument](../../solved-conjectures/research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#coupling-the-finite-characters-to-haar-measure)
+Here $r_2$ counts complex places. The last spacing follows by using $O$ in place of $I$. Minkowski's second theorem with the first lower bound in (6) gives a covering radius at most $e^{CD^2}r_p$ for $SI^\vee$: the product of successive minima is at most $(C\sqrt d)^d r_p^d$, and the independent vectors at the last minimum span a sublattice with covering radius at most $d$ times that minimum. Minkowski's first theorem also gives a nonzero vector with $`\|Su\|\le C\sqrt d\,r_p`$. By the last bound in (6) and $p^{1/d}\ge2^{N/d}$ this vector is nonprincipal. [The trace-dual prime grid and its covering argument](../../research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#coupling-the-finite-characters-to-haar-measure)
 
 ## The last nonprincipal mode and the count
 

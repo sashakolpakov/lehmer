@@ -35,7 +35,7 @@ For every listed factor $P$, choose a complex root $\alpha$. Let $U$ be the diff
 ```
 where the empty maximum is zero. Thus outside the stated $X^{a+o(1)}$ primes the modular collision probability is at most its native counterpart plus $X^{-a}$, simultaneously for every factor and every compatible multiplier. This estimate retains the entire original word.
 
-If $P$ is not a unit polynomial up to sign, it cannot divide a nonzero binary difference after removing a monomial, since that difference has both end coefficients equal to signs; its native collision probability is $2^{-n}$. For a unit factor the native collision probability is bounded by the largest single atom, which is at most $\exp[-n I(H)]$ with $H=\log M(\alpha)$. The function $I$ is increasing since $`I'(t)=e^{-2t}\mathop{\mathrm{arctanh}}(v)/v>0`$ and $I(t)\sim t$ at zero. [Maximum binary-word fiber at every width](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+If $P$ is not a unit polynomial up to sign, it cannot divide a nonzero binary difference after removing a monomial, since that difference has both end coefficients equal to signs; its native collision probability is $2^{-n}$. For a unit factor the native collision probability is bounded by the largest single atom, which is at most $\exp[-n I(H)]$ with $H=\log M(\alpha)$. The function $I$ is increasing since $`I'(t)=e^{-2t}\mathop{\mathrm{arctanh}}(v)/v>0`$ and $I(t)\sim t$ at zero. [Maximum binary-word fiber at every width](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 ## A bounded list of dilations
 

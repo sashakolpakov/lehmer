@@ -23,7 +23,7 @@ In the Minkowski space of \(O\), use the two real embeddings and the remaining c
  |r-C\beta^{m+1}|,\ |r'-C\beta^{m+1}|\le a\beta^{m+1},
  \qquad \|\mathbf v\|\le c m .
 \]
-This is the native box assertion in the proof of the binary covering theorem, at its display (5). [Native binary window and its real mesh](../../solved-conjectures/research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md)
+This is the native box assertion in the proof of the binary covering theorem, at its display (5). [Native binary window and its real mesh](../../research/lehmer-mahler-measure/a-single-binary-window-covers-every-small-salem-reduction-at-the-volume-threshold.md)
 
 Fix \(c_0=a\beta/2\) and consider \(v\in O\) with \(|v'|<c_0\). Put \(w=\beta^{-m}v\in O\). In the expanding coordinate \(w\) tends to zero. Its contracting coordinate is \(\beta^m v'\), and its other coordinates have bounded norm because the corresponding embeddings of \(\beta\) have modulus one. The intersection of the box and its translate by \(-w\) thus contains a Euclidean ball whose radius tends to infinity. The full order lattice has finite covering radius, so some \(v_0\in O\) and \(v_0+w\) both lie in the box. Subtract their binary representations and multiply by \(\beta^m\). This gives a signed representation of \(v\) on \([0,2m]\).
 

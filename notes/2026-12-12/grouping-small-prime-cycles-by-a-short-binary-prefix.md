@@ -37,7 +37,7 @@ This works for products and repeated factors. The triple probability is at most 
  I(\log(17/14))>\tfrac16>\log(59/50),
  \qquad \log(17/14)<\tfrac15.
 ```
-For the first inequality use the first two terms of $I(s)=\sum_{j\ge1}v^{2j}/[2j(2j-1)]$ with $v^2=93/289$. The remaining inequalities follow by bounding the exponentials from below by the first three terms of their series. [Binary remainder estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+For the first inequality use the first two terms of $I(s)=\sum_{j\ge1}v^{2j}/[2j(2j-1)]$ with $v^2=93/289$. The remaining inequalities follow by bounding the exponentials from below by the first three terms of their series. [Binary remainder estimate](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 For all sufficiently large $n$, $\sqrt n>k^{3k/2}$. Each group passing the first test has a nonzero prefix difference $W$ which vanishes at all its marks, because an injective prefix has triple probability $4^{-k}$. Remove its initial monomial and normalize its sign. Every irreducible factor of $W$ is monic integral with unit constant coefficient. At each mark choose a factor $Q$ which reduces to zero there. It is noncyclotomic since $\varphi(r)\ge\sqrt{r/2}$ and the order of the mark exceeds $2k^2$. Indeed a reduced root of $\Phi_j$ has order dividing $j$ and $\varphi(j)<k$ implies $j\le2k^2$.
 

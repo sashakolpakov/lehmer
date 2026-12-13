@@ -13,7 +13,7 @@ Let $`Z_\Lambda(z)`$ sum $`z^{|\mathop{\mathrm{supp}}W|}`$ over all ternary zero
             |p_m(z)-p_\square(z)|\le C_r e^{-c_r m}.                    \tag{2}
 ```
 
-The support rate at this specific trinomial is already known to equal its log Mahler measure, with sharper asymptotics from the trinomial Mahler expansions. Equation (1) also controls the entire family of biased Rényi rates. Equation (2) counts all signed returns, including those with several different decompositions into primitive subsums. [Exact support rates at signed trinomials](../../solved-conjectures/research/lehmer-mahler-measure/why-signed-trinomials-attain-the-mahler-rate-for-binary-sums.md) · [Primitive shapes and the cofactor estimate](which-primitive-relations-at-a-trinomial-root-already-hold-as-function-identities.md)
+The support rate at this specific trinomial is already known to equal its log Mahler measure, with sharper asymptotics from the trinomial Mahler expansions. Equation (1) also controls the entire family of biased Rényi rates. Equation (2) counts all signed returns, including those with several different decompositions into primitive subsums. [Exact support rates at signed trinomials](../../research/lehmer-mahler-measure/why-signed-trinomials-attain-the-mahler-rate-for-binary-sums.md) · [Primitive shapes and the cofactor estimate](which-primitive-relations-at-a-trinomial-root-already-hold-as-function-identities.md)
 
 ## How many planar values can merge at one line endpoint
 
@@ -78,4 +78,4 @@ For ordinary binary support write $`Y_N(x)`$ for its number of distinct values a
                   |\ln Y_N(x)-N\mu|\le C(m+N/m^2).                    \tag{5}
 ```
 
-This bound applies at every reducing root under the indicated norm condition. It describes these marks when they exist at the specified prime. For $`m\asymp N^{1/3}`$ it gives an error $`O(N^{1/3})`$ in the unnormalized log count. [Signed-trinomial cases and the support identity](../../solved-conjectures/research/lehmer-mahler-measure/why-signed-trinomials-attain-the-mahler-rate-for-binary-sums.md) · [Duke, Theorem 6, for the all-plus form](https://www.math.ucla.edu/~wdduke/preprints/comb.pdf#page=7) · [Flammang on the other sign choices](https://doi.org/10.1017/S1446788713000633)
+This bound applies at every reducing root under the indicated norm condition. It describes these marks when they exist at the specified prime. For $`m\asymp N^{1/3}`$ it gives an error $`O(N^{1/3})`$ in the unnormalized log count. [Signed-trinomial cases and the support identity](../../research/lehmer-mahler-measure/why-signed-trinomials-attain-the-mahler-rate-for-binary-sums.md) · [Duke, Theorem 6, for the all-plus form](https://www.math.ucla.edu/~wdduke/preprints/comb.pdf#page=7) · [Flammang on the other sign choices](https://doi.org/10.1017/S1446788713000633)

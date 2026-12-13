@@ -24,7 +24,7 @@ we have $|S_m|\le2|A_{s,m}|^2$ at every $y^2\ne1$. Indeed the two readings obtai
                   R_{s,m}\le p/|A_{s,m}|\le 2p/|S_n|^{1/4}.
                   \tag{3}
 ```
-The default covers the singleton case. This proves the forward implication from the ordinary high-order finite-field expansion criterion, with any $\epsilon<\delta/4$ when $|S_n|\ge p^\delta$. The trace case of the support comparison is recorded separately. [Trace support and native fibers](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-of-the-reciprocal-trace-powers.md) · [Finite-field quantifiers](https://github.com/1337isnot1337/solved-conjectures/pull/1319)
+The default covers the singleton case. This proves the forward implication from the ordinary high-order finite-field expansion criterion, with any $\epsilon<\delta/4$ when $|S_n|\ge p^\delta$. The trace case of the support comparison is recorded separately. [Trace support and native fibers](../../research/lehmer-mahler-measure/binary-subset-sums-of-the-reciprocal-trace-powers.md) · [Finite-field quantifiers](https://github.com/1337isnot1337/solved-conjectures/pull/1319)
 
 If Lehmer fails, fix a nontorsion unit $\alpha$ with $H=\ln M(\alpha)<\epsilon\ln2$ and with measure below the plastic number. Smyth's theorem makes its minimal polynomial reciprocal. Write $\iota$ for the field involution taking $\alpha$ to $\alpha^{-1}$. For every word (1),
 ```math

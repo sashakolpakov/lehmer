@@ -100,7 +100,7 @@ For a direct combinatorial bound, let $s$ be the maximum size of a dissociated s
           |S_n(x)|\le \sum_{j=0}^s\binom nj,\qquad
              s\le \log_2((n+1)/P).                                      \tag{12}
 ```
-Thus $-\ln P=o(n)$ implies $s=o(n)$ and hence $\ln|S_n(x)|=o(n)$. This proves (11). [Binary representatives, shattering and the cardinality bound](../../solved-conjectures/research/lehmer-mahler-measure/which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md)
+Thus $-\ln P=o(n)$ implies $s=o(n)$ and hence $\ln|S_n(x)|=o(n)$. This proves (11). [Binary representatives, shattering and the cardinality bound](../../research/lehmer-mahler-measure/which-graph-measures-growth-of-binary-sums-in-a-prime-cycle.md)
 
 In particular the uniform finite-field growth question can equally be phrased as an exponential upper bound on $P$ on the same eligible primes and multipliers. Equation (9) describes what its failure would force at every other translation on the specified interval. It does not assert that the central upper bound holds.
 

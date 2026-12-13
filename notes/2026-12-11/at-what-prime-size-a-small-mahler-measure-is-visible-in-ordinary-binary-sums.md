@@ -35,7 +35,7 @@ For every $`n\ge1`$ there is an absolute constant $`C`$ for which the native sup
  \le nH+d\ln(Cn).                                                        \tag{3}
 ```
 
-Here $`F,F'`$ are independent fair binary words. The known finite native atom bound gives $`I(H)=H+O(H^2)`$ as $`H\downarrow0`$. The two middle inequalities follow from the elementary comparisons of an atom, a collision probability and the support size. [Native largest-atom estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Here $`F,F'`$ are independent fair binary words. The known finite native atom bound gives $`I(H)=H+O(H^2)`$ as $`H\downarrow0`$. The two middle inequalities follow from the elementary comparisons of an atom, a collision probability and the support size. [Native largest-atom estimate](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 For the last inequality put $`R_\sigma=\max(1,|\sigma\alpha|)`$. In the Minkowski embedding each word has coordinates of modulus at most $`nR_\sigma^n`$. Scale each coordinate by $`e^{nH/d}R_\sigma^{-n}`$. The product of these scalings, with each complex place counted twice, is one. Every nonzero difference of algebraic integers has absolute norm at least one, so after scaling some real or complex coordinate of the difference has modulus at least one. Partition the box of real and imaginary parts into cubes of side $`1/3`$. Each cube contains at most one value, and $`(Cn e^{nH/d})^d`$ cubes suffice.
 

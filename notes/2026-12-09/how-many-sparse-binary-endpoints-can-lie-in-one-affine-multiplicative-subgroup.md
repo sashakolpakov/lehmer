@@ -11,7 +11,7 @@ Suppose \(v\) is sufficiently small. At **every** sufficiently large eligible pr
  H\ll v,\qquad d\ll nv\,\frac{\sqrt{\ln L}}{L^{3/2}},\qquad L=\ln(1/v).
                                                                \tag{1}
 \]
-Use the marked irreducible factor in the all-prime inverse and its many-prime degree bound. Its measure is at most that of the entire monic unit polynomial. We keep the same field \(F=\mathbb Q(\alpha)\) and prime place for all subsequent tests. [All-prime inverse, (1)–(2)](../../solved-conjectures/research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md) · [Degree ceiling, (6)](fair-binary-growth-from-several-prime-directions-at-common-precision.md#original-prime-degree-ceiling)
+Use the marked irreducible factor in the all-prime inverse and its many-prime degree bound. Its measure is at most that of the entire monic unit polynomial. We keep the same field \(F=\mathbb Q(\alpha)\) and prime place for all subsequent tests. [All-prime inverse, (1)–(2)](../../research/lehmer-mahler-measure/what-many-simultaneous-power-relations-cost-in-one-binary-word.md) · [Degree ceiling, (6)](fair-binary-growth-from-several-prime-directions-at-common-precision.md#original-prime-degree-ceiling)
 
 For every \(m\mid p-1\), let \(G_m\) be the order-\(m\) subgroup of the multiplicative group. For any \(c\in\mathbb F_p,\ a\in\mathbb F_p^\times\) put
 \[

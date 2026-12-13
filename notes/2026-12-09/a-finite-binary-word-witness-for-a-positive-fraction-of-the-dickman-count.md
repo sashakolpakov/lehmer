@@ -14,7 +14,7 @@ Conversely, any one witness at any finite width forces a positive fraction of ρ
 
 ## Bounding the length of the word
 
-Choose the density-one set to have both the pairwise power equalities and exact preservation of the entire length-n binary partition at each selected lift. In particular |Sₙ(αₐ)|≤p^δ. [Exact native transfer, equation (2)](../../solved-conjectures/research/lehmer-mahler-measure/counting-small-binary-supports-at-a-fixed-positive-exponent.md)
+Choose the density-one set to have both the pairwise power equalities and exact preservation of the entire length-n binary partition at each selected lift. In particular |Sₙ(αₐ)|≤p^δ. [Exact native transfer, equation (2)](../../research/lehmer-mahler-measure/counting-small-binary-supports-at-a-fixed-positive-exponent.md)
 
 Take a sequence of lists reaching the threshold. Use the field K of stable powers of the labels, its degree s, and Tₛ=Cδ ln³(3s) in the consecutive-powers theorem. The bound |A|≤nTₛ/s bounds s at fixed λ,δ,θ. Pass to a subsequence of constant s. For each integer 1≤k≤Tₛ the relevant e=[ℚ(αₐ):K] are distinct divisors of Rk with Rk≤UnTₛ. Apply the interval divisor bound (4) there with 0<e≤n/s. After taking the prime limit and dividing by ρ(1/θ), one gets λ≤Tₛ/s. In particular s≤C₁(δ) λ⁻², since ln³(3s)≪√s. Apply (4) again to e≤λn/(2Tₛ). All k together account for at most (λ/2+o(1))ρ(1/θ)n positions with such an e. On every sufficiently large list of the subsequence one can choose α=αₐ with e>λn/(2Tₛ).
 

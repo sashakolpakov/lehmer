@@ -37,7 +37,7 @@ Indeed the norm of each signed value is at most $n^d\exp((n-1)H)$, whereas $|N\o
 
 For the graph assertion, $U_{P,j}>p^{1-2\theta-\eta}$ throughout the tested range on a slow sequence. Hence edges must come from a native ratio in $\mathbb Q^\times\alpha^{\mathbb Z}$. Conversely any two native endpoints in the same coset have an admissible lag by the proved lag bound and a rational representation below the cutoff by (2). These are exactly the equivalence classes. From one endpoint there are only $O(n(\ln(2n))^4)$ possible lags and $\exp(o(E))$ possible rational factors satisfying (2). This gives the clique-size bound.
 
-The product-height sieve for the powers themselves already gives a related discrepancy test. Here the same arithmetic classification holds at every ratio chosen from the entire signed support and at all tested lags simultaneously. [Product bounds for the original powers](how-evenly-the-short-powers-of-a-slow-multiplier-sample-boxes.md) · [Small rational returns of powers](../../solved-conjectures/research/lehmer-mahler-measure/binary-sum-growth-when-a-power-hits-a-small-rational.md#counting-collisions-at-rational-targets)
+The product-height sieve for the powers themselves already gives a related discrepancy test. Here the same arithmetic classification holds at every ratio chosen from the entire signed support and at all tested lags simultaneously. [Product bounds for the original powers](how-evenly-the-short-powers-of-a-slow-multiplier-sample-boxes.md) · [Small rational returns of powers](../../research/lehmer-mahler-measure/binary-sum-growth-when-a-power-hits-a-small-rational.md#counting-collisions-at-rational-targets)
 
 ## A single intermediate continued-fraction digit statistic
 

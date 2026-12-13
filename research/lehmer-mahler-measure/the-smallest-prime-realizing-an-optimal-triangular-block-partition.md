@@ -39,6 +39,6 @@ Taking $`Y=e^E`$ gives a quantitative bound on the least witness even for a nonm
        1\le\frac{\log p_{\min}(\Pi)}{\log B}
           \le 1+O\!\left(\frac{\log(2t)}t\right).                       \tag{2}
 ```
-Here the notation $`p_{\min}(\Pi)`$ uses the same least-witness definition. The lower bound counts the distinct residue classes. For the upper bound use $`B\ge (D-R-2)^d e^{(n-d)H}`$ and $`R/D=o(1)`$ uniformly. Also $`B\ge(D+1)^d`$ by independence of the first $`d`$ powers. [Finite digit-volume lower bound (5)](the-mahler-infimum-from-one-binary-list-in-a-prime-field.md#a-finite-test-and-its-degree-correction)
+Here the notation $`p_{\min}(\Pi)`$ uses the same least-witness definition. The lower bound counts the distinct residue classes. For the upper bound use $`B\ge (D-R-2)^d e^{(n-d)H}`$ and $`R/D=o(1)`$ uniformly. Also $`B\ge(D+1)^d`$ by independence of the first $`d`$ powers. [Finite digit-volume bound (V)](independent-triangular-blocks-in-one-prime-field-subset-sum-list.md#volume-bounds-for-the-finite-digit-support)
 
 For minimizing partitions, $`E/t^2=H_*+o(1)`$ by the degree estimate. Thus $`Y=e^{\kappa t^2}`$ is admissible in the prime-ideal argument for each fixed $`\kappa>H_*`$. Finally any witness contains an injective product of at least $`\exp(\mu_t t(t+1)/2)`$ residues. This proves the matching lower bound in (1), also when $`H_*=0`$.

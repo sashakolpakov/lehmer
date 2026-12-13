@@ -50,7 +50,7 @@ Let a law on the input words induce the law $`\mu`$ on the native endpoints and 
         u=\sqrt{1-e^{-2H}} .                                            \tag{2}
 ```
 
-Here the native fair peak bound $`e^{-n I(H)}`$ applies in all degrees and signatures. The same exponent in (2) bounds the negative log of the largest observed atom from below. One can use $`H-O(H^3)`$ in place of $`I(H)`$ for support or collision entropy when $`H`$ is small, via the seven-site collision estimate. [Native peak estimate](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Fair collision estimate](../../solved-conjectures/research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md#a-sharp-coefficientwise-moment-bound-for-one-fair-layer)
+Here the native fair peak bound $`e^{-n I(H)}`$ applies in all degrees and signatures. The same exponent in (2) bounds the negative log of the largest observed atom from below. One can use $`H-O(H^3)`$ in place of $`I(H)`$ for support or collision entropy when $`H`$ is small, via the seven-site collision estimate. [Native peak estimate](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Fair collision estimate](../../research/lehmer-mahler-measure/biased-binary-differences-and-the-largest-polynomial-residue-class.md#a-sharp-coefficientwise-moment-bound-for-one-fair-layer)
 
 For one scalar root let $`Q=\ln p`$, $`n=\lceil C_0 Q\rceil`$, and $`d\le\kappa Q/\ln Q`$, with $`C_0,\kappa,H_0`$ fixed. Then uniformly over the reducing primes and the field,
 

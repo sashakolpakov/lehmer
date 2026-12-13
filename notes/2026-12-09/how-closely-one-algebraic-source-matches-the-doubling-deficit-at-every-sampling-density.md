@@ -65,7 +65,7 @@ Suppose \(h\to0\) and \(u_2\le(1+o(1))H\). Then \(h\le u_2\) implies \(\xi=o(H)\
       d\ln(Cn/d)+\tfrac12\max(0,d\ln d-\ln|\operatorname{disc}P|)
         =o(nH),
 \]
-where \(P\) is the minimal polynomial of \(\alpha\) and \(d=\deg P\le n\). The ternary sums are translates of signed sums, so the integral zonotope bound applies before reduction. Without this condition (5) retains the observed term \(u_2-H\). The estimates leave open a positive absolute lower bound for the full binary rate. [Integral zonotope bound (3)](../../solved-conjectures/research/lehmer-mahler-measure/how-long-the-full-binary-partition-lifts-at-a-slow-prime-multiplier.md#when-the-degree-and-discriminant-remove-the-logarithmic-loss)
+where \(P\) is the minimal polynomial of \(\alpha\) and \(d=\deg P\le n\). The ternary sums are translates of signed sums, so the integral zonotope bound applies before reduction. Without this condition (5) retains the observed term \(u_2-H\). The estimates leave open a positive absolute lower bound for the full binary rate. [Integral zonotope bound (3)](../../research/lehmer-mahler-measure/how-long-the-full-binary-partition-lifts-at-a-slow-prime-multiplier.md#when-the-degree-and-discriminant-remove-the-logarithmic-loss)
 
 There is an exact limit under the same observed bound \(u_2\le(1+o(1))H\) if \(nH\to\infty\) and some conjugate \(z\) of the marked source satisfies \(|\ln|z||/H\to1\). Set \(u=\ln2\), \(v=\ln3\) and \(a=v-u\). For each fixed \(\lambda>0\),
 \[

@@ -8,7 +8,7 @@ Take $B=32\lceil\ln(2n)\rceil$, $J=\lceil\log_2(4n)\rceil$ and use
  E_n=\{(2b-1)2^j:1\le b\le B,\ 0\le j\le J\}.
 ```
 
-In fact $E_n$ still recovers every word after erasing every reading on any $B/2$ chains. Any two different words consequently differ on at least $B/2$ of the displayed coordinates for large $n$. The ordinary subsets at these multipliers satisfy $\prod_{e\in E_n}|S_n(x^e)|\ge2^n$. This joint estimate alone leaves the ordinary growth exponent at the prescribed root $x$ open. The construction places the discriminant argument for one long doubling orbit on several disjoint chains, so the largest exponent stays of order $n\ln n$. [The single-orbit discriminant argument](../../solved-conjectures/research/lehmer-mahler-measure/which-binary-words-agree-along-repeated-squaring-at-a-prime.md)
+In fact $E_n$ still recovers every word after erasing every reading on any $B/2$ chains. Any two different words consequently differ on at least $B/2$ of the displayed coordinates for large $n$. The ordinary subsets at these multipliers satisfy $\prod_{e\in E_n}|S_n(x^e)|\ge2^n$. This joint estimate alone leaves the ordinary growth exponent at the prescribed root $x$ open. The construction places the discriminant argument for one long doubling orbit on several disjoint chains, so the largest exponent stays of order $n\ln n$. [The single-orbit discriminant argument](../../research/lehmer-mahler-measure/which-binary-words-agree-along-repeated-squaring-at-a-prime.md)
 
 ## Proof
 

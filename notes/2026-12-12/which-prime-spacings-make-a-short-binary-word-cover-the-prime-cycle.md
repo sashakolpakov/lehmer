@@ -53,7 +53,7 @@ For every $17\le q\le z$ at which the binomial is irreducible, let $F=\mathbb Q(
                      \le \exp(-8m\cdot0.1769).
 ```
 
-Here $H(\omega)=H(u)$, $G$ is increasing, and $G(0.179)\ge0.179-\log(1+2/(\exp(\pi^2e^{-0.358})-1))>0.1769$. [Finite fair-binary collision bound, equation (6)](../../solved-conjectures/research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
+Here $H(\omega)=H(u)$, $G$ is increasing, and $G(0.179)\ge0.179-\log(1+2/(\exp(\pi^2e^{-0.358})-1))>0.1769$. [Finite fair-binary collision bound, equation (6)](../../research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
 
 The product $V$ of the embedding box radii satisfies $\log V\le qd\log(8m)+8mH(\omega)\le1.632m+o(m)$. The discriminant of $P(Z^q)$ has log absolute value $O(qd\log(qd)+qdH(\omega))=o(m)$ by Mahler's discriminant bound. Thus every marked root modulo $p$ gives a degree-one prime ideal for large $p$, and the absolute field discriminant $\Delta_F$ is $X^{o(1)}$. The rectangular additive large sieve bounds the sum of the squared nontrivial Fourier coefficients of the reduced law, over all dyadic primes and their degree-one ideals, by
 
@@ -62,7 +62,7 @@ The product $V$ of the embedding box radii satisfies $\log V\le qd\log(8m)+8mH(\
                         \le X^{\,2-8(0.1769)/(2\log2)+o(1)} .
 ```
 
-After summing over the $\exp(o(m))$ candidates and exponents, the primes with any nontrivial Fourier square sum exceeding $X^{-0.005}$ number $O(X^{0.99})$. At each remaining mark the $16m$-digit law is the convolution of the $8m$-digit law with its nonzero scalar multiple by $w^{8m}$. Cauchy–Schwarz bounds the sum of the absolute values of its nontrivial Fourier coefficients by $X^{-0.005}$. Fourier inversion gives relative pointwise error $O(p^{-0.004})$ and every residue occurs. [Rectangular sieve with field and dimension dependence](../../solved-conjectures/research/lehmer-mahler-measure/simultaneous-pointwise-mixing-at-prime-reductions-of-small-measure-units.md#a-rectangular-large-sieve-with-the-discriminant-visible)
+After summing over the $\exp(o(m))$ candidates and exponents, the primes with any nontrivial Fourier square sum exceeding $X^{-0.005}$ number $O(X^{0.99})$. At each remaining mark the $16m$-digit law is the convolution of the $8m$-digit law with its nonzero scalar multiple by $w^{8m}$. Cauchy–Schwarz bounds the sum of the absolute values of its nontrivial Fourier coefficients by $X^{-0.005}$. Fourier inversion gives relative pointwise error $O(p^{-0.004})$ and every residue occurs. [Rectangular sieve with field and dimension dependence](../../research/lehmer-mahler-measure/simultaneous-pointwise-mixing-at-prime-reductions-of-small-measure-units.md#a-rectangular-large-sieve-with-the-discriminant-visible)
 
 Conversely, if $q$ is coprime to $p-1$ and $u=v^q$ in $K$, reduction of the integral unit $v$ at the marked degree-one ideal gives precisely $w_q$. The same discriminant argument for $P$ ensures that this ideal exists. Now $H(v)=H(u)/q$, and the embedding box at $v$ gives
 
@@ -82,7 +82,7 @@ Take $t=\lfloor8m/k\rfloor$ and use the first $kt$ sites. Split the $k$ residue 
         \le \exp(-etG_2(4H(\alpha))),\qquad
         G_2(s)=s-\log\frac{\Theta(e^{-2s})}{\Theta(1)} .
 ```
-Here $\Theta(a)=\sum_{n\in\mathbb Z}\exp(-2\pi^2an^2)$. Poisson summation shows $G_2$ is increasing, by expressing it as the log ratio of Gaussian sums at variances $1$ and $e^{-2s}$ on the original lattice. Since $H(\alpha)\ge0.179$, the elementary bound $G_2(0.716)\ge0.716-\log(1+2/(\exp(2\pi^2e^{-1.432})-1))>0.698$ applies. Also $et=2m+O(f)$. [Gaussian inequality for convolution powers, equation (6)](../../solved-conjectures/research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
+Here $\Theta(a)=\sum_{n\in\mathbb Z}\exp(-2\pi^2an^2)$. Poisson summation shows $G_2$ is increasing, by expressing it as the log ratio of Gaussian sums at variances $1$ and $e^{-2s}$ on the original lattice. Since $H(\alpha)\ge0.179$, the elementary bound $G_2(0.716)\ge0.716-\log(1+2/(\exp(2\pi^2e^{-1.432})-1))>0.698$ applies. Also $et=2m+O(f)$. [Gaussian inequality for convolution powers, equation (6)](../../research/lehmer-mahler-measure/total-variation-cutoff-at-degree-one-primes-of-a-fixed-algebraic-unit.md#high-fourier-moments-and-disjoint-complete-binary-sums)
 
 The convolution has coordinate box radii at most $16m\max(1,|\sigma\alpha|)^{8m}$ at embedding $\sigma$, so $\log V\le1.632m+o(m)$. Apply the same rectangular sieve to $`\lambda*\lambda`$. The sum of nontrivial fourth powers of the Fourier coefficients of $\lambda$ over the primes and degree-one markings is at most $X^{2-0.698/\log2+o(1)}$. Summing over all four groups and the catalog and excluding fourth-power sums above $X^{-0.002}$ costs $O(X^{0.998})$ primes. Hölder's inequality bounds the sum of the absolute values of the product of the four nontrivial Fourier coefficients by $X^{-0.002}$. Adding the remaining independent digits preserves this bound. Fourier inversion proves the stated uniform estimate.
 

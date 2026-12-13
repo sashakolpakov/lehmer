@@ -92,7 +92,7 @@ At $r=1$, every one of the $2^{mL}$ binary vertices has a distinct endpoint. For
  L=\min\left(\left\lfloor n/m\right\rfloor,              1+\left\lfloor\ln(B-1)/\ln W\right\rfloor\right).
 ```
 
-This gives $\ln Y_n(x)\ge mL\ln2\gg \ln p/\ln(2g)$ when $N>g^2$ and $y\ne-1$. In fact the existing moving-rational-return estimate also bounds the negative log largest atom of the fair binary sum below by a constant times $n\ln(2+\ln(2g))/\ln(2g)$. It applies to the actual return just obtained, with exponent $m\le n$ and $W\le2g$. [Every-prime estimate for a rational power return](../../solved-conjectures/research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md)
+This gives $\ln Y_n(x)\ge mL\ln2\gg \ln p/\ln(2g)$ when $N>g^2$ and $y\ne-1$. In fact the existing moving-rational-return estimate also bounds the negative log largest atom of the fair binary sum below by a constant times $n\ln(2+\ln(2g))/\ln(2g)$. It applies to the actual return just obtained, with exponent $m\le n$ and $W\le2g$. [Every-prime estimate for a rational power return](../../research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md)
 
 ## Allowing holes and repeated digit vectors
 

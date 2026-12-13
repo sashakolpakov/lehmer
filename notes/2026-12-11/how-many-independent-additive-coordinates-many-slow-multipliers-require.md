@@ -35,7 +35,7 @@ One consequence concerns arbitrary binary cubes in the prime field. A translated
  \tag{3}
 ```
 
-retained marks of degree at least $`D`$, uniformly over the cube. The factor $`k+1`$ becomes $`k`$ for an untranslated cube. The limiting upper prime mean of the maximum in (3), divided by $`k+1`$ on the good primes, is at most the finite constant $`\prod_q(1+(q-1)^{-2})`$. Both $`k`$ and $`D`$ can grow with the prime. Earlier bounds for prescribed small volumes gave a rank-dependent $`O(k\ln\ln(3k))`$ ceiling for fixed $`k`$ and sufficiently small rate depending on $`k`$. Here the fixed binary rate may be anywhere in $`\delta<1/2`$ and the high-degree floor is explicit. [Earlier adaptive progression bounds](../../solved-conjectures/research/lehmer-mahler-measure/adaptive-arithmetic-progressions-and-rational-dependence-of-small-binary-support-multipliers.md)
+retained marks of degree at least $`D`$, uniformly over the cube. The factor $`k+1`$ becomes $`k`$ for an untranslated cube. The limiting upper prime mean of the maximum in (3), divided by $`k+1`$ on the good primes, is at most the finite constant $`\prod_q(1+(q-1)^{-2})`$. Both $`k`$ and $`D`$ can grow with the prime. Earlier bounds for prescribed small volumes gave a rank-dependent $`O(k\ln\ln(3k))`$ ceiling for fixed $`k`$ and sufficiently small rate depending on $`k`$. Here the fixed binary rate may be anywhere in $`\delta<1/2`$ and the high-degree floor is explicit. [Earlier adaptive progression bounds](../../research/lehmer-mahler-measure/adaptive-arithmetic-progressions-and-rational-dependence-of-small-binary-support-multipliers.md)
 
 ## Additive relations lift together
 

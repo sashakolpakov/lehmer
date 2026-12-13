@@ -61,7 +61,7 @@ For the lower bound use $1-\cos\theta\ge2\theta^2/\pi^2$, and put $a^2=4t/\pi^2$
  \int \exp\!\left[-\tfrac12a^2\sum_{i\lt m}\theta_i^2\right]d\xi
  \le\left(\frac{D_{\sqrt r\,a e^{-rH}}}{D_{\sqrt r\,a}}\right)^{m/r}.       \tag{4}
 ```
-Indeed use the stabilized progressions $k=r[\mathbb Q(\beta):\mathbb Q(\beta^k)]$, apply Hölder over the $r$ groups, majorize the unwrapped Gaussian by the true characteristic function with parameter $`\sqrt r\,a`$, and use the reflected lattice bound on each progression. Dropping its nonnegative rank contribution gives (4). [Progression decomposition and Gaussian lattice estimate](../../solved-conjectures/research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
+Indeed use the stabilized progressions $k=r[\mathbb Q(\beta):\mathbb Q(\beta^k)]$, apply Hölder over the $r$ groups, majorize the unwrapped Gaussian by the true characteristic function with parameter $`\sqrt r\,a`$, and use the reflected lattice bound on each progression. Dropping its nonnegative rank contribution gives (4). [Progression decomposition and Gaussian lattice estimate](../../research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
 
 As $Q_m(t)$ is at most the integral in (4), the case $r=1$ and Poisson summation show $G(t)\to H$ as $t\to\infty$. It follows that
 ```math

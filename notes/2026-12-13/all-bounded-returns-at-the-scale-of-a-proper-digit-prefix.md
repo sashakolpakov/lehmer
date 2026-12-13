@@ -16,7 +16,7 @@ It suffices to work at $S/n$ below a sufficiently small absolute constant. At ev
 ```math
  m\ln(b+1)\le (m-1)H+d\big(\ln(b+1)+\tfrac12\ln m+O(1)\big)+O(1).
 ```
-In particular $`d\ge(1-o(1))D_*`$ uniformly under these assumptions, because $m=o(n)$ and $H$ is bounded. [Measured rank and the order cutoff](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#the-order-cutoff-in-terms-of-the-rank) · [Packing the proper prefix in the embedding space](binary-growth-from-translates-of-a-proper-digit-prefix.md#a-further-lower-bound-from-the-order-of-the-multiplier)
+In particular $`d\ge(1-o(1))D_*`$ uniformly under these assumptions, because $m=o(n)$ and $H$ is bounded. [Measured rank and the order cutoff](../../research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md#the-order-cutoff-in-terms-of-the-rank) · [Packing the proper prefix in the embedding space](binary-growth-from-translates-of-a-proper-digit-prefix.md#a-further-lower-bound-from-the-order-of-the-multiplier)
 
 There are two alternatives. If $F(\alpha)\ne0$, the nonzero integral norm is divisible by $p$ and
 ```math
@@ -39,7 +39,7 @@ Zero coefficients outside each polynomial's range are understood. At all suffici
 ```math
  \frac Sn\gg_C \min\left(1,\ \frac1{\ln(2K)+E/n},                                \frac{D_*}{E B^2}\right).                     \tag{4}
 ```
-Indeed if any relation is accidental at $\alpha$, (2) proves the middle bound. Otherwise all the polynomials are multiples of $P$ and the cyclotomic case is excluded as above. The native coefficient-correlation theorem on the list $\sqrt{u_\nu}F_\nu$ gives $H\ge d/(81 E B^2)$. For a single return the same argument gives the last bound with $B$ replaced by $`\|F\|_1/\|F\|_\infty`$, with native constant $1/64$. [Coefficient correlation bounds for every multiple and every family](../../solved-conjectures/research/lehmer-mahler-measure/a-coefficient-correlation-bound-for-every-multiple-of-a-small-measure-factor.md)
+Indeed if any relation is accidental at $\alpha$, (2) proves the middle bound. Otherwise all the polynomials are multiples of $P$ and the cyclotomic case is excluded as above. The native coefficient-correlation theorem on the list $\sqrt{u_\nu}F_\nu$ gives $H\ge d/(81 E B^2)$. For a single return the same argument gives the last bound with $B$ replaced by $`\|F\|_1/\|F\|_\infty`$, with native constant $1/64$. [Coefficient correlation bounds for every multiple and every family](../../research/lehmer-mahler-measure/a-coefficient-correlation-bound-for-every-multiple-of-a-small-measure-factor.md)
 
 In particular when $b=\lceil n^A\rceil$ and $E=O(m)$, along a hypothetical sequence with $S/n\to0$ every family consisting of native returns must have $B\gg\sqrt{n/S}$. An accidental relation must have $`\|F\|_1\ge\exp(c n/S)`$ by (2). Thus a certificate can use cancellations across many dense relations; the outstanding step is forcing such a family from small full-word support.
 

@@ -7,7 +7,7 @@ Along any such sequence with \(s\to0\), every fixed \(0<c<(\ln2)^2\) gives the f
   \ln\frac{|khS|}{|hS|}
   \ \ge\ d\ln k-O\!\left(d\,\frac{s\ln(2h/s)}{h}\right).              \tag{1}
 \]
-In particular \(|2S|\ge 2^{d-o(d)}|S|\). The bound uses the measured cardinalities at a single width. The known lower bound from reserving any one basis is \((3/2)^d\). [Single-basis estimate](../../solved-conjectures/research/lehmer-mahler-measure/bounded-binary-doubling-recovers-every-native-quinary-relation.md#the-degree-cost-of-doubling)
+In particular \(|2S|\ge 2^{d-o(d)}|S|\). The bound uses the measured cardinalities at a single width. The known lower bound from reserving any one basis is \((3/2)^d\). [Single-basis estimate](../../research/lehmer-mahler-measure/bounded-binary-doubling-recovers-every-native-quinary-relation.md#the-degree-cost-of-doubling)
 
 There are explicit holes as well. Suppose \(j\ge d\) and the binary partition is Freiman-isomorphic to its native partition through order \(K\). For integers \(m\ge2,\ h\ge1\) with \(m<p\) and \(m(h+1)-1\le K\), the \(m^d\) sets
 \[
@@ -17,7 +17,7 @@ are pairwise disjoint. Thus every nonzero translate displayed in (2) misses the 
 
 ## Removing one basis and retaining almost all the volume radius
 
-Consider a list in a free abelian group of rank \(d\), with \(L\ge1\) disjoint blocks each forming an integral basis. Let \(A\) be its binary support, of cardinality \(Y\). Some basis block has complement with support \(U\) satisfying \(|U|\ge Y^{1-1/L}\). Indeed, choose the lexicographically first binary representative at each endpoint, uniformly over the endpoints. On restriction to a set of sites its representative is still the first for its partial sum. The complements of the \(L\) basis blocks cover every site at least \(L-1\) times. Shearer's inequality gives \((L-1)\ln Y\le\sum_B\ln |S_{B^c}|\). This deletion estimate holds also for lists in a finite group and for blocks of any prescribed size. [Fractional covers of binary sumsets](../../solved-conjectures/research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md#support-size-and-dissociation)
+Consider a list in a free abelian group of rank \(d\), with \(L\ge1\) disjoint blocks each forming an integral basis. Let \(A\) be its binary support, of cardinality \(Y\). Some basis block has complement with support \(U\) satisfying \(|U|\ge Y^{1-1/L}\). Indeed, choose the lexicographically first binary representative at each endpoint, uniformly over the endpoints. On restriction to a set of sites its representative is still the first for its partial sum. The complements of the \(L\) basis blocks cover every site at least \(L-1\) times. Shearer's inequality gives \((L-1)\ln Y\le\sum_B\ln |S_{B^c}|\). This deletion estimate holds also for lists in a finite group and for blocks of any prescribed size. [Fractional covers of binary sumsets](../../research/lehmer-mahler-measure/binary-subset-sums-on-arbitrary-masks-of-geometric-powers.md#support-size-and-dissociation)
 
 Let \(C\) be the binary cube of the selected basis, so that \(A=U+C\). In this basis, adding the half-open unit cell to any finite integer set gives volume equal to cardinality. The sum of the thickenings of two finite sets \(V,U\) lies in \(V+U+C+[0,1)^d\). Brunn–Minkowski gives \(|V+U+C|^{1/d}\ge |V|^{1/d}+|U|^{1/d}\). Applying this \(k-1\) times, starting with \(V=A\), gives
 \[

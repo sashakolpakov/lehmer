@@ -11,7 +11,7 @@ For ordinary bits there is a stronger statement. Write $s_m=m^{-1}\log |S_{m,1}|
                        \ge \delta\log(1+e^{-s_m})
                        \ge \delta\log(3/2).                              \tag{2}
 ```
-The native dissociation theorem gives $\delta\ge \tfrac1{10}\min(1,\log M(\beta)/(2\log64))$. Thus (2) gives a uniform constant times $\min(1,\log M(\beta))$ across all characteristic-zero binary word lengths. It also applies at a prime mark wherever its width-$`2m`$ binary partition lifts exactly. [Periodic dissociated powers](../../solved-conjectures/research/lehmer-mahler-measure/periodic-dissociated-powers-and-the-mahler-gap.md)
+The native dissociation theorem gives $\delta\ge \tfrac1{10}\min(1,\log M(\beta)/(2\log64))$. Thus (2) gives a uniform constant times $\min(1,\log M(\beta))$ across all characteristic-zero binary word lengths. It also applies at a prime mark wherever its width-$`2m`$ binary partition lifts exactly. [Periodic dissociated powers](../../research/lehmer-mahler-measure/periodic-dissociated-powers-and-the-mahler-gap.md)
 
 ## A quotient that counts the extra output classes
 

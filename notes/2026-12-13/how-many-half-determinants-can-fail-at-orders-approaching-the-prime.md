@@ -19,7 +19,7 @@ For each $`k`$ take $`V=\lceil(2X)^{(1-2/k)/k}\rceil`$. If $`k`$ independent uni
      J^k(2V+1)^k D^k(1+kV)\,O(1)/S .
 ```
 
-Its logarithm is at most $`(1+1/k)(1-2/k)S+C_1 k S/\ln S+O(k\ln S)`$. For $`k\le 2c\sqrt{\ln S}`$ with $`c`$ sufficiently small this is at most $`S-S/(2k)`$. Summing over all these integers $`k`$ costs $`o(X/\ln X)`$ primes. At every remaining prime the chosen lifts in any one tested subgroup span a space of rank less than $`k`$ modulo torsion. [Subgroup norm sieve](../../solved-conjectures/research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md#a-sieve-for-independent-algebraic-generators)
+Its logarithm is at most $`(1+1/k)(1-2/k)S+C_1 k S/\ln S+O(k\ln S)`$. For $`k\le 2c\sqrt{\ln S}`$ with $`c`$ sufficiently small this is at most $`S-S/(2k)`$. Summing over all these integers $`k`$ costs $`o(X/\ln X)`$ primes. At every remaining prime the chosen lifts in any one tested subgroup span a space of rank less than $`k`$ modulo torsion. [Subgroup norm sieve](../../research/lehmer-mahler-measure/exceptional-binary-generators-in-a-subgroup-of-prescribed-size.md#a-sieve-for-independent-algebraic-generators)
 
 ## Tracking the rank in the exact-order count
 
@@ -30,7 +30,7 @@ The bounded-rank exact-order argument counts the reductions of all units of degr
       \ge (2d)^{-s}\,[1050s^5\ln(3(2d)^s)]^{-s^2(s+1)^2}.
 ```
 
-Counting lattice points in the height ball gives at most $`(s+1)!2^s((\ln2)/d)^s/\prod_i\lambda_i`$ classes modulo torsion. Consequently this count is at most $`(C_2 k^6\ln(3d))^{C_3 k^4}`$. For each occupied class the torsion estimate in the bounded-rank proof allows $`O((\ln(3d))^{12})`$ possible seeds. Each seed contributes at most $`D/d`$ reductions of one prescribed order, uniformly over all the allowed root exponents. None of the constants in these last two steps depends on $`k`$. [Stable fields, allowed torsion and exact-order fibers](../../solved-conjectures/research/lehmer-mahler-measure/bounded-multiplicative-rank-gives-a-linear-count-at-one-exact-order.md) · [Amoroso and Viada, Corollary 1.6](https://ems.press/content/serial-article-files/43285#page=5)
+Counting lattice points in the height ball gives at most $`(s+1)!2^s((\ln2)/d)^s/\prod_i\lambda_i`$ classes modulo torsion. Consequently this count is at most $`(C_2 k^6\ln(3d))^{C_3 k^4}`$. For each occupied class the torsion estimate in the bounded-rank proof allows $`O((\ln(3d))^{12})`$ possible seeds. Each seed contributes at most $`D/d`$ reductions of one prescribed order, uniformly over all the allowed root exponents. None of the constants in these last two steps depends on $`k`$. [Stable fields, allowed torsion and exact-order fibers](../../research/lehmer-mahler-measure/bounded-multiplicative-rank-gives-a-linear-count-at-one-exact-order.md) · [Amoroso and Viada, Corollary 1.6](https://ems.press/content/serial-article-files/43285#page=5)
 
 Put $`d=2^j`$ and enlarge the absolute constant in $`T=C_4 k^4`$. Summing the counts gives at most $`D(C_5 k^6)^T\sum_{j\ge0}2^{-j}(j+2)^T`$ reductions. By maximizing $`2^{-j/2}(j+2)^T`$ before summing the remaining geometric series, the last sum is at most $`(C_6(T+1))^{T+1}`$. This proves (1). At a shrinking exponent distance $`\delta`$ from one take $`k=\max(5,\lceil 2/\delta\rceil)`$. The first specialization follows from $`k^4\ln(2k)=o(\ln Q)`$. Taking $`k`$ of order $`\sqrt{\ln Q}`$ proves the second.
 

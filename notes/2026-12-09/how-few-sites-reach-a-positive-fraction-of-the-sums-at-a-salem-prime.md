@@ -20,7 +20,7 @@ Write \(u=d-2\) and \(k=\lceil m/s\rceil\). The power \(\gamma=\beta^s\) is Sale
              \exp[mH-C_1d\ln(2d)](1+k)^u
 \]
 
-distinct sums, allowing \(k=0\) directly. All these sums have real coordinates in \([0,C_2\beta^m)\) with an absolute \(C_2\), by summing the geometric series and using \(\gamma>2^{1/6}\). [Degree-uniform count, (1)](../../solved-conjectures/research/lehmer-mahler-measure/a-degree-uniform-count-for-binary-sums-at-every-width-of-a-small-salem-number.md)
+distinct sums, allowing \(k=0\) directly. All these sums have real coordinates in \([0,C_2\beta^m)\) with an absolute \(C_2\), by summing the geometric series and using \(\gamma>2^{1/6}\). [Degree-uniform count, (1)](../../research/lehmer-mahler-measure/a-degree-uniform-count-for-binary-sums-at-every-width-of-a-small-salem-number.md)
 
 The second list has \(b=\lceil(n-m)/R\rceil\ge1\) sites. Before multiplication by \(\beta^m\), its weights are powers of \(\lambda=\beta^R\le2\). The real subset sums have consecutive gaps at most one. Inductively their translates of \([0,1]\) cover the full interval from zero to \(1+\sum_{j<b}\lambda^j\), since \(\lambda^i\le1+\sum_{j<i}\lambda^j\). Their range is at least \(\lambda^{b-1}\ge\beta^{n-m}/2\). Greedily selecting sums separated by more than \(C_2\) gives at least \(c\beta^{n-m}\) sums, using the gap bound at each selection. After scaling, their translates of the first list have disjoint real intervals. Consequently
 

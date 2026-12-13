@@ -81,7 +81,7 @@ Here the pairs may be spread over arbitrarily many fibers. For example \(K_{p,m}
 
 The ramification weight in (4) can be attained. Take \(P(T)=T^4-3T^3+T^2-3T+1\), so the trace variable \(w=T+T^{-1}\) satisfies \(w^2-3w-1=0\). Its roots lie in \((2,\infty)\) and \((-1,0)\). The discriminant \(w^2-4\) is negative at the latter real embedding, proving irreducibility of the quadratic extension and giving a degree-four Salem number. Modulo three, \(P=(T-1)^2(T+1)^2\). The two double roots have the same square, so (4)'s primewise argument predicts divisibility of the index by nine. In fact the powered polynomial is \(G(Y)=Y^4-7Y^3-15Y^2-7Y+1\), obtained by \(G(T^2)=P(T)P(-T)\). The absolute ratio of their discriminants is \(81\), giving exactly nine for the index.
 
-For comparison, local power orders can agree across growing ranges of primes and powers in an explicit Salem family. [Simultaneous equality of local power orders](when-many-local-power-orders-agree-at-one-salem-number.md) · [Related bounds for repeated residues at powers of the residue characteristic](../../solved-conjectures/research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md)
+For comparison, local power orders can agree across growing ranges of primes and powers in an explicit Salem family. [Simultaneous equality of local power orders](when-many-local-power-orders-agree-at-one-salem-number.md) · [Related bounds for repeated residues at powers of the residue characteristic](../../research/lehmer-mahler-measure/ramified-residue-multiplicities-in-prime-power-order-indices.md)
 
 ## An exact lift for binary relations shared across a coset
 
@@ -125,7 +125,7 @@ A multiplier \(x\) for which the family vanishes throughout \(x\mu_m\) must sati
 \]
 By (8), the same \(\log_2(k+1)\) bounds the **total number of exceptional pairs \((p,x)\)** over all odd primes \(2^{n-1}<p\le2^n\) with \(m\mid p-1\), for the specified family. Each exceptional fiber contributes at most \(m\) multipliers and each degree of \(E_p\) costs more than \((n-1)\ln2\). This bound is independent of the number of signed relations being tested. In particular when their component polynomials are coprime over \(\mathbb Q\), it bounds the entire set of multipliers supporting the prescribed shared returns. At \(m=1\), a fixed coprime family of signed words on \(n\) sites has at most \(\log_2 n\) common-root pairs across the entire range of \(n\)-bit primes. For a collection of \(B\) such families, a union bound gives \(B\log_2 n\). Controlling how many different collision families a slow multiplier can require is a further problem.
 
-For comparison, shorter prefixes and sufficiently large fibers also admit lifting theorems for an individual multiplier. [Lifting binary fibers at a single multiplier](../../solved-conjectures/research/lehmer-mahler-measure/lifting-small-geometric-binary-fibers-at-every-prime.md)
+For comparison, shorter prefixes and sufficiently large fibers also admit lifting theorems for an individual multiplier. [Lifting binary fibers at a single multiplier](../../research/lehmer-mahler-measure/lifting-small-geometric-binary-fibers-at-every-prime.md)
 
 ## How a small observed support reduces the required stride
 
@@ -133,7 +133,7 @@ Fix \(0<\delta<1\) and \(\eta>0\). Suppose every signed return at \(x\) persists
 \[
                           m\ge(1+\eta)\delta\log_2 n.                     \tag{9}
 \]
-Moreover \(I(\ln M(F))\le\delta\ln2\), where \(I\) is the increasing lower bound on the binary support rate at an algebraic unit, with \(I(h)\to\ln2\) as \(h\to\infty\). Thus (9) yields a bound on the height of the lifted factor from the observed growth rate. [Binary atom bound and its rate function](../../solved-conjectures/research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+Moreover \(I(\ln M(F))\le\delta\ln2\), where \(I\) is the increasing lower bound on the binary support rate at an algebraic unit, with \(I(h)\to\ln2\) as \(h\to\infty\). Thus (9) yields a bound on the height of the lifted factor from the observed growth rate. [Binary atom bound and its rate function](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 Indeed, write \(S_j(y)\) for the binary subset sums of the first \(j\) powers of \(y=x^m\). Partition the word into its \(m\) exponent classes of lengths \(L_i\in\{\lfloor n/m\rfloor,\lceil n/m\rceil\}\). Evaluation at \(x\) is injective on the tuples of their endpoints: equality at \(x\) persists on the whole coset, and the invertible evaluation matrix forces equality separately on every class. Thus
 \[

@@ -50,7 +50,7 @@ If $`\gamma=r>1`$ is real, one can take $`d_t=0`$ throughout by projecting along
  \frac{|U_k|}{Y_n}\asymp_\beta\frac{|E_k|}{Y_n}
  \asymp_\beta r^{-k}\left(\frac{1+n-k}{1+n}\right)^{[{\mathbb Q}(\beta):{\mathbb Q}]-2}.
 ```
-Here the known Salem count is used for $`1<r<\sqrt2`$. [Ordinary Salem subset-sum theorem](../../solved-conjectures/research/lehmer-mahler-measure/how-many-binary-subset-sums-does-a-small-salem-number-have.md)
+Here the known Salem count is used for $`1<r<\sqrt2`$. [Ordinary Salem subset-sum theorem](../../research/lehmer-mahler-measure/how-many-binary-subset-sums-does-a-small-salem-number-have.md)
 
 ## A finite list of schedules and a counting consequence
 
