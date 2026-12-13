@@ -4,17 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
-The present approach counts sums of distinct powers in the cyclic group of prime order. At width $n=\lceil\log_2 p\rceil$, choose a multiplier of order at least $n$ and retain a set of exponent positions. For a prescribed $t=t(n)$ tending to infinity with $t=o(n)$, ask how many of those positions one can keep while all sums of exactly $t$ powers are distinct.
+In the additive cyclic group of prime order $p$, put $n=\lceil\log_2 p\rceil$ and $a=\lfloor\log_2 n\rfloor$. For a multiplier $x$ of order at least $n$, choose positions among $1,x,\ldots,x^{a-1}$. Give each nonempty subset $S$ of the retained positions weight $2^{-|S|}$, and add the weights separately for each residue reached by its sum.
 
-* A positive fraction of positions, uniformly over the eligible multipliers outside a density-zero set of primes, would give the Mahler gap. The criterion also allows up to $K^t$ representations per sum for an absolute constant $K$. [One-cardinality criterion and its quantifiers](notes/2026-12-13/testing-ordinary-subset-sums-at-one-arbitrarily-slowly-growing-cardinality.md)
-* For the powers of **every nontorsion algebraic unit**, at every width, one can retain at least $n/(1+256t^2\ln(2t))$ positions on which all $t$-element subsets have distinct sums. This fraction tends to zero with $t$. The desired uniform positive fraction for growing $t$ remains open. [Periodic masks and the proof of the bound](notes/2026-12-13/periodic-masks-of-polynomial-density-with-no-short-signed-relations.md)
-* If the algebraic number has a positive real conjugate $\beta>1$, each sum of $t$ distinct powers has at most $(\beta/(\beta-1))^{t-1}$ representations, for **any** finite set of exponent positions. The bound also transfers to the original prime-field width at reductions of a fixed unit of Mahler measure below two. Its dependence on $\beta$ matters when $\beta$ approaches one. [Largest-fiber bound and the size-biased counting identity](notes/2026-12-13/positive-real-conjugates-bound-the-largest-ordinary-subset-fiber.md)
+* **The open question** is whether one can keep a fixed positive fraction of these $a$ positions while every residue has total weight at most one, for every sufficiently large prime and every eligible multiplier. This would prove Lehmer’s conjecture, and the converse holds. At a given prime the exact worst fraction can be computed in deterministic time polynomial in $\log p$. [Every-prime criterion and finite computation](notes/2026-12-13/a-local-weighted-subset-test-on-arbitrarily-short-prime-power-prefixes.md)
+* On the full logarithmic-width list one can instead test sums of one prescribed size $t\to\infty$, $t=o(n)$, allowing $K^t$ representations per target. Its optimal density has an exact formula. Each fixed algebraic unit admits some finite $K$ that retains at least half the positions at every width. One finite $K$ that works uniformly across all units would give the gap. [Optimal density and the order of the quantifiers](notes/2026-12-13/the-exact-density-of-masks-with-exponentially-bounded-ordinary-subset-fibers.md)
+* If exact uniqueness of $t$-element sums is required, a periodic selection for every nontorsion algebraic unit retains at least $n/(1+256t^2\ln(2t))$ positions. At positive real conjugates a separate counting identity bounds the largest multiplicity. The critical multiplicity base at the golden ratio is exactly two. [Periodic masks](notes/2026-12-13/periodic-masks-of-polynomial-density-with-no-short-signed-relations.md) · [Size-biased counting](notes/2026-12-13/positive-real-conjugates-bound-the-largest-ordinary-subset-fiber.md) · [Exact threshold and radical extensions](notes/2026-12-13/when-the-empty-word-has-maximal-mass-in-a-biased-power-sum.md)
 
 The [December 13 working notes](notes/2026-12-13/) contain the latest developments. The [research index](research/lehmer-mahler-measure/README.md) covers the earlier algebraic, geometric, dynamical and finite-group approaches. The [dated notebooks](notes/) retain earlier versions and their verification programs. The [recovered experiments](legacy-scratch/) include early manuscripts, numerical witnesses and their source files.
 
-## Reproducing two finite calculations
+## Reproducing the finite calculations
 
-Run these commands from the repository root with Python 3.
+To count every eligible multiplier of the 127-bit Mersenne prime by its largest passing mask, run the census from the repository root. The script declares its python-flint dependency for uv.
+
+```sh
+uv run notes/2026-12-13/verify_local_weighted_prime_prefix.py 170141183460469231731687303715884105727
+```
+
+Two earlier calculations use Python 3 and its standard library.
 
 ```sh
 python3 notes/2026-12-13/verify_minimal_five_term_patterns_at_lehmers_unit.py
