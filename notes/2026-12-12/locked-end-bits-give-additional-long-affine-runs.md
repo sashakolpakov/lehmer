@@ -1,0 +1,19 @@
+# Locked end bits give additional long runs on ordinary endpoints
+
+Take $x\ne0$ in a field and let $A_n$ be the distinct binary subset sums of $1,x,\ldots,x^{n-1}$, including zero. Fix $2\le j\le n+1$. For $`a,b\in\{0,1\}`$ consider the single affine step on $A_n$ given by
+```math
+                      T_{ab}(z)=xz+a-bx^n ,
+```
+killed at an exit. Put $k=n-j+3$. Every mark has $|A_{j-2}|$ canonical starts of $k$ consecutive vertices for this step. They are exactly the values which can be represented by a width-$`n`$ word with all its last $k-1$ bits equal to $b$. All starts counted below stay in the **ordinary** vertex set through every one of the $k-1$ steps.
+
+For a width-$`j`$ endpoint $t$, let $C(t)$ denote the possible ordered pairs of its lowest and highest bits over its binary representations. Let $E_{ab}(j)$ count endpoints where $a$ occurs as a lowest bit and $b$ occurs as a highest bit, but $(a,b)\notin C(t)$. Then at least $E_{ab}(j)$ starts in addition to the entire canonical family survive the prescribed steps. In particular, if $R_j$ counts those endpoints for which $C(t)$ consists of the two diagonally opposite pairs, at least one of the four graphs has $R_j/2$ additional starts. The steps $(0,0)$ and $(1,1)$ are interchanged by complementing all bits, as are $(0,1)$ and $(1,0)$, so just two oriented graphs suffice to count the possibilities.
+
+Indeed take such an endpoint $t=a+xu=v+bx^{j-1}$, where $u,v\in A_{j-1}$. Set
+```math
+       z=u+b\sum_{j-1\le i\lt n}x^i .
+```
+Here $z$ has an ordinary representation, and $T_{ab}(z)=v+b\sum_{j-1\le i<n}x^i$. The first step has recoded the initial $j-1$ sites. At all the next $n-j+1$ steps when this number is nonnegative one may remove an available high $b$ bit and insert a low $a$ bit. This proves survival for $j\le n+1$ (at $j=n+1$ the first step alone suffices). Distinct choices of $t$ produce distinct starts. If a resulting start were canonical, then $u=w+bx^{j-2}$ with $w\in A_{j-2}$, giving both bits $(a,b)$ in the same representation of $t$. Each diagonally locked endpoint supplies exactly two missing corners with both coordinates present. Pigeonholing the four maps proves the bound. More precisely, summing $E_{ab}(j)$ over the four corners gives $2R_j$ plus the number of width-$`j`$ endpoints with exactly three possible corners.
+
+At natural width on a sequence of large-order prime marks with $\log |A_n|=o(n)$ and $`\mathop{\mathrm{ord}}(x)>p^{1/3}`$, the locked-endpoint counting theorem supplies a width $j\to\infty$ satisfying $j\le(1+o(1))\log_2 |A_n|$ and $R_j=2^{j-o(j)}$. Its argument at $\lceil\log_2 p\rceil$ applies also at floor width (or use the ceiling list and note that the certified $j=o(n)$ eventually fits). Thus some single prescribed affine step has at least $2^{j-o(j)}$ *additional* starts of $n-j+3$ consecutive vertices. In one case complementing all bits turns the step into ordinary multiplication by $x$. The other case uses $xz+1$ or its complement $xz-x^n$. The width $j$ can be much shorter than $n/2$, so this does not prove the required uniform exponent gain in the pure multiplication graph. [Locked endpoints at a short width, equation (5)](../2026-12-09/which-shorter-binary-sums-must-require-a-replacement-of-the-entire-interval.md) · [Four labelled affine moves on the ordinary set](../2026-12-09/the-escape-rate-of-a-sliding-binary-window.md)
+
+If $j$ is even, at least one of the two pure multiplication graphs for $x$ and $-x$ has at least $R_j/2$ additional starts. The maps on width-$`j`$ binary words which complement the odd sites translate $A_j(-x)$ onto $A_j(x)$. They preserve the lowest bit and flip the highest one for even $j$. At least half of all locks therefore have missing $(0,0)$ at one of these marks. Apply the construction there with $a=b=0$.

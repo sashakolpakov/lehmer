@@ -1,0 +1,46 @@
+# How many binary endpoints have bounded nontrivial multiplicity?
+
+Let \(x\ne0\) in \(\mathbb F_p\), and let \(m_n(y)\) count the binary words of length \(n\) with sum \(y\) on \(1,x,\ldots,x^{n-1}\). Put
+\[
+ V=\mathbb Q^n / \operatorname{span}_{\mathbb Q}
+   \{w\in\{-1,0,1\}^n:\textstyle\sum_i w_ix^i=0\pmod p\},
+ \qquad u_i=[e_i].
+\]
+Choose \(2\le r\le\dim V\). Let \(h\) be the maximum number of the listed columns, counted by index, in a subspace of \(V\) of dimension less than \(r\). These parameters use the actual modular binary equalities. The same proof applies to an algebraic power list with \(V=\mathbb Q(\alpha)\) and \(u_i=\alpha^i\).
+
+Suppose a signed relation has \(K\ge2\) nonzero sites and span \(L\), its largest exponent minus its smallest. For every \(k\ge1\) such that \(k(K-1)<r\) and \(n-L\ge2kK^2\), the number of distinct residues \(y\) with \(2^k\le m_n(y)\le2^h\) is at least
+\[
+ c_{r,k}\left(\frac{n-L}{h}\right)^k
+           \left(\frac n h\right)^{r-k(K-1)-1}.                 \tag{1}
+\]
+In particular, for \(L\le n/2\) the bound is \(\gg_{r,k}(n/h)^{r-1-k(K-2)}\) once \(n\ge4kK^2\). A completed flat of rank \(f\) containing \(h_F\) listed sites gives the sharper upper bound \(2^{h_F-f}\) on each fiber counted on it. The construction uses exact simultaneous switches on \(k\) disjoint copies of the original relation.
+
+## The count at an individual prime
+
+Project the real span of the columns generically to rank \(r\), preserving the independence of each independent set of at most \(r\) columns. Such a map avoids finitely many proper algebraic sets. Every true modular equality gives equality of the projected vectors. Consequently distinct projected sums distinguish true residues, and the entire true fiber of a word is contained in its projected fiber.
+
+Place \(k\) disjoint translates of the relation in the physical interval. There are \(n-L\) possible starts for each, and each previously placed copy forbids at most \(K^2\) starts. Multiplying by powers of \(x\) preserves the modular relation. Let \(F\) be the span of all the projected sites used. It has dimension \(f\le k(K-1)<r\). Independence preservation ensures that all sites in \(F\) span a space of the same dimension before projection. In particular \(h_F\le h\). Each start puts the first site of its translate in \(F\), so at most \(h^k\) ordered choices yield the same \(F\). This gives \(\gg_k((n-L)/h)^k\) different flats.
+
+For completeness, each flat gives \(\gg_r(n/h)^{r-f-1}\) different exposed faces of the zonotope \(Z=\sum_{i<n}[0,u_i]\) after projection. Work in the quotient of dimension \(D=r-f\) by \(F\). A proper span contains at most \(h\) original sites, including those already in \(F\). For \(D=1\), or \(h\ge n/2\), one chamber suffices up to a constant depending on \(r\). Otherwise there are at least \((n/2)^{D-1}\) ordered independent choices of \(D-1\) normals, since a proper current span excludes at most \(h\) sites from the next choice. Dividing by \(h^{D-1}\) bounds below the number of their distinct hyperplane spans. Choose a generic vector \(v\) in none of these spans. The affine chart of linear forms \(a(v)=1\) has a distinct arrangement vertex annihilating each such span. It has at least as many chambers as vertices, including when the intersections are multiple. Indeed take one generic linear objective. At each vertex choose \(D-1\) independent active normals, orient them so that the objective is a strictly positive combination of their restrictions, and take an adjacent chamber in that orthant. The vertex is the unique minimum on its closure. Different vertices therefore give different chambers. Different chambers expose different faces parallel to \(F\), with all bits outside \(F\) fixed by its signs.
+
+Inside each face choose the templated equality independently in all \(k\) copies, fixing the other sites in \(F\) arbitrarily. The resulting \(2^k\) words share their true endpoint. The average over their binary vectors has coordinate \(1/2\) on every used site. Those columns span \(F\), so its image contains a relative neighborhood of the chosen point in the face when the averaged coordinates vary in the cube. Thus the common point lies in the relative interior of that face. Relative interiors distinguish the points even across different flats. Every representation fixes the outside bits; fixing also the values at all but \(f\) independent columns of \(F\) leaves at most one possible choice. This proves the upper multiplicity bound and (1).
+
+For a native number with \(r\) conjugates whose pairwise ratios are nontorsion, \(h\le C_r\) independently of the degree and all the exponents. A subspace of rank less than \(r\) supplies a complex linear equation on these \(r\) evaluations. At every zero of the resulting exponential sum select a minimal vanishing subsum, then divide by one of its terms. Its normalized powers lie in a multiplicative group of rank at most one. Distinct exponents give distinct solutions since the conjugate ratios are nontorsion. The uniform bound for nondegenerate solutions, summed over the possible subsums, proves the assertion. This corollary transfers whenever the original binary partition lifts. The bound (1) itself requires no such assumption at a prime. [Evertse, Schlickewei and Schmidt, Theorem 1.1](https://arxiv.org/abs/math/0409604) · [Singleton words in the same power lists](how-many-ordinary-binary-words-are-isolated-at-a-slow-prime.md)
+
+## Exact multiplicities in growing degree
+
+Let \(d\ge3\), and let \(\alpha>1\) be the real root of \(T^d-T-1\). For every \(n\ge2d-1\) and \(1\le k\le\lfloor d/3\rfloor\),
+\[
+ \#\{y:m_n(y)=2^k\}\ \ge\ 2^{d-2k}\binom{d-2k}{k}.             \tag{2}
+\]
+The powers \(1,\ldots,\alpha^{d-1}\) form an integral basis of the order \(\mathbb Z[\alpha]\) by Selmer's irreducibility theorem. Multiplication by \(\alpha\) rotates their indices cyclically and adds coordinate 1 whenever coordinate \(d-1\) was present. All coefficients of the powers stay nonnegative. Their supports are cyclic intervals of nondecreasing length. After rotation an added site 1 is adjacent to the site 0 already present. The first \(d\) columns are the basis vectors \(e_i\), the next \(d-1\) are \(e_i+e_{i+1}\) for \(0\le i\le d-2\), and the column at exponent \(2d-1\) has three sites. [Selmer, *On the irreducibility of certain trinomials*](https://doi.org/10.7146/math.scand.a-10478) · [Earlier two-block calculation for this family](../../solved-conjectures/research/lehmer-mahler-measure/independent-binary-bit-masks-after-a-full-power-basis.md)
+
+Reserve coordinate \(d-1\) and choose \(k\) adjacent pairs among \(0,\ldots,d-2\), with at least one vacant coordinate between successive pairs. Subtracting \(2(i-1)\) from the \(i\)-th ordered start gives exactly \(\binom{d-2k}k\) choices. Their coordinate span contains just the \(3k\) columns from these pairs, since every other later support has at least three cyclically consecutive sites. Its zonotope is a product of \(k\) planar hexagons. In each the center \(e_i+e_{i+1}\) has exactly the two indicated representations. Modulo the chosen flat, the remaining coordinate basis vectors are independent. Their arbitrary strict signs can be extended to a generic linear form, yielding at least \(2^{d-2k}\) different exposed faces. Their product centers are in the relative interiors, proving (2).
+
+There is a width-dependent lower bound at multiplicity two. For every \(n>d\),
+\[
+                    \#\{y:m_n(y)=2\}\ \ge\ (n-d)2^{d-2}.         \tag{3}
+\]
+Use all planes \(\alpha^t\operatorname{span}_{\mathbb Q}(1,\alpha)\), \(0\le t<n-d\). The nonnegative powers in the unshifted plane have exponents exactly \(0,1,d\), by the support description above. These planes are distinct because equality with a nonzero positive shift would put two consecutive powers starting at that shift in the unshifted plane. Each negative power in the plane is \(a+b\alpha\) with integral coordinates, since \(\alpha\) is a unit in its order. Its value belongs to \((0,1)\), hence \(a,b\) are nonzero and of opposite signs, with \(|a-b|\ge2\). In a translated plane orient these additional bits to maximize the functional \(a-b\) in the unshifted coordinates. Changing any of them loses at least two. The basic three columns together take \(a-b\) values only in \(\{-1,0,1\}\), and their double center has value zero. Thus that translated center has exactly two representations in the full face. As before it is a relative interior point. Each of the \(n-d\) planes supplies at least \(2^{d-2}\) faces.
+
+At any prime \(p\) and any root \(x\) of this trinomial, the entire binary partition lifts if \(n^d3^{(n-1)/2}<p\). Indeed the norm of any nonzero signed word at \(\alpha\) is at most \(n^d M(T^d-T-1)^{n-1}\), and Jensen and Parseval give \(M\le\sqrt3\). A modular collision outside the native partition would require that nonzero integer norm to be divisible by \(p\). In particular at \(n=\lceil\log_2 p\rceil\) both exact-multiplicity bounds apply at every such root whenever \(d\ln n\le(n-1)\ln(2/\sqrt3)\) and their displayed width requirements hold. This prime statement is conditional only on the indicated root existing. The unrestricted exponential lower bound remains open.

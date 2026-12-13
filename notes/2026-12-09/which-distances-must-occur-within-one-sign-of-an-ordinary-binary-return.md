@@ -1,0 +1,63 @@
+# Which distances must occur within one sign of an ordinary binary return?
+
+Fix $n$ and a list $1,y,\ldots,y^{n-1}$ in a field. Write $S_n(y)$ for its ordinary binary subset sums. A return is a nonzero vector $w\in\{-1,0,1\}^n$ with $\sum_i w_i y^i=0$. A set $D$ of positive integer distances covers the returns if each return has two indices at a distance in $D$ on which its coefficients have the same nonzero sign. Write $k_n(y)$ for the minimum cardinality of such a set, with value zero when there are no returns and infinity when no cover exists. At an odd prime and a multiplier of order at least $n$, two powers cannot be equal; a pair of opposite powers has equal rather than opposite signs in its two-term return. Thus every return has a same-sign pair and the minimum is finite. The test uses only the powers in the given interval.
+
+For $k\ge0$ define $r_k>1$ by $r_k^k(r_k-1)=1$. Then
+$$
+ |S_n(y)|\ \ge\ r_{k_n(y)}^n
+$$
+whenever $k_n(y)$ is finite. For a fixed Salem number $1<\beta<2$ the minimum is **exact**, for every sufficiently large $n$:
+$$
+ k_n(\beta)=\left\lceil\frac{\ln(1/(\beta-1))}{\ln\beta}\right\rceil.
+$$
+The same formula holds at every sufficiently large prime reduction of this fixed number at width $n=\lfloor\log_2 p\rfloor$. For example the minimum for Lehmer's Salem number is eleven. In particular a finite-field bound on the number of distances needed, uniform over the multipliers of order above $p^{1/3}$ on a density-one set of primes, would give a uniform positive ordinary support exponent. Such a bound is open. [Related finite-field criterion, Theorem 4](https://arxiv.org/pdf/1810.13363#page=3)
+
+## The finite counting inequality
+
+Call a set of sites admissible if it contains no pair whose distance belongs to $D$. The map from admissible sets to their binary sums is injective exactly when $D$ covers the returns. In one direction, the positive and negative sites of a collision between two admissible sets are both admissible. In the other direction, the two sign sets of an uncovered return give an actual collision between admissible sets. This equivalence holds for arbitrary weights in an abelian group.
+
+On any $m$ sites, the graph joining pairs at one of $k$ prescribed distances has at least $r_k^m$ independent sets. Remove the greatest site. Subsets omitting it use the remaining $m-1$ sites; those including it can choose freely from the independent sets among at least $m-1-k$ remaining sites. Induction and $r_k^{-1}+r_k^{-k-1}=1$ prove the bound, with the empty set counted once when the estimated remaining size is negative. On consecutive sites the distances $1,\ldots,k$ give precisely the recurrence $I_m=I_{m-1}+I_{m-k-1}$ for $m>k$; hence the rate $\ln r_k$ is optimal as a function of $k$. In particular if $s=n^{-1}\ln |S_n(y)|>0$, every cover has at least $\ln(1/(e^s-1))/s$ distances. If there are only $L$ signed patterns up to translation and global sign that account for all primitive returns, a single same-sign distance from each pattern suffices whenever each has such a pair. Every return contains a conformal primitive subreturn. Thus the same lower bound applies to $L$.
+
+## A matching cover at a positive real expanding place
+
+Put $h=\ln\beta$ for $1<\beta<2$ and let $K=\lceil\ln(1/(\beta-1))/h\rceil$. Normalize a return by its largest power and make that coefficient positive. If all negative sites have pair distances outside $1,\ldots,K$, their normalized total weight is strictly less than
+$$
+ \frac{\beta^{-1}}{1-\beta^{-(K+1)}}\le1 .
+$$
+The strict inequality from the finite tail also handles equality in the last comparison. Those sites cannot supply even the leading positive term. Hence $1,\ldots,K$ always cover the returns, with a pair on the sign opposite the highest coefficient.
+
+Suppose now that $\beta$ is an algebraic integer of degree $d$ with Mahler measure $M(\beta)=\beta$. All its binary endpoints lie in conjugate boxes whose real or complex radii are at most $n\max(1,|\sigma\beta|)^{n-1}$. Partition real and imaginary components into intervals of length $1/3$. Two different endpoints in one box would have a nonzero integer difference norm of absolute value below one. This gives $|S_n(\beta)|\le(8n)^d\beta^{n-1}$. For every integer $k<K$ we have $r_k>\beta$. In particular
+$$
+ n(\ln r_k-h)>d\ln(8n)
+$$
+rules out **every** choice of $k$ distances at that width, even when the choices depend on $n$. Combining the upper and lower bounds gives the exact formula above. It holds as well for the stronger requirement that the pair belong to the sign opposite the leading coefficient. For a varying such source with $h\downarrow0$ and $d\ln(8n)=o(nh)$, one obtains $k_n(\beta)\sim\ln(1/h)/h$, without taking a width limit separately for each source.
+
+For Lehmer's degree-ten Salem number one can take every $n\ge100000$. Its defining root lies between $1.17628$ and $1.17629$. The upper endpoint satisfies $1.17629^{10}(1.17629-1)<1$, and the lower satisfies $1.17628^{11}(1.17628-1)>1$. Moreover $r_{10}>1.18$, since $1.18^{10}(1.18-1)<1$. At $n=100000$ one has $n\ln(1.18/1.17629)>10\ln(8n)$; the difference of the two sides is increasing thereafter. Thus the ten-distance obstruction holds simultaneously for all possible choices of ten distances. At every sufficiently large width and for each $j=1,\ldots,K$, some primitive return has a negative pair at distance $j$ and no negative pair at any other distance through $K$, after making the leading sign positive. To see this, omit $j$ from the contiguous cover. There is then a return with both sign sets avoiding all the remaining distances. Its conformal primitive subreturn containing its leading site still has this property and must contain a negative pair at distance $j$. [Lehmer's Salem polynomial](https://www.math.fsu.edu/~hironaka/papers/salem.pdf)
+
+For a root $y$ of the minimal polynomial modulo $p$, every ordinary return at $\beta$ is a return at $y$. Conversely a nonzero native endpoint difference has norm at most $n^d\beta^{n-1}$, so $n^d\beta^{n-1}<p$ transfers every return in both directions. Since $\beta<2$, the natural width of every sufficiently large reducing prime works for each fixed source.
+
+## Expanding modulus and separated residue classes
+
+For a possibly nonreal conjugate of modulus $R>1$, a cover is supplied by $1,\ldots,k$ whenever $R^{-k}\le(R-1)/2$. Indeed consider a candidate nonzero return with both sign sets $(k+1)$-separated. Normalize its leading term to have modulus one. If both signs occur, let the largest opposite-sign term have modulus $u\le1/R$. Their difference has modulus at least $1-u$. The sum of the moduli of the remaining terms is strictly less than $(1+u)q/(1-q)$, with $q=R^{-(k+1)}$ (the finite geometric series gives strictness). The displayed condition gives $2q\le1-1/R\le1-u$, so cancellation is impossible. With just one sign, its tail has modulus at most $q/(1-q)<1$. This argument also applies to an inside conjugate after reversing the sites and replacing its modulus by its reciprocal. Thus along units with $H=\ln M\downarrow0$, $d\ln(8n)=o(nH)$, and maximal absolute logarithmic modulus $h$ with $h/H\to1$, the two-sided covering number is asymptotic to $\ln(1/H)/H$. Here the box estimate uses $e^{(n-1)H}$.
+
+There is also a finite identity which allows the distances themselves to be large. Write $\gamma^m=\beta$, and suppose the $m$ residue-class sums on the given width add injectively as a tuple of lane endpoints. Then
+$$
+ k_n(\gamma)=k_{\lceil n/m\rceil}(\beta).
+$$
+Indeed a return has a nontrivial return in at least one lane, and a cover for the longest lane times $m$ supplies a cover in the full word. Conversely restrict every return test to a longest lane. The only useful distances there are the multiples of $m$, and after dividing them by $m$ they must cover that lane. Consequently every cardinality-minimizing full cover consists entirely of multiples of $m$, when the minimum is finite. Injective addition is automatic for a radical with field degree $[\mathbb Q(\gamma):\mathbb Q(\beta)]=m$, by independence of $1,\ldots,\gamma^{m-1}$ over $\mathbb Q(\beta)$. The finite identity itself also applies directly in a prime field whenever its lane test holds.
+
+## A fixed ten distances suffice for the transfer to algebraic units
+
+There is a density-one set of primes with the following property at $n=\lfloor\log_2p\rfloor$. For every multiplier $y$ of order above $p^{1/3}$, either $D_0=\{1,\ldots,10\}$ already covers every return, or there is a nontorsion algebraic unit $\alpha$ reducing to $y$ for which **every** set of extra distances $E$ passes exactly the same test:
+$$
+ D_0\cup E\text{ covers the returns at }y
+ \quad\Longleftrightarrow\quad
+ D_0\cup E\text{ covers the returns at }\alpha.
+$$
+In particular $k_n(\alpha)\le k_n(y)\le k_n(\alpha)+10$. The transfer applies even when the unrestricted binary support is large.
+
+To prove this work on $X\le p\le2X$ with $N=\lfloor\log_2(2X)\rfloor$. Make a list of all nonzero signed polynomials of width at most $N$ whose positive and negative supports each avoid the distances $1,\ldots,10$. Strip initial powers of the variable and make each polynomial monic. The number of admissible binary supports is $O(r_{10}^N)$ by the consecutive-distance recurrence. Hence the list of signed polynomials has size $O(r_{10}^{2N})$, and the number of distinct monic irreducible factors over the integers is $O(Nr_{10}^{2N})$. Their constant coefficients are units. A factor of a signed polynomial has Mahler measure at most $N$, by the supremum bound on the unit circle and multiplicativity. Its coefficients therefore have absolute values at most $2^N N$ by the elementary-symmetric-function bounds. For each pair of distinct irreducible factors its resultant is a nonzero integer with log absolute value $O(N^2+N\ln(2N))$, by the Sylvester matrix and Hadamard's inequality. The number of dyadic primes dividing any such resultant is at most $r_{10}^{4N}$ times a polynomial in $N$. This is $O(X^{1-\epsilon})$ for some fixed $\epsilon>0$, since $(2^{1/4})^{10}(2^{1/4}-1)>1$ gives $r_{10}^4<2$ (absorb the logarithmic factors by decreasing $\epsilon$).
+
+At all remaining primes, two different factors on the list have no common root modulo $p$. If $D_0$ fails, a listed polynomial vanishes at $y$. Choose its unique irreducible factor $P$ that does so. All listed polynomials vanishing at $y$ are exactly those divisible by $P$, including when one restricts the list back to the actual width $n$. The chosen factor cannot be cyclotomic: the order $t$ of a root of a reduction of $\Phi_m$ divides $m$, while $m\le 2\varphi(m)^2\le 2N^2$ is too small. The elementary totient bound follows on multiplying its prime-power factors. Take any complex root $\alpha$ of $P$. All returns with each sign set admissible for $D_0$ therefore coincide at the two sources. This proves the test for every $E$ at once. Every native return also transfers forward without a sparsity restriction, giving the lower comparison. Summing the exceptional-prime estimates on dyads gives the density-one statement.
+
+Consequently the existence of an absolute bound on $k_n(y)$ in the indicated prime range is equivalent to the existence of an absolute bound, uniform over nontorsion algebraic units, on the number of distances needed to cover their returns of **all** widths. For the converse to the transfer just proved, fix a unit $\alpha$. A positive density of primes split completely in its normal closure by Chebotarev. Among primes in $[X,2X]$, those at which some reduction of $\alpha$ has order at most $(2X)^{1/3}$ divide the product of the nonzero integer norms of $\alpha^j-1$ for $j\le(2X)^{1/3}$. Its log is $O_\alpha(X^{2/3})$ by the conjugate bound. Thus arbitrarily large primes remain where the hypothesized uniform cover works and $\alpha$ has a high-order reduction. Restricting to any fixed native width gives the same uniform bound there. Finally the family of all subsets of the positive integers of size at most that bound is compact in the product topology. Covering a fixed finite return is a closed cylinder condition, and every finite collection of returns fits in a single width. The finite-intersection property supplies one cover for all widths at this $\alpha$. For a uniform native bound $K$, comparison of $r_K^n$ with the conjugate-box upper bound $(8n)^d M(\alpha)^{n-1}$ at each fixed unit and passage to the width limit give $M(\alpha)\ge r_K>1$. Nonunits of positive measure with nonunit leading or constant coefficient have measure at least two. This proves the implication to Lehmer's gap directly. The converse remains undetermined.

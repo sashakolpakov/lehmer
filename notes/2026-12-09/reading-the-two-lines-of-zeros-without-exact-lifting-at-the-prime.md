@@ -1,0 +1,30 @@
+# Reading the two lines of zeros without exact lifting at the prime
+
+Let \(p\) be an odd prime, \(n=\lceil\log_2p\rceil\), and \(x\) a multiplier of order above \(\sqrt p\). Write \(nv\) for minus the logarithm of the probability that two independent fair binary words have the same sum at \(x\). Let \(P_x(t)\) be the even signed-return polynomial on these \(n\) sites. When \(v\) is small there is a single marked nontorsion algebraic unit \(\alpha\), supplied by the projection theorem below, such that simultaneously at every real \(0\le t\le1/2\),
+\[
+         0\le \ln P_x(t)-\ln P_\alpha(t)\le O(n e^{-c/v}).              \tag{1}
+\]
+The same comparison holds for the full signed-return polynomial. The real parameter runs over the entire physical interval; the algebraic source is chosen once, at fair bias.
+
+For a sequence with \(v\to0\), suppose that this source has a real conjugate of absolute value \(e^h\) or \(e^{-h}\), where \(h/v\to1\). At these very prime words, possibly with extra modular returns,
+\[
+   \frac1{nv}\ln|P_x(vw)|\ \longrightarrow\ (2|\Re w|-1)_+
+       \quad\text{in }L^1_{\mathrm{loc}}(\mathbb C),\qquad
+   \frac{\#\{P_x(z)=0:\ |z|\le Rv\}}{nv}
+        \ \longrightarrow\ \frac4\pi\sqrt{(R^2-1/4)_+}.                \tag{2}
+\]
+Zeros are counted with multiplicity. The limiting measure has density \(1/\pi\) per unit length on each line \(\Re w=\pm1/2\). For the reference \(F(r)=(2/\pi)\arctan(2r)\), the largest outer radius \(r\le1/2\) for which the annulus \(r/2<|z|\le r\) misses at least half of \(n(F(r)-F(r/2))\), taking the supremum, is \((2/\sqrt{15}+o(1))v\).
+
+## How much merging prime endpoints can change the real polynomial
+
+A projected-lattice bound on the full binary cube gives a marked source with at most \(J\) distinct native binary endpoints above any one prime endpoint, where \(\ln J\le K n(1+w)e^{-2w}\) and \(w=c_0/u\). Here \(u\le v\) is minus the normalized log of the heaviest fair endpoint. Reduction sends each native endpoint to its indicated prime endpoint. Including the parity of the number of selected sites in both endpoint labels preserves the bound: within one prime sum and fixed parity, each possible native sum supplies at most one label. [Count over one prime fiber](../../solved-conjectures/research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#the-prime-and-the-original-endpoint-probabilities)
+
+Give each bit probability \(q\in[0,1/2]\) of being one. The differences of two independent such words have signed digit probabilities proportional to \(1,t,t\), with \(t=q(1-q)/(1-2q(1-q))\). These activities run through \([0,1/2]\). The probability of meeting in the group augmented by parity is exactly \(P(t)/(1+2t)^n\), since the parity of a difference word equals its number of occupied sites modulo two. In any merged fiber, the sum of squared probabilities can only increase and increases by a factor at most \(J\), by Cauchy–Schwarz on its at most \(J\) native labels. This proves (1). Dropping parity gives the full-polynomial assertion. The argument uses only the maximum number of labels in a fiber and applies to biased and nonidentical independent bits as well.
+
+## Obtaining a limiting count on this original word
+
+A native real conjugate \(-e^h\) gives exactly the same signed-return polynomials as \(e^h\) by flipping signs at the odd positions. Reversing the order of all positions also preserves them and exchanges \(e^{-h}\) with \(e^h\). Thus the real block estimate applies in every listed case. At \(t=Cv\), for fixed \(C>0\), it gives the upper limit \((2C-1)_+\) for \(\ln P_x(Cv)/(nv)\) using (1). Its block remainder vanishes since \(nh/\ln(1/h)\to\infty\). Indeed the all-prime dissociated rank estimate gives \(v\gg(\ln\ln n/\ln n)^3\) at this order: convolving with a dissociated sublist bounds the heaviest fair atom by the reciprocal of the number of its binary words. [Block estimate at a real conjugate](where-the-first-extensive-zeros-appear-at-a-small-salem-number.md#the-block-estimate-at-one-real-embedding) · [All-prime rank bound](how-small-binary-rank-prevents-any-extra-return-at-the-original-prime.md#comparing-every-word-by-its-norm)
+
+The prime fair collision exponent with parity lies between \(nv\) and \(nv+\ln2\), by dividing each endpoint into at most two parity classes. The nonnegative Fourier comparison for \(0\le t\le1/2\) then gives \(P_x(t)\ge(1+2t)^n e^{-nv}/2\), as well as \(P_x(t)\ge1\). These match the upper bound on the real axis. For \(w\) in a bounded complex disk, the product in Fourier inversion gives \(|P_x(vw)|\le P_x(v\Re w)\exp[O(nv^2|\Im w|^2)]\). On the three regions where \((2|\Re w|-1)_+\) is harmonic, the real values attain the limiting upper bound. Subharmonic compactness and the maximum principle give (2), as in the native proof. Its disk estimate at \(r/v\to\infty\) uses the **prime** fair exponent including parity and gives relative annulus count tending to one. This yields the stated sharp outer radius. [Full-plane argument and outer-radius computation, (5)–(6)](where-the-first-extensive-zeros-appear-at-a-small-salem-number.md#the-full-zero-distribution-at-radius-proportional-to-h)
+
+The upper estimate alone gives \(o(nh)\) zeros in \(|z|\le ch\) for every fixed \(c<1/2\) whenever \(h\asymp v\) at these real conjugates. It follows by (1), the real block estimate and Jensen at any intermediate radius below \(h/2\). The two-line equality uses the stronger \(h/v\to1\). More generally the inner-disk conclusion only requires \(\ln J=o(nh)\), \(h\to0\), and \(\ln(1/h)=o(nh)\). A sufficient criterion for the full two-line law is \(\ln\max_\sigma|\sigma\alpha|\sim v\). The source theorem bounds \(\ln M(\alpha)\le (1+o(1))v\); a nonreal conjugate attaining that maximum would contribute twice its log modulus to the measure. Thus a real conjugate automatically attains the required scale. Both statements allow growing degrees and extra modular collisions. Whether every slow prime word admits a source of this real type, or a comparable bound from its other conjugates, remains open.

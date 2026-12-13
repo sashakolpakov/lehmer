@@ -1,0 +1,27 @@
+# A twelve-site switch on both critical reading curves
+
+For $k\ge4$ let $q_k+q_k^k=1$, $0<q_k<1$, and $\lambda_k=1/q_k$. There is an ordinary binary substitution of width $4k+1$ using six sites on each side. It preserves both the $q_k$ and $\lambda_k$ readings. At any prime mark $y$ of order greater than $2k$ the substitution changes its modular reading unless $1-y-y^k=0$ or $1+y^{k-1}-y^k=0$. The weight is independent of $k$. An alternative whose positive side is $k$-separated also exists for every $k\ge3$. [Separated switch](a-separated-binary-switch-that-preserves-both-critical-readings.md)
+
+The bivariate identity is
+```math
+  D(X,Z)=(1-X-Z)(XZ-X-Z)(X-Z)(1+X)(1+Z)=A(X,Z)-A(Z,X),
+```
+where
+```math
+               A(X,Z)=X^4+X^3Z^2+X^3Z+X^2 Z^4+X^2Z+Z^2.
+```
+Thus $D$ is signed and its positive support consists of $(4,0),(3,2),(3,1),(2,4),(2,1),(0,2)$, with their transposes giving the negative support. Specialize $X=T$, $Z=T^k$ and remove the common initial factor $T^2$. All twelve sites are distinct if $k>4$ because their first coordinates vary by at most four. At $k=4$ their positive site indices before removing $T^2$ are $4,11,7,18,6,8$ and the negative indices are $16,14,13,12,9,2$, also disjoint. After the shift the first site is zero and the last is $4k$. The specialized first factor vanishes at $q_k$, the second at $\lambda_k$. If $y\ne0$ is a root of one of the last three factors, its order divides $k-1$, $2$, or $2k$.
+
+For $k=3$ the separated switch of width 14 in the linked note serves the same purpose, with auxiliary roots of order at most 12. At $k=2$ the two readings determine **every** ordinary word at a fixed width. Indeed if a signed difference vanishes at $q=1/\varphi$ and at $\varphi$, conjugation of the quadratic roots gives vanishing also at $-q$ and $-\varphi$. Its even and odd parts then both vanish when evaluated in base $\varphi^2>2$, impossible for a nonzero signed polynomial by leading-term domination. At $k=1$ the dyadic reading itself is injective.
+
+## Transfer into one exact joint fiber
+
+Let $n=\lfloor\log_2 p\rfloor>4k$ and suppose the chosen switch $V(T)=D(T,T^k)/T^2$ has $V(y)\ne0$. Write $b=4k$ and $B$ for its support. Translates at start sites whose nonzero differences avoid $B-B$ have disjoint support. The bivariate difference set of the twelve listed positive and negative sites has 48 nonzero pairs, so at most 24 positive offsets are forbidden after specialization. Scan the possible starts $0,\ldots,n-b-1$ from left to right, retaining a start if its template support avoids the supports previously retained. Call the resulting fixed mask $I$. Every skipped site is a retained site plus one of the 24 forbidden positive offsets. Thus at most 25 translates of $I$ cover the entire start interval.
+
+Independently choose the positive or the negative half at each site of $I$. These are ordinary binary words with a fixed common pair of exact readings at $q_k$ and $\lambda_k$, determined by $k,n$ before selecting the prime multiplier. Their modular values form a translate of $V(y) S_I(y)$. If $K_m(y)$ denotes the ordinary binary support on the first $m$ sites, cover the $n-b$ starts by the 25 translates and assign each site to one containing translate. Each part of the cover contributes at most $|S_I(y)|$ distinct sums after removing its nonzero common power of $y$. It follows that this one fixed joint fiber yields at least $K_{n-b}(y)^{1/25}$ different $y$-values at every eligible $y$. This retains a fixed fraction of the logarithmic support throughout $4k\le(1-\eta)n$, since $K_n\le K_{n-b}^{\lceil n/(n-b)\rceil}$. The identity alone imposes no unconditional positive exponent on the original support.
+
+There is a sharper transfer for large $k$. The linear map $(a,b)\mapsto a+4b\bmod13$ is injective on all twelve sites, as direct substitution shows. For each $j\bmod k$, write a possible start as $t=j+a+kc$ with $0\le a<k$. Keep $0\le a<k-4$ and color by $a+4c\bmod13$. Two conflicting starts give a difference $\alpha+k\gamma$ between template sites with $|\alpha|\le4$. Since the kept $a$ coordinates differ by less than $k-4$, their difference must equal $\alpha$ without a carry, forcing different colors.
+
+All $13k$ masks together cover each start exactly $k-4$ times. Take one lexicographically least binary representative per value on the entire interval of starts. Each restriction to a mask is a least representative for its restricted sum, since replacing it by a smaller one would preserve the full value and decrease the representative. Apply Shearer's entropy inequality to a uniform representative to obtain $\ln K_{n-b}\le (k-4)^{-1}\sum_M\ln |S_M|$, where $S_M$ denotes the prime support on the mask. Thus for $k>4$ one common pair of readings has at least $K_{n-b}^{(1-4/k)/13}$ different modular readings. The exponent $1/25$ is available at every $k\ge4$.
+
+At the cost of an additional $13k$ sites the stronger asymptotic bound likewise uses one fiber fixed in advance. Take on the integers the one periodic mask $I_0$ obtained from $j=0$ and color zero. It has period $13k$ and exactly $k-4$ occupied positions per period. Set $I=I_0\cap[0,n-b)$ and use its single background. On the interval $[0,n-b-13k)$ use the restrictions of $I_0-j$ for $0\le j<13k$. Each maps into $I$ on shifting by $j$, so its support has size at most $|S_I(y)|$. Each site occurs $k-4$ times, giving $|S_I(y)|\ge K_{n-b-13k}(y)^{(1-4/k)/13}$ whenever $n>b+13k$. This is particularly effective for $k\to\infty$ with $k=o(n)$.

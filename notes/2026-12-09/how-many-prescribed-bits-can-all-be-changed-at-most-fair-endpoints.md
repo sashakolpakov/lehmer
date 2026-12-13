@@ -1,0 +1,24 @@
+# How many prescribed bits can all be changed at most fair endpoints
+
+Let \(1,x,\ldots,x^{n-1}\) be the list of powers in a prime field, \(x\ne0\), and let \(E=-\ln\Pr(S=S')\), for two independent ordinary fair binary sums. There are absolute constants \(c,C>0\) with the following property. Put \(m=\lfloor c n/E\rfloor\). Whenever \(m\) is sufficiently large, choose in advance a pool \(J\) of at most \(\exp(cm)\) sites and draw up to \(\exp(cm)\) independent ordinary fair words. With probability at least \(1-Ce^{-cm}\), all of the following hold at once.
+
+Choose any of the sampled words. Inside \(J\) prescribe the bits on **any** set of up to \(cm\) sites, even after looking at all the sampled endpoints and words. There is a representation of the same endpoint with these bits. For each fixed choice of sites one can arrange all bit assignments by disjoint switches from the sampled word. The changes outside the chosen sites can also avoid any further prescribed set of up to \(cm\) sites disjoint from them. The constants in the bounds for pool size, allowed sites, and failure probability can all be decreased to the same absolute \(c\).
+
+In particular an initial segment of order \(n/E\) can be prescribed arbitrarily at one ordinary endpoint with failure probability at most \(C\exp(-c'n/E)\). This is a statement about feasibility of all bit assignments simultaneously under ordinary fair endpoint sampling. It also applies to prescribed nonconsecutive or two-ended masks. The supports of the switches may depend on the word.
+
+## Reserving sites after the word is known
+
+Let \(d_0\) be the largest number of sites on which all binary sums are distinct. Conditioning on complementary sites shows that every endpoint has mass at most \(2^{-d_0}\), hence \(d_0\le E/\ln2\). Take \(M=\lfloor n/(2A d_0)\rfloor\), \(A=2^{20}\), and \(\theta=1/(2M)\). Assign independent random labels to every site, with probability \(\theta\) for each of \(M\) colors and total remaining probability \(1/2\) for unused sites. The labels may be shared by all sampled words.
+
+Fix one site \(i\) and one sampled word. For each color ignore site \(i\) in evaluating that color. Let \(T\) be the other sites of that color and \(Z_T\) the sum of the sampled bits there. Call the color usable if both \(Z_T+x^i\) and \(Z_T-x^i\) are attainable by the same color sites. The probability a color is unusable is less than \(2^{-12}\) for large \(M\). More explicitly the Bernoulli-mask entropy bound gives
+\[
+ \Pr(\text{a color fails for }i)\le
+      \frac{4d_0}{n\theta\ln2}\big(1+\ln(1+n\theta/d_0)\big).
+\]
+It applies to each fixed site including the first and last. The argument averages the mutual information increment of adding the site over an independent \(\theta\)-mask, uses shift invariance and submodularity of binary-sum entropy, and bounds support on the mask via its dissociated rank. The original fixed-target proof and the constants are in its equations (3) and (4). [Entropy of a sampled mask and both signs of a repair](a-whole-ball-of-signed-power-sums-inside-one-original-binary-reserve.md#information-about-each-target-in-a-sampled-reserve)
+
+A failed color is a decreasing event in the indicators of its available oriented bit flips. At one site at most one oriented color occurs, and these categorical indicators are negatively associated. The property persists under independent products over sites. Thus any specified \(j\) colors fail with probability at most \(2^{-12j}\). A union bound shows that at least \(7M/8\) colors are usable for this site and word except with probability \(2^{-M/2}\). Apply the union bound over the pool and sampled words. By decreasing \(c\), with the stated probability every requested site and word has this many usable colors. Existence of the switches is a property of the sampled words, so averaging out the auxiliary labels gives the same lower bound on its probability. One may also fix a choice of labels with that lower bound in the word experiment.
+
+After choosing the target sites and the further forbidden sites, discard every color meeting either set, losing at most \(2cm\) colors. For the targets in turn choose distinct remaining usable colors. Change the target bit and compensate its value in its own color by the appropriate signed change. Each target together with its color is disjoint from all the other switches, and no forbidden digit is touched. Since \(M\gg n/E\), the indicated budgets leave room for each greedy choice.
+
+This also supplies a direct inverse. If a fixed positive proportion of fair endpoints fail to admit some assignment on a predetermined \(b\)-site mask, then \(E\gg n/b\) with a constant depending on that proportion (for bounded \(n/E\) this is immediate). A uniform positive rate \(E\gg n\) would follow if such a failure could be forced on a bounded-size mask for the required multipliers. Whether this happens on the required prime sets is open.

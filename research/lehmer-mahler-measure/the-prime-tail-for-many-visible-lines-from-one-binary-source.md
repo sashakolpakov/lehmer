@@ -1,0 +1,51 @@
+# The prime tail for many visible lines from one binary source
+
+For a prime $`p`$, put $`L=\lfloor\log_2p\rfloor+1`$ and $`m=\lfloor\log_2 L\rfloor`$. Write $`S_m(x)`$ for the binary subset sums of $`1,x,\ldots,x^{m-1}`$. Fix an integer $`b\ge16`$. Take the multipliers of order at least $`L^2`$ in $`\mathbb F_p^\times`$ with $`|S_m(x)|^b\le2^m`$. Join two when $`x^i=y^{\pm j}`$ for some $`1\le i,j\le m^2`$. At every sufficiently large prime each component represents one rational multiplicative line of algebraic units. A **source** is a Galois orbit of these lines. [All-prime identification of the components](a-polynomial-time-count-of-slow-subset-sum-families-in-a-prime-cycle.md#why-the-shorter-test-suffices-at-every-prime)
+
+Fix $`0<\kappa<\log 2`$, and let $`k=\lceil\kappa m/\log m\rceil`$. Here and below unmarked logarithms are natural. On every dyad $`X<p\le2X`$, the proportion of primes at which a prescribed source supplies at least $`k`$ components is at most
+
+```math
+                  (\log X)^{-\kappa/\log 2+o(1)} .                       \tag{1}
+```
+
+The source may vary with the dyad and the pilot width $`m`$. The bound is uniform over those choices. It also holds for the event that **some** source of degree at most $`A m/\log m`$ supplies $`k`$ components, for every fixed $`A>0`$. The degree of a source is the least degree of a unit on any of its lines. If Lehmer's conjecture fails, the exponent in (1) is attained along arbitrarily large dyads for every $`0<\kappa<(\log 2)/b`$, including for the union when $`A>2\kappa`$.
+
+## Assigning a component to a source
+
+Choose one place above $`p`$ for all reductions. Each vertex $`x`$ has a unique lift $`\beta`$ among the roots of its nonzero signed returns of width $`m`$, after removing powers of the variable. This is a nontorsion unit with $`\deg\beta<m`$ and $`H(\beta)=\log M(\beta)\le4\log(4)/b`$. Equality of lines of these lifts is exactly membership in the same component. Changing the place conjugates all the lines together and preserves their source assignments. [Short-return lift and ordered power comparisons](a-polynomial-time-count-of-slow-subset-sum-families-in-a-prime-cycle.md#why-the-shorter-test-suffices-at-every-prime)
+
+For a lift on a line $`\ell`$, choose $`a`$ divisible by the orders of all root-of-unity quotients of its conjugates. The field $`K=\mathbb Q(\beta^a)`$ is contained in the field of every unit on $`\ell`$. In $`\mathcal O_K^\times`$ modulo roots of unity, the intersection with the rational line is infinite cyclic. If $`u`$ represents a generator, every positive power of $`u`$ generates $`K`$, and $`d=[K:\mathbb Q]\le\deg\beta`$. The relative norm of $`\beta`$ to $`K`$ is a power of $`u`$ times a root of unity and has logarithmic Mahler measure $`H(\beta)`$. Thus $`H(u)\le H(\beta)`$. Either choice of generator and every change of its torsion factor give the same orbit of lines. [Stable fields and simultaneous minima of degree and measure](counting-multiplicatively-unrelated-exceptions-in-a-prime-cycle.md#the-smallest-measure-and-degree-on-one-line)
+
+Let $`P`$ be the minimal polynomial of such a representative and put $`B=\exp(4\log(4)/b)`$. For any source which occurs, $`d\le m`$ and $`M(P)\le B`$. The same degree and measure bounds hold for the vertex lifts. Mahler's discriminant bound gives $`|\mathrm{disc}(P)|\le d^d B^{2d-2}<X`$ uniformly for large $`X`$, and likewise for the minimal polynomial of each lift. Frobenius at the chosen place fixes $`\beta`$ because it reduces to $`x\in\mathbb F_p`$ and its conjugates have distinct reductions. It fixes $`K`$ pointwise, so it fixes $`u`$ and its line. Consequently the component count from this source is at most the number of its conjugate lines fixed by Frobenius. The argument allows $`u`$ itself to fail the binary test.
+
+## Counting ordered tuples using prime ideals
+
+Write $`F`$ for the splitting field of $`P`$, and $`r`$ for the number of conjugate lines. A power-stable unit has $`d/2\le r\le d`$. We can assume $`r\ge k`$, so $`d`$ tends to infinity. For units of measure at most $`B`$ the permutation group on the lines contains a direct product $`A_s^{\,t}`$ acting on $`t`$ disjoint blocks of size $`s`$, with $`t\ll_B(\log(3d))^{212}`$. In an ordered tuple of $`k`$ distinct lines, prescribe the block of each position. The full symmetric group on each block is transitive on the corresponding ordered choices, and restriction to its alternating subgroup gives at most two orbits. Thus the number of Galois orbits of such tuples is at most $`2^t t^k`$. [Independent alternating actions on the blocks](independent-alternating-actions-on-all-blocks.md)
+
+For one such orbit choose a tuple and let $`E\subseteq F`$ be the fixed field of its stabilizer. Its degree $`D`$ is the orbit size. Choose one conjugate of $`u`$ on each tuple line. The compositum of their $`k`$ root fields contains $`E`$. At each adjoining step the relative different divides the ideal generated by $`P'`$ at the new root, by factoring $`P`$ over the preceding field and applying the different bound for a monic minimal polynomial. The absolute norm of this derivative from the single root field is $`|\mathrm{disc}(P)|`$. The discriminant tower formula and monotonicity of root discriminants under extension therefore give
+
+```math
+ D\le r^k\le m^k,\qquad
+ \frac{\log|\Delta_E|}{D}\le\frac{k}{d}\log|\mathrm{disc}(P)|
+                  \le k\big(\log d+2\log B\big).                         \tag{2}
+```
+
+All primes ramifying in $`F`$ divide $`\mathrm{disc}(P)`$, hence lie outside the dyad for large $`X`$. For each unramified $`p`$, the number of tuples of this orbit fixed by Frobenius is the number of degree-one primes above $`p`$ in $`E`$, by its action on the cosets of the stabilizer. We can count all prime ideals of $`E`$ of norm at most $`2X`$ for an upper bound. Indeed $`m=\log_2\log X+O(1)`$, so
+
+```math
+ D\le (\log X)^{\kappa/\log2+o(1)},\qquad
+ \log\big(|\Delta_E|D^D\big)\le(\log X)^{\kappa/\log2+o(1)}
+                              =o(\log X).
+```
+
+Thorner and Zaman's Theorem 1.1 for the trivial extension $`E/E`$ gives $`O(X/\log X)`$ prime ideals in this range, uniformly in $`E`$. The possible exceptional logarithmic integral is bounded by the ordinary logarithmic integral. For $`E=\mathbb Q`$ the ordinary prime number theorem suffices. [Thorner and Zaman, Theorem 1.1](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf#page=4)
+
+Each prime contributing to (1) fixes at least $`k!`$ ordered tuples. Summing over tuple fields and dividing by $`k!`$ bounds the desired proportion by $`O(2^t t^k/k!)`$. Here $`t=o(m)`$, $`k\log t=o(m)`$, and $`\log(k!)=\kappa m+o(m)`$. The errors are uniform in $`d\le m`$. A dyad meeting two successive widths can be counted once for each width with the same prime-ideal upper bound. This proves (1).
+
+For the union, Dubickas and Konyagin's inequality (5) gives $`\exp(O_B(D_0))`$ possible minimal polynomials with measure at most $`B`$ through degree $`D_0`$. Each polynomial gives one orbit of lines. Taking $`D_0=\lfloor A m/\log m\rfloor`$ multiplies the bound by $`\exp(o(m))`$, allowing the choice within this degree range to depend on the prime. [Dubickas and Konyagin, inequality (5)](https://matwbn.icm.edu.pl/ksiazki/aa/aa86/aa8643.pdf#page=4)
+
+## Where the exponent is attained
+
+Under failure of Lehmer's conjecture, take the power-stable reciprocal primitive units from the moving-width construction, with $`d\to\infty`$ and $`H\to0`$. For $`0<\kappa<(\log 2)/b`$, that construction sets $`m=\lceil d\log d/(2\kappa)\rceil`$ and $`X=2^{(5/4)2^m}`$. Throughout this dyad the width equals $`m`$. At a proportion at least $`(\log X)^{-\kappa/\log2-o(1)}`$ of its primes, all $`d/2`$ conjugate lines are represented by distinct components. The lower bound uses complete splitting and removes low-order reductions. Since $`d/2\ge\lceil\kappa m/\log m\rceil`$ eventually and $`d=(2\kappa+o(1))m/\log m`$, it matches (1) for an individual source and for the union at every $`A>2\kappa`$. [Realization at the prime's own width](a-polynomial-time-count-of-slow-subset-sum-families-in-a-prime-cycle.md#realizing-the-near-linear-count-at-the-primes-own-width)
+
+These sources vary with the dyad. A fixed polynomial has boundedly many conjugate lines, so it eventually contributes no primes at the growing threshold $`k`$. The argument bounds concentration in one orbit. The prime mean when components come from many different orbits remains a separate question.

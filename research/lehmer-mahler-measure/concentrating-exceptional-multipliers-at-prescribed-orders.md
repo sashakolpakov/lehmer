@@ -1,0 +1,58 @@
+# Concentrating exceptional multipliers at prescribed orders
+
+Let $`G_p`$ be the norm-one subgroup of $`\mathbb F_{p^2}^\times`$, and put $`n=\lceil C\log p\rceil`$. Count $`y\in G_p`$ with order at least $`\left(\log_2(p^2)\right)^2`$ whose binary subset sums $`S_n(y)`$ of $`1,y,\ldots,y^{n-1}`$ take at most $`p^\delta`$ values. Let $`E_p(r)`$ denote their number at order exactly $`r`$. The following two restrictions both give criteria equivalent to Lehmer's conjecture.
+
+* **One order outside a prime.** For some $`C,\delta>0`$ and infinitely many fixed primes $`\ell`$, the maximum over $`s`$ coprime to $`\ell`$ of $`\sum_{j\ge0} E_p(s\ell^j)`$ is $`O_{C,\delta,\ell}(\log p)`$ on a set of primes of density one. The set may depend on $`\ell`$. In the split group $`\mathbb F_p^\times`$, any one fixed $`\ell`$ suffices.
+* **One exact order.** Let $`\lambda_n(y)`$ be the least width at which two distinct binary words have the same value, capped at $`n`$. For some $`C,\delta>0`$, the maximum over exact orders of the sum of $`n/\lambda_n(y)`$ over the counted multipliers is $`O_{C,\delta}(\log p)`$ on a set of primes of density one. This criterion applies in either group.
+
+Both conclusions also hold for the nonsplit parameters $`z=y+y^{-1}`$ tested by the binary sums of $`y^j+y^{-j}`$ for $`1\le j\le n`$. The weight is determined by $`z`$ because reversal gives the same binary collision widths for $`y`$ and $`y^{-1}`$. One can equally use the first collision width of the scalar trace words. Taking the trace of a binary word multiplied by $`y`$ preserves every collision, so this scalar weight is at least the displayed weight. Under Lehmer, for every $`C`$ a sufficiently small positive $`\delta`$ makes all these exceptional sets empty at every sufficiently large prime. [Prime-field lifting](lifting-small-binary-supports-at-logarithmic-width-at-every-prime.md) · [Nonsplit lifting and trace comparison](testing-lehmer-on-the-nonsplit-norm-one-tori.md).
+
+## Simultaneous counts on a chain of exact orders
+
+Let $`\alpha`$ be any fixed reciprocal nontorsion algebraic unit with native binary support rate $`h(\alpha)=\lim_m m^{-1}\log|S_m(\alpha)|<\delta/C`$. For every sufficiently large fixed prime $`\ell`$ there is $`c>0`$ such that, for every fixed $`k\ge1`$, a positive proportion of the primes in every sufficiently large dyadic interval admit an $`s`$ coprime to $`\ell`$ satisfying
+
+```math
+         E_p(s\ell^j)\ge c\log p\qquad(0\le j\le k).
+```
+
+The proportion may depend on $`k`$. The coefficient $`c`$ is independent of $`k`$. For any fixed nonnegative weights $`w_j`$ with $`\sum_jw_j=\infty`$, the same nonsplit criterion holds for $`\sum_j w_jE_p(s\ell^j)`$. Its lower bound is $`c\log p\sum_{j=0}^k w_j`$. This includes the weights $`1/(j+1)`$ attached to the exact $`\ell`$-adic valuations. These orders can all exceed $`p^{1/2+\eta(p)}`$ for any prescribed $`\eta(p)\ge0`$ tending to zero. In particular the single order obtained on removing its $`\ell`$-part can contribute more than any prescribed multiple of $`\log p`$. If Lehmer fails, reciprocity and the native growth bound supply such an $`\alpha`$ for every $`C,\delta>0`$. [Native source and long-period exclusions](many-long-period-parameters-in-the-nonsplit-trace-test.md).
+
+Fix the normal closure $`K`$ of $`\mathbb Q(\alpha)`$ and write $`M=\ell^k`$. Take $`\ell`$ odd, unramified in $`K`$, with $`\alpha`$ not an $`\ell`$th power in $`K`$. These conditions omit only finitely many primes by the unit theorem. The field $`A=K(\mu_M)`$ satisfies $`[K(\mu_\ell):K]=\ell-1`$ by disjoint ramification. The polynomial $`X^\ell-\alpha`$ is irreducible over $`K`$ by the prime binomial criterion. A root in $`A`$ would generate a normal subextension of the abelian extension $`A/K`$, necessarily containing $`\mu_\ell`$, which is impossible by degrees. Thus $`\alpha`$ is not an $`\ell`$th power in $`A`$ either. For $`\beta^M=\alpha`$, the Galois group of $`A(\beta)/A`$ acts by all $`M`$ root-of-unity multipliers. Indeed if its order were $`e<M`$, then $`\beta^e\in A`$ would exhibit $`\alpha`$ as an $`\ell`$th power there.
+
+Let $`D`$ be the normal closure of $`A(\beta)`$ over $`\mathbb Q`$. An automorphism of $`K`$ taking $`\alpha`$ to $`\alpha^{-1}`$ extends to $`A`$ acting by inversion on $`\mu_M`$. Extend to $`A(\beta)`$, correct the image of $`\beta`$ to $`\beta^{-1}`$ by a root-of-unity multiplier, and extend to $`D`$. We can in addition require $`p+1`$ to have exact $`\ell`$-adic valuation $`k`$. To see this, $`D`$ is generated over $`A`$ by $`M`$th roots of the conjugates of $`\alpha`$. Conjugation by a lift of inversion on $`\mu_M`$ fixing $`K`$ inverts every element of $`\mathrm{Gal}(D/A)`$, as is seen on each radical. This abelian group has odd order, so all of it belongs to the commutator subgroup of $`\mathrm{Gal}(D/K)`$. Consequently the intersection of $`D`$ with $`K(\mu_{\ell M})`$ is $`A`$. The chosen automorphism of $`D`$ can therefore be extended to the compositum with multiplier $`-1+M`$ on $`\mu_{\ell M}`$. Chebotarev gives a fixed positive proportion of primes in each large dyad with this Frobenius class. At a place with this Frobenius, $`G_p`$ contains the reductions of $`\beta`$ and $`\mu_M`$. If $`x`$ is the reduction of $`\alpha`$ and $`s`$ its order, then $`Ms\mid p+1`$ and $`\ell\nmid s`$. [Chebotarev density theorem](https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf#page=3).
+
+For a source with a conjugate on the unit circle, including every Salem source, the nonsplit unweighted count outside **any one prescribed prime** holds, even for $`\ell=2`$. Use that conjugate as $`\alpha`$, take $`\beta`$ on the unit circle with $`\beta^M=\alpha`$, and choose actual complex conjugation as Frobenius in $`D`$. It inverts both $`\beta`$ and $`\mu_M`$ for every $`M`$. This yields $`Ms\mid p+1`$, which suffices for the chain with a common prime-to-$`\ell`$ part. Its first valuation in this variant may be positive.
+
+Choose $`h'>h(\alpha)`$ with $`Ch'<\delta`$. Fix $`a>0`$ small enough that at $`B=\lfloor a\log X\rfloor`$, $`X<p\le2X`$, the block lengths $`\lfloor n/B\rfloor`$ and all larger lengths $`v`$ satisfy $`|S_v(\alpha)|\le e^{vh'}`$. Every solution $`y^b=x`$ with $`b\le B`$ has $`|S_n(y)|\le e^{nh'}<p^\delta`$ for large $`X`$, by partitioning its exponents modulo $`b`$. Taking the trace of $`yS_n(y)`$ gives the same upper bound for the trace test.
+
+For $`t\mid M`$ and $`u\le B/t`$ coprime to $`s`$, the generators $`y`$ of the order-$`st`$ subgroup with $`y^{tu}=x`$ number exactly $`\varphi(st)/\varphi(s)`$. This is the fiber of the $`t`$th-power map on generators over $`x^{u^{-1}\bmod s}`$. When $`s>2B`$, different $`u`$ give disjoint sets, and inversion identifies no two candidates for trace counting since their two denominators would sum to a positive multiple of $`s`$ of size at most $`2B`$. The quotient of totients is at least $`t(1-1/\ell)`$. The norm and shifted-prime divisor bounds discard a density-zero proportion in each dyad and ensure $`s>p^{1/2+\eta(p)}`$. [Exact order fibers](counting-exceptional-multipliers-of-one-prescribed-order.md#counting-the-preimages-of-one-seed) · [Long-order estimates](many-long-period-parameters-in-the-nonsplit-trace-test.md#keeping-periods-above-the-square-root).
+
+We give the simultaneous sieve since its constants matter here. Write $`W`$ for the product of the primes dividing $`2\ell\,\mathrm{disc}(K)`$. The Frobenius field used above is unramified away from $`W`$, by the discriminants of the radical polynomials of units. For fixed $`Z`$, first remove from the integers $`u`$ the prime factors of $`W`$ and the primes $`q\le Z`$ outside $`W`$ dividing $`p+1`$. The surviving fraction up to any $`T`$ differs from its periodic density $`D_Z(p)`$ by $`O_{Z,W}(1/T)`$. Conditional on the Frobenius class the small cyclotomic congruences outside $`W`$ are jointly uniform by disjoint ramification. Thus the mean of $`D_Z(p)`$ tends to at least
+
+```math
+       c_0=\frac{\varphi(W)}{W}
+               \prod_{q\nmid W}\left(1-\frac{1}{q(q-1)}\right)>0,
+```
+
+with product over primes. The remaining losses for every $`T\le B`$ are at most $`\sum_{Z<q\le B,\ q\mid p+1}1/q`$ as a fraction of the interval. Their unconditional mean is $`O(1/Z)`$ by Brun–Titchmarsh. Divide by the fixed Frobenius density, then choose $`Z`$ so the conditional mean loss is below $`c_0/4`$. The difference between $`D_Z`$ and the tail is bounded above by one. On a positive proportion it is at least $`c_0/4`$. On this same set, for some fixed $`T_0`$ and all sufficiently large $`X`$,
+
+```math
+       \#\{u\le T:(u,s)=1\}\ge (c_0/8)T\qquad(T_0\le T\le B).
+```
+
+Here $`Z,T_0`$ may depend on $`k`$, while $`c_0`$ does not. Take $`T=B/t`$ for all $`t\mid M`$ to finish the simultaneous bounds. In the split group, for any fixed $`\ell`$ including $`2`$, use complete splitting in the normal closure of $`K(\mu_M,\alpha^{1/M})`$ and sieve $`p-1`$. This supplies a full set of $`M`$th roots regardless of the degree of the radical extension. Exact $`\ell`$-adic valuation of $`p-1`$ is unnecessary there. The same argument gives orders $`s\ell^j`$ with a common prime-to-$`\ell`$ part, even if $`\ell\mid s`$. [Montgomery and Vaughan, Theorem 2](https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf#page=3).
+
+## A narrow interval and a single exact order
+
+Two sufficiently large fixed odd primes $`\ell_1,\ell_2`$ allow the counted orders to fit inside an arbitrarily short **relative** interval. In the preceding proof use $`M=(\ell_1\ell_2)^k`$. For either prime $`q\mid M`$, a $`q`$th root of $`\alpha`$ cannot lie in the abelian field $`K(\mu_M)`$ by the same degree argument. This gives all $`M`$ multipliers, and imposing exact valuations is optional. Every divisor $`t\mid M`$ contributes at least $`c\log p`$ at order $`st`$, since $`\varphi(st)/\varphi(s)\ge t\prod_{q\mid M}(1-1/q)`$. For fixed $`\epsilon>0`$ the $`(k+1)^2`$ logarithms $`\log t`$ fit in $`O_{\epsilon,\ell_1,\ell_2}(k)`$ intervals of length $`\log(1+\epsilon)`$. Taking $`k`$ sufficiently large and choosing a populated interval puts more than $`L\log p`$ parameters in orders in $`[R,(1+\epsilon)R]`$ for every prescribed $`L`$, on a positive proportion of dyadic primes. The choice $`R=R(p)`$ scales with the seed order.
+
+For the weighted exact-order criterion choose the native source with $`h(\alpha)<\min(\log 2,\delta/C)`$. This guarantees a nonzero signed relation $`F(\alpha)=0`$ of some fixed width $`d_0`$, since otherwise every binary word would be distinct at every width. Use $`t=1`$. For each of the allowed $`u\le B`$, the unique $`y`$ in the order-$`s`$ subgroup with $`y^u=x`$ has $`\lambda_n(y)\le d_0u`$ by the relation $`F(T^u)`$. Partial summation in the simultaneous sieve gives
+
+```math
+       \sum_{\substack{y\ \mathrm{counted}\\ \mathrm{ord}(y)=s}}
+               \frac{n}{\lambda_n(y)}
+        \ge \frac n{d_0}\sum_{\substack{u\le B\\(u,s)=1}}\frac1u
+        \gg_{\alpha,C,\delta}(\log p)\log\log p .
+```
+
+Consequently even on one exact order a uniform $`O(\log p)`$ bound on this measurable weighted count implies Lehmer. For the unweighted count the single-order conclusion here is $`\gg_{\alpha,C,\delta}\log p`$, which already rules out $`o(\log p)`$. At an exact order the preimages through denominators $`b\le B`$ of any one seed always number at most $`B`$, by the exact fiber formula. Whether the unweighted single-order bound $`O(\log p)`$ itself implies Lehmer remains open. [Exact single-seed upper bound](counting-exceptional-multipliers-of-one-prescribed-order.md#counting-the-preimages-of-one-seed).

@@ -1,0 +1,20 @@
+# What testing power strides forces on the degree of a slow source
+
+Let $n=\lceil\log_2p\rceil$, $Y=Y_n(x)$, $S=\ln Y$, and let $E(z,1/n)$ be the frequencies at which the mean of the first $n$ phases $e^{2\pi i h z^i/p}$ has magnitude at least $1-1/n$. Suppose $x$ has order greater than $2n^2$. The following is an every-prime constraint on a sequence with $S=o(n)$ and a specified set of tested strides $t$.
+
+Take the measured algebraic unit $\alpha$ from the binary powers at $x$. Write $K=\mathbb Q(\alpha)$, $d=[K:\mathbb Q]$, $H=\ln M(\alpha)$, $e_t=[K:\mathbb Q(\alpha^t)]$ and $d_t=d/e_t$. The measured-rank theorem gives $d=O(S)$ and $nH=O(S)$, since the binary rank is at most $S/\ln 2$. The same unit works for all the strides. For every positive integer $t$,
+```math
+ \ln |E(x^t,1/n)|\ \ge\ \ln p-
+             (n-1)\frac{t}{e_t}H-d_t\ln n-O(d_t+1).                    \tag{1}
+```
+The implied constant is absolute. The zero character also always contributes. [Measured-rank theorem](../../solved-conjectures/research/lehmer-mahler-measure/how-many-algebraic-sources-can-explain-a-small-dissociated-rank.md) · [Positive moment in the conjugate coordinates](how-consecutive-powers-improve-the-binary-support-certificate-from-a-thin-annulus.md)
+
+Indeed a sum of $n^2$ independent uniform draws from the $n$ powers at $\alpha^t$ has collision probability at least $\exp[-(n-1)\ln M(\alpha^t)-d_t\ln n-O(d_t)]$. For completeness, scale each conjugate coordinate $z$ by $1/\max(1,|z|^{n-1})$. Half the mass lies within distance $n\sqrt{2d_t}$ of its mean by the second moment. Nonzero differences are algebraic integers whose absolute norm is at least one, so two different normalized points have distance at least $\sqrt{d_t}M(\alpha^t)^{-(n-1)/d_t}$. Packing half-separation balls and applying Cauchy–Schwarz to that half of the mass give the bound. Its modular collision probability can only increase. The modular probability is the mean of the $`2n^2`$th power of the magnitude of the mean phase. Outside the stated annulus this power is at most $e^{-2n}$. Multiply by $p$ and use $|E|\ge1$ to absorb $p e^{-2n}$ at an additive logarithmic cost at most one. Finally $\ln M(\alpha^t)=tH/e_t$ by the archimedean product over embeddings.
+
+In particular, fix $0\le\sigma<1$ and suppose the count is at most $p^{\sigma+o(1)}$ at every tested stride. For all those $t$ with $t/e_t$ bounded, (1) gives
+```math
+                 d_t\ge(1-\sigma-o(1))\frac{\ln p}{\ln n}.              \tag{2}
+```
+This is a uniform restriction on the degrees after taking powers. If the minimal polynomial is $P(T)=Q(T^g)$, its irreducibility makes $Q$ the minimal polynomial of $\alpha^g$ and forces $e_g=g$. The largest such $g$ is the greatest common divisor of the positive exponents appearing in $P$. It is at most $d<n$ along the small-support sequence. Testing the first $n$ strides therefore forces the irreducible polynomial $Q$ remaining after this substitution to have degree at least the right-hand side of (2).
+
+There is a positive-growth consequence. Fix $c<1-\sigma$. If the annular upper bound is imposed for $1\le t\le n$, and at all sufficiently small support fractions the measured source has $\deg Q\le c\ln p/\ln n$, then $Y\ge p^\delta$ for some $\delta>0$ uniform over this family. Otherwise a sequence with $S=o(n)$ contradicts (2). The same conclusion holds when any tested stride has $d_t\le c\ln p/\ln n$ and $t/e_t$ uniformly bounded. Here the hypothesis concerns a source provided by the measured-rank theorem; a different unrelated polynomial at the same residue does not supply that hypothesis. In particular, substitutions $Q(T^g)$ with arbitrarily large $g$ and fixed $Q$ cannot account for the remaining obstruction once these strides have been tested. Bounding the degrees in (2) for general small-support marks remains open. [Why many different strides can be necessary](when-a-shrinking-annulus-contains-only-the-constant-character-at-a-slow-power-list.md#what-a-collection-of-stride-tests-must-cover)

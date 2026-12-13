@@ -1,0 +1,39 @@
+# The last width with a large binary Fourier coefficient at every reducing prime
+
+Let $`\alpha`$ be a fixed nontorsion algebraic unit with minimal polynomial $`P`$, degree $`d`$, and Mahler measure $`M>1`$. Write $`u`$ for the number of its conjugates on the unit circle and $`H=\ln M`$. At a prime $`p`$ choose any root $`x`$ of $`P`$ modulo $`p`$. Let $`\mu_n`$ be the law of a sum of independent fair binary choices from $`1,x,\ldots,x^{n-1}`$ in the additive prime cycle. For $`0<\tau<1`$ define $`T_\tau(p,x)`$ as the last width at which some nontrivial character has Fourier magnitude at least $`\tau`$.
+
+If $`u>0`$, then **for every fixed threshold** $`0<\tau<1`$ and **every** sufficiently large reducing prime and root,
+```math
+ T_\tau(p,x)=\frac{\ln p-\tfrac u2\ln\ln p}{H}+O_{P,\tau}(1).             \tag{1}
+```
+When $`u=0`$, (1) holds for every fixed $`\tau`$ sufficiently close to one in terms of $`P`$. The same conclusion holds for the last width at which the unnormalized Laplacian of the symmetric list of power steps has a nontrivial eigenvalue below a fixed positive threshold, for every threshold when $`u>0`$ and sufficiently small thresholds when $`u=0`$. All constants can depend on the polynomial. In particular, at Lehmer's number the subtraction in the numerator is $`4\ln\ln p`$.
+
+## The unwrapped least energy
+
+Put $`O=\mathbb Z[\alpha]`$, let $`I`$ be the index-$`p`$ kernel of evaluation at $`x`$, and take trace duals $`I^\vee,O^\vee`$ in the field $`K=\mathbb Q(\alpha)`$. For $`\gamma\in I^\vee`$, reducing $`\mathop{\mathrm{Tr}}(\gamma a)`$ modulo one gives an additive character of $`O/I`$, trivial precisely when $`\gamma\in O^\vee`$. Set
+```math
+ D_n=M^n n^{u/2},\qquad
+ L_n=\min_{\gamma\in I^\vee\setminus O^\vee}
+                  \sum_{j=0}^{n-1}|\mathop{\mathrm{Tr}}(\gamma\alpha^j)|^2 .
+```
+For $`n`$ and $`p`$ sufficiently large,
+```math
+                         L_n\asymp_P (D_n/p)^{2/d}.                         \tag{2}
+```
+Here is a proof including the distinction between nonzero and nontrivial vectors. In embedding coordinates scale the coefficient at each expanding root $`z`$ by $`|z|^n`$, each coefficient at a unit-circle root by $`\sqrt n`$, and leave the contracting coordinates alone. The quadratic trace energy is comparable, with fixed constants, to the squared Euclidean norm in these coordinates. Indeed its complex Gram matrix is the matrix of inner products of the rows $`(z^j)_{j<n}`$. After normalization, the interior Gram block tends to the positive definite Gram matrix of infinite geometric sequences. Divide each exterior row by $`z^n`$ and reverse the time indices to obtain the corresponding Gram limit for the inverted roots. The normalized neutral block tends to the identity. Cross terms tend to zero by geometric summation, including pairs whose moduli multiply to one. These norm comparisons hold on the real subspace defined by complex conjugation. [Gram calculation with the endpoint constants](what-the-largest-return-minimum-forces-in-the-prime-cycle.md#an-absolute-count-in-a-shrinking-binary-fourier-shell)
+
+The real determinant of the scale change is $`D_n`$, counting both coordinates at a complex place. If $`0\ne\gamma\in I^\vee`$, then $`\gamma I\subset O^\vee`$ since $`I`$ is an ideal. Comparing covolumes gives $`|N_{K/\mathbb Q}\gamma|\ge c_P/p`$. The product of the scaled moduli is therefore at least $`c_PD_n/p`$, giving the lower bound in (2). The same argument gives $`c_PD_n`$ for nonzero members of $`O^\vee`$. The scaled lattice $`I^\vee`$ has covolume $`c'_P D_n/p`$, and Minkowski's first theorem supplies a nonzero vector with squared norm $`O_P((D_n/p)^{2/d})`$. For large $`p`$ it lies outside $`O^\vee`$. This proves the upper bound.
+
+## When reduction modulo one can save energy
+
+For a character $`h\in\{1,\ldots,p-1\}`$ take the centered representatives $`v_j`$ of $`h x^j/p`$ in $`[-1/2,1/2]`$. Put $`W_n=\min_h\sum_{j<n}|v_j|^2`$, using indices starting at zero. Always $`W_n\le L_n`$. The recurrence carries $`c_j=\sum_{i=0}^dP_i v_{j+i}`$ are integers. On any block of $`m\ge d`$ sites where every fitting carry vanishes, the phases agree with the unwrapped traces of a nontrivial character at width $`m`$. To see this, match the first $`d`$ values by trace duality on the power basis, then propagate the real recurrence. The matching functional is in $`I^\vee`$ and represents the original character shifted by the block's starting power. This character remains nontrivial since $`x\ne0`$.
+
+If $`u>0`$, for each fixed $`B>0`$ there is an $`l=l(P,B)`$ such that any phase list of squared energy at most $`B`$ has no carry of nonzero value at distance at least $`l`$ from both ends. Otherwise center successive lists about such carries arbitrarily far from the ends. A pointwise subsequence has a bilateral square-summable limit with a nonzero integral carry at the origin. Its carry sequence is integral and square summable, hence finitely supported. In Fourier variables the transform of the phases is a Laurent polynomial of integer coefficients divided by $`P`$ or its reciprocal, depending on the shift convention. Square integrability forces the numerator to vanish at every unit-circle pole. One such root already forces divisibility over the rationals by the full irreducible polynomial. Monicity and the unit constant term give an integral Laurent-polynomial quotient. Thus the phase sequence has integer coefficients in $`[-1/2,1/2]`$, all zero, a contradiction. This is the finite-window consequence of the absence of nonzero square-summable two-sided orbits. [Carry localization and the bilateral argument](../../solved-conjectures/research/lehmer-mahler-measure/the-entropy-of-slow-modes-at-reductions-of-an-algebraic-unit.md#the-first-order-term-at-the-endpoint)
+
+Discarding a fixed number of sites from each end leaves an exact central block. Therefore $`W_n\le B`$ implies $`L_{n-2l-O(d)}\le B`$, and by (2) it implies $`D_n/p\le C_{P,B}`$. Conversely $`D_n/p\le c_{P,B}`$ implies $`W_n\le B`$ directly by (2). When $`u=0`$ the same two implications hold if $`\|P\|_2\sqrt B<1`$: Cauchy–Schwarz forbids even one nonzero carry. In fact for any signature, whenever $`W_n<\|P\|_2^{-2}`$, the minimizing list unwraps on the whole window and $`W_n=L_n`$.
+
+## Recovering the width in the cycle
+
+The Fourier magnitude at $`h`$ is $`\prod_{j<n}|\cos(\pi v_j)|`$. Since $`|\cos(\pi t)|\le\exp(-\pi^2t^2/2)`$ for centered $`t`$, a value at least $`\tau`$ implies $`W_n\le2\ln(1/\tau)/\pi^2`$. Conversely a sufficiently small fixed $`W_n`$ ensures the product is at least $`\tau`$, by $`1-\prod a_j\le\sum(1-a_j)`$ for factors in $`[0,1]`$ and $`1-|\cos(\pi t)|\le\pi^2t^2/2`$. The least unnormalized Laplacian eigenvalue on the nontrivial characters equals $`\min_h\sum_{j<n}(1-\cos(2\pi v_j))`$ for the convention of one averaged pair of signs per step. It lies between $`8 W_n`$ and $`2\pi^2W_n`$. These inequalities sandwich each last width between the last integers for which $`D_n/p`$ lies below two fixed positive constants. Inverting $`nH+(u/2)\ln n=\ln p+O(1)`$ proves (1).
+
+In particular for $`u>0`$, whenever $`D_n/p\to\infty`$ the least unnormalized Laplacian eigenvalue diverges and all nontrivial binary Fourier magnitudes tend to zero, at every reducing prime. When $`n\to\infty`$ and $`D_n/p\to0`$, the least eigenvalue is comparable to $`(D_n/p)^{2/d}`$. Above the larger scale $`n=c\ln p`$ with $`cH>1`$, the earlier sparse-carry estimate gives an eigenvalue lower bound proportional to $`n`$ outside a power-saving number of primes per dyad. The fixed-level width (1) uses no exceptional-prime deletion. It locates the transition for each source, and a source-independent upper bound for $`1/H`$ remains the Mahler-measure question. [Sparse-carry count across primes](../2026-12-09/shannon-time-mixing-at-reductions-of-a-fixed-algebraic-integer.md#counting-equal-carry-patterns-across-primes)
