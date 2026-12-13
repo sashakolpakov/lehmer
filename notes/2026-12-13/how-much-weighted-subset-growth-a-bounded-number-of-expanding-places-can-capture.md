@@ -1,86 +1,94 @@
 # How much weighted subset growth a bounded number of expanding places can capture
 
 Consider the points
-$$
+```math
                      v_i=(z_1^i,\ldots,z_s^i),\qquad i=0,1,\ldots ,
-$$
-where the $z_j$ are distinct, $|z_j|>1$, and a nonreal multiplier and its complex conjugate occur only once between them. Use one real coordinate for a real multiplier and two for a nonreal one. Write $d_j$ for these multiplicities, $D=\sum_j d_j$, $H=\sum_j d_j\ln |z_j|$, and $A=1+1/K$ for a fixed real $K>1$.
+```
+where the $z_j$ are distinct, $|z_j|>1$, and a nonreal multiplier and its complex conjugate occur only once between them. Use one real coordinate for a real multiplier and two for a nonreal one. Write $d_j$ for these multiplicities, $D=\sum_j d_j$, $H=\sum_j d_j\ln |z_j|$, and $A=1+1/K$ for a fixed real $K\ge1$.
 
-For a set $J$ of retained positions, give each subset $S\subseteq J$ weight $K^{-|S|}$ at the vector $\sum_{i\in S} v_i$, including the empty word. Fix an observation radius $R>0$. Let $b_{K,R}$ be the lower limit, as $n\to\infty$, of the largest fraction of the first $n$ positions for which **every** Euclidean ball of radius $R$ receives total weight at most one.
+For a set $J$ of retained positions, give each subset $S\subseteq J$ weight $K^{-|S|}$ at the vector $\sum_{i\in S} v_i$, including the empty word. Fix an observation radius $R>0$. Let $b_{K,R}$ be the limit, as $n\to\infty$, of the largest fraction of the first $n$ positions for which **every** Euclidean ball of radius $R$ receives total weight at most one.
 
 For fixed $D$ and $K$, as $H\to0$,
-$$
+```math
                   b_{K,R}=(1+o(1))\frac{H}{\ln(1+1/K)} .                     \tag{1}
-$$
-The result permits coalescing multipliers, unequal rates and angles tending to rational multiples of $2\pi$ at arbitrary speeds. Width tends to infinity for each tuple first. The lower estimate is witnessed, up to a finite initial omission, by periodic choices of the original exponents.
+```
+At $K=1$ the selected positions have distinct subset sums, with every two sums more than $2R$ apart. The result permits coalescing multipliers, unequal rates and angles tending to rational multiples of $2\pi$ at arbitrary speeds. Width tends to infinity for each tuple first. The lower estimate is witnessed, up to a finite initial omission, by periodic choices of the original exponents.
 
 For a nontorsion algebraic unit, a set passing this ball test in any selected embeddings also passes the exact endpoint test. In particular, along any sequence of units of log Mahler measure $H_{\rm tot}\to0$ for which a bounded number of expanding embeddings account for $(1-o(1))H_{\rm tot}$, the optimal exact weighted-mask density satisfies
-$$
+```math
                  b_K(\alpha)\sim \frac{H_{\rm tot}}{\ln(1+1/K)} .             \tag{2}
-$$
-Here a complex pair contributes twice its log radius. The remaining degree, including the number of unit-circle conjugates, can grow arbitrarily. Equation (2) describes what a sequence of small-measure units would do in the subset-sum problem. It leaves open whether such a sequence exists. [Exact weighted-mask density](the-exact-density-of-masks-with-exponentially-bounded-ordinary-subset-fibers.md) · [Every-prime formulation](a-local-weighted-subset-test-on-arbitrarily-short-prime-power-prefixes.md)
+```
+At $K=1$ the $2^{|J|}$ distinct sums come from a single set of positions on which **every** binary word can be decoded. Here a complex pair contributes twice its log radius. The remaining degree, including the number of unit-circle conjugates, can grow arbitrarily. Equation (2) describes what a sequence of small-measure units would do in the subset-sum problem. It leaves open whether such a sequence exists. [Exact weighted-mask density](the-exact-density-of-masks-with-exponentially-bounded-ordinary-subset-fibers.md) · [Every-prime formulation](a-local-weighted-subset-test-on-arbitrarily-short-prime-power-prefixes.md)
 
 ## The volume upper bound
 
 At width $n$, in coordinate $j$ all endpoints have modulus at most $(|z_j|^n-1)/(|z_j|-1)$. Their box is covered by $O_{z,R}(\exp(nH))$ balls of radius $R$. Since total mass on a mask with $m$ sites is $A^m$, this bounds even the upper limiting density by $H/\ln A$. For exact coincidences at a fixed algebraic unit use the full Minkowski embedding: algebraic integers in its binary endpoint box number $O_\alpha((n+1)^{\deg\alpha}\exp(nH_{\rm tot}))$. This follows by covering the box with bounded cells and using lattice discreteness; unit-circle coordinates contribute only polynomial growth. It gives the corresponding upper bound for (2).
 
-## Allocating sites to transverse curves
+For completeness the density limit in the ball formulation exists for every fixed tuple, and is independent of $R>0$. A good width-$`m`$ block may be repeated with $g$ omitted positions between copies. After dividing by the first power of the latest block, each earlier coordinate has magnitude at most $|z_j|^{-g}/(|z_j|-1)$ by a backwards geometric series. Choose $g$ so their joint norm is below $R/3$, independently of $m$. An initial shift makes any prescribed physical observation radius less than $R/3$ at the normalized scale of every block. The possible latest-block sums lie in one $R$-ball. For each such latest choice the preceding blocks have a translated ball as their target, so induction bounds the total mass by one. If $M_m$ sites passed at radius $R$, the lower limiting density at any fixed radius is thus at least $M_m/(m+g)$. Letting $m$ follow a subsequence attaining its upper limiting density gives the assertion in both directions.
 
-We give the finite construction underlying the lower bound. Take $D$ continuously differentiable arcs in $\mathbb R^D$. Their tangent vectors at the chosen centers are the independent columns of a matrix $V$, and a real linear functional is strictly positive on all center points. Fix positive coordinate rates $c_1\ge\cdots\ge c_D$ with $\sum c_i=1$. For any $\eta>0$, choose $1<K_1<\cdots<K_D<K$ and set
-$$
-                  s=m(\ln(1+1/K_1)+\eta),\qquad \epsilon_i=e^{-sc_i}.
-$$
-For every large integer $m$ one can pick $m+O_D(1)$ points from short intervals of these arcs such that **every** axis-parallel box of half-widths $\epsilon_i$ receives full weighted mass at most one from their subset sums. This assertion is uniform over box centers. The intervals and all constants used to prove it may depend on the arcs, rates, $K_j$ and $\eta$.
+## A finite integer alphabet
 
-For a subset $I$ of columns let $f(I)$ be the maximum of $\sum_{j\in Q}c_j$ over $|I|$-row sets $Q$ for which $V_{Q,I}$ is nonsingular; put $f(\varnothing)=0$. Taking independent rows greedily from largest weight to smallest gives
-$$
- f(I)=\sum_{j=1}^D(c_j-c_{j+1})\,\operatorname{rank}V_{\{1,\ldots,j\},I},
- \qquad c_{D+1}=0 .
-$$
-Each rank on the right has decreasing marginal increments as columns are added, by inclusion of linear spans. In the fixed column order put $w_l=f(\{1,\ldots,l\})-f(\{1,\ldots,l-1\})$. Thus $\sum_lw_l=1$, each $w_l\ge c_D$ by the full-rank last term, and $\sum_{l\in I}w_l\le f(I)$ by decreasing increments. On arc $l$ sample $m_l=\lfloor w_l m\rfloor$ independent points with parameter uniform on a sufficiently short interval about its center.
+For arbitrarily large $m$ there are distinct integer weights $B\le w_1,\ldots,w_m<2B$ with
+```math
+           \ln B=m\ln(1+1/K)+O_K(\ln m)
+```
+such that at each integer subset sum the full mass with weights $K^{-|S|}$ is at most one. For $K>1$, the [integer block lemma](the-sharp-weighted-mask-density-at-a-small-salem-number.md#finite-integer-weights-at-the-required-exponential-scale) proves this by independently sampling residues and counting affinely independent words in a common cardinality fiber. For $K=1$ take $B=2^m$ and $w_j=B+2^{j-1}$. Reduction modulo $B$ recovers each chosen subset exactly.
 
-Fix $I$ of size $j$ and a vector of subset cardinalities $(t_l)_{l\in I}$. Put $t=\sum_l t_l$. We prove, with probability tending to one simultaneously for all these choices, that each box contains at most $K_j^t$ words with these cardinalities, using just the indicated lanes. For any fixed total-size cutoff $T$, with probability tending to one no two distinct words of size at most $T$ on the full list have endpoints within $2\epsilon_i$ in every coordinate. Indeed they differ at some site; condition on all the other points. One coordinate derivative on its arc is bounded away from zero, so the probability is $O(\max_i\epsilon_i)$. Only $O_T(m^{2T})$ pairs need testing. This also covers the empty word.
+## Placing the alphabet on several curves
 
-Choose a fixed integer $k$ so that $(k-1)\eta>\ln(1+1/K_1)$. Suppose a box contains $M>K_j^t$ words of the prescribed type, and the desired bounds already hold on the proper subsets of $I$. For $t$ sufficiently large this produces at least $(M/2)^k$ ordered $k$-tuples whose incidence vectors in **each** lane are affinely independent. At each stage the affine span of the earlier choices in one lane contains at most $2^k$ binary vectors, by injective projection on pivot coordinates. Fixing one such lane word leaves a translate of the same full box for the other lanes. For $j>1$ this excludes at most $j2^k K_{j-1}^t$ choices. For $j=1$ at most $2^k$ choices are excluded. Either bound is less than $M/2$ for large $t$. Small $t$ were covered by the pair estimate. This induction requires only bounds on the original full boxes.
+Take any sequence of tuples with $H\to0$. It suffices to pass to a further subsequence of an arbitrary subsequence. Pass to limits of all ratios $\ln|z_j|/H$. Discard places with zero limiting ratio; their total is $o(H)$ because dimension is bounded. Write $h$ for the sum of the retained log radii, counting real dimensions, so $h/H\to1$. Relabel the retained dimension as $D$. Write its positive limiting rates in descending order as $c_1\ge\cdots\ge c_D$, with $\sum_i c_i=1$.
 
-For any fixed tuple with these independences, the probability that all its endpoints belong to a common box is
-$$
-                      O_k\!\left(e^{-s f(I)(k-1)}\right).                     \tag{3}
-$$
-Choose rows $Q$ attaining $f(I)$. Within each lane the $k-1$ differences of incidence vectors from the first word have $k-1$ pivot sites forming an invertible signed matrix $P_l$. Condition on every other site. Send the $j(k-1)$ remaining parameters to the $k-1$ endpoint differences in the $j$ coordinates $Q$. At the central parameters the derivative has determinant, up to sign,
-$$
-                         (\det V_{Q,I})^{k-1}\prod_{l\in I}\det P_l .
-$$
-Indeed first apply the pivot matrices on the parameters of the individual lanes, then for each difference apply $V_{Q,I}$. For fixed $k,D$ there are only finitely many signed pivot matrices and row choices. Shorten the sampling intervals so each such derivative throughout its parameter box differs from its central matrix by less than half that matrix's least singular value. Integration along a line segment shows the map is injective there with a uniform lower Lipschitz bound. By change of variables the probability is bounded by a constant times the volume of the allowed difference box, whose half-widths are $2\epsilon_i$, $i\in Q$, repeated $k-1$ times. This proves (3) including when side lengths differ exponentially.
+The [limiting orbit lemma](limiting-curves-of-powers-with-coalescing-expanding-conjugates.md) supplies real changes of coordinates inside groups of equal limiting rate. In these coordinates the powers approximate smooth arcs $\gamma_i(u)$ with independent center vectors $C_i=\gamma_i(0)$ and independent tangent vectors $v_i=\gamma_i'(0)$. Rescaled times here are $h$ times the physical exponent. The lemma uses the largest log radius as time unit; rescaling by the sum changes it by a factor tending to a strictly positive constant. The assertions therefore hold in these time units as well. Its proof only uses the distinct multipliers and real linear algebra, so it applies to the stated tuples without an algebraicity condition. Slightly moving the centers preserves independence and allows their time intervals to be positive and disjoint. Any prescribed finite selection on the arcs, at distinct rescaled times, can then be approximated simultaneously by distinct original exponents at bounded rescaled times $[0,U]$.
 
-There are at most $\prod_{l\in I}\binom{m_l}{t_l}^{k}$ tuples to count. Divide their expected number in a common box by $(K_j^t/2)^k$. Using $\binom{m_l}{t_l}/K_j^{t_l}\le(1+1/K_1)^{m_l}$ and $\sum_{l\in I}m_l\le m f(I)$ bounds the probability of a first failure by
-$$
- O_k(1)\exp\{m f(I)[\ln(1+1/K_1)-(k-1)\eta]\}.
-$$
-It tends to zero exponentially; the number of types is polynomial in $m$. This proves the induction over $j$. Enlarge the fixed $T$ if needed so that $\sum_{t>T}\binom{t+D-1}{D-1}(K_D/K)^t<1-1/K$. In any box these large types contribute at most this tail. A box can contain at most one smaller word, of weight at most $1/K$ if nonempty. Shrink the intervals to keep the common functional uniformly positive. For large $m$ no box can then contain both zero and a nonempty word, so the empty word also satisfies the required bound. This completes the finite construction.
+Permute the arcs so that the tangent matrix $V$ (columns $v_i$) has all leading square submatrices invertible. Indeed, $s-1$ columns independent on the first $s-1$ rows are still independent on the first $s$. They extend to a basis there since the first $s$ rows have rank $s$. Write $\sigma>0$ for the smallest of the least singular values of these square matrices.
 
-## Placing and repeating a block on the original powers
+Take an integer alphabet as above and choose $q=\lceil C mB\rceil$ with a sufficiently large constant $C$ depending only on the arcs. For a large real $T$ put $N_i=\lfloor c_i T/\ln q\rfloor$. On arc $i$ select the $mN_i$ points with parameters
+```math
+                u_{k,j}=\delta q^{-k}w_j/B,\qquad
+                1\le k\le N_i,\quad 1\le j\le m.                            \tag{3}
+```
+Here $\delta>0$ can depend on the alphabet and arcs, and is fixed before $T$ tends to infinity. Choosing $q>2$ keeps the scales disjoint. We show that for some $\xi>0$ independent of $T$, every box of half-widths $\xi e^{-c_i T}$ in the normalized coordinates receives total mass at most one.
 
-Take any sequence of tuples with $H\to0$. To establish the lower limit it suffices to extract a further subsequence from any subsequence. Pass to limits of each ratio $\ln|z_j|/H$. Discard places with zero limiting ratio: their total is $o(H)$ since $D$ is bounded. Use the sum on the remaining places as the time scale $h$, so $h/H\to1$. Relabel the remaining real coordinate dimensions as $D$ and their positive limiting rates as $c_i$, repeated for each nonreal pair.
+First, all words with endpoints in a common box have the same total count on each arc, for sufficiently large $T$. Indeed their center contributions are integer combinations of the basis $(C_i)$. Any nonzero difference of these contributions has length bounded below by its least singular value. The sum of the norms of all offsets from the centers is at most $O(Dm\delta)$ by the geometric series; choose $\delta$ small enough.
 
-Use real changes of coordinates separately on groups with equal limiting rates. The normalized powers on bounded rescaled time intervals then approximate $D$ arcs with independent tangents and with centers in a common open half-space, after passing to a subsequence. The finite set of sample points can be approximated with any prescribed accuracy by original positions $i$ with $0\le hi\le U$ for some fixed $U$. In those same coordinates, translating backwards $b$ sites on a rate group $C$ has operator norm at most
-$$
- C_D(1+bh)^{D} \exp(-b\,\min_{j\in C}\ln|z_j|).
-$$
-The construction and proof, including when several conjugates coalesce, are given in the [limiting orbit lemma](limiting-curves-of-powers-with-coalescing-expanding-conjugates.md). The upper time $U$ can be fixed after the arcs and sampling intervals are chosen, independently of the number of sampled points.
+Fix these counts. Work from scale $k=1$ to finer scales, conditioning on the exact subsets chosen at previous scales. At scale $k$ the active arcs are exactly $1,\ldots,s$ for some $s$, since $N_i$ is nonincreasing. All feasible choices have a **single vector of integer sums** at this scale, one sum of the $w_j$ on each active arc. To see this, subtract the known center contributions and earlier choices, and project the difference between any two completions onto the first $s$ coordinates. If the two vectors of integer sums differ, the norm of the current linear term is at least
+```math
+                       \sigma\delta q^{-k}/B .
+```
+The Taylor errors can be bounded by $\nu |u|$ per digit after taking $\delta$ sufficiently small, for any prescribed $\nu>0$. Thus the difference of the current Taylor errors costs at most $4Dm\nu\delta q^{-k}$. Take $\nu<\sigma/(16DmB)$. All finer scales together contribute at most $C_1m\delta q^{-k}/(q-1)$ to the difference, using the uniform first derivative bound and absorbing $D$ in $C_1$. The choice of $C$ makes this less than a quarter of the displayed lower bound. Meanwhile a difference inside the projected observation box has norm at most $`2\sqrt D\,\xi e^{-c_sT}\le2\sqrt D\,\xi q^{-k}`$, since $k\le N_s$. Choose $`\xi<\sigma\delta/(8\sqrt D\,B)`$. The three allowances contradict a difference of integer labels.
 
-Fix the arc parameters $K_1,\ldots,K_D,\eta$ as above and $0<\gamma<1$. Choose one successful finite sample with distinct points and large $m$. With $s$ as in the construction, take period $G=\lceil(1+\gamma)s/h\rceil$. Choose $m$ large enough that $(1+\gamma)s>U+1$. For that fixed sample, sufficiently far along the source subsequence, all its points are approximated by distinct positions in the first period. Require that the sum of the coordinatewise approximation errors over all sampled sites be less than $\epsilon_i/4$ in coordinate $i$.
+At each conditioned prefix the feasible next choices have total weight at most one, by multiplying the integer fiber bounds for the active arcs. Induction over the remaining scales now bounds the mass of all completions by one. This argument includes the empty word and compares all cardinalities. For $K=1$ it gives uniqueness of the entire subset in the box.
 
-Repeat the same choices every $G$ sites. In any period, divide the readings by the multiplication operator for the starting exponent and work in the normalized coordinates. The sampled vectors have bounded norm, independent of $m$. The contributions of all earlier periods to any coordinate $i$ have magnitude bounded by
-$$
- C m\sum_{l\ge1}(1+lhG)^D
-                   \exp(-lG\,\min_{j\in C(i)}\ln|z_j|)<\epsilon_i/4.
-$$
-Indeed for each fixed $\gamma$ the exponent for $l=1$ is at least $(1+\gamma/2)s c_i$ eventually on the subsequence. Increasing $m$ absorbs the polynomial factor and the geometric tail. All comparisons take $m$ fixed before the source index tends to infinity.
+For a finite example use the integer weights $4,5,6,7$, where $4+7=5+6$. Take $\gamma_1(u)=(1+2u,u+u^2)$ and $\gamma_2(u)=(u+u^2,1+2u)$ with two scales on the first arc and one on the second, $\delta=1/128$ and $q=512$. For coordinate half-widths $\delta/(64q^2)$ and $\delta/(64q)$, the largest mass in a box over all 4,096 words is exactly one at $K=2$. A box can contain as many as eight words. The calculation scans all possible box locations with rational arithmetic. [Reproduce the two-coordinate calculation](verify_unequal_rate_subset_blocks.py)
 
-For an observation ball of fixed radius in the original coordinates, omit an initial segment of $b_0$ sites before starting the periodic mask. For each fixed tuple the normalized images of such a ball under backwards translation by $b_0+jG$ have coordinate half-widths below $\epsilon_i/4$ for every $j\ge0$, by the displayed operator estimate; the original change of coordinates can have a tuple-dependent norm. The finite omission does not affect limiting density. At the last available period, possible template endpoints of its choices now lie in one box of half-widths $\epsilon_i$, allowing for the earlier periods, approximation and observation errors. Their weighted mass is at most one. Conditional on each last-period choice, the earlier periods aim at a translate of the original observation ball. Induction over the number of periods proves the mass bound on the entire list. The bound persists when an incomplete final period is restricted to the available positions.
+## Repeating the positions at every width
 
-Thus the achievable density divided by $h$ has lower limit at least $1/[(1+\gamma)(\ln(1+1/K_1)+\eta)]$, by taking $m\to\infty$ after the source lower limit. Let $\gamma,\eta\downarrow0$ and $K_1\uparrow K$. This proves (1) and gives (2) by the earlier box upper bound. In particular, one complex expanding pair contributes its full $2\ln|z|$ even when its argument tends arbitrarily rapidly to zero. No rate of convergence uniform in unbounded $D$ follows from the finite-dimensional construction.
+There are $M=m\sum_iN_i$ sites in the template. Fix $0<\varepsilon<1$ and use a period of $G=\lceil(1+\varepsilon)T/h\rceil$ original positions. Take $T$ sufficiently large that $(1+\varepsilon)T>U+1$. With the finite template fixed, go sufficiently far along the source subsequence so its sites have distinct approximations in this first period, with total approximation error below $\xi e^{-c_iT}/4$ in coordinate $i$. Repeat these positions every $G$ exponents.
+
+In the normalized coordinates, the inverse multiplication by $b$ powers in the group of coordinate $i$ has norm at most
+```math
+            C_D(1+bh)^D e^{-b s_i},\qquad
+            s_i=\min_{j\ \mathrm{in\ this\ group}}\ln|z_j| .
+```
+This is the backwards estimate in the orbit lemma. The digits in a period have bounded normalized norm because the arcs lie at bounded rescaled times. Consequently the total contribution of all earlier periods, expressed at the scale of the latest one, has magnitude at most
+```math
+                 C_2 M\sum_{l\ge1}(1+lhG)^D e^{-lGs_i}
+                     <\xi e^{-c_iT}/4
+```
+in coordinate $i$. Indeed $s_i/h\to c_i>0$ and hence $Gs_i\ge(1+\varepsilon/2)Tc_i$ eventually. Taking $T$ large first absorbs $\xi^{-1}$, the polynomial loss and $M=O_m(T)$.
+
+For each fixed tuple omit a finite initial segment so that an observation ball of original radius $R$, expressed at the start of any retained period, has coordinate half-widths below $\xi e^{-c_iT}/4$. Such a shift exists by the inverse estimate, even if the coordinate normalization has a large norm. At the latest available period the possible template endpoints then lie in one box of the prescribed half-widths, allowing for all earlier terms, approximation error and observation radius. The total weight of its feasible choices is at most one. For each fixed choice the remaining periods aim at a translate of the original ball of the same radius. Induction proves the bound at all widths, including when only part of the last period is used.
+
+The constructed density is $M/G$. Taking successively the lower limit along sources, $T\to\infty$, and $\varepsilon\downarrow0$ gives a lower limit for $b_{K,R}/h$ of at least $m/\ln q$. Finally let $m\to\infty$. Since $\ln q=m\ln A+O_K(\ln m)$, this proves (1). Applying the lower bound in the chosen embeddings and the full Minkowski upper bound proves (2). For $K=1$ there is also a [direct construction with geometrically decreasing arc parameters](entropy-optimal-dissociated-masks-at-finitely-many-expanding-places.md).
+
+## When the expanding dimension varies
+
+Order the expanding places by their contribution to $H_{\rm tot}$, counting both conjugates of a nonreal pair together. Write $H_r$ for the total contribution of the first $r$ places, or of all places if there are fewer. Along any sequence with $H_{\rm tot}\to0$, the fixed-dimensional theorem applied for each fixed $r$ gives
+```math
+ \limsup\left(1-\frac{b_K(\alpha)\ln A}{H_{\rm tot}}\right)
+       \le \lim_{r\to\infty}\limsup\left(1-\frac{H_r}{H_{\rm tot}}\right).
+```
+Indeed the lower estimate captures $(1-o_r(1))H_r$ along the sequence for each fixed $r$, with $o_r(1)\to0$ in the source limit. This proves the sharp density also when the dimension grows but arbitrarily large fixed lists capture uniformly all but an arbitrarily small fraction of the expansion. A strict loss in the leading coefficient requires expansion spread among a growing number of places. This conclusion concerns the coefficient relative to $H_{\rm tot}$; a gap would require a positive lower bound for $H_{\rm tot}$ itself.
 
 ## Interpretation at a prime
 
