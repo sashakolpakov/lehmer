@@ -13,6 +13,8 @@ The supremum of the fractions $\delta$ for which, outside a relative-density-zer
 ```
 Here $\alpha$ runs over nontorsion algebraic units. The number $b_L(\alpha)$ is the limiting maximum density of positions on which every weighted fiber, **including the empty word**, has mass at most one. In particular, Lehmer’s conjecture is equivalent to a positive uniform fraction for this local test with $L=2$, for any one prescribed unbounded schedule as above. Equality (1) leaves the uniform positivity open. [Definition and the full-width, single-cardinality criterion](the-exact-density-of-masks-with-exponentially-bounded-ordinary-subset-fibers.md)
 
+The exponential in the original question already appears in this short test. A passing mask of size $m$ puts total weight $(1+1/L)^m-1$ on nonempty subsets and at most one on each endpoint. It therefore reaches at least $(1+1/L)^m-1$ different residues. For $L=2$ and $m$ a fixed fraction of $a$, this is exponential in the number of tested positions. Passing from that conclusion on the short prefix to the full Mahler gap uses the limiting density identity above.
+
 ## Recovering the limiting density when the empty word is omitted
 
 Write $B_m(\alpha,L)$ for the corresponding maximum with the empty word included in width $m$. Its limiting density is the infimum of $B_m/m$ over $m$. Fix $m$ and $\alpha$, and partition the length-$`a`$ prefix into $m$-site intervals and a remainder. At the native powers, if a tile's retained sites violate the full weighted bound, some endpoint has mass at least $1+\epsilon$. A single $\epsilon>0$ works for all such tiles since rescaling a tile to the first $m$ sites leaves only finitely many patterns and fibers. If none can violate it, no exceptional tiles are needed.
