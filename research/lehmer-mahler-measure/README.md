@@ -1787,6 +1787,12 @@ have received an independent mathematical audit. The required shift
 remains an additional restriction on the representation of the target
 polynomial.
 
+## Binary subset sums and meetings of closed walks
+
+At width $`n=\lfloor\log_2 p\rfloor`$, choose or omit each of the first $`n`$ powers of a multiplier $`y`$ modulo $`p`$. Write $`g`$ for the shortest signed relation width and $`c_n`$ for the probability that two independent choices have the same sum. For every sufficiently large prime and every $`y`$ of order greater than $`p^{1/3}`$, the collision entropy $`-\ln c_n`$ is at least an absolute constant times $`\max\{g-1,\,n(\ln\ln(3g)/\ln(3g))^3\}`$. A uniform positive fraction of $`n`$ would give the Lehmer gap. The bound still allows $`g`$ to grow sublinearly. [Proof and closed-walk meeting estimate](how-the-shortest-relation-controls-binary-collisions-and-closed-walk-meetings.md)
+
+With fresh independent binary choices at every vertex and stage, let $`X`$ count the fixed points after $`n`$ affine steps. Its variance deficit satisfies $`c_n\le1-\mathrm{Var}(X)\le n c_n`$. The probability that the composition fixes no point recovers the same logarithmic collision rate. [Fixed-point and derangement estimates](what-the-fixed-points-of-a-random-affine-composition-count.md)
+
 ## Prime strides in binary subset sums
 
 For a prime $`p`$ and width $`n=\lfloor\log_2 p\rfloor`$, the same binary word can be read at a multiplier $`x`$ and its prime power $`x^q`$. On a density-one set of primes, at most $`\sqrt p/(\sqrt{\ln p}\,\ln\ln p)`$ distinct sums at $`x^q`$ force $`p^{1-o(1)}`$ distinct original sums when $`n/3\le q\le n`$ and the order of $`x`$ exceeds $`n^2`$. The joint readings are within a polynomial factor of injectivity when $`q`$ reaches half the width. Plastic and golden-ratio reductions give the respective sharpness examples. [Proof and scope](the-half-width-threshold-for-two-readings-of-one-binary-word.md) · [Finite checks](verify_prime_stride_thresholds.py)
