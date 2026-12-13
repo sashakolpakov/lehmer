@@ -116,3 +116,93 @@ More generally take a Salem number $\lambda$ and any fixed integer $k\ge1$. Alon
 To verify this, at $1<u=\lambda^k\le2$ the consecutive distinct values of $\Sigma_b(u)$ have gaps at most one. Inductively the next list is the union of the old one and its translate by $u^b$. Their ranges are separated by at most one since $u^b\le1+\sum_{j<b}u^j$. The span is $(u^b-1)/(u-1)$, giving a lower bound of this order for the number of sums. The native lattice bound gives the upper bound $(6b)^{\deg u}u^{b-1}$ since only one conjugate expands and its value is $u$. If $u>2$, the leading term of a nonzero signed word dominates and the number is exactly $2^b$. Applying these estimates at $u$ and $u^2$ and transferring the binary partitions proves (6). For $\rho$, the first two ratios tend to one by $\rho^4<2$. The third tends to $8\ln\rho/\ln2>5/4$ by $\rho^{32}>32$ and $\rho^4<2<\rho^8$, which follow from the isolating interval.
 
 Thus a positive solution with lag $J$ would in particular force every Salem number to satisfy $\lambda\ge 2^{5/(8\cdot2^J)}$. A smaller value makes both ratios strictly below $5/4$ in (6), at $k=1$ and $k=2^J$, and reductions of odd squarefree order transfer both failures.
+
+## An annulus for every conjugate of a simultaneous failure
+
+Fix $w=2^J$. Suppose both endpoints fail at an eligible pair $x,x^w$ at a sufficiently large prime. Let $\alpha$ be the lift at $x$, chosen as in (5) so that $\alpha^w$ is the lift at $x^w$. For **every** conjugate $u$ of $\alpha$ put $r=\max(|u|,|u|^{-1})$. The measured size of the second even-position set gives
+```math
+          r^{8mw}\le |A(x^w)|^5,\qquad
+          2^{-5/(8w)}<|u|<2^{5/(8w)}.
+```
+For instance, a simultaneous failure at $x,x^4$ requires every conjugate to have modulus strictly between $2^{-5/32}$ and $2^{5/32}$.
+
+For any complex $v$ with $|v|>1$, the binary support at width $b$ has size at least $\min(2,|v|)^b$. To see this, form the compact set of all sums $\sum_{j\ge1}e_j v^{-j}$ with binary digits. If its two first-digit pieces are disjoint, different finite words have different sums. If they meet, their union is connected. Indeed, start with the convex hull of the compact set and repeatedly take the union of its two images under the first-digit maps. These sets are nested and connected, since their two images contain the common point at every step. Their intersection is the original compact set by contraction. Project onto a line through two points realizing its diameter. The projected interval is covered by $|\Sigma_b(v)|$ sets of diameter at most $|v|^{-b}$ times the original diameter. This proves the bound at every width. [Earlier binary attractor estimate](../../research/lehmer-mahler-measure/the-exact-binary-cutoff-on-a-salem-division-line.md) · [Hata's two-map criterion in Shmerkin and Solomyak, Proposition 2.1](https://www.kurims.kyoto-u.ac.jp/EMIS/journals/EM/expmath/volumes/15/15.4/Shmerkin.pdf#page=2)
+
+Conjugation preserves the binary partition and reversal gives $\Sigma_b(v^{-1})=v^{1-b}\Sigma_b(v)$. Hence the full support at the second endpoint has size at least $\min(2,r^w)^{2m}$, including the trivial bound when $r=1$. Failure bounds that same size above by $|A(x^w)|^{5/4}\le2^{5m/4}$, forcing $r^w<2$ and giving the first inequality. If $r^{8w}=32$, then $(u\bar u)^{4w}$ or its inverse would equal $32$. Both are algebraic units. This excludes equality at the universal annulus boundaries. [The lag-two conclusion for signed fourth roots of Salem and Pisot units](the-lag-two-sumset-test-at-signed-fourth-roots-of-salem-numbers.md)
+
+## Testing several conjugate moduli with one extra subset count
+
+Fix an integer $D\ge1$ independently of $p$. Allow a third way to pass the two-endpoint test,
+```math
+                       |\Sigma_m(x^{wD})|=2^m.
+```
+For $D=2$ this is just $|A(x^w)|=2^m$, a number already computed. In this branch the first $\min(m,\lceil a/(wD)\rceil)$ positions spaced by $wD$ form a subsequence of the original list with all sums distinct. For each fixed $D$, existence of a fixed lag $w=2^J$ working with this extra alternative is again equivalent to the uniform fraction. The forward implication from the uniform fraction follows from the original test. For the converse, failure of every uniform fraction supplies power-stable units of arbitrarily small logarithmic measure. Choose one with $wH\le1/10$ and $wDH<\ln2$. The previously constructed positive-proportion prime family has failures at the first two endpoints. The native upper bound $|\Sigma_m(\alpha^{wD})|\le(6m)^{\deg\alpha}\exp(mwDH)$ ensures that the third test fails there as well for large $m$.
+
+For a nonzero algebraic number $v$ let $L_D(v)$ denote the sum of the $D$ largest positive values of $\ln|v_i|$ among its distinct conjugates, or all positive values when there are fewer. At a failure of all three tests, let $\beta=\alpha^w$ be the second lift. Then
+```math
+        \max\{L_D(\beta),L_D(\beta^{-1})\}
+              \le \frac{5}{8m}\ln |A(x^w)|\le\frac58\ln 2 .
+```
+Thus a failure can have total logarithmic measure above $(5/8)\ln2$ only if the expanding conjugates beyond the first $D$ carry at least the excess, with the same conclusion on the contracting side. The assertion concerns the distinct conjugates of the second lift. A power can identify two conjugates of the starting lift.
+
+Here is the proof. A collision in the third test gives a nonzero signed word $P$ of width at most $m$ with $P(x^{wD})=0$. Its value at $\beta^D$ has absolute norm at most $m^{\deg\beta}\exp(mDH(\beta))<p$ for sufficiently large $p$, uniformly since $\deg\beta\le a$ and $H(\beta)<h_0$. It must vanish. For any such native collision we claim $|\Sigma_b(\beta)|\ge\exp(bL_D(\beta))$ at every width $b$.
+
+Select the $s\le D$ expanding conjugates giving the stated sum, taking complete nonreal pairs in ties whenever possible. If $s=0$ the claim is immediate. In real coordinates use the inverse of each real expansion and the inverse complex multiplication for each pair. Include the whole complex plane for a possible last, split pair. Write $T$ for this contraction and $v$ for the digit one in every coordinate. The attractor $F$ at stride $D$ consists of sums $\sum_{j\ge0}e_jT^{Dj}v$. The reversed signed relation makes its two first-digit pieces meet. On the cyclic span of $v$ for $T^D$ the binary attractor is path connected, so take a path from zero to $v$. The full attractor contains the sum of the images of this path under $1,T,\ldots,T^{s-1}$ by splitting its digits into residue classes modulo $D$. [Hare and Sidorov, Lemma 1.7 and Corollary 1.8](https://arxiv.org/pdf/1506.08714#page=3)
+
+The endpoint differences $v,Tv,\ldots,T^{s-1}v$ project to $s$ independent real vectors. This is the Vandermonde determinant on the selected inverse conjugates. Replace each complete conjugate pair of rows by its real and imaginary parts. If the last pair is split, at least one of the real and imaginary parts of its selected row retains nonzero determinant. Modulo the lattice spanned by the projected differences, summing the $s$ paths defines a map of $s$-tori inducing the identity on the lattice. It has degree one, so the projected attractor has positive $s$-dimensional volume. Each level-$`b`$ piece projects into a box of volume at most $C_\beta\exp(-b L_D(\beta))$, also for the rotating coordinate of a split pair. There are at most $|\Sigma_b(\beta)|$ distinct pieces. The resulting exponential lower rate implies the claimed bound at every width, since $|\Sigma_{kb}(\beta)|\le |\Sigma_b(\beta)|^k$. Reversal gives the same argument for the inverse. Applying these bounds at $b=2m$ and the failed sumset inequality proves the display. [Volume from independent paths](../../research/lehmer-mahler-measure/mixed-volumes-and-independent-blocks-of-binary-powers.md#a-volume-bound-from-paths) · [Projection for a split complex pair](../../research/lehmer-mahler-measure/how-close-the-quadratic-character-test-comes-to-the-exact-mahler-threshold.md#a-restriction-on-the-conjugates-in-the-remaining-interval)
+
+## A bounded mean number of failures suffices
+
+Fix $J\ge1$, write $w=2^J$, and count each $x\in\mathbb F_p^\times$ once in $N_w(p)$ if $x$ and $x^w$ both have order at least $n$ and (S) fails at both. Here the count is over all eligible orders. For every integer $K\ge1$, existence of any nontorsion algebraic unit of logarithmic measure at most $\ln(7/5)/(2wK)$ implies
+```math
+          \liminf_{X\to\infty}
+          \frac{\sum_{X\lt p\le2X}N_w(p)}{\pi(2X)-\pi(X)}\ge K.        \tag{7}
+```
+Thus a finite lower limit $C$ for any fixed $w$ gives a logarithmic measure greater than $\ln(7/5)/[2w(\lfloor C\rfloor+1)]$ for every nontorsion unit. The signed-support bound converts this to a distinct-sum fraction $0.67/\lceil w(\lfloor C\rfloor+1)\ln23/\ln(7/5)\rceil$.
+
+Indeed normalize the hypothesized unit to $\alpha$ with all positive powers generating the same field. For $i=1,\ldots,K$ take the minimal polynomials of $\alpha^i$. They are distinct since absolute heights distinguish their conjugate sets. Both $\alpha^i$ and $\alpha^{iw}$ have logarithmic measure at most $\ln(7/5)/2$, so their native sumset tests fail at every sufficiently large width as above. Every scalar root of each of the $K$ polynomials gives a paired failure for all sufficiently large primes at which it occurs, by the fixed-unit norm transfer. These scalar roots and their $`w`$th powers are eligible. If a reduction of one of the fixed units $\gamma$ had order $r\le n$, then $p$ would divide the nonzero norm of $\gamma^r-1$, whose absolute value is at most $2^{\deg\gamma}\exp(r H(\gamma))<p$ eventually. Distinct polynomials have disjoint root sets modulo all but finitely many primes. The mean number of roots of each polynomial tends to one on prime dyads, by Chebotarev and the orbit-counting formula for the transitive Galois action. Summing gives (7). [Mean scalar-root count for a fixed orbit](counting-independent-primitive-centers-in-the-prime-step-graph.md#what-each-fixed-tuple-contributes-on-reduction)
+
+## Linearly many failures at one exact order
+
+For each odd squarefree $R\mid p-1$ with $R>\sqrt p$, let $N_w(p,R)$ count $x$ of order exactly $R$ for which (S) fails at both $x$ and $x^w$. If any nontorsion unit has logarithmic measure at most $\ln(7/5)/(2w)$, there are constants $c,\lambda>0$ such that at a proportion at least $\lambda$ of the primes in every sufficiently large dyad,
+```math
+                         \max_R N_w(p,R)\ge c a.                        \tag{8}
+```
+Both constants can depend on the unit and $w$. Consequently it would suffice, at one fixed $w$, that the lower limit of the dyadic prime mean of $\max_R N_w(p,R)/a(p)$ is zero. Use zero for an empty maximum. This condition gives the explicit distinct-sum fraction $0.67/\lceil w\ln23/\ln(7/5)\rceil$.
+
+Take a normalized unit $\alpha$ with degree $d$ and $0<H=H(\alpha)\le\ln(7/5)/(2w)$. Write its class in the units of $F=\mathbb Q(\alpha)$ modulo roots of unity as $u$ times a primitive lattice vector. Set $b=2u$. For $(j,b)=1$ and $\beta^j=\alpha$ one has $[F(\beta):F]=j$. Indeed if this degree is $e$, then $v=N_{F(\beta)/F}(\beta)$ satisfies $v^j=\alpha^e$. Taking classes in the free unit lattice gives $j\mid eu$, so $j\mid e$, and $e\le j$. Thus $f_\alpha(T^j)$ is irreducible. For $`k\in\{1,2,w,2w\}`$, $\alpha^k$ still generates $F$, and $(k,j)=1$ gives $F(\beta^k)=F(\beta)$ by Bézout. Hence the first $j$ powers of $\beta^k$ form a basis over $F$. If $`\ell_r(B)=\#\{0\le i<B:i\equiv r\bmod j\}`$, the exact support size at length $B$ is
+```math
+             |\Sigma_B(\beta^k)|=\prod_{r=0}^{j-1}
+                                    |\Sigma_{\ell_r(B)}(\alpha^k)|.
+```
+This follows by taking independent lane coefficients in that basis.
+
+For $k=1,w$ put $h=kH$. Since $2h\le\ln(7/5)$, the strengthened entropy inequality above gives $2h<(5/4)I(2h)$ at both values. Choose $\epsilon>0$ so that $2(h+\epsilon)<(5/4)I(2h)$ at both. Then for all sufficiently large lane lengths $l$, the endpoint bound gives $\ln|\Sigma_l(\alpha^k)|\le l(h+\epsilon)$ for $k=1,w$. In the denominator the same entropy bound gives $\ln|\Sigma_l(\alpha^{2k})|\ge lI(2h)$ at every $l$. Choose $\kappa>0$ sufficiently small that for $j\le\kappa a$ the lane lengths at width $2m$ all exceed the required cutoff once $a$ is large. Summing over lanes at widths $2m$ and $m$ proves
+```math
+            \ln|\Sigma_{2m}(\beta^k)|
+             \le 2m(h+\epsilon)
+             <\tfrac54\ln|\Sigma_m(\beta^{2k})|\qquad(k=1,w).
+```
+
+Take the positive-proportion prime family with a scalar reduction $y$ of $\alpha$ of odd squarefree order $R>\sqrt p$, with at most an $\varepsilon$ fraction of the integers in every initial interval of length at most $c_0a$ failing coprimality to $R$. This transfer applies to a fixed strict failing block of $\alpha$. Such a weighted block exists, for example at fraction $1/2$, by the fixed endpoint bound and $H\le\ln(7/5)/(2w)<\ln(3/2)/2$. Choose $\varepsilon<\varphi(b)/(2b)$, and reduce $\kappa$ if necessary to stay below $c_0$. Then $\gg_b\kappa a$ integers $j\le\kappa a$ are coprime to $bR$, by counting the integers coprime to the fixed $b$ periodically and removing the noncoprime indices for $R$. For each of them let $z_j^j=y$ inside the subgroup of order $R$. These $z_j$ all have exact order $R$ and are distinct since $j<R$ and two equal roots would give $R\mid j-j'$. [Positive-proportion inverse-index theorem](a-ramification-independent-factor-budget-for-the-squarefree-order-test.md#positive-density-primes-with-a-prescribed-set-of-inverse-indices)
+
+All the binary partitions just used transfer at each $z_j$ simultaneously. Indeed for a signed word $P$ of width at most $2m$ and $`k\in\{1,2,w,2w\}`$, the resultant of $f_\alpha(T^j)$ and $P(T^k)$, if nonzero, has log absolute value at most $jd\ln(2m)+2mkH<\ln p$ eventually, uniformly for $j\le\kappa a$. We used $M(f_\alpha(T^j))=M(f_\alpha)$. A modular equality forces divisibility by $p$ and hence vanishing. Irreducibility gives the reverse implication at every corresponding native root. Consequently all the $z_j$ and $z_j^w$ fail (S), proving (8).
+
+The lower bound also holds **at one anchor $y$** if only its inverse powers $z_j$ with $1\le j\le a$ and $(j,R)=1$ are counted. The element $y$ itself is a paired failure. This gives a test with a uniform upper bound at unrestricted orders. Let $K_w(p)$ be the maximum over paired-failing anchors at the indicated orders of the number of those indices giving paired failures. At all sufficiently large primes for each fixed $w$,
+```math
+                  K_w(p)\le C a\exp(-c w^{1/3}\ln(2w)),               \tag{9}
+```
+with absolute $C,c>0$. In fact, if $y$ and $y^w$ fail and $z^j=y$, every eligible $z$ has **all subset sums on its first $a$ positions distinct** whenever
+```math
+      Ca\exp(-c w^{1/3}\ln(2w))\lt j\le \frac{\ln p}{a\ln(2a)}.         \tag{10}
+```
+The order of $z$ may differ from that of $y$ here. To prove this, let $\alpha$ be a label at $y$ of degree $s\le a$ and logarithmic measure $`H\le2U_*/w`$. If $z$ has a signed collision through width $a$, its nontorsion label has degree at most $a$ and logarithmic measure at most $\tfrac12\ln a$ by the coefficient two-norm of a signed word. If nonzero, the resultant of the minimal polynomial of the lift at $z$ with $f_\alpha(T^j)$ has log absolute value at most $a^2\ln2+aH+ja(\ln a)/2<\ln p$ throughout the stated upper range for large $p$. Since it is divisible by $p$, we may choose the lifts $\beta$ at $z$ and $\alpha=\beta^j$ at $y$.
+
+Let $F=\mathbb Q(\alpha)$ and $e=[\mathbb Q(\beta):F]\le a/s$. As in the radical construction, if the unit class of $\alpha$ is $u$ times a primitive vector represented by $\gamma\in F$, the norm identity gives $j\mid eu$. Write $h_{\rm abs}$ for absolute logarithmic height. Then $H(\alpha)=s u h_{\rm abs}(\gamma)\ge u H(\gamma)$. Voutier's bound in degrees at most $s$ gives $u\ll H(\alpha)(\ln(3s)/\ln\ln(9s))^3$. Applied to $\alpha$ it also gives $s\ge\exp(c_1w^{1/3}\ln(2w))$ for sufficiently large $w$, by inverting the same inequality with $`H(\alpha)\le2U_*/w`$. Thus
+```math
+             j\le\frac{a u}{s}
+               \ll \frac{a H(\alpha)}{s}
+                       \left(\frac{\ln(3s)}{\ln\ln(9s)}\right)^3
+               \le Ca\exp(-c w^{1/3}\ln(2w)).
+```
+Decreasing $c$ and increasing $C$ covers bounded $w$ as well. This proves (10) and implies (9), since failure of (S) at an inverse requires a signed collision. A zero lower limit of the prime mean of $K_w(p)/a(p)$ for one fixed $w$ would already give the uniform fraction by (8) and its one-anchor construction. [Voutier's main theorem](https://arxiv.org/pdf/1211.3110#page=2) · [Inverting the small-measure degree inequality](a-linear-mean-bound-for-centers-at-orders-below-a-fixed-power-of-the-prime.md#a-uniform-saving-as-the-failure-threshold-decreases)
