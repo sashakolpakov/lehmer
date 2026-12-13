@@ -1,0 +1,5 @@
+## Connection to Lehmer’s conjecture
+
+For a prime $`p`$, set $`n=\lfloor\log_2p\rfloor`$ and let $`K_n(y)`$ count distinct subset sums of the first $`n`$ powers of $`y`$ in the additive group $`C_p`$. The question is whether there are an absolute $`\delta>0`$ and a relative-density-one set of primes on which $`K_n(y)\ge p^\delta`$ for every multiplier of order greater than $`p^{1/3}`$ and every sufficiently large prime. [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359) · [Finite-field criterion](https://github.com/1337isnot1337/solved-conjectures/pull/1319)
+
+If Lehmer fails, one can arrange arbitrarily small $`h=\ln K_n(y)/n`$ and a signed word occupying at least $`(1-O(h))n`$ sites with at least $`(1/(22h))^n`$ distinct unordered partitions into primitive zero sums. A part is primitive if its signed sum is zero and every proper nonempty subsum is nonzero. At each sufficiently small fixed scale, such a word occurs on a set of primes of positive relative density. [Earlier primitive-partition bound, PR #1332](https://github.com/1337isnot1337/solved-conjectures/pull/1332)

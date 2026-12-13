@@ -1,0 +1,16 @@
+# Typical signed returns can avoid many odd dilations at once
+
+Fix one degree-preserving square, β and y=β², and S=Z[y]∩βZ[y]. Write ν_w for the law on Z[y] of a sum of w successive powers of y with independent signed digits Bin(2r,1/2)−r, and c=Pr(digit=0)=exp(−b(r)). Put N_w=Σ_{z∈S}ν_w(z)² and p_w(z)=ν_w(z)²/N_w on S. For odd integers t define a_t(w)=Σ_{z∈S} sqrt(p_w(z)p_w(β^{−t}z)); a_1 is the exact conditional affinity at this split. For integers K≥1 and w≥1 there is a set A⊂S\{0} such that
+
+    p_w(A) ≥ 1−(K+1)exp[2K b(r)] a_1(w+K),
+    A∩β^{2k+1}A=∅ for 0≤k<K.                                        (1)
+
+Thus the union of A,yA,…,y^{K−1}A is disjoint from its β-translate. Conversely any A of mass at least 1−ε disjoint from βA gives a_1(w)≤2√ε: the two contributions from A and its complement are bounded separately by Cauchy–Schwarz, since the β-pushforward has mass at most ε on A. In (1), the mass is under the normalized square of the actual signed word law conditioned on the common parity lattice, not the unconditioned binary endpoint measure.
+
+Indeed N_{w+K}≤N_w. The measure ν_w² on Z[y] has nonnegative Fourier transform: the Fourier transform of ν_w itself is a product of nonnegative even powers of cosines, and squaring in space convolves on the dual. Therefore its total on any coset of S is at most its total on S by finite Fourier inversion. The extended ν_{w+K} is a convex mixture of translates of ν_w. Squaring by Jensen and summing on S proves the monotonicity of N_w. Positivity and raw zero-digit padding at the two ends give ν_{w+K}(z)≥c^K ν_w(y^{−k}z) for every 0≤k≤K. Use k=0 on the first factor and the given k on the second factor to obtain
+
+    a_{2k+1}(w) ≤ exp[2K b(r)] a_1(w+K), for 0≤k≤K.
+
+This comparison holds at every S-site before summing and normalizing. Remove zero and, on each remaining undirected edge {z,β^{2k+1}z} with two positive p_w weights and 0≤k<K, remove its less probable endpoint (either at a tie). The lost mass, allowing overcount, is at most p_w(0)+Σ_{0≤k<K} a_{2k+1}(w). The zero atom itself is at most a_1(w), proving (1). Intersections for negative odd powers are ruled out by symmetry, giving the union claim. This argument does not require a covariance approximation or independent choices for the K different dilations.
+
+For every fixed nontorsion algebraic-unit source one can apply (1) with K proportional to the word length, with constants depending on the source. In the exact dyadic telescope with M=2dR and R→∞, the true conditional losses I_R/M are at least I(H)−o(1), where I(H)>0 is the reflected native peak lower bound, and effective strides r≥s contribute at most C ln(2s)/s. Choose s fixed such that this tail is below I(H)/4. Since Σ_{dyadic r}1/(2r)=1 and e_j w_j/M=1/(2r_j), at every sufficiently large R some same-degree step with r<s has −ln a_1(w_j)≥λw_j, with λ=I(H)/2. The endpoint w_j→∞ on these finitely many steps of this fixed source. Use K=floor(w_j min(1/4,λ/[8 b(r)])) and w=w_j−K. Formula (1) then loses at most (K+1)exp(−3λ w_j/4). Thus one true microscopic support of conditional mass tending to one exponentially fast separates linearly many odd dilations at once. Neither the finite set of strides nor this exponential rate is uniform under a changing native source with H→0; the result does not prove a uniform Mahler gap.

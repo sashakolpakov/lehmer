@@ -1,0 +1,7 @@
+## A simultaneous matching of individual roots
+
+The circles in the proof of (8) give more information about the zeros. Put η=a/D and assume D/a is sufficiently large. From the folded exterior multiset E discard seeds with K(b)>λ_ηD/C₃. These all have |b|>1/2, and (4) bounds their total log measure by C s (a/D) ln(2D/a). The remaining seeds admit a simultaneous injection b↦ρ into the zero multiset of F in the disk, with
+
+    |ρ−b| < η min(|b|,1−|b|).
+
+Indeed, for each retained seed choose one open disk centered there whose boundary satisfies the strict Rouché comparison proved in (8) and whose radius is at most η min(|b|,1−|b|). For any subcollection of the seeds, the boundary of the union of their chosen disks is contained in the union of the chosen circles. The functions B_out+u ξ z^D B_in, 0≤u≤1, never vanish on this boundary, so the number of zeros inside is constant. This remains true for tangent or coincident circles. At each fixed u, isolate the finitely many interior zeros by smaller disjoint disks and use compactness of the remaining closure for local constancy. Thus the union contains at least as many F zeros as selected seeds, counted with multiplicities on both sides. Hall's marriage theorem gives the injection, treating repeated copies as distinct vertices. Each assigned zero satisfies −ln|ρ|≥(1−2η)(−ln|b|), as follows from ln(1+x)≤x and splitting at |b|=1/2. This proves the lower half of (8) directly from the matched zeros.

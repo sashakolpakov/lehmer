@@ -1,0 +1,10 @@
+# The raw Gram determinant across dyadic power lanes
+
+Let α be an algebraic unit of degree d. Put β_j=α^{2^j}, O_j=Z[β_j], δ_j=deg β_j, e_j=d/δ_j and r_j=2^j/e_j. Fix J, R=r_J, physical width M=2dR, and n_j=M/2^j. Let G_j be the Gram matrix A_j A_jᵀ where A_j has columns 1,β_j,…,β_j^{n_j−1} in the ordered O_j power basis. It is positive definite since n_j≥δ_j. At each same-degree step j, put h_j=[O_j:O_{j+1}]; let C_j be the rational matrix of multiplication by β_j in the O_{j+1} power basis and B_j=G_{j+1}^{−1/2} C_j G_{j+1}^{1/2}. Write y_{i,j}=ln σ_i(B_j). Then, on the original M sites,
+
+    ln det G₀ = e_J ln det G_J + d ln R
+                 + Σ_{j<J, same} e_j [2 ln h_j + Σ_i ln cosh(y_{i,j})].
+
+Indeed, ordering the parent columns by parity at a same-degree step gives U[A_{j+1} | C_j A_{j+1}], where U is the order inclusion matrix in the displayed bases and |det U|=h_j. Therefore det G_j=h_j² det G_{j+1} det(I+B_j B_jᵀ). Multiplication by the unit has determinant of absolute value one, even though its matrix in the smaller order basis need not be integral. Hence ln det(I+B_j B_jᵀ)=δ_j ln 2+Σ_i ln cosh(y_{i,j}). At a degree drop O_j=O_{j+1}⊕β_j O_{j+1} as integral modules: grouping the powers by parity spans the whole original order and the two summands are independent over Q. Their power bases together differ from the O_j power basis only by an integral unimodular change (indeed a parity permutation). Thus det G_j=(det G_{j+1})² there. Multiply the log identities by e_j and telescope. Exactly log₂ R steps preserve field degree, with e_j δ_j=d. At the terminal n_J=2δ_J, the monic-kernel complementary-minor identity gives det G_J=Δ_{δ_J}(min β_J).
+
+The two nonnegative *unclipped* contributions add at each scale for this determinant. The arithmetic and real estimates for the fair binary law bound the same Hellinger affinity at each scale, so only their larger lower bound is presently charged to that entropy. Concentration in a small number of very large invariant factors or logarithmic singular values is compatible with these comparisons. No claim identifying the Gram determinant with binary support or entropy is made.

@@ -1,0 +1,19 @@
+# How often an opposite factor can occur in the fixed-cutoff witnesses
+
+This is a count of an arithmetic alternative at one prescribed bounded cutoff v. It does not add entropy to the original word. Let β_j=α^{2^j}, δ_j=deg β_j, e_j=deg(α)/δ_j and r_j=2^j/e_j; take R=r_J, M=2 deg(α) R, n_j=M/2^j, H_j=E_{n_j}(P_j) and h_j=H_j/n_j. Here P_j is the minimal polynomial and the words in H_j are ordinary fair single words. There are exactly L=log₂ R same-degree steps. Take fixed v≥3, write ψ=−ln(1−exp[−exp(2v)/(4πe)]), and use the forward padded native witnesses below. All constants can be chosen uniformly in v≥3.
+
+At every same-degree step, H_{j+1}≤H_j≤2H_{j+1}. The lower inequality follows by convolving two independent half-word laws (one multiplied by β_j); the upper follows by requiring both independent differences to return. Thus h_j≤h_{j+1}≤2h_j. At degree drops the two half-word values are independent over Q(β_j²) as two directions, so equality H_j=2H_{j+1} gives h_j=h_{j+1}. At the terminal width n_J=2δ_J, Hölder on its two complete integral bases gives H_J≥δ_J b(2), with b(t)=−ln(4^{−t}binom(2t,t)); hence h_J≥b(2)/2.
+
+For h_j sufficiently small, the construction in “Which part of a parity ring can hide in a slow binary word?” can be started at width n_j+ceil(c₀H_j), with c₀ absolute. Indeed on [n_j,2n_j] every codimension c_t≤2H_j/(ln2−ψ), and within a further ceil(c₀H_j) steps there is a plateau at t with t−c_t≥n_j and span T^a C_j Q[T]_{<t−c_t}. Take c₀ larger than 2/(ln2−ψ) and reduce the admissible upper bound on h_j to absorb the integer slack. The same proof gives P_j|C_j and deg C_j≤A H_j/ln(2+1/h_j). The supply of shifts and same cutoff for the parity-ring bound in that note still hold.
+
+Pad the original word W as T^aW into this plateau: a≤c_t, and projection Π off the plateau vanishes on it exactly when C_j|W, since t−c_t≥n_j. On the real kernel of the original remainder modulo P_j the projection of this padded space therefore has rank deg C_j−δ_j. Every actual P_j-return projects into the intersection of this image with the projected native relation lattice, whose subdeterminants inherit the strict high-slope bounds. The projected-atom estimate and stable Gaussian give
+
+  0 ≤ E_{n_j}(C_j)−H_j ≤ (deg C_j−δ_j) ψ.                          (1)
+
+Indeed summing Pr(ΠT^aW=z)≤exp(−||z||²/2)Pr(ΠT^aW=0) over that intersection bounds the native return probability from above; actual P_j returns are a subevent at each z. This proves (1) on the exact unshortened n_j.
+
+Call a same-degree step paired when P_j⁻(T)=(−1)^δ_j P_j(−T) divides this C_j. Then H_{j+1} enters without a replica parameter: E_{n_j}(P_jP_j⁻)=2H_{j+1}, since evaluation at β_j and −β_j separates precisely the even and odd returns in characteristic zero. Thus h_{j+1}≤h_j[1+Aψ/ln(2+1/h_j)] at a paired step. Fix a sufficiently small absolute η<b(2)/2 such that 1+τ<2 for τ=Aψ/ln(2+1/η). If h₀<η, stop at the first i≤J with h_i≥η. Let u be the number of unpaired same-degree steps strictly before i. At such steps rates increase by at most a factor two, and at paired steps before i by at most 1+τ. Steps after i need no witness and are counted in L−u. This yields
+
+  L−u ≤ ln(Rh₀/η)/[ln2−ln(1+τ)].                                    (2)
+
+It follows by rearranging η≤h₀ 2^u(1+τ)^{L−u}. In particular when h₀→0, R→∞ and R h₀=R^{o(1)}, a fraction 1−o(1) of every same-degree step occurs before the stop and is unpaired. If E_M(α)/deg(α)≤(ln R)^A with fixed A, then only O_A(ln ln R) same-degree steps fall outside this conclusion. The sharp unconditional lower H₀≥deg(α) b(2R) implies R h₀≥b(2R)/2, which grows logarithmically with R; the impossible bounded-Rh₀ regime is not used. Neither the subpower upper on R h₀ nor a useful proportion bound for arbitrarily large R is guaranteed by h₀→0 alone. The count neither removes coprime-resultant alternatives nor shows that any fixed-stride parity ring has large entropy.

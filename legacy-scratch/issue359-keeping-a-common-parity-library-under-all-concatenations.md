@@ -1,0 +1,24 @@
+# Keeping a common parity library under every concatenation
+
+Let β be an algebraic unit of degree d. Write O=Z[β] and let u count the conjugates on the unit circle with complex pairs counted twice. Suppose B is a finite set of actual r-stack binary endpoints at y=β² as in the common-library theorem, and for a finite nonempty set T of positive odd shifts, every (b,b′)↦b+β^t b′, t∈T, is injective on B×B. Choose a common physical width n for these two-slot words, using zero padding when necessary. At a prescribed shift each digit of a stacked endpoint belongs to {0,…,r}, so differences have coefficients bounded in absolute value by r.
+
+For a conjugate modulus a define the carry bounds
+    C(a)=r/(1−a) if a<1,     C(a)=rn if a=1,
+    C(a)=r min(n,1/(a−1)) if a>1.
+Put C=∏_σ C(|σβ|), L=1+floor(C^{1/d}) and
+    K=L^d ≤ 2^d max(1,C) ≤ C_{β,r} n^u.                            (1)
+There is one B′⊂B of size at least |B|/K, independent of all future schedules, for which the following map is injective for every q≥1 and every prescribed list t₀,…,t_{q−1}∈T:
+    (B′×B′)^q → O,  (b_i,b′_i) ↦ Σ_{i<q} β^{ni}(b_i+β^{t_i}b′_i).   (2)
+The schedule is fixed in each test; the same B′ passes all tests. At r=1 this uses precisely disjoint sites of one qn-site binary word. At r>1 it uses r copies on the same original sites, and the single-word cardinality is at least |B′|^{2q/r}.
+
+Indeed choose the largest class of B modulo LO, of index L^d since O is a free integer module of rank d. If distinct tuples collided in (2), discard all blocks before their first differing block and divide by the corresponding power of the unit β. The difference Δ at this block is nonzero by the two-slot injection. It lies in LO, since each library difference lies there and β^{t_i}∈O. The carry c=β^{−n}Δ also lies in LO. At every conjugate of modulus a≥1, the reversed current block bounds |σc| by r Σ_{j=1}^n a^{−j}≤C(a). At a<1 the supposed collision makes c equal the negative of the future tail of digit differences; hence |σc|≤r/(1−a), independent of its length. It follows that |Norm(c)|≤C, while the nonzero c∈LO has |Norm(c)|≥L^d>C. This proves (2). This is the usual integral carry bound with a congruence on the input alphabet itself; thinning output pairs arbitrarily can destroy their Cartesian structure. [The original carry estimate](../research/lehmer-mahler-measure/independent-alphabets-in-consecutive-binary-blocks.md#which-differences-can-an-earlier-block-cancel)
+
+## The rate at a fixed source
+
+For the even-lane r-stack law ν_w and S invariant under y, use N_w=Σ_{z∈S}ν_w(z)² and J_w=Σ_{z∈S}ν_w(z)ν_w(β^{-1}z). Both are positive and supermultiplicative in w. In the first event, two independent signed endpoints coincide in S; requiring the two contiguous subwords separately to coincide in S implies the combined event. In the second, one signed endpoint equals β times the other; requiring this on the two subwords again suffices, since multiplication commutes with the shift y^w. Fekete's lemma applies to −ln N_w and −ln J_w. As a₁(w)=J_w/N_w, the limit λ(β,r)=lim_{v→∞}[−ln a₁(v)]/v exists at every fixed degree-preserving square and stack parameter. The exponent is finite since all-zero signed paths have positive mass. The bounded-stride fixed-source lower bound in the conditional-support theorem now gives one stride of that source with λ>0: finitely many strides contain a witness with positive loss per lane site at all sufficiently large dyadic terminal widths, so one has positive loss on a subsequence of its lane widths tending to infinity.
+
+Fix such a stride. Choose K=K(v)→∞ with K/v→κ and 0≤κ<min(1,λ/(2b(r))). The conditional-support theorem at w=v−K gives ε≤(K+1)exp(2Kb(r))a₁(v). The common-library theorem gives |B|≥1/(4ε) for the K odd shifts through 2K−1, each fitting n=2v. At this fixed source, (1) costs only O_{β,r}(ln v) in log cardinality, once, before any schedule or number of blocks is chosen. Thus the same B′ for every q and schedule has
+     liminf_{v→∞} v^{−1}ln |B′| ≥ λ−2κ b(r).                         (3)
+For r=1 the 2q jointly independent inputs give at least exp[(λ−2κb(r)−o(1))qn] true outputs at width qn. At r>1 only the r-stack has that direct interpretation, with the single-word rate divided by r. The o(1) is taken in v at the fixed source and is independent of q. A faithful prime reduction transfers the injectivity for that total tested width, for example when (2rqn)^d exp[(qn−1)H(β)]<p. Such injectivity at a fixed prime cannot hold through unbounded widths.
+
+The gain is preservation of every internal Cartesian choice when the same library is repeatedly used, beyond two-variable injectivity. It consumes a fresh full block per use. The normalized exponent in (3) is still the original conditional affinity rate, which has no uniform positive lower bound here as the source varies.

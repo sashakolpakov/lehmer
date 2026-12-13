@@ -1,0 +1,21 @@
+# Original powers with prescribed positive limiting log measure and a strong dyadic congruence
+
+Let α be a nontorsion algebraic unit of degree d, with H₀=ln M(α), and let r≥1 be an arbitrary integer. With v₂ the ordinary 2-adic valuation, there is a positive integer e such that for k=re the elements β=α^k and β² generate the same field, of degree δ=d/e, and
+
+    ln M(β)=r H₀,            min(β) ≡ min(β²)  (mod 2^{1+v₂(r)}).      (1)
+
+Both minimal polynomials are taken monic over the integers. These statements concern powers of the given α itself.
+
+Write e(t)=[Q(α):Q(α^t)]. Start at k₀=r and iterate k_{j+1}=r e(k_j). The first term divides the second, and whenever k_{j−1} divides k_j the corresponding fields are nested, so e(k_{j−1}) divides e(k_j). The k_j form a divisibility chain with each term at most rd, giving a fixed point k=r e(k). As long as Q(α^{2k}) is strictly smaller than Q(α^k), the degree drops by precisely two because the element being squared satisfies a quadratic over the smaller field. Therefore e(2k)=2e(k), and 2k is again a fixed point. Only finitely many strict degree drops are possible. The terminal k and e=e(k) have the asserted field properties. Counting embeddings, or using the absolute Weil height, gives ln M(β)=rH₀ and ln M(β²)=2rH₀.
+
+Let P and P' be the two minimal polynomials. On the original degree-d field the characteristic polynomials at α^k and α^{2k} equal P^e and (P')^e. Applying the integer matrix power congruence first to the odd part of k, and then through v₂(k)+1 squarings, gives P^e≡(P')^e mod 2^{v₂(k)+1}. Indeed, the signed coefficients are traces of powers of integral exterior matrices, and rotation of index words in the trace gives tr(A^{2^j})≡tr(A^{2^{j−1}}) mod 2^j for j≥1. Modulo two, unique factorization of the equal monic powers gives P≡P'. Write e=2^v b with b odd. The odd-power difference factor for P^b−(P')^b has odd leading coefficient b, so it uses no power of two in polynomial content. In each of the v remaining squarings the sum of the two powers has even coefficients and leading coefficient exactly 2. Gauss's lemma makes the minimum 2-adic coefficient valuation additive for products. The two polynomials are distinct since their measures differ, so de-powering costs exactly v. Since k=re, v₂(k)−v=v₂(r), proving (1).
+
+Write Δ_j(P) for the Gram determinant of the first j coefficient shifts of P. The resultant norm at β and (1) give |Res(P,P')|≥2^{δ(1+v₂(r))}. The Sylvester determinant bound gives Δ_δ(P)Δ_δ(P')≥|Res(P,P')|². The equal-field order inclusion Z[β²]⊂Z[β] and the even-column embedding give Δ_δ(P')≤Δ_{3δ}(P)≤Δ_δ(P)^3, as in the original prediction-length theorem. Thus
+
+    ln Δ_δ(P) ≥ (δ/2)(1+v₂(r)) ln 2.                                    (2)
+
+For any sequence H₀→0 and any prescribed h>0 let ℓ=ln(1/H₀). Choose 2^s within a factor two of 1/(H₀ℓ), and take r=2^s ceil(h/(2^s H₀)). Then h≤rH₀<h+2^sH₀ unless the ceiling is exact, in which case rH₀=h. In either event H(β)→h and v₂(r)≥s. The norm η=N_{Q(α)/Q(β)}α satisfies η^k=β^e, is a nontorsion algebraic unit in degree ≤δ and has total log measure ≤H₀ by the height and degree identities. Hence δ→∞. From (2), ln Δ_δ(P)/δ≥(1/2−o(1))ℓ.
+
+Apply (3)–(5) of “How the outer factor controls adjacent windows of the original recurrence” at degree δ, at bounded height H(β), and threshold v=κℓ with fixed 0<κ<1/2. In each sign the undamped β-continuation has a subspace of dimension ≫_{h,κ} √δ ℓ/ln(2δ) on which the ratio of second-window energy to first-window energy is at least exp(v) or at most exp(−v), respectively. These are genuine decimated sample windows for α at times 0,k,…,(2δ−1)k. Over the complex numbers, every recurrence on the conjugates of β lifts to one on the conjugates of α at those decimated times: choose one conjugate of α above each conjugate of β and use the same exponential coefficient. For real-valued sequences one may average a chosen lift with its complex conjugate, preserving all decimated values, since the initial real-data subspaces are available for the real sample matrices.
+
+The last physical site is (2δ−1)re. This statement by itself gives no comparison with a prime word whose width falls short of that site, and it gives no uniform bound excluding the two subspaces. The norm η proves degree growth but does not replace the original source in the choice of β.
