@@ -1,5 +1,7 @@
 # Lehmer’s Mahler measure conjecture
 
+Two finite-field estimates describe what subexponential growth of the ordinary binary subset sums would force. [Coding with two three-term subset sums](which-short-ordinary-subset-sums-give-independent-power-lists-at-a-slow-prime.md) gives the number of messages recoverable after errors in a Cayley-graph ball. [Distances in the same graph](when-powers-of-two-three-term-sums-reach-the-diameter-of-the-ordinary-endpoint-graph.md) gives the scale at which two binary messages reach its logarithmic diameter.
+
 The finite-field estimate finds a set of independent binary positions among the first powers of a high-order multiplier. Its proof also gives a boundary integral for the collision probability of the original affine walk and an annular count for periodic sampling. The uniform exponential bound needed for Lehmer remains open. [Independent positions and the boundary integral for binary subset sums](independent-positions-and-the-boundary-integral-for-binary-subset-sums.md)
 
 Averaging Fourier errors over nearby powers extends the integral-point theorem to all totally real trace signatures. For a bounded-measure unit primitive on its norm-one line, a different dominated integral output must have degree at least $`\gg_V n^{1/3}/\log^{28}(3n)`$ over the trace field. An estimate depending on the largest conjugate radius applies on the native order even for a nonprimitive power. [Averaged strict records and the first small nonzero trace](averaged-primitive-trace-records-in-totally-real-trace-fields.md).
