@@ -41,6 +41,15 @@ Here $h=d-\deg D$, and $l$ is the multiplicity at $1$. If there is no exterior r
 
 For $U=1$ the right-hand side contains only cyclotomic factors. For $U\ne1$ it gives the claimed shift $h+2$, with every noncyclotomic factor preserved. Reciprocal seeds are also included directly. In that case $q=1$, $Q=A$, and $Q+zA=(1+z)Q$.
 
+There is a sharper test if the proposed output is smaller than Lehmer's number $1.1762808182\ldots$. Write $A/Q=q+u_1z+u_2z^2+O(z^3)$. The known lower bounds at shifts of order at least three and at shift two for nonunit seeds force $h=0$ and $|U(0)|=1$. Cancelling the common factor of $C,D$ gives $`C/D=\pm U/U^*`$. Its constant term must be $+1$, since the opposite sign gives an exterior root at least the smallest Pisot number. The shift-two census then forces its linear coefficient to be $2$. Direct expansion gives
+
+~~~math
+C(0)=\frac{u_1}{q+1}-q,\qquad
+\left.\frac{d}{dz}(C/D)\right|_{z=0}=\frac{u_2}{q+1}-u_1-(q-1)C(0).
+~~~
+
+Thus a sub-Lehmer output passing the congruence requires both $u_1=(q+1)^2$ and $u_2=(q+1)^2(q+2)$. For a unit seed these coefficients must be $4$ and $12$. [Shift-two census outside the first two coefficients](the-exact-shift-two-minimum-for-nonunit-pisot-seeds.md) · [Sharp minimum from shift three on](the-degree-generating-polynomial-for-pisot-shifts-at-least-three.md)
+
 ## An example and the limit of the reduction
 
 Take $P=z^3-4z^2+1$. The signs at $-1,0,1,4$ locate one root in each of $(-1,0),(0,1),(1,4)$, and the rational-root test proves irreducibility. The congruence holds. The transformation gives $E=z^3-4z^2+2z-1$ and
