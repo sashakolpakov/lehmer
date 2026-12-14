@@ -9,7 +9,7 @@ For **every noncyclotomic irreducible factor** $P\mid U_h$, put $d=\deg P$ and $
      \ll_F \bigl(\ln(2h)\bigr)^5 h^{-\min(1/2,\,1/(k-1))}.              \tag{1}
 ```
 
-In particular, a factor whose degree is a fraction $\delta$ of the section degree carries $(B+o_F(1))\delta$ in log measure, even when $\delta$ varies and tends to zero. The degree of the section is $bh+O_F(1)$. The constants in (1) are for the fixed plane polynomial.
+In particular, a factor whose degree is a fraction $\delta$ of the section degree carries $(B+o_F(1))\delta$ in log measure, uniformly as the factor varies. The degree of the section is $bh+O_F(1)$. The constants in (1) are for the fixed plane polynomial.
 
 ## The smallest possible degree and the number of factors
 
@@ -76,7 +76,7 @@ For fair binary digits at a root $\alpha$ of $P$, every width $N$ satisfies
  I(s)=\tfrac12\big((1+t)\ln(1+t)+(1-t)\ln(1-t)\big),\quad t=\sqrt{1-e^{-2s}}.
 ```
 
-The same lower bound holds for the normalized log number of distinct ordinary sums. Thus degree fractions bounded below give exponential growth with a uniform positive exponent for this fixed curve. If $r_P\to0$, then $I(H(P))=(B+o_F(1))r_P$ since $I(s)=s+O(s^2)$ near zero. The general degree estimate (2) permits shrinking fractions. A positive lower bound on $r_P$ throughout the family would give a positive exponent independent of $h$ and $P$. [Finite-width binary peak bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
+The same lower bound holds for the normalized log number of distinct ordinary sums. Thus degree fractions bounded below give exponential growth with a uniform positive exponent for this fixed curve. For the fixed curve and directions $(1,h)$ in this note, the earlier degree theorem gives $r_P\gg_F1$, including when the leading coefficient has unit-circle zeros. Thus all its nontorsion factors have a uniform positive binary exponent. The constants may vary with the curve. Earlier bounds for moving curves give an absolute error for any divisor, and a separate resultant argument allows nonmonic irreducible factors in a fixed curve. [Fixed-curve degree theorem](../../research/lehmer-mahler-measure/a-factorwise-mahler-gap-for-every-fixed-curve-section.md) · [Divisors on moving curves](../2026-12-09/how-an-irreducible-moving-section-distributes-mahler-measure-among-its-factors.md) · [Relative heights at a fixed curve](../2026-12-09/the-resultant-of-a-section-against-all-conjugate-fibers.md#relative-heights-on-a-fixed-mixed-curve) · [Finite-width binary peak bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
 ## Exact ordinary growth when the plane binary rate equals its measure
 
