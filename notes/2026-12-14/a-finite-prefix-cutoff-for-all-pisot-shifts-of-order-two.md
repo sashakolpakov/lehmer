@@ -8,6 +8,8 @@ Let $P$ be the monic minimal polynomial of a Pisot number, put $`P^*(z)=z^{\deg 
 
 The other sign has an exterior root at least as large as the Pisot number. Together with the effective gap for each fixed excluded dyadic prefix, this gives a **uniform, computable positive gap above one for all noncyclotomic factors of both shift-two hosts**. The cutoff counts Taylor coefficients. The sharp minimum for all shift-two hosts remains undetermined, and the seed degrees in this result are unbounded.
 
+T. A. Salem's bounded-level theorem already gives the qualitative gap for shifts of order at least two. The argument here supplies an independent proof and a specific Taylor-prefix cutoff. A positive integral moment estimate in this repository also gives an explicit gap by a different argument. [T. A. Salem, bounded-level theorem](https://doi.org/10.5281/zenodo.24662700) · [Positive integral moment estimate](../../research/lehmer-mahler-measure/a-uniform-spectral-gap-for-positive-integral-moment-measures.md)
+
 ## The two Toeplitz arrays
 
 Write $\tau>1$ for the exterior root of the normalized shift, $\eta=\tau+\tau^{-1}-2$ and $T_0=1/\sqrt\eta$. Define
