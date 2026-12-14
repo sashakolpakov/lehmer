@@ -21,6 +21,8 @@ For each prime $p$, put $a=\lfloor\log_2\lceil\log_2 p\rceil\rfloor$. Use primes
 
 Here $\pi(X)$ counts the primes up to $X$. Every test at $p$ uses powers, additions, and comparisons of finite cardinalities. Both the choice of $t$ and the bound $C$ must be independent of the primes. The equivalent version averaging all primes up to $X$ has the same limiting value. An upper bound of order $o(a)$ on the average alone would allow growth to infinity.
 
+There is now a necessary numerical restriction on a working threshold. Put $H=0.22748122\ldots$, the torus mean of the logarithmic absolute value of $(1+X)(1+XY^2)+(1+X+X^2)Y$. At $t=H$ the prime average is at least a constant times $(A/\ln A)^{4/5}$ for all sufficiently large dyads, where $A=\lfloor\log_2\lceil\log_2 X\rceil\rfloor$. Thus a bounded mean requires $t<H$. For each fixed $0<t<\ln2$ the count at every sufficiently large prime is at most $\exp(O_t(a/\ln(2a)))$. The outstanding estimate is a bound independent of $a$ at one fixed positive $t$. [Lower bound from seven-term relations](how-many-prime-stride-failures-occur-at-the-seven-term-limit.md) · [Upper bound from agreements at a multiplier and its inverse](how-often-two-binary-words-agree-at-a-multiplier-and-its-inverse.md)
+
 ## What the strict comparison detects
 
 In requirement 3 the right side counts all tuples of subtotals from the classes of positions modulo $\ell$. Multiplication by $x^j$ accounts for the starting position in class $j$ and preserves its number of values. The addition map from tuples of subtotals onto the full set of sums is surjective. Strict inequality means two different tuples give the same total.
