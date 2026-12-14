@@ -47,9 +47,48 @@ Let $N_a$ count the frequencies $\xi\bmod q$ for which $|\sum_{j<a}\exp(2\pi i\x
 
 To verify (3), call the unit summands $z_j$ and let $\omega$ be the direction of their sum at a counted frequency. Then $\sum|z_j-\omega|^2\le2$, and each adjacent pair satisfies $|z_j+z_{j+1}|\ge1$. Thus $r_j=|z_j+z_{j+1}|^2/4$ lies in $[1/4,1]$ and $\sum(1-r_j)=\tfrac14\sum|z_j-z_{j+1}|^2\le2$. Using $\ln r_j\ge-2(1-r_j)$ gives $\prod r_j\ge e^{-4}$. This product is the squared Fourier transform of the fair binary $(a-1)$-site sum at $(x-1)\xi$. Multiplication by $x-1$ permutes residues modulo $q$, since any common prime factor of $x-1$ and $q$ would give $2=x^m=1$ there. Character orthogonality identifies the mean product with the collision probability. That probability is at most $2^{-\delta(a-1)}$ by conditioning on the bits outside the dissociated set.
 
+## A largest-atom bound at every width
+
+Assume just that $q\ge3$ is odd and $x^m=2\pmod q$. For $t\ge1$, write $E_t$ for minus the natural logarithm of the largest atom of the fair binary sum on the first $t$ powers of $x$. There is an absolute constant $c_1>0$ such that
+
+```math
+ E_t\ge c_1\frac{t\ln q}{t+\ln q+m\ln(2+m/\ln q)}.                        \tag{4}
+```
+
+In particular, if $m\le C\ln q$, then $E_t\ge c_C t$ throughout $1\le t\le\ln q$. Every such prefix therefore has at least $e^{c_Ct}$ distinct sums. The Parseval argument for (3) gives $N_a/q\le\exp(4-E_{a-1})$ because collision probability is at most the largest atom. This gives exponential decay at the original width for every qualifying root, independently of the existence or size of a signed relation. At short widths the common divisor of the signed returns gives a sharper dependence on $m/\ln q$. At prime moduli a more general rational-return theorem applies at logarithmic width. [Short-prefix estimate](the-binary-growth-exponent-at-prime-roots-of-two.md) · [Prime-field rational returns](../../research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md)
+
+Let $K$ be the kernel of evaluating $m$ integer coefficients at $x$ modulo $q$, and let $\Lambda$ be its image under the diagonal weights $2^{i/m}$ for $0\le i<m$. Every nonzero sublattice of $`2q^{1/m}\Lambda^*`$ has determinant at least one. Indeed $K$ has index $q$, and the map induced by multiplying by $T$ in $\mathbb Z[T]/(T^m-2)$ preserves $K$. This map is rationally irreducible by Eisenstein and becomes $2^{1/m}$ times an isometry in the weighted coordinates. These are precisely the hypotheses of the canonical-filtration argument for moving roots of two, which gives the claimed dual bound for this index. [Weighted lattice and its dual, equation (2)](../../research/lehmer-mahler-measure/binary-growth-at-moving-roots-of-two-in-a-prime-cycle.md#counting-and-covering-the-digit-box)
+
+Apply the covering-radius theorem of Letwin, Reis and Rothvoss to $\Lambda/(2q^{1/m})$ and the unit ball of the one-norm. Under the stated determinant condition the covering radius is at most $\sqrt{2e/\pi}$ times the expected one-norm of a standard Gaussian vector, which is $m\sqrt{2/\pi}$. Undoing the scaling and then the weights, each of the $q$ cosets of $K$ has an integer representative of one-norm at most $R=3m q^{1/m}$. For $m=1$, centered representatives modulo $q$ also give this bound directly. [Letwin, Reis and Rothvoss, Theorem 1.2](https://arxiv.org/html/2610.29238v2#S1.Thm2)
+
+For $j\ge1$ put $Q=2^j$. The first $jm$ binary sites give exactly the uniform digit cube $`\{0,\ldots,Q-1\}^m`$ by grouping sites modulo $m$. Translate a largest fiber in this cube by each of the $q$ representatives. The translated sets have distinct evaluations, and their integer unit cells have disjoint interiors. All these cells lie in $[0,Q]^m$ enlarged by the one-norm ball of radius $R$. Splitting the enlarged region by its coordinates outside the cube gives
+
+```math
+ q e^{-E_{jm}}\le
+ \sum_{k=0}^m\binom mk\frac{(2R/Q)^k}{k!}
+ \le \exp(2\sqrt{2mR/Q}).
+\tag{5}
+```
+
+For the last inequality use $\binom mk\le m^k/k!$ and retain the diagonal terms in the square of the exponential series. Take the least $Q=2^j$ with
+
+```math
+ Q\ge96 q^{1/m}\max\{1,(m/\ln q)^2\}.
+```
+
+Then $E_{jm}\ge(\ln q)/2$ and $jm\ll \ln q+m\ln(2+m/\ln q)$ with an absolute implied constant. Split these $jm$ bits into $\lceil jm/t\rceil$ independent consecutive blocks. Each block is a unit multiple of a prefix of at most $t$ sites, so its largest atom is at least $e^{-E_t}$ by conditioning on the additional bits. Taking a largest atom in every block gives a single joint endpoint of probability at least $e^{-E_t\lceil jm/t\rceil}$. Thus $E_t\ge(\ln q)/(2\lceil jm/t\rceil)$, proving (4) also when $t>jm$.
+
+If $m$ has a divisor $k$ with $(\ln q)/2\le k\le2\ln q$, then at every width
+
+```math
+                     E_t\gg\min\{t\ln q/m,\,\ln q\}.                       \tag{6}
+```
+
+Indeed $v=m/k$ gives $(x^v)^k=2$. The sites divisible by $v$ read a prefix of length $\lceil t/v\rceil$ at $x^v$. Conditioning on the other bits and using (4) for that prefix proves (6). In particular every power of two $m\ge\ln q$ has such a divisor.
+
 ## A composite modulus
 
-For $F=T^2-T-1$, $m=7$ and $x=8$ modulo $55=5\cdot11$, both required congruences hold. The resultant has magnitude $55$, so this is the largest admissible scalar modulus. Here $B=3$, $b=2$, and the row sums are $5,4,3,3,3,3,3$. Formula (1) gives $U=15$. The exact support sizes from widths zero through eight are $1,2,4,7,12,20,33,48,55$, so the first full width is eight.
+For $F=T^2-T-1$, $m=7$ and $x=8$ modulo $55=5\cdot11$, both required congruences hold. The resultant has magnitude $55$, so this is the largest admissible scalar modulus. Here $B=3$, $b=2$, and the row sums are $5,4,3,3,3,3,3$. Formula (1) gives $U=15$. The exact support sizes from widths zero through eight are $1,2,4,7,12,20,33,48,55$, so the first full width is eight. With ten bits per coordinate, equation (5) bounds the largest atom by $1/\sqrt{55}$. Its exact mass is $21465302194862023700/2^{70}$.
 
 ```gp
 F = T^2-T-1; m = 7; q = 55; z = Mod(8,q);
@@ -59,4 +98,6 @@ if(vector(m,i,sum(j=1,m,abs(A[i,j])))!=[5,4,3,3,3,3,3] || abs(matdet(A))!=q,erro
 S = [Mod(0,q)]; counts = [1];
 for(j=0,7,S=Set(concat(S,apply(u->u+z^j,S)));counts=concat(counts,#S));
 if(counts!=[1,2,4,7,12,20,33,48,55],error("binary coverage"));
+v=vector(q,i,i==1); for(k=0,69,v=vector(q,i,v[i]+v[1+((i-1-lift(z^k))%q)]));
+if(vecsum(v)!=2^70 || vecmax(v)!=21465302194862023700 || q*vecmax(v)^2>2^140,error("binary atoms"));
 ```
