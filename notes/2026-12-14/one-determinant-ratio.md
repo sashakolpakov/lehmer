@@ -25,4 +25,6 @@ The required inequality is
 
 Both determinants are positive integers. The same $\epsilon$ must work at every sufficiently large degree. Each polynomial is tested at just the index $k=d^2$.
 
+**Scope of finiteness.** For a prescribed degree cutoff the coefficient lists, admissibility tests and determinant comparisons are finite. The degree in the theorem is unbounded. A separate uniform estimate or a proved stopping rule is needed to deduce the theorem from finite computations. [Quantifier check and an exact generating function](what-is-finite-in-the-determinant-gap.md)
+
 Equivalently, put the coefficients of $P,TP,\ldots,T^{d^2-1}P$ in columns, padding with zeros to length $d^2+d$. The required ratio is the squared Euclidean distance of the last column from the real span of its predecessors.
