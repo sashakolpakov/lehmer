@@ -140,3 +140,20 @@ There is just one possible pattern when a balanced witness uses repeated terms. 
                1+y^s+y^{2s}=2y^D+2y^{2s-D},\qquad 0\lt D\lt s .
 ```
 Thus even in the ordinary intersection the triple uses three distinct sites in arithmetic progression. The quadruple either has four distinct sites or consists of two doubled sites reflected about the same midpoint. This describes every representation at the common values: any such representation paired with one on the opposite side must give a translate of the same word, and distinct translates have different values.
+
+For a finite example let $y=116$ and $p=y^4-2y^3+y^2-2y+1=177955369$, a prime. The order is $29659228$, the original width is $a=4$, and all 16 binary sums there are distinct. In the seven-position window the repeated-site identity above has $s=2,D=1$, with three translates. There is also the triple collision $1+2y^5=2y+y^6$, obtained by multiplying the quartic by $T^2-1$. Enumeration gives $|3A_7|=83$ out of 84 possible multisets, $|3A_7\cap4A_7|=3$, and $|R_3(7)\cap R_4(7)|=0$. Thus the ordinary-size test detects this pattern even when the restricted intersection is empty.
+
+```python
+from itertools import combinations, combinations_with_replacement
+
+p, y = 177955369, 116
+sites = [pow(y, j, p) for j in range(7)]
+
+def sums(k, choose):
+    return {sum(t) % p for t in choose(sites, k)}
+
+three = sums(3, combinations_with_replacement)
+assert len(three) == 83
+assert len(three & sums(4, combinations_with_replacement)) == 3
+assert not (sums(3, combinations) & sums(4, combinations))
+```
