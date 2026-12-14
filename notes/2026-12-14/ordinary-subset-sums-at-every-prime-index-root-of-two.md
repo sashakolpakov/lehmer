@@ -1,6 +1,6 @@
 # Ordinary subset sums at every prime-index root of two
 
-For an odd prime $`p`$, consider every prime $`\ell`$ and every $`x\in\mathbb F_p^\times`$ with $`x^\ell=2`$ and $`\ell\mid\mathop{\mathrm{ord}}_p(x)`$. Equivalently, $`\langle 2\rangle`$ has index $`\ell`$ in $`\langle x\rangle`$. At width $`t`$ the binary sums are $`\sum_{j=0}^{t-1}b_jx^j`$ with $`b_j\in\{0,1\}`$.
+For an odd prime $`p`$, consider every prime $`\ell`$ and every $`x\in\mathbb F_p^\times`$ with $`x^\ell=2`$ and $`\ell\mid\mathop{\mathrm{ord}}_p(x)`$. Among the roots of $`x^\ell=2`$, the divisibility condition selects exactly those for which $`\langle2\rangle`$ has index $`\ell`$ in $`\langle x\rangle`$. At width $`t`$ the binary sums are $`\sum_{j=0}^{t-1}b_jx^j`$ with $`b_j\in\{0,1\}`$.
 
 **For every prescribed integer width $`t(p)=o(\ln p)`$, a set of primes of relative density one has all $`2^{t(p)}`$ sums distinct at every such $`x`$, simultaneously for all prime indices.** At the width $`a=\lfloor\log_2\lceil\log_2 p\rceil\rfloor`$, the exceptional primes have a convergent sum of reciprocals. If the prime index is at least $`a`$, the near-maximal frequency count also agrees with the independent-phase prediction to relative error $`o(1)`$ on such a prime set. [The two group cases at a prime return](the-binary-growth-exponent-at-prime-roots-of-two.md)
 
