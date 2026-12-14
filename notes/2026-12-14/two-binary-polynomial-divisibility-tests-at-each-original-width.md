@@ -101,15 +101,21 @@ To obtain the same failure in a prime field, take $n=2^a$. The realization theor
 
 ## A finite check of the readings
 
-At $a=m=32$ take both masks to be the whole interval and use $Q_1=T^{28}+T+1$ and $Q_2=T^{28}+T^3+1$. Here $D_{32}=1$. Indeed any common irreducible factor of degree at least four would have to contain each $Q_j$ in its binary reduction. Otherwise it would divide the binary cofactor of degree at most three in the corresponding signed witness. Both $Q_j$ are distinct irreducibles and their degree sum exceeds 31. In degrees at most three the first test has no noncyclotomic factor other than the monomial $T$. The following exhaustive check generates the fifteen possible binary multiples for each test and all their signings up to overall sign. There are 152 signed words for the first and 728 for the second.
+At $a=m=32$ take both masks to be the whole interval and use the two irreducibles
+```math
+  Q_1=T^{28}+T+1,\qquad Q_2=T^{28}+T^{27}+T^{25}+T^{12}+T^3+T+1 .
+```
+Here $D_{32}=1$. Indeed any common irreducible factor of degree at least four would have to contain each $Q_j$ in its binary reduction. Otherwise its reduction would divide the binary cofactor of degree at most three in the corresponding signed witness. Both $Q_j$ are distinct irreducibles and their degree sum exceeds 31.
+
+The first test has 328 signed words up to overall sign and eight possible noncyclotomic unit factors of degree at most three. They are all cubics. For each such cubic $P$, the only possible second-test binary support is $Q_2\bar P$. Indeed its cofactor after removing $Q_2$ has degree at most three and must be divisible by $\bar P$. All eight supports counted with this indexing have thirteen sites each, and exhaustive signing on each support excludes $P$. An earlier version used the trinomial $T^{28}+T^3+1$ for the second test. Its cofactor enumeration omitted words. That pair shares all eight cubics.
 
 ```gp
-small_factors(k)={
-  my(Q=Mod(1,2)*(x^28+x^k+1), found=[], count=0);
-  if(!polisirreducible(Q),error("binary divisor"));
+low_factors(Q)={
+  my(found=[], count=0, supports=[]);
   for(u=1,15,
-    my(support=lift(Q*Polrev(digits(u,2)[^-1])));
-    my(S=select(i->polcoef(support,i),[0..31]));
+    my(U=sum(j=0,3,bittest(u,j)*x^j), W=lift(Q*U));
+    my(S=select(i->polcoef(W,i),[0..31]));
+    supports=concat(supports,subst(W,x,2));
     for(mask=0,2^(#S-1)-1,
       my(F=x^S[#S]+sum(i=1,#S-1,(1-2*bittest(mask,i-1))*x^S[i]));
       my(V=select(g->poldegree(g)<=3 && g!=x && !poliscyclo(g),factor(F)[,1]));
@@ -117,9 +123,23 @@ small_factors(k)={
       count++
     )
   );
+  if(#Set(supports)!=15 || vecmin(supports)<=0,error("binary supports"));
   return([count,found]);
 }
-if(small_factors(1)!=[152,[]] || small_factors(3)!=[728,[x^2-x-1,x^2+x-1]],error("finite gcd"));
+q1=Mod(1,2)*(x^28+x+1); q2=Mod(1,2)*(x^28+x^27+x^25+x^12+x^3+x+1);
+if(!polisirreducible(q1)||!polisirreducible(q2),error("binary divisors"));
+first=low_factors(q1); old=low_factors(Mod(1,2)*(x^28+x^3+1));
+if(first[1]!=328 || #first[2]!=8 || old[1]!=1336 || setintersect(first[2],old[2])!=first[2],error("first list or old pair"));
+check_cubic(P)={
+  if(poldegree(P)!=3,error("expected a cubic"));
+  my(W=lift(q2*P), S=select(i->polcoef(W,i),[0..31]));
+  if(#S!=13,error("second support"));
+  for(mask=0,2^(#S-1)-1,
+    my(F=x^S[#S]+sum(i=1,#S-1,(1-2*bittest(mask,i-1))*x^S[i]));
+    if(F%P==0,error("shared cubic"))
+  );
+}
+for(i=1,#first[2],check_cubic(first[2][i]));
 ```
 
 At this width at least one test therefore gives sixteen distinct sums at every nontorsion unit, and by the lifting theorem at every eligible prime input. The criterion above requires control along unbounded widths.
