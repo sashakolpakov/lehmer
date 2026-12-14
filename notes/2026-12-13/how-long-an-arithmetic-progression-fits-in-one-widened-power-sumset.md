@@ -20,7 +20,7 @@ Let $`H_*`$ be the infimum of the logarithmic Mahler measures of nontorsion alge
        \liminf_{p\to\infty}\ \min_{x\ {\rm eligible,\ colliding}}
                     \frac{d}{a-d}\ln(P/L)=H_* .                              \tag{2}
 ```
-These assertions also hold with only the two endpoints in the existence test for a specified base. No assertion at the exact boundary $`b=e^{H_*}`$ is required for the supremum. Thus finding any base above one in (1) is equivalent to uniform exponential growth of the original binary power sums. [Equivalence with the binary problem](which-short-word-slopes-must-occur-on-the-even-positions.md#exact-quantifiers-at-stride-two)
+These assertions also hold with only the two endpoints in the existence test for a specified base. The boundary base $`b=e^{H_*}`$ is attained. [Proof at the boundary](the-critical-progression-length-and-the-conjugates-near-the-unit-circle.md#the-boundary-constants-are-attained) Thus finding any base above one in (1) is equivalent to uniform exponential growth of the original binary power sums. [Equivalence with the binary problem](which-short-word-slopes-must-occur-on-the-even-positions.md#exact-quantifiers-at-stride-two)
 
 ## Representing integer points of the real zonotope
 
