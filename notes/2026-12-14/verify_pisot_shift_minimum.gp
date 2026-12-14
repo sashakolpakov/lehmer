@@ -50,6 +50,16 @@ gram_ratio(P) = {
   return(matdet(G)/matdet(G[1..k-1,1..k-1]));
 };
 
+gram_minor(P,k) = {
+  my(d=poldegree(P), power=matcompanion(P^2)^k);
+  return(matdet(matrix(d,d,i,j,power[d+i,d+j])));
+};
+
+dilation_threshold_sign(P,j) = {
+  my(k=j*poldegree(P)^2);
+  return(sign(25*gram_minor(P,k)-36*gram_minor(P,k-1)));
+};
+
 check_band(rows,n,seen) = {
   my(A,F,factors,P,b=13/10,t=61/50);
   if(#Set(rows)!=#rows,error("duplicate seed"));
@@ -98,6 +108,11 @@ for(i=1,#seen,P=seen[i]; value=gram_ratio(P);
   if(P!=winner&&value<=minratio,error("minimum"));
   if(value<=(61/50)^2,G+=x^poldegree(P)));
 if(G!=x^10+x^18,error("determinant count"));
+if(select(P->polsturm(P,[1,6/5])==1,seen)!=Set([L,winner]),error("6/5 measure count"));
+if(polsturm(L,[1,119/100])!=1||polsturm(winner,[1,119/100])!=1,error("padding bound"));
+if(vector(2,j,dilation_threshold_sign(L,j))!=[1,-1]||
+   vector(3,j,dilation_threshold_sign(winner,j))!=[1,1,-1],error("6/5 dilation thresholds"));
+print("Verified the 6/5 measure count and the two first passing dilation indices.");
 print("Verified 22 shift-three and six shift-four seeds, five factors at or below 61/50, unique degree-18 minimizer.");
 }
 
