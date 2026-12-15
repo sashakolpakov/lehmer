@@ -67,6 +67,18 @@ Run the check from the repository root with NumPy and python-flint installed.
 python3 notes/2026-12-15/verify_boyd_two_parameter_cutoff.py
 ~~~
 
+## The complete series at the larger threshold
+
+At $R(P)\le(123/100)^2$ the degree generating function for the same admissible quotients is
+
+~~~math
+                    2z^{10}+4z^{18}+2z^{22}+2z^{28}.
+~~~
+
+For $A\ge100$ the lower bound on $m(B)$ and the specialization error give $m(B(sT^a,tT^b))>0.2175-0.0097-10^{-6}>\log(123/100)$. This excludes the entire tail. For $A<100$ the sieve starts with 6,008 primitive signed inputs, with $a\le b$ by symmetry. Use the same certified logarithm table with $123^{1024}<100^{1024}2^{306}$. On grids of sizes 257, 1021, 4093, 8191, 16381, 32749 and 65521, the successive survivor counts are 5978, 5836, 3963, 142, 68, 65 and 64. Eight surviving hosts are cyclotomic. Each of the other 56 has a single simple noncyclotomic factor, giving 52 distinct candidates. For each candidate the verifier either certifies $M(P)>123/100$ by root enclosures or evaluates $R(P)$ exactly. Ten pass and all ten are reciprocal.
+
+To check the distinct-root condition even when several complex roots tie for the largest modulus, put $D=d(d-1)$. If a quotient of two distinct roots has order $m$, then $\varphi(m)\le D$ since its conjugates are quotients of ordered pairs of distinct roots. Let $E$ be the product over primes $p\le D+1$ of the largest power $p^v$ with $\varphi(p^v)\le D$. Then $m$ divides $E$. In that case two roots of $P$ have the same $`E`$th power, so $1,X^E,\ldots,X^{(d-1)E}$ are linearly dependent modulo $P$ over the rationals, as one sees by evaluation at its $d$ distinct roots. For each of the ten polynomials the integer determinant of these power-basis remainders is nonzero modulo $1{,}000{,}000{,}007$. This excludes every torsion quotient in one modular calculation per polynomial. [Exact enumeration and modular determinants](verify_boyd_two_parameter_cutoff.py)
+
 ## Comparing a grid with a full circle
 
 On the torus write $X=e^{ix}$ and $Y=e^{iy}$. The centered symbol is
@@ -129,6 +141,40 @@ In fact the sine exceeds $9/10$ in this range. With $q=jA>1$, substituting $h=\c
 ~~~
 
 Indeed $(jA)^2-1\ge3(jA)^2/4$ and $\zeta(3)<3/2$. The same finite bound justifies termwise integration. Combining the two parts proves the claimed asymptotic uniformly in the signed stride $v$.
+
+## A smaller degree cutoff at the limiting measure
+
+Put $L=M(B)$ and let $C$ be the entire noncyclotomic part of a primitive signed section, with $d=\deg C>0$. For all $A\ge1250$,
+
+~~~math
+                     R(C)>L^2\exp\big(1/(500A)\big).
+~~~
+
+Thus the critical comparison $R(C)\le L^2$ requires at most degree **2498**. There are 949,612 signed inputs with $a\le b$ and $A<1250$. Their critical-threshold enumeration remains outstanding. The result also applies to the admissible irreducible quotient of every section whose cofactor is cyclotomic. [Earlier critical cutoff and circle-root count](the-critical-degree-cutoff-for-all-signed-boyd-slopes.md)
+
+First sharpen the curvature bound for $z_0\le z\le4$ by factoring
+
+~~~math
+ z^3-5z^2+13z-1-(12-4\sqrt2)z
+       =(z-z_0)(z-1-\sqrt2)^2 .
+~~~
+
+Since $D\le8$, this gives $|y_\pm''|\ge(3\sqrt2-2)/8>7/25$. We also need a sharper bound for a real phase with second derivative of one sign and magnitude at least $\lambda$. After a possible change of sign take the phase $\psi$ convex and split the interval at its minimum. On each resulting side orient the variable away from the minimum, denoting distance from it by $t$. Write $u=\psi(t)-\psi(0)$ and $w(u)=dt/du$. Then $w$ is nonnegative and decreasing, and $w(u)\le(2\lambda u)^{-1/2}$ because $(du/dt)^2\ge2\lambda u$. This also holds when the minimum is an endpoint with nonzero derivative. Extend $w$ by zero past its interval. Each of its superlevel sets is an initial interval of length $h$ on which the integral of $e^{iu}$ has magnitude at most $\min(h,2)$. Integrating in the level gives
+
+~~~math
+ \left|\int e^{iu}w(u)\,du\right|\le\int_0^2w(u)\,du\le2/\sqrt\lambda .
+~~~
+
+Adding the two sides gives $4/\sqrt\lambda$ for the phase integral. Apply this to the central Fourier integral above with $\lambda=7jA/25$. The two branches contribute a total absolute error at most $`4\zeta(3/2)/(\pi\sqrt{7/25})\,A^{-3/2}<6.33 A^{-3/2}`$. Here $\zeta(3/2)\le1+2^{-3/2}+2\sqrt{2/5}<21/8$ by convexity and midpoint integration from $5/2$ onward. The existing outer-interval argument adds less than $A^{-3}$.
+
+At most 14 cyclotomic roots are removed in a primitive signed section. Hence the separated circle-root count in the critical estimate is at least $2\lfloor3A/4\rfloor-14\ge3A/2-16$. Substituting this into its Gram projection bound gives
+
+~~~math
+ A\log\frac{\sqrt{R(C)}}{L}
+ \ \ge\ \frac{3/2-16/A}{8+288/A}-\frac{6.33}{\sqrt A}-\frac1{A^2}.
+~~~
+
+The right-hand side increases for $A\ge1250$ and exceeds $1/1000$ at $A=1250$. This proves the strict inequality and the degree cutoff, since $d\le2A$. [Circle-root separation and Gram projection bound](the-critical-degree-cutoff-for-all-signed-boyd-slopes.md#the-contribution-to-the-determinant) · [Certified constants and input count](verify_boyd_two_parameter_cutoff.py)
 
 ## An elementary lower bound on the limiting integral
 

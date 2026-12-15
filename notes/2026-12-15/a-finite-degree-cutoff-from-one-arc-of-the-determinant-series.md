@@ -50,6 +50,19 @@ There is also an effective unconditional tail estimate. For $\ln d\ge32$,
 
 Use the preceding split at $B=1$. For $u=\ln d\ge32$ the logarithmic count of the first part is at most $4u d^{3/2}\le2d^2/(\ln(3d))^3$. The latter comparison follows from $4u(u+\ln3)^3\le2e^{u/2}$, which holds at 32 and persists by logarithmic differentiation. Each term in this part is at most $\exp(-4d^2/(\ln(3d))^3)$ by Voutier and (2). The second part is at most $e^{-d^2}$. Thus (4) bounds the remainder after any sufficiently large truncation on $|z|\le1$, including after any fixed number of angular derivatives. For example, for $\ln D\ge32$ it gives the elementary upper bound $2e^{-D}/(1-e^{-1})$ on the sum over degrees $d\ge D$ on the unit circle. At $q>1$ the factor $q^{d^2}$ eventually exceeds the decay supplied by (4). [Voutier, Corollary 2](https://arxiv.org/pdf/1211.3110#page=4)
 
+### A numerical tail bound with an increasing weight
+
+Put $u_d=(\ln\ln d/\ln d)^3$. For $\ln D\ge32$ and $0\le a<9/20$, put $t=9/20-a$. Then
+
+~~~math
+ \sum_{d\ge D} c_d\exp(a d^2u_d)
+ \le \frac{2\exp(-tD^2u_D)}{1-\exp(-tD u_D)}.
+~~~
+
+To see this, split the sum defining $c_d$ at $H=1$ as above. Voutier gives $2H>u_d/2$. On the low-measure list the logarithm of the count is at most $2d^2/(\ln(3d))^3\le d^2u_d/20$, since $(\ln32)^3>40$. The high-measure list contributes at most $e^{-d^2}$. Thus $c_d\le2\exp(-9d^2u_d/20)$. Also $d u_d$ increases in this range, because its logarithmic derivative with respect to $\ln d$ is $`1-3/\ln d+3/(\ln d\,\ln\ln d)>0`$. Hence $d^2u_d\ge dD u_D$ for $d\ge D$ and the geometric sum gives the stated bound. [Voutier, main theorem](https://arxiv.org/pdf/1211.3110#page=3)
+
+For example, at $D=2^{47}$ and $a=2/5$ the entire weighted tail is less than $4\exp(-10^{24})$. This is a finite numerical truncation even with weights corresponding to radii $q_d=\exp(2u_d/5)>1$. These radii decrease to one. For the finite search in (1), the same $q>s>1$ must apply at every later degree.
+
 ## An explicit cutoff from one complex disk
 
 Fix any real angle $\theta_0$. Suppose $f(\theta)=F(e^{i\theta})$ on the real axis extends holomorphically to $|\theta-\theta_0|<b$, with absolute value bounded there by a known $K$. Choose $0<a<\pi$ and $0<t<\eta$ with $a+\eta<b$. Define
