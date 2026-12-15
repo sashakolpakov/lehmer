@@ -19,6 +19,14 @@ This filter is effective in each degree. For an input of degree $N$ and log meas
 
 ## How many powers survive
 
+For example, a narrower question can use only the open interval $59/50<M<237/200$. Let $V_d$ count **distinct values** in this interval attained as Mahler measures of degree-$`d`$ nontorsion units whose conjugates remain distinct under every positive power. Then a bound $V_d\le V$ in every degree would give the explicit universal gap
+
+~~~math
+                      M\ge(237/236)^{1/(V+1)} .
+~~~
+
+Indeed, reduce to the least-degree unit as in the next paragraph. Its powers have pairwise distinct measures $e^{jh}$ and the same degree. The open interval $\log(59/50)/h<j<\log(237/200)/h$ contains at least $\log(237/236)/h-1$ integers. This proves the inequality. More generally only the length of the longest consecutive run of such powers from one unit needs to be bounded. The existing census gives $V_d=0$ through degree 55. In fact no unit of stable degree at most 55 contributes in this band at any ordinary degree. Below $6/5$ the census gives just substitutions at the two signed Salem classes with measures $1.1762808\ldots$ and $1.1883681\ldots$. The count over all larger stable degrees is open. [Classification below six fifths](../2026-12-14/the-rational-degree-series-at-bounded-stable-degree.md#the-exact-series-at-stable-degree-55-and-threshold-65) · [Certified locations of the two exterior roots](../2026-12-14/the-degree-generating-polynomial-for-pisot-shifts-at-least-three.md)
+
 Given a nontorsion unit, choose a unit $\alpha$ with no larger measure of least possible degree $d$, then of least log measure $h$ at that degree. All powers retain this degree. For every $j\ge1$, the two minimal polynomials of $\pm\alpha^j$ have compressed degree $d$ (their positive exponents have gcd one), are distinct, and their substitutions in $T^k$ are irreducible for $(k,j)=1$. Different $j$ give different measures. Whenever an irreducible substitution is taken, the sparse filter accepts the substitution exactly when it accepts the base. Indeed, for $z^k=u$ of relative degree $k$, the powers $1,z,\ldots,z^{k-1}$ are independent over $\mathbb Q(u)$. A sparse relation at $z$ splits into residue classes of exponents, and each occupied class gives a nonzero sparse polynomial vanishing at $u$. A sparse relation at $u$ lifts by substitution. Signs preserve the filter. [Proof for the minimal representative and its substitutions](an-abel-mean-that-bounds-the-last-degree-to-check.md#how-one-unit-contributes-to-infinitely-many-degrees)
 
 Put $H_0=\log(B\sqrt r)$ and $A=r(2B)^r(8r)^{12r^5}$. There are at most $A$ normalized minimal sparse relations of this kind at $\alpha$. This is the nondegenerate unit equation bound applied to the ordered exponents after the least exponent has been set to zero. For the gcd $g$ of the positive exponents in any such relation, $gh=\log M(\alpha^g)\le H_0$ by Parseval. A power $\alpha^j$ fails the filter only when $j$ divides at least one of these gcds. Each positive integer $g$ has at most $2\sqrt g$ divisors, so the number of excluded positive $j$ is at most $2A\sqrt{H_0/h}$. [Normalized relations and explicit constants](a-finite-sparse-multiple-test-for-the-determinant-degree-series.md#moving-to-the-kept-list-without-changing-the-degree) · [Amoroso and Viada, Theorem 6.2](https://doi.org/10.1215/00127094-2009-056)
@@ -49,3 +57,19 @@ For the cumulative estimate put $X=d^4J^2$ and $K=X/d$. For $K\le k<2K$ both tes
 ~~~
 
 If $S'(Y)\le C Y^{5/4}$ for $Y\ge Y_0$, every such witness with $2X\ge Y_0$ must satisfy $J\le 16\cdot2^{5/2}C^2$. Choosing an integer $`J_*`$ larger than this quantity, $256A^2H_0/s$, $8\lambda/(\lambda-1)$, and $\sqrt{Y_0}$ again gives $`M>\lambda^{1/(2J_*)}`$. Thus the deletion of all the specified sparse multiples preserves the ability to detect arbitrarily small measures, even though it removes an infinite family that saturates the original coefficients. [Finite-width errors and cap at this scale](a-quarter-power-bound-for-the-abel-mean-would-cut-off-the-degree-tail.md#one-low-measure-unit-forces-a-large-mean-at-a-specified-radius)
+
+## Keeping only measures in a prescribed interval
+
+Both sufficient estimates remain valid if, before forming $a_N'$, we also retain only polynomials with $a<\log M(P)<b$, for any fixed $0<a<b<s$. For example take $\lambda=6/5$, $a=\log(59/50)$ and $b=\log(237/200)$. Irreducible substitution preserves $M(P)$, so the probability formula for $D'(t)$ continues to apply. Rational endpoints in the measure variable give exact arithmetic comparisons.
+
+To see the contribution of a small unit, put $L=\lceil b/h\rceil-1$, $u=(b-a)/b$ and take the interval of integers $`I=\{j:a/h<j<b/h\}`$. For large $L$, its length $W$ satisfies $W\ge uL-1\ge uL/2$. The fraction of admissible coprime pairs can be estimated locally in this interval. Each prime $\ell\le L$ divides at most $W/\ell+1$ members. Thus
+
+~~~math
+ \sum_{j\in I}\frac{\varphi(j)}j
+ \ge W\left(1-\sum_{\ell\ {\rm prime}}\ell^{-2}\right)-\sum_{\ell\le L,\ \ell\ {\rm prime}}\ell^{-1}
+ \ge W/2-1-\log L .
+~~~
+
+The sparse exclusions cost at most $2A\sqrt{H_0(L+1)/b}$. Consequently the remaining $j\in I$ have total $\varphi(j)/j$ at least $uL/8$ for all sufficiently large $L$, with effective onset. For instance it suffices that $L\ge2/u$ and $\sqrt L\ge 8(2+2A\sqrt{2H_0/b})/u$.
+
+The threshold-density argument with these powers yields $uL/8\le C'\sqrt{2L}$. The cumulative argument uses $X=d^4L^2$ and $K=d^3L^2$. Its finite-width error is at most $3/L$, eventually below $s-b$. The number of coprime pairs is at least $KuL/8-L^2\ge KuL/16$ for $L\ge2/u$ and $d\ge2$. Hence $S'(2X)\ge uX^{5/4}\sqrt L/8$. A uniform upper bound in either test now bounds $L$ and so bounds $h$ away from zero. All the degrees contributing to these estimates can be counted using just polynomials inside the specified interval and passing the finite sparse test.
