@@ -91,6 +91,27 @@ The threshold $R(P)\le2^d$ holds in unbounded degrees. For the degree-ten Lehmer
 
 The same interval calculation can be used at a power $x^q$. Put $e=[\mathbb Q(x):\mathbb Q(x^q)]$ and $m=d/e$. Pull an interval of circumference fraction $t/m$ back under multiplication of angles by $q$. This gives $q$ equally spaced arcs of the same total length. At every slope $a$, the count in their union on the original $d$ points, divided by $e$, is exactly the single-interval count on the $m$ phases from $x^q$. Indeed each conjugate of $x^q$ has $e$ preimages, and the phase construction commutes with powering. Thus (3) measures the joint fluctuations of the counts in these arcs, including their covariances. If $R(P_{x^q})\le2^m$, then $h(x)\ge (e/q)\log(21/20)$ for the limiting per-position logarithmic support $h(x)$. To see this, $e\le q$ and the first $e$ powers of $x$ are independent over $\mathbb Q(x^q)$. Taking those residue classes of positions gives $Y_{qn}(x)\ge Y_n(x^q)^e$, and submultiplicativity gives $Y_n(x)\ge\exp(nh(x))$ at all widths. This extends the uniform test to any $q/e$ bounded by a fixed constant.
 
+## Which degrees can contribute to the determinant generating function?
+
+Fix a rational margin $0<\epsilon\le1/10$. In the determinant reduction let $Q_d(P)=\Delta_{d^2}(P)/\Delta_{d^2-1}(P)$. Every admissible polynomial for which $Q_d(P)\le1+\epsilon$ passes both of the following filters:
+
+~~~math
+                 d\ge56,\qquad
+                 |\mathrm{disc}(P)|^{1/d}<3d/8 .
+~~~
+
+Indeed $Q_d(P)\ge M(P)^2$. For degrees through 55 the stable-degree theorem and the lattice upper bound $\limsup_n Y_n(x)^{1/n}\le M(P)$ give $M(P)\ge\tau>1.17$. At any degree, insert $2H\le\log(1+\epsilon)$ into the dyadic resultant bound above with $k=5$. This gives
+
+~~~math
+       \frac{|\mathrm{disc}(P)|^{1/d}}{d}
+          \le\frac5{256}(1+\epsilon)^{31}
+          \le\frac5{256}(11/10)^{31}<\frac38 .
+~~~
+
+The last comparison is the integer inequality $5\cdot11^{31}<96\cdot10^{31}$. In particular the integral in (3) exceeds $\log(8/3)$ for every possible failure. The discriminant filter only requires integer arithmetic, using $8^d|\mathrm{disc}(P)|< (3d)^d$. [Stable degree through 55](which-degrees-can-change-the-tail-of-the-minimum-subset-sum-series.md) · [Determinant ratio lower bound](../2026-12-14/one-determinant-ratio-and-one-multiplier-per-degree-cutoff.md#why-the-last-determinant-ratio-suffices)
+
+Let $b_d$ sum $\Delta_{d^2-1}(P)$ over the filtered admissible polynomials with $Q_d(P)\le1+\epsilon$. The filters remove no terms from the original series $B_\epsilon(z)=\sum_d b_d z^d$. Each nonzero coefficient satisfies $b_d\ge d(d+1)^{d-1}\ge d^d$. Consequently an effective bound $B_\epsilon(1/2)\le L$, with $L\ge1$, would exclude every failure in degree $d>\lfloor\log_2 L\rfloor$, since one failure contributes at least $(d/2)^d\ge2^d$. This would give an actual finite enumeration, with the coefficient bounds of the determinant reduction. The missing estimate is an upper bound for the full filtered series for some fixed positive margin. The exact discriminant filter and any finite number of coefficients alone do not supply that estimate. [Coefficient bound and a recurrence certificate that would suffice](a-degree-recurrence-test-weighted-by-the-actual-gram-determinant.md)
+
 ## The logarithmic-width problem at primes
 
 For every $\epsilon>0$, choose a sufficiently small fixed $\gamma>0$ with $\gamma\log9<\epsilon$. Here and in the estimates below, $\log$ without a subscript denotes the natural logarithm. Set $w=\lfloor\gamma\log X\rfloor$. Outside $O_\epsilon(X^\epsilon)$ exceptional primes $p\in(X/2,X]$, the following holds simultaneously for all multipliers of order at least $(\log_2 p)(\log_2\log_2\log_2 p)$. If $Y_w(y)\le p^\delta$ with $0<\delta/\gamma<1/96$, the word collisions at $y$ have a common marked nontorsion irreducible factor $P$, and
