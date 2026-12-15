@@ -63,6 +63,25 @@ An explicit gap requiring no polynomial enumeration is also available. Take any 
 
 An input with $`H\le s/(2L_*)`$ gives (2) at $`L=L_*`$, in any degree, with $X\ge X_0$. The upper estimate would imply $`L_*\le9 e^4 C^2`$, a contradiction. Therefore $`M>\lambda^{1/(2L_*)}`$ for every nontorsion unit, conditional on the stated upper estimate.
 
+## An equivalent inequality on integer coefficient sums
+
+Let $S(Y)=\sum_{1\le N\le Y}a_N$ for real $Y\ge1$. For either choice of coefficients, (1) holds if and only if there exist integers $B\ge1$ and $j_0\ge0$ such that
+
+~~~math
+                  S(2^j)^4\le B\,2^{5j}\qquad(j\ge j_0).
+~~~
+
+Indeed, at $X=Y\ge1$, every degree $N\le Y$ has Abel weight at least $1/(2eY)$. Thus $S(Y)\le2eY A_\lambda(Y)$, proving one direction.
+
+Conversely, enlarge $B$ to cover the finitely many indices $0\le j<j_0$. Monotonicity and rounding $Y$ up to the next power of two give $S(Y)\le B^{1/4}(2Y)^{5/4}$. Split the Abel sum into blocks $mX<N\le(m+1)X$ for integers $m\ge0$. Since $1-e^{-1/X}\le1/X$, for $X\ge1$ this gives
+
+~~~math
+ A_\lambda(X)\le X^{-1}\sum_{m\ge0} e^{-m}S((m+1)X)
+      \le 29 B^{1/4}X^{1/4}.
+~~~
+
+Here $\sum_{m\ge0}e^{-m}(m+1)^{5/4}\le\sum_{m\ge0}2^{-m}(m+1)^2=12$ and $12\cdot2^{5/4}<29$. Thus a proof of the dyadic inequality with specified $B,j_0$ supplies explicit inputs for the cutoff above. Checking finitely many dyadic sums alone leaves the assertion for larger $j$ open.
+
 ## A sparse test for the sharp threshold at 59/50
 
 Let $\lambda=59/50$ and let $\tau$ be Lehmer's degree-ten Salem number. For either original series, the following upper estimate by itself would imply that every nontorsion unit has measure at least $\tau$:
