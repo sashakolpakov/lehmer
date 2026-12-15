@@ -88,7 +88,7 @@ At $\eta\ge1$ the ratios $(d/10)^\eta$ increase with $\eta$ for $d>10$. Similarl
 
 ## The five remaining degrees for the unlogged ratio
 
-For the earlier optimization $n^3(R(P)-1)$ the octic trial is $b=27(A-1)=21.05\ldots$. A computation through degree $104217$ previously sufficed. Any improvement or tie beyond the octic and its reflection now has to occur in **degree 56, 58, 60, 62 or 64**. In these degrees it must have $M\le\sqrt{1+b/216}<1.048$. The minimization over these polynomials remains open. [Previous cutoff for the unlogged ratio](which-weighted-determinant-margins-have-a-finite-degree-search.md#the-best-weighted-constant-is-a-finite-rational-optimization)
+For the earlier optimization $n^3(R(P)-1)$ the octic trial is $b=27(A-1)=21.05\ldots$. A computation through degree $104217$ previously sufficed. Any improvement or tie beyond the octic and its reflection now has to occur in **degree 56, 58, 60, 62 or 64**. In these degrees it must have $M\le\sqrt{1+b/216}<1.048$. The signature estimate in the [subsequent proof](the-exact-cubic-logarithmic-gram-margin-in-all-signatures.md) excludes these five degrees as well. [Previous cutoff for the unlogged ratio](which-weighted-determinant-margins-have-a-finite-degree-search.md#the-best-weighted-constant-is-a-finite-rational-optimization)
 
 Here is the radial refinement for this computation. Write $G_m(N,r)$ for the squared volume of the derivative columns at a node of modulus $r$. Its expansion in squared minors has positive coefficients in powers of $r$, so $y\mapsto\ln G_m(N,e^{jy})$ is convex. Reflection of the selected row indices around $(N-1)/2$ preserves the squared binomial minors, since the binomial determinant in the selected indices is their Vandermonde divided by $\prod_{i<m}i!$. Hence
 
@@ -125,6 +125,6 @@ Each of these five coefficients is a finite integer count. Write $A=u/v$ with $u
        8v\,\Delta_{d^2}(P)\ \le\ (u+7v)\,\Delta_{d^2-1}(P).
 ~~~
 
-Indeed $216(R-1)\le27(A-1)$ is equivalent to $8R\le A+7$. A polynomial with $M(P)<1.048$ has each coefficient in position $i$ bounded in magnitude by $1.048\binom di$, by expanding in its roots. Thus the five coefficients have explicit finite search spaces. Their values have yet to be determined.
+Indeed $216(R-1)\le27(A-1)$ is equivalent to $8R\le A+7$. A polynomial with $M(P)<1.048$ has each coefficient in position $i$ bounded in magnitude by $1.048\binom di$, by expanding in its roots. Thus the five coefficients have explicit finite search spaces. All five coefficients equal zero by the [trace-field and paired-column estimate](the-exact-cubic-logarithmic-gram-margin-in-all-signatures.md).
 
 For a fixed margin $\epsilon>0$, let $f_d$ instead count admissible polynomials with $R(P)\le1+\epsilon$. An effective coefficient bound $f_d\le Cq^d$ with $0<q<1$ would eliminate every degree $d>\ln C/\ln(1/q)$ by integrality. Equivalently, a proved bound $\sum f_d r^d\le C$ at one explicit $r>1$ would give $f_d\le C r^{-d}$. The five-coefficient identity uses a margin $b/n^3$ tending to zero. A fixed positive margin eventually exceeds it, so that identity leaves the high-degree coefficients $f_d$ undetermined.
