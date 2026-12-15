@@ -137,3 +137,52 @@ One missing factor therefore contributes an entire partition product. If $`31\nm
 Here the comparison is coefficient by coefficient. Evaluating at $`q=e^{-2\pi/(m\sqrt{31})}`$ gives the fixed lower bound $`J(q)\ge e^{60\pi/\sqrt{31}}/31^6>1`$, independently of $`m`$. It uses the Fricke fixed-point value of $`U_0`$ and the divisibility of missing indices. A strict upper bound below this constant at the indicated scale certifies that particular coefficient $`a_m=1`$.
 
 A version with a known initial coefficient uses $`c_m=(G_{64m^6}/1024)\bmod 2`$. At $`m=1`$ the width is 64 and $`c_1=1`$. At $`m\ge2`$ the width is at least 4096, and $`31\mid64m^6`$ exactly when $`31\mid m`$. The same proof, with the width multiplied by $`h^6`$, gives $`c_{hm}\le c_m`$. Call an index a minimal zero if its coefficient is zero and all its proper divisors have coefficient one. Without a smaller unit the only minimal zero is 31. With a smaller unit $`c_m`$ has finite support, so **every sufficiently large prime is a minimal zero**. Establishing that the native minimum has only finitely many minimal zeros would therefore suffice. Each individual polynomial has this finiteness property by the root-order argument above. Its preservation under the unrestricted minimum is open.
+
+## A Hecke relation at two that holds modulo sixteen
+
+Use the seeded parities $`c_m`$ just defined and write
+
+~~~math
+ V(q)=q^{-30}\prod_{m\ge1}(1-q^m)^{24c_m},\qquad
+ K(q)=\frac{V(\sqrt q)V(-\sqrt q)V(q^2)}{V(q)^3}.
+~~~
+
+There is an unconditional exact distribution relation at the prime dividing the benchmark level. If $`\zeta`$ is a primitive $`31`$st root, then
+
+~~~math
+ \prod_{a=0}^{30} V(\zeta^a q)=V(q^{31}).
+~~~
+
+All active $`m`$ are prime to $`31`$, so the product of their translated factors is $`1-q^{31m}`$. The leading monomials give the same equality. Equivalently, the logarithmic derivative $`qV'(q)/V(q)`$ is fixed by $`U_{31}`$, the operator that takes the coefficient at $`31k`$ as its new coefficient at $`k`$. Indeed its positive-degree coefficient at $`k`$ is $`-24\sum_{m\mid k}m c_m`$, unchanged on replacing $`k`$ by $`31k`$.
+
+At the prime two, the numerator defining $`K`$ is the product over the three index-two sublattices. The benchmark has $`K=1`$. For the unrestricted minimum put $`b_m=c_m-c_{2m}\in\{0,1\}`$. Separating odd and even exponents in the square-root factors gives an exact identity in integer power series,
+
+~~~math
+ K(q)=\prod_{m\ge1}\left(\frac{1+q^m}{1-q^m}\right)^{24b_m}.
+~~~
+
+Indeed an odd exponent $`m`$ pairs to $`1-q^m`$, and an even exponent $`2m`$ pairs to $`(1-q^m)^2`$. The leading monomials cancel including their sign. Combining with the factors from $`V(q^2)`$ and $`V(q)^{-3}`$ gives the displayed powers.
+
+Every coefficient of $`K-1`$ is divisible by sixteen. More precisely,
+
+~~~math
+ \frac{K(q)-1}{16}\equiv
+      \sum_{m\ge1} b_m\frac{q^m}{1-q^{2m}}\pmod 2 .
+~~~
+
+For one factor write $`(1+X)/(1-X)=1+2A`$ with $`A=X/(1-X)`$. Modulo 32 its twenty-fourth power is $`1+16(A+A^2)`$, and $`A+A^2=X/(1-X^2)`$ in characteristic two. Products add these contributions modulo 32.
+
+In particular the coefficient of $`q^{2^j}`$ on the right equals $`b_{2^j}`$, since the quotient of $`2^j`$ by a divisor is odd only for the divisor $`2^j`$. Along the indices $`1,2,4,\ldots`$, the bits $`c_m`$ decrease from one. If a first drop exists, their support is finite. Hence precisely one dyadic coefficient of $`K`$ is $`16`$ modulo $`32`$. If there is no drop, $`K=1`$. Thus it would suffice to improve the proved congruence by **one power of two, just at the dyadic coefficients**.
+
+## An integrality test at one primitive root of unity
+
+Let $`\zeta`$ be a primitive $`31`$st root of unity and let $`\pi=1-\zeta`$, with its valuation normalized by $`v_\pi(\pi)=1`$. The function $`K`$ always extends rationally to $`\zeta`$. Indeed it is identically one in the benchmark case and is the finite product above in the drop case. Every contributing $`m`$ has $`31\nmid m`$, since $`c_m=0`$ on multiples of $`31`$. Put $`B=\sum_m b_m`$, which is zero in the benchmark case. In the drop case the sum telescopes to the positive integer $`\#\{m\text{ odd}:c_m=1\}`$, since $`c_1=1`$. In either case,
+
+~~~math
+ v_\pi(K(\zeta))=-24 B,\qquad
+ N_{\mathbb Q(\zeta)/\mathbb Q}(K(\zeta))=31^{-24B}.
+~~~
+
+For each active $`m`$, $`1-\zeta^m`$ is an associate of $`\pi`$, while $`1+\zeta^m`$ has norm $`\Phi_{31}(-1)=1`$. The norm of $`1-\zeta^m`$ is $`\Phi_{31}(1)=31`$. Consequently the absence of a first drop is **equivalent to integrality of $`K(\zeta)`$ at this single prime**. Equivalently $`K(\zeta)^{-1}`$ is always an algebraic integer, and its residue modulo $`\pi`$ is one in the no-drop case and zero in the drop case. An independent lower bound on the norm strictly above $`31^{-24}`$ would also suffice.
+
+On the real axis the drop case gives a pole of order $`24B\ge24`$ at $`q=1`$. An upper bound $`K(q)=O((1-q)^{-24+\delta})`$ as $`q\uparrow1`$ for any $`\delta>0`$ would suffice there. The coefficient congruence modulo sixteen does not supply either missing bound. For example the bits $`\mathbf1_{31\nmid m}\mathbf1_{m\le M}`$ respect divisibility and the initial condition. They agree with the benchmark to arbitrarily high prescribed order while giving a pole and a denominator at $`\pi`$. An integrality argument must use another property of the Graeffe minimum.
