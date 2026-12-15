@@ -1,0 +1,139 @@
+# A level-31 modular unit for the first Graeffe drop
+
+Let $`G_n`$ be the minimum of $`2^{\deg P} L(P^{[n]})`$ over monic irreducible integer unit polynomials with nontorsion roots. Here $`P^{[n]}`$ raises each root to its $`n`$th power with multiplicity and $`L`$ sums the absolute values of its coefficients. Let $`T_n`$ be the score of the degree-ten Lehmer polynomial $`P_0`$, and write $`\tau_0=M(P_0)`$. The established first-drop theorem says that some dyadic width at least 64 has $`G_n<T_n`$ exactly when some nontorsion unit has measure below $`\tau_0`$. [Score estimates, bounded-degree comparison and persistence](a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-coefficient-below-the-lehmer-branch-certifies-a-smaller-measure)
+
+For $`m\ge1`$ set $`a_m=(G_{4096m}/1024)\bmod 2`$, represented by zero or one. The quotient is integral, as proved below. Put $`q=e^{2\pi i z}`$ and form the Euler product
+
+~~~math
+ U(z)=q^{-30}\prod_{m\ge1}(1-q^m)^{24a_m}.
+~~~
+
+The product converges locally uniformly in the upper half-plane. We prove the following statements.
+
+1. If there is no first drop, then $`U(z)=\Delta(z)/\Delta(31z)`$, a modular unit on $`\Gamma_0(31)`$.
+2. If there is a first drop, $`U`$ is a finite Euler product times $`q^{-30}`$. It cannot be a weight-zero modular function on any congruence subgroup.
+3. Unconditionally $`U(i/\sqrt{31})\ge31^6`$. Equality holds exactly when there is no first drop. Even a strict bound below $`60\pi/31`$ on the limiting scaled error in Fricke reciprocity, defined below, would exclude every drop.
+
+The fixed level comes from the benchmark polynomial in characteristic two. The proof gives a modular unit for the score of each individual polynomial before taking the minimum.
+
+## The modular unit of one polynomial
+
+For an integer unit polynomial $`P`$, let $`b_P(n)`$ be the parity of $`L(P^{[n]})`$ represented by zero or one. Absolute values disappear modulo two. Thus $`b_P(n)=0`$ exactly when $`P`$ and $`X^n-1`$ have a common root over the algebraic closure of $`\mathbb F_2`$, by evaluating $`P^{[n]}`$ at one. List the distinct multiplicative orders of the roots of $`P\bmod 2`$ in a set $`\mathcal R`$. They are finite odd integers. For $`S\subseteq\mathcal R`$ put $`m_S=\mathop{\mathrm{lcm}}(S)`$ with $`m_\varnothing=1`$. Inclusion-exclusion gives an identity of ordinary integers,
+
+~~~math
+ b_P(n)=\sum_{S\subseteq\mathcal R}(-1)^{|S|}\mathbf 1_{m_S\mid n}.
+~~~
+
+Using $`\Delta(z)=q\prod_{n\ge1}(1-q^n)^{24}`$ gives
+
+~~~math
+ q^{\sum_S(-1)^{|S|}m_S}\prod_{n\ge1}(1-q^n)^{24 b_P(n)}
+ =\prod_S\Delta(m_S z)^{(-1)^{|S|}} .
+~~~
+
+The right side is a modular unit on $`\Gamma_0(\mathop{\mathrm{lcm}}(\mathcal R))`$. Each factor has weight twelve on this subgroup and is nonvanishing in the upper half-plane. The signed exponents sum to zero since $`\mathcal R`$ is nonempty. This proves the assertion even when $`1\in\mathcal R`$, in which case the unit is identically one. [The discriminant product and its transformation law, Zagier](https://people.mpim-bonn.mpg.de/zagier/files/tex/ECMHirzebruchLecture/ECMHirzebruchLectureCorrected.pdf#page=18)
+
+For the benchmark $`P_0=X^{10}+X^9-X^7-X^6-X^5-X^4-X^3+X+1`$, reduction modulo two gives
+
+~~~math
+ (X^5+X^4+X^3+X^2+1)(X^5+X^3+X^2+X+1).
+~~~
+
+The first quintic and its reciprocal have no linear factor. The first has remainder $`X`$ modulo $`X^2+X+1`$. Hence it is irreducible: a reducible quintic without a linear factor would have a quadratic factor. Both quintics therefore have roots of order 31, since $`\mathbb F_{32}^{\times}`$ has prime order and neither has the root one. Thus $`b_{P_0}(4096m)=\mathbf1_{31\nmid m}`$, and the benchmark unit is
+
+~~~math
+ U_0(z)=q^{-30}\prod_{31\nmid m}(1-q^m)^{24}=\frac{\Delta(z)}{\Delta(31z)}.
+~~~
+
+## What the unrestricted minimum preserves
+
+At every ordinary integer width $`n\ge4096`$, the degree-below-20 minimum is the benchmark, up to the sign and reciprocal symmetries that preserve its score. To recall the arithmetic input, a winner in this degree-restricted range is stable under powering by the lower-degree norm argument. All other power-stable orbits in this range have measure above $`59/50`$ by the certified low-degree census. The comparison $`4(59/50)^n>2^{20}(11763/10000)^n\ge T_n`$ holds for every integer $`n\ge4096`$. A winner of degree at least 20 contributes a multiple of $`2^{20}`$. Therefore $`1024\mid G_{4096m}`$ and
+
+~~~math
+ 0\le a_m\le \mathbf1_{31\nmid m}.
+~~~
+
+For $`31\nmid m`$, equality with the upper bound holds exactly when $`G_{4096m}=T_{4096m}`$. [The bounded-degree comparison from width 4096 and its integer certificate](a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-coefficient-below-the-lehmer-branch-certifies-a-smaller-measure)
+
+If every unit has measure at least $`\tau_0`$, all degree-at-least-20 candidates have score at least $`2^{20}\tau_0^n\ge T_n`$, and hence $`a_m=\mathbf1_{31\nmid m}`$ for every $`m`$. If any fixed polynomial $`Q`$ has $`M(Q)<\tau_0`$, its score is at most $`4^{\deg Q}M(Q)^n<2^{10}\tau_0^n\le T_n`$ eventually. Therefore every winning degree is at least 20 at all sufficiently large widths, and $`a_m`$ is eventually zero.
+
+In the latter case $`U`$ is rational in $`q`$ and is bounded as $`q`$ approaches any root of unity radially. Its pole of order 30 at $`q=0`$ precludes congruence modularity in weight zero. Indeed any congruence subgroup contains the matrix with rows $`(1,0)`$ and $`(c,1)`$ for some $`c>1`$. Along its image of $`it`$ as $`t\to\infty`$, modular invariance would force $`|U|\to\infty`$, although $`q\to e^{2\pi i/c}`$ and the finite product remains bounded.
+
+## One point, and an asymptotic test allowing an error
+
+Discriminant inversion gives
+
+~~~math
+ U_0(z)U_0(-1/(31z))=31^{12},\qquad U_0(i/\sqrt{31})=31^6.
+~~~
+
+For $`y>0`$ form $`D(y)=\log(U(iy)/U_0(iy))`$. The coefficient comparison gives a convergent positive sum,
+
+~~~math
+ D(y)=24\sum_{m\ge1}(\mathbf1_{31\nmid m}-a_m)
+                    \log\frac{1}{1-e^{-2\pi my}}\ge0 .
+~~~
+
+Equality at any one $`y>0`$ forces every summand to vanish. In the finite-support case there are infinitely many strictly positive summands. This proves the criterion at $`i/\sqrt{31}`$ and gives the unconditional inequality $`U(iy)U(i/(31y))\ge31^{12}`$.
+
+There is also a tolerance independent of how late a first drop could occur. Set
+
+~~~math
+ R(y)=y\log\frac{U(iy)U(i/(31y))}{31^{12}} .
+~~~
+
+When there is no drop, $`R(y)=0`$ identically. In the finite-product case $`\log U(iy)=O(1+|\log y|)`$ as $`y\downarrow0`$, while $`\log U(i/(31y))=60\pi/(31y)+o(1)`$ from the leading term at infinity. Hence the two possible limits are exactly
+
+~~~math
+ \lim_{y\downarrow0}R(y)=
+ \begin{cases}
+ 0 & \text{if no smaller unit exists},
+ \\ 60\pi/31 & \text{if a smaller unit exists}.
+ \end{cases}
+~~~
+
+Any independent upper estimate giving $`\liminf_{y\downarrow0}R(y)<60\pi/31`$ would prove the sharp bound. Equivalently it suffices to show $`\limsup_{y\downarrow0}(-y\log U(iy))>0`$. The branch modularity supplies the benchmark value and one direction of comparison. The opposite estimate for the unrestricted minimum remains open.
+
+## The missing factors count partitions
+
+Write $`J(q)=U(z)/U_0(z)=\sum_{r\ge0}j_r q^r`$. Its coefficients are nonnegative integers. They count partitions with 24 colors for each allowed part size, the allowed sizes being exactly the $`m`$ with $`31\nmid m`$ and $`G_{4096m}<T_{4096m}`$. The preceding cusp calculation gives the exact alternatives
+
+~~~math
+ \limsup_{r\to\infty}\frac{\log(1+j_r)}{\sqrt r}
+ =
+ \begin{cases}
+ 0 & \text{if no smaller unit exists},
+ \\ 4\pi\sqrt{30/31} & \text{if a smaller unit exists}.
+ \end{cases}
+~~~
+
+Indeed in the second case put $`q=e^{-t}`$. Discriminant inversion for $`U_0`$ and the finite-product estimate for $`U`$ give $`t\log J(e^{-t})\to A=4\pi^2(30/31)`$ as $`t\downarrow0`$. From $`j_r e^{-rt}\le J(e^{-t})`$, take $`t=\sqrt{A/r}`$ for the upper bound. Conversely, if $`j_r\le C_0 e^{C\sqrt r}`$ with $`C<2\sqrt A`$, choose $`0<\eta<1`$ with $`C^2/(4(1-\eta))<A`$. The inequality $`C\sqrt r-(1-\eta)tr\le C^2/(4(1-\eta)t)`$ bounds $`J(e^{-t})`$ by $`C_0 e^{C^2/(4(1-\eta)t)}/(1-e^{-\eta t})`$, a contradiction. In the first case $`J=1`$. A strict saving in the displayed growth constant would suffice for the sharp measure bound.
+
+## A divisibility property that survives minimization
+
+For a fixed polynomial the set of zero parities is a union of sets of multiples. The zero coefficients of the actual minimum are also closed under taking multiples. In terms of the parities this says
+
+~~~math
+                        a_{hm}\le a_m\qquad(h,m\ge1).
+~~~
+
+To see this, consider $`n=4096m`$ with $`31\nmid m`$ and $`a_m=0`$. Then $`G_n<T_n`$. Any winner has degree $`d\ge20`$ by the comparison above, hence measure strictly below $`\tau_0`$ by comparison with $`P_0`$ through half its degree. Power-stability and the certified low-measure census give $`d\ge56`$. For every monic $`F`$ and integer $`h\ge2`$, the product over the $`h`$th roots of unity of $`F(\zeta X)`$ equals $`F^{[h]}(X^h)`$ up to a unit scalar, giving $`L(F^{[h]})\le L(F)^h`$. Testing the same winner at $`hn`$ and using $`T_n\le2^{20}\tau_0^n`$, $`T_{hn}\ge2^{10}\tau_0^{hn}`$ gives
+
+~~~math
+ \frac{G_{hn}}{T_{hn}}\le
+ 2^{20h-10-d(h-1)}
+ \left(\frac{G_n}{T_n}\right)^h
+ \le 2^{46-36h}\left(\frac{G_n}{T_n}\right)^h<1 .
+~~~
+
+It follows that $`a_{hm}=0`$. When $`31\mid m`$, the coefficient bound already gives $`a_{hm}=0`$. [Power-stability and the low-degree census comparison](a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-strict-decrease-below-the-benchmark-is-permanent)
+
+One missing factor therefore contributes an entire partition product. If $`31\nmid m`$ and $`a_m=0`$, the quotient $`J(q)`$ contains every factor $`(1-q^{mh})^{-24}`$ for $`31\nmid h`$. The remaining factors have nonnegative coefficients and constant term one. Consequently
+
+~~~math
+ J(q)\ \succeq\ \prod_{31\nmid h}(1-q^{mh})^{-24},
+~~~
+
+Here the comparison is coefficient by coefficient. Evaluating at $`q=e^{-2\pi/(m\sqrt{31})}`$ gives the fixed lower bound $`J(q)\ge e^{60\pi/\sqrt{31}}/31^6>1`$, independently of $`m`$. It uses the Fricke fixed-point value of $`U_0`$ and the divisibility of missing indices. A strict upper bound below this constant at the indicated scale certifies that particular coefficient $`a_m=1`$.
+
+A version with a known initial coefficient uses $`c_m=(G_{64m^6}/1024)\bmod 2`$. At $`m=1`$ the width is 64 and $`c_1=1`$. At $`m\ge2`$ the width is at least 4096, and $`31\mid64m^6`$ exactly when $`31\mid m`$. The same proof, with the width multiplied by $`h^6`$, gives $`c_{hm}\le c_m`$. Call an index a minimal zero if its coefficient is zero and all its proper divisors have coefficient one. Without a smaller unit the only minimal zero is 31. With a smaller unit $`c_m`$ has finite support, so **every sufficiently large prime is a minimal zero**. Establishing that the native minimum has only finitely many minimal zeros would therefore suffice. Each individual polynomial has this finiteness property by the root-order argument above. Its preservation under the unrestricted minimum is open.
