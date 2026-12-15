@@ -88,6 +88,34 @@ The function $u\log(en/\sqrt u)$ increases for $0<u\le n$. Put $v=\log(3n)$ and 
 
 For any $0<c<s/2$ and $0<H_0<s-2c$, the right side is below $s-H_0$ from an effective stage onwards. The correction tends to zero and decreases once $\log(v/(2c))+2-\log3>1$. Compute through that stage and the specified onset of the radial bound. The resulting finite prefix contains a representative of every measure below $e^{H_0}$. In particular, failure of a uniform gap forces $\limsup_j 2^{-j}\log(3\cdot2^j)T_j\ge s/2$ for every such $\lambda$.
 
+## Testing a finite set of growth targets together
+
+Testing the same polynomial at several bases increases the admissible constant in (6). Take finitely many rational $\lambda_i$ in the stated range and put $s_i=\log\lambda_i$, $s_{\min}=\min_i s_i$. On the circle $\mathbb R/\mathbb Z$, let $\delta$ be the length of the largest gap between the points $\log_2(s_i)\bmod1$. Suppose, from specified starting stages, that
+
+~~~math
+       T_j(\lambda_i)\le c\,s_i\frac{2^j}{\log(3\cdot2^j)}
+              \quad\text{for every }i,\qquad 0\lt c<2^{-\delta}.          \tag{7}
+~~~
+
+Here the argument of $T_j$ specifies the base in its generating function. For every $0<H_0<s_{\min}(1-c2^\delta)$, a computable finite degree list now contains a representative of every nontrivial measure with $\log M\le H_0$.
+
+Indeed let $P$ be primitive under substitution with $H\le H_0$. It first enters at a width $n_i=2^{j_i}$ for each base. Earlier stages than the given onsets already have finite degree cutoffs. For the other stages set $x_i=n_i/d$. The zonotope inequality above and $d\le 2T_{j_i}(\lambda_i)$ imply
+
+~~~math
+ (s_i-H)x_i\le\log d+2\log x_i+2,\qquad
+ \frac{d\log d}{n_i}\le 2c s_i.
+~~~
+
+The first bound gives $x_i=O(\log d)$ effectively, uniformly on this finite list. For example choose $X_0$ with $2\log x+2\le(s_{\min}-H_0)x/2$ for all $x\ge X_0$. Then $x_i\le\max(X_0,2\log d/(s_{\min}-H_0))$. Consequently $d\log d/n_i$ is also at least $s_i(1-H_0/s_{\min})/(1+e_d)$, where one may take
+
+~~~math
+ e_d=\frac{2+2\log\max(X_0,2\log d/(s_{\min}-H_0))}{\log d}.
+~~~
+
+All the numbers $\log_2(d\log d/n_i)$ have **exactly the same fractional part**, since the $n_i$ are powers of two. Thus the phases $\log_2(s_i)\bmod1$ all lie on an arc of length at most $\log_2(2c(1+e_d)/(1-H_0/s_{\min}))$, whenever these interval constraints are consistent. For all sufficiently large $d$ this length is strictly less than $1-\delta$, by (7). That is impossible since the complement of such an arc would be an empty interval longer than the largest gap. The bound on $e_d$ tends effectively to zero, so the contradiction starts at a computable degree. Taking the finite minimum below that degree as in (3) gives the gap.
+
+For example take $\lambda_1=2049/2048$ and $\lambda_2=1449/1448$. The elementary estimates $1/(k+1)<\log(1+1/k)<1/k$ give $7/5<s_2/s_1<10/7$. Hence both $s_2/s_1$ and $2s_1/s_2$ are less than $10/7$, giving $2^{-\delta}>7/10$. At these two rational bases the coefficient $c=2/3$ in (7) would suffice, for instance with $H_0=s_1/22$. More generally a sufficiently fine finite set of phases permits any preassigned $c<1$. This improves the single-base coefficient $1/2$. The logarithmic saving in (7) remains unproved.
+
 ## A computed boundary value and the unrestricted alternatives
 
 At $\lambda=59/50$ restrict first to units of stable degree at most 55, where stable degree means the least degree of a positive power. In this class (1) is **exactly 20**. The two polynomials are the signed degree-ten polynomials for Lehmer's number $\tau$. The uniform theta comparison at $M\ge1.188$ gives $h(P)\ge\log(1.1878)>\log(59/50)$. Below $1.188$ the stable-degree classification and the substitution condition leave just those two. They satisfy $h(P)\le\log\tau<\log(59/50)$. [Theta comparison and stable-degree classification](which-degrees-can-change-the-tail-of-the-minimum-subset-sum-series.md) · [Mossinghoff, Rhin and Wu, underlying degree census](https://doi.org/10.1080/10586458.2008.10128872)
