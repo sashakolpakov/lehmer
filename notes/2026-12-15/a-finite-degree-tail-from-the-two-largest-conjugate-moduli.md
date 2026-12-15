@@ -1,0 +1,67 @@
+# A finite degree cutoff from the two largest conjugate moduli
+
+For a nontorsion algebraic unit $x$ let $Y_n(x)$ be the number of distinct sums of subsets of $1,x,\ldots,x^{n-1}$. Write $d$ for its degree. Order the moduli of its conjugates $R_1\ge R_2\ge\cdots$, counting a complex conjugate pair twice. Put $m(x)=R_1R_2$. Write $\tau=1.176280818\ldots$ for the positive exterior root of $X^{10}+X^9-X^7-X^6-X^5-X^4-X^3+X+1$.
+
+**Theorem.** For every fixed $A>0$ there is an effective $N_A$ such that at every $n\ge N_A$, every $x$ outside the sign, inverse and conjugacy class of $\tau$ satisfies
+
+~~~math
+             Y_n(x)\le Y_n(\tau)\quad\Longrightarrow\quad
+             (R_1R_2)^n<\frac{2^{-d/2}\tau^n}{n^A}.                            \tag{1}
+~~~
+
+In particular the minimum of $Y_n$ over the class $m(x)\ge\tau$ equals $Y_n(\tau)$ uniquely up to these symmetries at every sufficiently large width. Its ordinary minimum generating function differs from $\sum_{n\ge0}Y_n(\tau)z^n$ by an effectively computable polynomial. One fixed finite list of source polynomials suffices at *all* widths for this class. No restriction on the Galois group of the two conjugates is required.
+
+An explicit version uses $D=2^{4000}$ and $N=2^{2^{16010}}$. At every $n\ge4$ every minimizing unit in the restricted class has degree less than $D$. At every $n\ge N$, only the degree-ten class minimizes there. The width-three exception matters if one asks to bound the degrees of *all* minimizers. At widths through three the minimum value can always be realized by a source on the fixed finite list below.
+
+## Adding noncontracting conjugates to a binary rounding polynomial
+
+Write $p(z)=\prod_i(1-g_i z)$ for the real polynomial specifying the one or two strong roots. The constructions below give a real $Q$ of degree at most twelve with $p\mid Q$, $Q(0)=1$, $`\|Q-1\|_1<1.952`$, and one additional unit-circle zero chosen from $1,-1,i$. Here $`\|\cdot\|_1`$ denotes the sum of absolute values of coefficients. The following construction adds any fixed even number $k$ of noncontracting conjugates without losing the strict margin.
+
+Take $B=1-\sigma z^h$ equal to $1-z$, $1+z$ or $1+z^2$ for the three possible seeds. Write $D_N=N^{-1}\sum_{j=1}^N(\sigma z^h)^j$. Then $B\mid Q$, $B\mid(1-D_N)$, $`\|D_N\|_1=1`$ and $`\|B D_N\|_1=2/N`$. Polynomial division using the series for $1/B$ gives $`\|Q/B\|_1<39`$. Hence the filter $F=Q(1-D_N)^{k/h}$ differs from $Q$ by coefficient norm at most $78(2^{k/h}-1)/N$. Choose $N$ so this is below $1/1000$. Factor off the $k$ unit linear factors in $B^{k/h}$, leaving a real quotient still divisible by $p$. Replacing these factors in conjugate pairs by $1-gz$ for points $g$ sufficiently close to the seed phases preserves a uniform positive margin. In fact $`\|F/B^{k/h}\|_1\le3(1+\deg F)^k`$ by successive divisions, so a common admissible radius is effective for the entire family.
+
+For reciprocal $x$ with $M(x)<1.177$ and sufficiently large degree $d$, every required cluster exists. Choose an upper-half-plane angular interval and a log-annulus close enough to its seed. The fraction of conjugates in the interval differs from its normalized length by at most $8000(\log(1.177)/d)^{1/3}$. At most $2\log(1.177)/a$ conjugates lie outside the symmetric log-annulus of half-width $a$. On the rest, $g\mapsto1/\bar g$ preserves angles and leaves at least one noncontracting representative per orbit. Select $k/2$ distinct upper-half-plane representatives, excluding the strong roots, and their complex conjugates. The same explicit thresholds work for all three seeds. [Baker and Masser, Theorem 1.10](https://doi.org/10.1093/imrn/rnac197) · [Construction with twenty conjugates and numerical constants](explicit-high-degree-cutoff-from-twenty-additional-conjugates.md)
+
+The binary rounding and volume bound applied to the strong list and these $k$ extra conjugates gives, for $n$ at least twice the dimension,
+
+~~~math
+                 Y_n(x)\ge c_k n^k\left(\prod_{\rm strong}|g_i|\right)^n.       \tag{2}
+~~~
+
+The constant is positive and uniform on each of the compact families below. In the geometric sum for each added conjugate all terms are at least one. For a strong conjugate the last term loses at most twice the total dimension in the exponent, and all moduli are bounded. Thus the estimate also holds when a chosen added conjugate expands noticeably over $n$ positions. [Rounding and the companion-block volume estimate](uniform-binary-rounding-and-volume-for-companion-blocks.md)
+
+## The strong conjugates
+
+For $n\ge262144$, comparison with $Y_n(\tau)$ already implies $M(x)<1.177$ and reciprocity. Also $Y_n(\tau)\le43n^8\tau^n$. The latter follows because two distinct real endpoints differ by an algebraic integer of nonzero norm. The conjugate difference at $1/\tau$ is at most $7$, and each of the eight unit-circle differences is at most $n$. The total real diameter is below $6\tau^n$. Reciprocal units of degree two have measure at least $(3+\sqrt5)/2$ when their monic reciprocal polynomial has constant term one. The nonreciprocal case was already excluded by the measure bound. Hence there are at least two noncontracting conjugates under consideration. In the construction in this section we first treat $m(x)\ge1.17628$. The full-range estimate used in (1) follows below. Thus $1.17628\le m(x)\le M(x)<1.177$ here. [Width and measure comparisons](which-degrees-can-change-the-tail-of-the-minimum-subset-sum-series.md#comparing-exponential-growth-with-an-explicit-remainder)
+
+* **One real expanding root.** For $7/6\le u\le6/5$ put $t=(u-1)/(1-u^{-7})$. Then $Q=1-(1+t)z+tz^8$ vanishes at $1/u$ and $1$, and $t<1/2$. The latter follows from $1-(6/7)^7>3/5$ and $u-1\le1/5$. Reflect the variable for a negative root. If only one of the top two moduli exceeds one, it comes from a real conjugate and (2) applies to $m(x)=u$.
+* **Two real roots.** A real polynomial of degree at most twelve has both prescribed reciprocal zeros and an extra zero on a unit-circle arc, with $`\|Q-1\|_1<1.952`$ throughout the compact parameter set. It also covers coincident roots at its boundary. [Explicit polynomials and rational corner checks](short-binary-rounding-filters-for-a-real-expanding-pair.md)
+* **A complex conjugate pair.** Write $p=1-az+bz^2$, where $b=m(x)$ and $|a|\le2\sqrt b$. Reflect $z$ to take $a\ge0$. The rational certificate covers $0\le a\le2.17$, $1.176\le b\le1.177$. In each of 128 intervals of $a$ it produces a polynomial $H$ such that $H(1)=0$ or $H(-1)=0$, $H(0)=1$, and $`\|pH-1\|_1<39/20`$. At the interval midpoint and $b=1.1765$, three rational coefficients impose the two remainder conditions modulo $p$ and the extra zero. Division gives $H$. Changing $a,b$ increases the upper bound by at most $`(|\Delta a|+|\Delta b|)\|H\|_1`$. These are rational inequalities on the entire rectangle, including its real-root boundary. [Exact quadratic certificate](verify_quadratic_binary_rounding.py)
+* **One real root and one member of a complex pair.** If a complex root has largest modulus, choose its conjugate as the second. The remaining possibility is a real root of modulus $u$ and a nonreal pair of modulus $r$ with $ur=m(x)$. If $r=1$ use the one-dimensional estimate. Otherwise $ur^2\le M(x)<1.177$, so $1<r<1.001$ and $1.175<u<1.177$. Reflect all roots when necessary to make the real root positive. A real polynomial with constant term one covers the three reciprocal zeros and has coefficient tail below $1.979$ on the entire parameter range, by 112 rational vertex checks. Apply the volume estimate on those three roots alone to obtain $Y_n(x)\ge c(ur^2)^n$. Apply (2) on the real root with $2k$ extra conjugates to get $Y_n(x)\ge c_{2k}n^{2k}u^n$. Their geometric mean gives $Y_n(x)\ge c'_k n^k(ur)^n$. [Exact cubic certificate](verify_mixed_cubic_feedback.py)
+
+Consequently, for each even $k$ there are effective $c>0$ and $D_k$ such that $Y_n(x)\ge c n^k m(x)^n$ throughout this range when $d\ge D_k$ and $n$ is sufficiently large.
+
+## From the comparison to a finite list
+
+For the degree factor in (1), use the extension of the same filters to every $1\le m(x)\le M(x)<1.177$. The extension dilates the filter from the outer radius and corrects its value at one prescribed zero. Retain the first five full power bases, which have at least $6^d$ endpoints. Count projected suffixes far enough apart to prevent cancellation of any two prefix choices. The inverse-basis error bounds make the cost of this separation polynomial in $d$ for each fixed filter dimension. For every fixed integer $k$, the resulting bound is $Y_n(x)\ge 2^{d/2}m(x)^n n^k$ for all sufficiently large $d$ and $n>18d$, including when $m(x)$ approaches one. Choose $k>A+9$ and compare to $43n^8\tau^n$. This proves (1) throughout that degree range. [All-moduli estimate and prefix packing](a-uniform-count-from-the-top-two-conjugates-throughout-the-small-measure-range.md)
+
+Below that fixed degree cutoff the coefficient bounds $|P_j|\le1.177\binom dj$ leave finitely many monic integer polynomials. For each with $m(x)<\tau$, the fixed exponential ratio $(m(x)/\tau)^n$ eventually beats $2^{-d/2}n^{-A}$. For $m(x)>\tau$, take the expanding conjugates contributing to $m(x)$ and include the missing complex conjugate if needed. This takes at most three real dimensions and the product $v$ of their moduli satisfies $v\ge m(x)$. Since $v^3\le1.177^3<2$, the binary mixed-volume bound gives $Y_j(x)\ge c v^j$ at every sufficiently large $j$. Concatenating $l$ words of width $n$ gives $Y_n(x)^l\ge Y_{nl}(x)$, hence $Y_n(x)\ge v^n$ by taking $`l`$th roots. This eventually exceeds $43n^8\tau^n$. [Mixed-volume estimate for ordinary binary powers](../../research/lehmer-mahler-measure/mixed-volumes-and-independent-blocks-of-binary-powers.md)
+
+At equality $m(x)=\tau$, absolute logarithmic height gives $h(\tau)\le2h(x)$, since $2h(|g|)=h(g\bar g)\le2h(g)$. Thus $d\le20\log(1.177)/\log\tau<21$. The existing bounded-stable-degree theorem gives $Y_n(x)>Y_n(\tau)$ at every $n\ge6000$ for all such $x$ outside the stated class. This also accounts for proper radicals with $m(x)=\tau$. All the comparisons on the finite list are effective by real algebraic isolation and elementary exponential bounds. [Exact comparison through stable degree 55](which-degrees-can-change-the-tail-of-the-minimum-subset-sum-series.md)
+
+For the generating function take, for example, $A=1$. At every width past $N_1$, (1) excludes every competing member of the class $m(x)\ge\tau$. For each of the finitely many earlier widths $n$, enumerate the monic unit irreducible factors of the nonzero polynomials of degree less than $n$ with coefficients in $`\{-1,0,1\}`$, filtering by the class condition. Every source having a collision appears in this list. A collision-free source gives exactly $2^n$, the largest possible count, and the class already contains $\tau$. This proves the claimed finite computation without requiring every minimizer at small widths to have bounded degree.
+
+## Numerical cutoffs for the restricted class
+
+For $d\ge2^{4000}$ and $m(x)\ge\tau$, twenty added noncontracting conjugates suffice. At $n\ge262144$, a competitor must have $n>18d$ and $M(x)<1.177$. Keeping the first five power bases in the uniform count gives $Y_n(x)>2^{-3000}d^{-484}2^d m(x)^n n^{10}>43n^8\tau^n$, a contradiction. [Filter lengths, arc counts and volume constants](explicit-high-degree-cutoff-from-twenty-additional-conjugates.md#keeping-the-contribution-from-the-first-five-power-bases)
+
+At $n\ge4$ the real root $v$ of $X^3-X^2-X-1$ supplies a collision. This cubic is irreducible by the rational root test, has a unique real root $v>3/2$, and its other two roots have modulus $v^{-1/2}$. Thus $m(v)=\sqrt v>\tau$. Every restricted minimizer at such a width has a collision and therefore degree less than $n$. For $4\le n<262144$ this gives the required degree bound. Combined with the preceding large-width argument, it proves $d<2^{4000}$ at all widths from four onward.
+
+It remains to bound the last width for $d<2^{4000}$ when $m=m(x)>\tau$. The field generated by four conjugates giving $m^2=g\bar g h\bar h$ has degree at most $d^4$. Adjoining the positive square root and $\tau$ gives a field of degree $e\le20d^4$. The number $w=m/\tau$ is a unit, since $m$ and $1/m$ are integral by their squared equations. Its height satisfies $h(w)\le2\log(1.177)/d+\log(\tau)/10<\log2$. Apply the nonzero integral norm to $w-1$ and bound every other embedding by $2\max(1,|\sigma w|)$. This gives $w-1\ge 2^{-2e}$, and as $1<w<2$,
+
+~~~math
+ t=\log w\ge(w-1)/2\ge2^{-2e-1}>2^{-2^{16006}} .
+~~~
+
+At $N=2^{2^{16010}}$ this implies $Nt>8\log N+\log43$, and $(8\log n+\log43)/n$ decreases for $n\ge N$. Hence $m^n>43n^8\tau^n$ for $n\ge N$. The exact rate bound $Y_n(x)\ge m^n$ and the equality analysis from the preceding section complete the proof. A concrete finite list is obtained by including $\tau$ and all eligible nontorsion monic unit factors of the signed polynomials of degree less than $N$ with factor degree less than $D$. The width cutoff obviates any computation of this enormous list for the tail identity.
+
+The unrestricted class still includes units for which $R_1R_2<\tau$. In particular a sequence of reciprocal nontorsion units with measures tending to one, if it exists, satisfies this strict inequality eventually. Neither (1) nor the restricted generating-function identity excludes such a sequence.
