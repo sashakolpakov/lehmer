@@ -186,3 +186,28 @@ Let $`\zeta`$ be a primitive $`31`$st root of unity and let $`\pi=1-\zeta`$, wit
 For each active $`m`$, $`1-\zeta^m`$ is an associate of $`\pi`$, while $`1+\zeta^m`$ has norm $`\Phi_{31}(-1)=1`$. The norm of $`1-\zeta^m`$ is $`\Phi_{31}(1)=31`$. Consequently the absence of a first drop is **equivalent to integrality of $`K(\zeta)`$ at this single prime**. Equivalently $`K(\zeta)^{-1}`$ is always an algebraic integer, and its residue modulo $`\pi`$ is one in the no-drop case and zero in the drop case. An independent lower bound on the norm strictly above $`31^{-24}`$ would also suffice.
 
 On the real axis the drop case gives a pole of order $`24B\ge24`$ at $`q=1`$. An upper bound $`K(q)=O((1-q)^{-24+\delta})`$ as $`q\uparrow1`$ for any $`\delta>0`$ would suffice there. The coefficient congruence modulo sixteen does not supply either missing bound. For example the bits $`\mathbf1_{31\nmid m}\mathbf1_{m\le M}`$ respect divisibility and the initial condition. They agree with the benchmark to arbitrarily high prescribed order while giving a pole and a denominator at $`\pi`$. An integrality argument must use another property of the Graeffe minimum.
+
+## A modularity test in characteristic two at unrestricted tame level
+
+Reduce the seeded product $`V`$ coefficientwise modulo two, retaining its leading power $`q^{-30}`$, and call the resulting Laurent series $`v`$. Let $`j`$ denote the reduction of the classical modular invariant. The following are equivalent:
+
+1. There is no first drop.
+2. The series $`v`$ is algebraic over $`\mathbb F_2(j)`$ inside $`\mathbb F_2((q))`$.
+3. The classical modular polynomial satisfies $`\overline{\Phi}_{31}(j,jv)=0`$.
+4. The series $`v`$ is transcendental over $`\mathbb F_2(q)`$.
+
+In particular it would suffice to realize $`v`$ as a meromorphic modular form **modulo two**, of any integral weight and any finite odd level, with its stated expansion at the Tate cusp. There is no required bound on that level or weight. The algebraicity in (2) is the missing assertion for the actual minimum.
+
+To prove the equivalences, first observe that $`j`$ is transcendental over $`\mathbb F_2(q)`$. Indeed $`j=E_4^3/\Delta`$ reduces to $`1/\bar\Delta`$, and the discriminant reduces to $`\bar\Delta=\sum_{k\ge1,\ k\ {\rm odd}}q^{k^2}`$. If $`a_n`$ is its coefficient sequence, consider $`a_{2^e n+1}`$ for $`e\ge4`$. An odd $`k`$ satisfies $`k^2\equiv1\bmod 2^e`$ precisely when $`k\equiv\pm1\bmod 2^{e-1}`$, since one of the consecutive even numbers $`k-1,k+1`$ is twice an odd number. The least such $`k>1`$ is $`2^{e-1}-1`$. Thus the least **positive** $`n`$ in this subsequence with coefficient one is $`2^{e-2}-1`$, including $`n=3`$ at $`e=4`$. These subsequences are pairwise distinct, so the $`2`$-kernel is infinite. Christol's theorem gives the claimed transcendence. [Discriminant modulo two, Nicolas and Serre](https://arxiv.org/abs/1204.1036) · [Christol's theorem, Adamczewski and Yassawi](https://arxiv.org/abs/1906.08703)
+
+In the no-drop case $`v=\bar\Delta(q)/\bar\Delta(q^{31})=j(q^{31})/j(q)`$. This gives (3) directly from the classical modular equation of degree $`31`$ isogenies. It implies (2) because the modular polynomial is monic in the second variable. Since $`v`$ has a pole at zero it is transcendental over the constant field. Every nonzero polynomial relation between $`j`$ and $`v`$ then also makes $`j`$ algebraic over $`\mathbb F_2(v)`$. If $`v`$ were algebraic over $`\mathbb F_2(q)`$ this would force $`j`$ to be algebraic over $`\mathbb F_2(q)`$, proving (2) implies (4) by contradiction. In the drop case $`v`$ is a Laurent polynomial because only finitely many factors are active. This proves (4) implies (1). [The classical modular polynomial](https://math.mit.edu/~drew/MomoseSeminar.pdf#page=2)
+
+For the statement about forms, divide a meromorphic Katz form of weight $`k`$ by the $`k`$th power of the Hasse invariant. In characteristic two this invariant has weight one and expansion one. The resulting meromorphic function on the tame modular curve has the same expansion and belongs to a finite extension of the level-one function field, allowing a finite extension of the constants for the cusp. This gives (2) by algebraicity in towers. The argument uses the entire expansion; agreement with a candidate form to an unspecified finite order does not establish algebraicity. [Katz forms and the Hasse invariant](https://math.mit.edu/nt/Murilo2020-02-26.pdf)
+
+The order of the modular equation's first nonzero term also recovers the first missing parity. In the drop case let $`m`$ be the least index with $`31\nmid m`$ and $`c_m=0`$. Compared with $`v_0=j(q^{31})/j(q)`$, the quotient $`v/v_0`$ has first nonconstant term at degree $`8m`$, since $`(1-q^m)^{-24}=(1-q^{8m})^{-3}`$ modulo two. In the Puiseux expansion over $`\overline{\mathbb F}_2`$, the other $`31`$ roots of $`\overline{\Phi}_{31}(j,Y)`$ are $`j(\zeta^a q^{1/31})`$ for a primitive $`31`$st root $`\zeta`$ and $`0\le a<31`$. Each has order $`-1/31`$, whereas $`jv`$ has order $`-31`$. The remaining factor $`jv-j(q^{31})`$ has order $`8m-31`$. Consequently
+
+~~~math
+             \mathop{\mathrm{ord}}_q\overline{\Phi}_{31}(j,jv)=8m-992
+~~~
+
+in the drop case, and the expression vanishes identically in the other case. This is an order formula for the seeded parity index; its corresponding ordinary score width is $`64m^6`$.
