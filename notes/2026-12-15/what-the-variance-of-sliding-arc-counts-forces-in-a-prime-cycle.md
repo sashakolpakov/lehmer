@@ -93,6 +93,8 @@ The same interval calculation can be used at a power $x^q$. Put $e=[\mathbb Q(x)
 
 ## Which degrees can contribute to the determinant generating function?
 
+The single dyadic estimate below gives a first discriminant filter. A weighted calculation sharpens it to $4^d|\mathrm{disc}(P)|<d^d$ at the same margins. [Weighted dyadic bound](a-weighted-dyadic-discriminant-bound-from-the-path-laplacian.md)
+
 Fix a rational margin $0<\epsilon\le1/10$. In the determinant reduction let $Q_d(P)=\Delta_{d^2}(P)/\Delta_{d^2-1}(P)$. Every admissible polynomial for which $Q_d(P)\le1+\epsilon$ passes both of the following filters:
 
 ~~~math
