@@ -28,3 +28,15 @@ In fact $`B=\bar S+\bar S^2`$ by squaring the reduction of the signed series. Wh
 When all the bits vanish, $`B=0`$. Thus an *independent* weight bound below $`6144=12\cdot512`$ would exclude every first drop. Any explicit finite weight bound $`W`$ would bound the search by $`D\le W/12`$ in the nonzero case. The constructions here work for any bit sequence with a single permanent change. They produce no independent weight bound for the Graeffe minimum.
 
 The generating function in the exponent index itself has a different behavior. If a drop occurs it equals $`E(q)=q^K/(1-q)`$. Were this a nonzero classical modular form of any weight on a congruence subgroup with a finite-order multiplier, it would decay exponentially up to a polynomial factor along $`z=\gamma(it)`$ as $`t\to\infty`$, for $`\gamma`$ with rows $`(1,0)`$ and $`(c,1)`$ in that subgroup. Indeed $`E`$ vanishes to order $`K`$ at infinity. Choose $`c>1`$ divisible by the level. The rational formula instead has a finite nonzero limit at $`q=e^{2\pi i/c}`$. This excludes modularity of this particular nonzero expansion. The [level-31 Euler product](a-level-31-modular-unit-for-the-first-graeffe-drop.md) uses the original score arithmetic to specify the level in advance.
+
+## The generating function of the unmodified integer scores
+
+The ordinary series $`\sum_{n\ge1}G_n q^n`$ cannot be the Fourier expansion of a weakly holomorphic modular form of any fixed weight on any congruence subgroup. This holds independently of the first drop. For $`n\ge100000`$ the established Voutier estimate for winning factors gives
+
+~~~math
+ \log G_n\ge \frac n4\left(\frac{\log\log n}{\log n}\right)^3 .
+~~~
+
+In particular $`\log G_n/\sqrt n`$ tends to infinity. [Uniform lower bound on the integer scores](a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#quantitative-consequence-if-the-gap-vanishes)
+
+For comparison, let $`f`$ be holomorphic in the upper half-plane and meromorphic at the cusps of a congruence subgroup, with finite-order multiplier. Its finitely many cusp expansions have finite pole order. For $`0<y<1`$ this gives a bound $`|f(x+iy)|\le C y^{-A}\exp(B/y)`$ uniform in $`x`$. To see it, reduce $`x+iy`$ to the standard modular fundamental domain and use the finitely many slash transforms corresponding to coset representatives. The new height is at most $`1/y`$, since it is $`y/|c(x+iy)+d|^2`$ with integer matrix entries and determinant one. A finite pole at the corresponding cusp gives at most exponential growth in that height, and the weight factor contributes at most a fixed power of $`1/y`$. For an expansion in integer powers of $`q`$, integration on the line $`y=n^{-1/2}`$ gives $`|[q^n]f|\le C n^{A/2}\exp((B+2\pi)\sqrt n)`$. This contradicts the score bound. Thus the modular constructions above use information extracted from the scores before forming their Fourier series.
