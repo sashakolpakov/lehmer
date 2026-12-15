@@ -9,17 +9,17 @@ At an odd prime $`p`$ let $`n=\lceil\log_2p\rceil`$, and take all $`x\in\mathbb 
 
 The minimum has **no condition on the doubling or size of $`A`$**. The same function is obtained using $`|S|^2/|S+JS|`$ in place of the intersection, the maximum number of representations as $`u+Jv`$ for $`u,v\in S`$, or the additive energy of $`S,JS`$ divided by $`|S|^2`$. All four formulas persist on any density-one set of primes.
 
-Write $`v=\log_2\tau`$ for Lehmer's degree-ten number and $`w=\log_2\rho`$ for the plastic number, the real root of $`X^3-X-1`$. Throughout $`1/104\le t<1`$ the answer is as follows. In particular, at $`J=2^{\lceil n/100\rceil}`$ the smallest limiting growth base of the intersection is exactly $`\tau`$.
+Write $`v=\log_2\tau`$ for Lehmer's degree-ten number and $`w=\log_2\rho`$ for the plastic number, the real root of $`X^3-X-1`$. Throughout $`1/105\le t<1`$ the answer is as follows. In particular, at $`J=2^{\lceil n/100\rceil}`$ the smallest limiting growth base of the intersection is exactly $`\tau`$.
 
 | Range of $`t`$ | $`F(t)`$ |
 | --- | --- |
-| $`1/104\le t\le a`$ | $`v`$ |
+| $`1/105\le t\le a`$ | $`v`$ |
 | $`a\le t\le b`$ | $`2v+20t-1`$ |
 | $`b\le t\le c`$ | $`w`$ |
 | $`c\le t\le2c`$ | $`2w+6t-1`$ |
 | $`2c\le t<1`$ | $`1`$ |
 
-The three constants are $`a=(1-v)/20`$, $`b=(1+w-2v)/20`$ and $`c=(1-w)/6`$. Numerically they are $`0.03828837\ldots`$, $`0.04686100\ldots`$ and $`0.09905246\ldots`$. The lower endpoint $`1/104`$ is a certified range of agreement. It need not be a breakpoint.
+The three constants are $`a=(1-v)/20`$, $`b=(1+w-2v)/20`$ and $`c=(1-w)/6`$. Numerically they are $`0.03828837\ldots`$, $`0.04686100\ldots`$ and $`0.09905246\ldots`$. The lower endpoint $`1/105`$ is a certified range of agreement. It need not be a breakpoint.
 
 ## A finite computation at every positive radix exponent
 
@@ -71,15 +71,17 @@ In degrees 10 through 55 every measure is at least $`\tau`$. Thus the degree-ten
 
 Write $`h_o`$ for the logarithm to base two of the octic measure. Since $`2(h_o-v)>4b`$, its affine expression exceeds that of the degree-ten source up to $`b`$. Its height is greater than $`v`$, so its branch cannot improve on the degree-ten branch there. At $`b`$ its affine expression is greater than $`w`$, and from $`b`$ onward its slope 16 exceeds the cubic's slope six. For the quadratic $`\log_2\phi-w>2c`$. It is above $`w`$ up to $`c`$, and on $`[c,2c]`$ its affine expression exceeds the cubic's. The quadratic has also saturated when the cubic saturates. For the numerical comparisons it suffices to use $`0.234<v<0.235`$, $`0.405<w<0.406`$, $`h_o>0.35`$ and $`\log_2\phi>0.69`$.
 
-It remains to control $`d\ge56`$. At $`t=1/104`$ compare $`M`$ to $`\sqrt{2\tau}\,2^{-d/104}`$. At degree 56 the threshold is below $`1.05604`$, whereas the paired-conjugate determinant bound gives $`M>1.05721`$. At even degrees 58 through 64 the threshold is below $`21/20`$, the earlier certified lower bound there. At $`d\ge66`$ it is below one. Odd-degree units of measure below $`\rho`$ are excluded by reciprocity. Thus all larger degrees give at least $`v`$ at $`1/104`$ and subsequently. They have saturated by $`t=a`$ since $`56a>1`$. The minimum of the two surviving functions gives the table. In fact the same comparisons extend its first interval down to $`(1+v-2\log_2(1.05721))/112=0.00958668\ldots`$. [Paired-conjugate bound at degree 56](a-degree-56-measure-bound-from-the-radii-of-all-expanding-conjugates.md) · [Certified degree-58 through degree-64 bound](../2026-12-14/the-exact-cubic-logarithmic-gram-margin-in-all-signatures.md)
+It remains to control $`d\ge56`$. At $`t=1/105`$ compare $`M`$ to $`\sqrt{2\tau}\,2^{-d/105}`$. At degree 56 the threshold is below $`1.05980`$, whereas the paired-conjugate determinant bound gives $`M>1.0605`$. At even degrees 58 through 64 the threshold is below $`21/20`$, the earlier certified lower bound there. At $`d\ge66`$ it is below one. Odd-degree units of measure below $`\rho`$ are excluded by reciprocity. Thus all larger degrees give at least $`v`$ at $`1/105`$ and subsequently. They have saturated by $`t=a`$ since $`56a>1`$. The minimum of the two surviving functions gives the table. In fact the same comparisons extend its first interval down to $`(1+v-2\log_2(1.0605))/112=0.009506636\ldots`$. [Paired-conjugate bound at degree 56](a-degree-56-measure-bound-from-weighted-confluent-rows.md) · [Certified degree-58 through degree-64 bound](../2026-12-14/the-exact-cubic-logarithmic-gram-margin-in-all-signatures.md)
 
-The next exponent of the form $`1/k`$ leaves a single exact test. At $`t=1/105`$ a strict drop $`F(t)<v`$ occurs if and only if some degree-56 nontorsion unit has
+The next exponent of the form $`1/k`$ leaves a single exact test. At $`t=1/106`$ a strict drop $`F(t)<v`$ occurs if and only if some degree-56 nontorsion unit has
 
 ~~~math
-                    M<\sqrt{2\tau}\,2^{-56/105}=1.05979331\ldots .
+                    M<\sqrt{2\tau}\,2^{-56/106}=1.06349582\ldots .
 ~~~
 
-The same equivalence at $`t=1/106`$ has threshold $`1.06349582\ldots`$. Even at $`1/106`$ the degree-58 threshold is less than $`21/20`$, and the degree-66 threshold is below one. All smaller and odd degrees are covered as above. The known degree-56 bound currently leaves both tests open. The numerical comparisons follow using $`1.17628<\tau<1.17629`$ and integer powers: $`m>\sqrt{2\tau}\,2^{-d/k}`$ is equivalent to $`m^{2k}2^{2d}>(2\tau)^k`$.
+At $`1/106`$ the degree-58 threshold is less than $`21/20`$, and the degree-66 threshold is below one. All smaller and odd degrees are covered as above. At this threshold the trace certificate leaves only Salem numbers up to sign and units with exactly one nonreal pair of expanding roots. Their degree-28 trace field must have class number one. [Two possible signatures and their endpoint resultants](the-two-trace-signatures-and-endpoint-resultants-below-1-0635.md)
+
+The numerical comparisons follow using $`1.17628<\tau<1.17629`$ and integer powers: $`m>\sqrt{2\tau}\,2^{-d/k}`$ is equivalent to $`m^{2k}2^{2d}>(2\tau)^k`$.
 
 ## The slopes at zero and an exact last degree
 
@@ -249,7 +251,7 @@ Form the field $`K`$ generated by the numbers $`2^{F(t_i)}`$ in that prefix and 
 
 With the recurrence and its valid range specified, $`b=[K:\mathbb Q]`$ can be bounded explicitly from the prefix. A unit measure of degree at most $`b`$ can be realized in source degree at most $`\binom{b}{\lfloor b/2\rfloor}`$ by the realization theorem of Dixon and Dubickas. This is a last degree for the **exact minimum**. The four-radius bound above only requires an inequality and gives a finite certificate for a **positive lower bound**. Neither the recurrence nor the strict upper bound is known for the unrestricted sequence. [Realization theorem and source-degree bound](https://people.math.carleton.ca/~jdixon/Mahler.pdf#page=2)
 
-There is already a block of **77 exact zero coefficients** on the rational grid $`t=1/k`$. Put $`a_k=F(1/k)-F(1/(k+1))`$ for $`k\ge2`$. The table gives $`F(1/k)=v`$ for every $`27\le k\le104`$. Thus $`a_{27}=\cdots=a_{103}=0`$. A proof of any homogeneous linear recurrence of order at most 77 for $`a_k`$, valid for $`k\ge27`$ with nonzero leading coefficient at every such integer, would propagate these zeros indefinitely and give $`h_*=v`$ exactly. The same finite-rank proof applies to any eventual polynomial-coefficient recurrence on this rational grid, with the computable field bound above. An identity valid through finitely many indices cannot by itself propagate the block.
+There is already a block of **78 exact zero coefficients** on the rational grid $`t=1/k`$. Put $`a_k=F(1/k)-F(1/(k+1))`$ for $`k\ge2`$. The table gives $`F(1/k)=v`$ for every $`27\le k\le105`$. Thus $`a_{27}=\cdots=a_{104}=0`$. A proof of any homogeneous linear recurrence of order at most 78 for $`a_k`$, valid for $`k\ge27`$ with nonzero leading coefficient at every such integer, would propagate these zeros indefinitely and give $`h_*=v`$ exactly. The same finite-rank proof applies to any eventual polynomial-coefficient recurrence on this rational grid, with the computable field bound above. An identity valid through finitely many indices cannot by itself propagate the block.
 
 For a proved polynomial-coefficient recurrence on this grid there is a shorter cutoff using its trailing coefficient. Write the recurrence as $`\sum_{j=0}^r p_j(k)a_{k+j}=0`$ for $`k\ge k_0`$, with $`p_0`$ not identically zero after dropping initial zero coefficients and shifting the index. The finite-rank argument proves that $`a_k`$ is eventually zero. If $`L\ge k_0`$ is its last nonzero index, then $`p_0(L)=0`$ by evaluating the recurrence at $`L`$. Let $`N`$ be the maximum of $`2,k_0`$ and one more than each integer root of $`p_0`$ at or above $`k_0`$. We obtain the explicit conclusions
 
@@ -258,6 +260,6 @@ For a proved polynomial-coefficient recurrence on this grid there is a shorter c
                           \left\lfloor\frac{N(1-F(1/N))}{2}\right\rfloor .
 ~~~
 
-Here take $`N\ge 27`$ if necessary to ensure $`F(1/N)<1`$. In particular a recurrence of **any order**, valid by index 104 with a trailing coefficient having no integer root at or above 104, would already prove that the minimum equals $`\tau`$: use 104 as the start index of the recurrence. This criterion uses the algebraic nature of the actual coefficients in addition to the observed block.
+Here take $`N\ge 27`$ if necessary to ensure $`F(1/N)<1`$. In particular a recurrence of **any order**, valid by index 105 with a trailing coefficient having no integer root at or above 105, would already prove that the minimum equals $`\tau`$: use 105 as the start index of the recurrence. This criterion uses the algebraic nature of the actual coefficients in addition to the observed block.
 
 The arithmetic also detects a first departure from that plateau. At a rational $`t\le a`$, if $`F(t)<v`$ then $`1,v,F(t)`$ are linearly independent over $`\mathbb Q`$. Otherwise (as $`v`$ is irrational) formula (1) would yield $`M^m=2^e\tau^k`$ for a winning measure and integers $`m>0,e,k`$. Taking absolute field norms gives $`e=0`$ since $`M`$ and $`\tau`$ are units, and then $`k>0`$. Strict Perron dominance puts $`M`$ in $`\mathbb Q(\tau)`$. There is no unit measure in this field strictly between one and $`\tau`$, whereas $`\log_2 M\le F(t)<v`$. [Finite enumeration in Lehmer's field](the-first-two-perron-numbers-in-the-field-of-lehmers-salem-number.md)
