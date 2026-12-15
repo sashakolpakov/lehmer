@@ -58,3 +58,15 @@ For each $`0<\epsilon<\log 2`$, estimate (2) continues to hold on $`m=n`$ at eve
 All comparisons therefore lift together. After fixing a common first product $`F_I(1)`$, distinct $`h`$-multisets differ in at least $`k-\lfloor(h-3)/2\rfloor`$ coordinates on every choice of $`k`$ distinct signed labels for $`h\ge3`$. In particular for $`k=\lceil(h-2)/2\rceil`$ the evaluations together with the first product recover the entire multiset. [All-prime inverse bounds, equation (1)](how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md#the-simultaneous-cost-of-the-degree-and-measure)
 
 For an example with both pairwise Sidon conditions already satisfied on the same window, take $`p=131`$, $`x=49`$ and $`n=8`$. The order is 65. All 36 unordered pair sums of $`x^i`$ for $`1\le i\le8`$ are distinct, as are all 36 unordered pair products of $`1-x^i`$. The disjoint multisets $`(1,4,7,8)`$ and $`(2,6,6,6)`$ each have index sum 20 and both yield $`(F_I(1),F_I(2))=(35,23)`$ modulo 131. The original binary support has 123 elements. A proof that every eligible multiplier passing the product tests has uniform exponential binary growth remains open.
+
+## A fourfold collision with no relation of cost four through the full earlier span
+
+Take $`p=2102494499747`$ and $`x=687388747788`$. Then $`n=41`$ and $`x`$ has order $`1051247249873`$. The disjoint multisets $`I=(1,7,10,14)`$ and $`J=(3,6,11,12)`$ both have index sum 32. They give the same pair of nonzero products
+
+~~~math
+               (F_I(1),F_I(2))=(606927920457,948436902813)\pmod p .
+~~~
+
+At this same multiplier, no nonzero integer polynomial of coefficient one-norm at most four and exponent span at most $`32n=1312`$ vanishes modulo $`p`$. Thus the fourfold test detects a collision even after all signs, repetitions and both endpoints have been tested across the full span of the earlier criterion. [Earlier cost-four test](erasing-binary-positions-to-separate-the-two-halves-of-an-ordinary-sum.md) · [Exact primality, order and collision checks](verify_shifted_power_products.py)
+
+Here is the exhaustive check using linear memory. Write $`L=1313`$ for the number of sites from 0 through 1312. Up to a global sign, there are $`L^2+L+1=1725283`$ integer coefficient vectors of one-norm at most two, including zero. Among them select zero and all vectors with a nonzero constant coefficient. These $`2L+1=2627`$ vectors have distinct evaluations modulo sign. Enumerating all $`L^2+L+1`$ vectors gives exactly 2627 preimages of those evaluations, so the selected vectors are their only preimages. Any purported relation of cost at most four could be shifted to have nonzero constant coefficient and split as the difference of two signed vectors of cost at most two. At least one then has a nonzero constant coefficient. The check would force the two formal vectors to agree up to sign. If their signs matched their difference would vanish formally. With opposite signs their common evaluation would be zero, whose only preimage is zero. This excludes the purported relation.

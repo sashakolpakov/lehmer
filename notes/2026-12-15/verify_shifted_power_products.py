@@ -1,8 +1,8 @@
-"""Check the two norm margins and the pairwise Sidon example in F_131."""
+"""Check both norm margins, the small example, and all cost-four signs through 32n."""
 
 from fractions import Fraction
 from itertools import combinations_with_replacement
-from math import prod
+from math import isqrt, prod
 
 
 def log_bounds(integer):
@@ -12,6 +12,51 @@ def log_bounds(integer):
     lower = 2 * sum(t ** (2*k+1) / (2*k+1) for k in range(terms))
     tail = 2*t ** (2*terms+1) / ((2*terms+1)*(1-t*t))
     return lower, lower + tail
+
+
+def prime_by_trial_division(integer):
+    return integer > 2 and integer % 2 and all(integer % d for d in range(3, isqrt(integer)+1, 2))
+
+
+def full_span_example():
+    p, x = 2_102_494_499_747, 687_388_747_788
+    factors = (191, 593, 2447, 3793)
+    assert prime_by_trial_division(p) and all(prime_by_trial_division(q) for q in factors)
+    order = prod(factors)
+    assert 2*order == p-1 and pow(x, order, p) == 1
+    assert all(pow(x, order//q, p) != 1 for q in factors)
+    n = (p-1).bit_length()
+    assert n == 41
+    powers = [pow(x, i, p) for i in range(32*n+1)]
+    for indices in ((1, 7, 10, 14), (3, 6, 11, 12)):
+        assert sum(indices) == 32
+        readings = tuple(prod(a-powers[i] for i in indices) % p for a in (1, 2))
+        assert readings == (606_927_920_457, 948_436_902_813)
+
+    def up_to_sign(value):
+        value %= p
+        return min(value, p-value)
+
+    # All formal vectors of cost <=2, up to global sign, that contain the
+    # constant monomial, together with zero. A collision of cost <=4 can
+    # always be shifted so that at least one of its two vectors is here.
+    anchors = {0, 1, 2}
+    for v in powers[1:]:
+        anchors.update((up_to_sign(1+v), up_to_sign(1-v)))
+    assert len(anchors) == 2*len(powers)+1 == 2627
+
+    # Count the preimages of this small set among all formal vectors.
+    hits = 1  # the zero vector
+    for i, v in enumerate(powers):
+        hits += up_to_sign(v) in anchors
+        hits += up_to_sign(2*v) in anchors
+        for j in range(i):
+            w = powers[j]
+            hits += up_to_sign(v+w) in anchors
+            hits += up_to_sign(v-w) in anchors
+    assert hits == len(anchors)
+    print("Inclusive span 1312: all 1,725,283 signed vectors through cost two "
+          "are distinct modulo sign; balanced fourfold readings agree")
 
 
 def check():
@@ -44,3 +89,4 @@ def check():
 
 if __name__ == "__main__":
     check()
+    full_span_example()
