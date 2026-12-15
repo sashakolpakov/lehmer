@@ -143,9 +143,8 @@ def modular_sizes(polynomial, width, bound):
     return counts
 
 
-def plastic_lexicographic_counts(width):
-    """Count binary words with no lexicographically smaller equal representation."""
-    from collections import defaultdict
+def plastic_transition():
+    """Build the digit transition for the lexicographic plastic-word automaton."""
 
     scale = 10**6
     lower, upper = 1_324_717, 1_324_718
@@ -171,6 +170,14 @@ def plastic_lexicographic_counts(width):
                     reachable.add(value)
         return frozenset(reachable)
 
+    return extend
+
+
+def plastic_lexicographic_counts(width):
+    """Count binary words with no lexicographically smaller equal representation."""
+    from collections import defaultdict
+
+    extend = plastic_transition()
     counts = []
     populations = {frozenset(): 1}
     transitions = {}
