@@ -8,7 +8,7 @@ For each $`m\ge4`$ enumerate the nonzero differences of two binary words on the 
  C_m=\min_{P\in\mathcal P_m}\Delta_{m-d}(P),\qquad C(z)=\sum_{m\ge4}C_m z^m.
 ~~~
 
-The radius of $`C`$ is exactly $`R=M_*^{-2}`$. If $`M_*=1`$, the unit circle is a natural boundary and the coefficients grow faster than every polynomial. A proved polynomial-coefficient linear recurrence for the actual integers $`C_m`$ would therefore give an explicit lower bound on $`M_*`$ from finitely many roots of one polynomial. There is also an unconditional finite elimination: for every $`m\ge100000`$, all factors of degree at least $`21m/100`$ can be discarded when computing $`C_m`$. For a finite proof of the global gap it would suffice to bound the least minimizing degree by $`A m/(\ln m)^5`$ only at power-of-two widths, with an explicit constant and onset. The last calculation then uses one integer coefficient per dyadic scale until a stated stopping test passes.
+The radius of $`C`$ is exactly $`R=M_*^{-2}`$. If $`M_*=1`$, the unit circle is a natural boundary and the coefficients grow faster than every polynomial. A proved polynomial-coefficient linear recurrence for the actual integers $`C_m`$ would therefore give an explicit lower bound on $`M_*`$ from finitely many roots of one polynomial. There is also an unconditional finite elimination: for every $`m\ge100000`$, all factors of degree at least $`21m/100`$ can be discarded when computing $`C_m`$. For a finite proof of the global gap it would suffice to bound the least minimizing degree by $`A m/(\ln m)^5`$ only at power-of-two widths, with an explicit constant and onset. The resulting gap is explicit from the constant and onset, and one exact integer coefficient can sharpen it.
 
 ## Why the radius gives the unrestricted infimum
 
@@ -51,6 +51,8 @@ The first $`2k`$ positions are two consecutive blocks of length $`k`$. Their cov
 ~~~
 
 whereas $`k\ln(2)/m\ge(2/5)\ln2>0.277`$. This proves the collision. Trimming it gives a signed relation of degree $`<k`$, so $`P`$ already belongs to $`\mathcal P_{m-1}`$. It also belongs to $`\mathcal P_{m+1}`$ by nesting.
+
+This also removes the binary relation filter from a finite calculation. At every width $`m\ge100000`$ one gets the same minimum by allowing **all** monic irreducible noncyclotomic unit polynomials of degree at most $`m/2`$. Only finitely many can beat the signed competitor, since $`W_{m-d}\ge M(P)^{m-d}`$ gives a measure bound and hence a coefficient bound. The degree elimination and the entropy argument apply to every winner of this enlarged minimum: both use just the competitor bound and the power basis. Every such winner therefore already occurs on the original binary list.
 
 Use the same minimizing $`P`$ at the three adjacent widths. The concavity proved for its fixed determinant now gives an inequality for the actual minimum with an explicit onset,
 
@@ -155,22 +157,30 @@ Here the proof uses the coefficients themselves. Along $`n=2^k`$, telescope $`b_
  \limsup_{n=2^k\to\infty}(b_n-b_{2n})\frac{\ln n}{g(n)}\ge\frac{27\ln2}{2}.
 ~~~
 
-Choose $`D=\max(10,t_{2n})`$. There is a minimizing factor at $`2n`$ of degree at most $`D`$, and each of its Gram–Schmidt lengths is at least its Mahler measure. Hence $`b_{2n}\ge (2-D/n)h_D`$ when $`D\le n`$. If $`D\ln(2n)\le n/8`$, the binary collision argument puts a unit attaining $`h_D`$ on the list at width $`n`$, giving $`b_n\le2h_D+D\ln(n)/n`$. Together these bounds give
+In fact the coefficients at any two widths satisfy the unconditional comparison
 
 ~~~math
-                   b_n-b_{2n}\le \frac{D(\ln n+h_D)}{n}.
+                 b_n-b_m\le \frac{t_m\ln n}{n}\qquad(m,n\ge B).
 ~~~
 
-If the asserted limsup on the minimizing degrees were below $`27\ln(2)/4`$, then $`D\le(2a+o(1))n(\ln\ln n)^3/(\ln n)^5`$ for some $`a<27\ln(2)/4`$ at every sufficiently large dyadic scale. The last inequality would contradict the required limsup on $`b_n-b_{2n}`$. This reasoning puts no restriction on minimizing degrees at intervening widths.
+To see this, take **any** monic noncyclotomic irreducible unit polynomial of degree $`d`$ and log measure $`H`$. We claim $`b_n\le2H+d\ln(n)/n`$. If this failed then $`H<b_n/2<0.163`$ by the signed competitor. Also $`d\ln(n+3)/n<1.001(0.326-2H)<(\ln2-H)/2`$, using $`\ln(n+3)/\ln n<1.001`$ at these widths. With $`k=\lfloor n/2\rfloor+1`$ the binary packing bound $`(1+2k)^d\exp((k-1)H)`$ is then smaller than $`2^k`$. The polynomial thus belongs to the list at width $`n`$. The upper determinant bound gives precisely the claimed inequality, contradicting the strict reverse. Now apply this result to a minimizer of degree $`t_m`$. It has $`2H\le b_m`$ by the two-basis bound: the alternative cutoff $`(\ln2)/4`$ for $`H`$ would imply $`b_m\ge(\ln2)/2>0.326`$. This proves the comparison, in particular at $`m=2n`$.
 
-In particular it would suffice to prove $`t_{2^k}\le A\,2^k/(k\ln 2)^5`$ with any fixed $`A`$. An explicit $`A`$ and onset give a finite computation. Replace $`A`$ by $`\max(1,A)`$ and take a dyadic $`n`$ beyond that onset large enough that $`n\ge2B`$, $`2An/(\ln n)^5\ge10`$, and $`2A\ln(2n)/(\ln n)^5\le1/8`$. These checks persist as $`n`$ increases once $`\ln n>6`$. Then $`D\le2An/(\ln n)^5`$ at all later dyadic scales, so $`b_n-b_{2n}\le4A/(\ln n)^4`$. Summing the decreasing majorant gives
+If the asserted limsup on the minimizing degrees were below $`27\ln(2)/4`$, then $`t_{2n}\le(2a+o(1))n(\ln\ln n)^3/(\ln n)^5`$ for some $`a<27\ln(2)/4`$ at every sufficiently large dyadic scale. The last inequality would contradict the required limsup on $`b_n-b_{2n}`$. This reasoning puts no restriction on minimizing degrees at intervening widths.
+
+In particular it would suffice to prove $`t_{2^k}\le A\,2^k/(k\ln 2)^5`$ with any fixed $`A`$. Given an explicit $`A`$ and onset, replace $`A`$ by $`\max(1,A)`$ and take a dyadic $`n`$ beyond the onset with $`n\ge B`$. The comparison at all later dyadic scales gives $`b_n-b_{2n}\le2A/(\ln n)^4`$. Summing the decreasing majorant gives
 
 ~~~math
  2\ln M_*\ge \frac{\ln C_n}{n}
-      -4A\left(\frac1{(\ln n)^4}+\frac1{3\ln2\,(\ln n)^3}\right).
+      -2A\left(\frac1{(\ln n)^4}+\frac1{3\ln2\,(\ln n)^3}\right).
 ~~~
 
-Compute the single integer $`C_n`$ on successive dyadic scales until the displayed right side is positive. The lower bound $`b_n\ge(9/2-o(1))g(n)`$ proves termination, also if the numerical comparisons are run by successively refining intervals at all widths considered. The unconditional estimate $`t_m=o(m)`$ leaves the dyadic degree bound open.
+One can even choose $`n`$ in advance. Require also $`(\ln\ln n)^3\ge8A`$. Voutier gives $`b_n\ge g(n)/2`$ for all $`n\ge B`$. Indeed for $`16\le d\le n/2`$ the function $`g(d)`$ is decreasing, and for $`2\le d\le15`$ the alternative lower bound $`2/(\ln45)^3`$ exceeds $`g(n)/4`$. Use the two-basis lower bound in both cases. Since $`1/\ln n+1/(3\ln2)<1`$ here, the displayed finite calculation gives
+
+~~~math
+                           \ln M_*\ge\frac{A}{(\ln n)^3}>0.
+~~~
+
+An exact value of $`C_n`$ could improve this bound. The unconditional estimate $`t_m=o(m)`$ leaves the dyadic degree bound open. [Voutier's theorem and Corollary 2](https://arxiv.org/pdf/1211.3110#page=3)
 
 ## How a recurrence would give a finite certificate
 
