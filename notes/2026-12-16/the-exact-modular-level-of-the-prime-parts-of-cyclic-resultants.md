@@ -60,6 +60,34 @@ Let $C_m(P)=2^d\|P^{[m]}\|_1$, where $P^{[m]}$ has the $m$th powers of the conju
 
 For the minimum $G_m$ over $P_0$ together with these excluded competitors, let $c_j=(G_{64j^6}/1024)\bmod2$. Since $G_m=C_m(P_0)$, all the roots of $P_0$ modulo two having order 31 yields $c_j=\mathbf1_{31\nmid j}$. The product $q^{-5}\prod_{j\ge1}(1-q^j)^{4c_j}$ therefore equals $(\eta(z)/\eta(31z))^4$. With the minimum over **all** competitors the same conclusion would require control of those with larger levels at every prime. [Benchmark parity calculation and the unrestricted alternative](../2026-12-15/a-level-31-modular-unit-for-the-first-graeffe-drop.md)
 
+## A strict improvement from integrality at the two extremal phases
+
+There is an absolute positive correction in (1), valid for the exact level of every nontorsion unit. Put $K=1024$ and write
+
+~~~math
+ C=\frac{\ln 5}{4}+\frac{\ln(6/5)}{2(5K+2)}.
+~~~
+
+Then $N_2(P)\ln M(P)\ge Cd$. Consequently a candidate of degree $d\ge20$ loses to the benchmark at every width whenever $N_2(P)/d<C/\ln\tau$. The same estimate holds with any positive integer $k$ in place of the level provided $v_2(R_{2k})\ge2d$ and $v_2(R_{4k}/R_{2k})\ge d$.
+
+Indeed let $z=\alpha^{2k}$ and $f(Z)=(1-Z)^4(1+Z)$. The two valuations give $|\operatorname{Norm} f(z)|\ge512^d$. At $Z=e^{i\theta}$ put $v=(1+\cos\theta)/2$. Then $|f(Z)|=32(1-v)^2\sqrt v$, with unique maximizing value $v=1/5$ and maximum $m=512/5^{5/2}$. The two complex points above this value are the roots of $Q(Z)=5Z^2+6Z+5$. Neither root is an algebraic integer, since $Q$ is primitive, irreducible over the rationals and has leading coefficient five. Hence $Q(z)$ is a nonzero algebraic integer and its absolute norm is at least one. The same quadratic occurs in the Dubickas–Mossinghoff auxiliary polynomial. Here the arithmetic input consists just of the two resultant valuations, even when the root reductions have different orders and ramification. [Auxiliary polynomial for a partial residue period](applying-auxiliary-polynomials-to-partial-residue-periods.md#the-dyadic-constant)
+
+On the unit circle $|Q(Z)|=20|v-1/5|$. The negative second derivative of $\ln |f(Z)|$ in $v$ is $2/(1-v)^2+1/(2v^2)$. Its minimum is $(2^{1/3}+2^{-1/3})^3>8$, by differentiation. Taylor's inequality around the maximum and the maximum of $x\exp(-4Kx^2)$ for $x\ge0$ give
+
+~~~math
+ \|f^K Q\|_\infty
+ \le m^K\frac{20}{\sqrt{8eK}}<\frac{m^K}{6}.
+~~~
+
+The last inequality follows from $e>2$. For a polynomial $A$ of degree $s$, applying the maximum principle to $A$ and its reversal gives $|A(Z)|\le\|A\|_\infty\max(1,|Z|)^s$. Apply this at all conjugates of $z$ to $A=f^K Q$, of degree $5K+2$. It gives
+
+~~~math
+       512^{Kd}\le |\operatorname{Norm} A(z)|
+       <(m^K/6)^d M(P)^{2k(5K+2)}.
+~~~
+
+Taking logarithms gives the asserted correction. It uses the arithmetic impossibility of the extremal phases and holds uniformly without a search over candidates. The unrestricted problem still permits $N_2(P)/d$ to grow.
+
 ## A level at three that excludes a strict improvement
 
 At three the exact level satisfies the stronger bound

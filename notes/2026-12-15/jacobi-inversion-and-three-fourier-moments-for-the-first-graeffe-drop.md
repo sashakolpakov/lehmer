@@ -56,3 +56,47 @@ Then $`r_4=1`$. Indeed, for any $`a,b`$ the Gram matrix of $`1,e^{-2\pi iaz},e^{
 For $`a=2,b=3`$ both lower moments are at least $`4/5`$, so $`c_5\ge7/25`$ and $`r_5\ge2/25>2^{-26}`$. Persistence excludes a drop at $`r_4`$. For the all-width version, at each $`J\ge4`$ take $`a=\lfloor(J+1)/2\rfloor`$ and $`b=J+1-a`$. The same tolerance at $`a,b,J+1`$ suffices, even with a different probability measure at each $`J`$. At a putative first drop the two earlier ratios equal one, and the next ratio is at most $`2^{-26}`$.
 
 The inversion identity, the elliptic lower bound and the positive-moment hypothesis for the score ratios still require an arithmetic proof. The classical modularity statement supplies the comparison with the unweighted kernel.
+
+## A convergent Mellin integral with a uniform separation
+
+For the score ratios above define
+
+```math
+ B(t)=F(t)-2F(4t)+1,\qquad
+ I=\frac{\pi^{1/4}}{2\Gamma(1/4)}
+       \int_0^\infty B(t)t^{-3/4}\,dt .
+```
+
+This integral converges absolutely in both cases. If all the ratios are one, then
+
+```math
+ I=\eta(1/2)=\sum_{k\ge1}\big((2k-1)^{-1/2}-(2k)^{-1/2}\big)>0 .
+```
+
+If a first drop occurs at any index, then
+
+```math
+ I=(1-\sqrt2)\sum_{j\ge1}\frac{r_j}{\sqrt j}
+     \ \le\ (1-\sqrt2)\left(1+\frac1{\sqrt2}+\frac1{\sqrt3}\right)
+     <-\frac9{10}.
+```
+
+Thus a lower bound $`I\ge-1/2`$ for the actual ratios would exclude every first drop, however late it occurs.
+
+To prove convergence, $`0<r_j\le1`$ gives $`B(t)=O(e^{-\pi t})`$ as $`t\to\infty`$. When all ratios are one, Jacobi inversion gives $`F(t)=t^{-1/2}(1+O(e^{-\pi/t}))`$ at zero. The leading terms of $`F(t)`$ and $`2F(4t)`$ cancel, so $`B(t)\to1`$. After a drop the summable tail of the ratios gives $`F(t)\to F(0)=1+2\sum_j r_j`$ and $`B(t)\to1-F(0)`$ at zero. Both finite limits are integrable against $`t^{-3/4}\,dt`$ there. [Jacobi inversion](https://dlmf.nist.gov/20.7.E32)
+
+For the value at the benchmark, pair the terms of $`B(t)/2`$ as $`e^{-\pi(2k-1)^2t}-e^{-\pi(2k)^2t}`$. Each pair is positive, so Tonelli's theorem allows termwise integration. Substituting $`u=\pi j^2t`$ gives the integral of a single Gaussian against $`t^{-3/4}\,dt`$ as $`\Gamma(1/4)\pi^{-1/4}/\sqrt j`$. This proves the formula for $`\eta(1/2)`$. After a drop, $`\sum_j r_j/\sqrt j<\infty`$ allows both Gaussian series to be integrated separately. Dilation by four multiplies their Mellin integral by $`4^{-1/4}`$, yielding the factor $`1-\sqrt2`$. The first three ratios are one. For the last strict inequality, use $`\sqrt2-1>2/5`$, $`1/\sqrt2>7/10`$ and $`1/\sqrt3>11/20`$. If the first drop is at $`J`$, the sum through $`J-1`$ and the uniform tail bound also give $`I=-2(\sqrt2-1)\sqrt J+O(1)`$.
+
+## A fixed positive gap without a computed prefix
+
+The same integral tests a weaker, explicit measure threshold. Fix $`b=2^{1/128}`$ and, throughout the preceding integral, use the ratios
+
+```math
+ w_j=2^{j+5},\qquad r_j=\min\{1,G_{w_j}/b^{w_j}\},\qquad j\ge1 .
+```
+
+Then $`I\ge-1/2`$ is equivalent to $`M(P)\ge b`$ for every nontorsion algebraic unit with minimal polynomial $`P`$. The first three ratios equal one purely from $`b^{256}=4`$ and $`G_m\ge4`$, since nontorsion units have degree at least two.
+
+Indeed, multiplying $`P^{[m]}(X)`$ by $`P^{[m]}(-X)`$ gives $`P^{[2m]}(X^2)`$ up to sign. The coefficient one-norm is submultiplicative, so a degree-$`d`$ minimizer at $`m`$ gives $`G_{2m}\le2^{-d}G_m^2\le G_m^2/4`$. Once $`r_J<1`$ the cap stays inactive and $`r_{J+k}\le4^{1-2^k}r_J^{2^k}`$ for every $`k\ge0`$. This is a summable tail with a bound independent of $`J`$, so both integral evaluations and their separation apply.
+
+Finally, $`2^dM(P)^m\le S_m(P)\le4^dM(P)^m`$. The first inequality uses $`M(P^{[m]})=M(P)^m\le\|P^{[m]}\|_1`$. The second follows by multiplying the one-norms of its linear factors. If every measure is at least $`b`$, all the ratios are one. If some fixed $`P`$ has measure below $`b`$, the upper estimate gives $`S_{w_j}(P)<b^{w_j}`$ for all sufficiently large $`j`$, forcing a first drop. This proves the equivalence. An independent lower bound $`I\ge-1/2`$ for these threshold ratios remains open.

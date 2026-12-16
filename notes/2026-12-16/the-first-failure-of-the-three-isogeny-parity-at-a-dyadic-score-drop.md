@@ -97,3 +97,25 @@ It follows that the chosen-branch product has the closed form
 ~~~
 
 since $`X(q)X(q^3)=u^4(1+u)^4`$. The distinction between $`P_3`$ and $`1+P_3`$ in the intermediate quartic identity specifies the sheet above the quotient curve.
+
+## The Fricke trace at every odd degree
+
+For odd $`N\ge3`$, let $`w_N`$ be the Fricke involution on $`X_0(N)`$, which sends a cyclic isogeny to its dual. Set $`\delta_N=1`$ for $`N\equiv3,5\pmod8`$ and $`\delta_N=0`$ for $`N\equiv1,7\pmod8`$. The series $`F_N(q)=B(q)+B(q^N)`$ extends to a rational function over $`\mathbb F_2`$ on this curve. Summing over the two orientations gives the constant
+
+~~~math
+ F_N+w_N^*F_N=
+ \begin{cases}
+   \delta_N,&J=\infty,\\
+   0,&J<\infty.
+ \end{cases}
+~~~
+
+To construct the function, take a generic cyclic isogeny $`\phi:E\to E'`$ of degree $`N`$ over an algebraic closure of $`K=\mathbb F_2(X_0(N))`$. Both curves are ordinary. The two classes of geometric points $`Q`$ of exact order eight on $`E`$ modulo sign label the two roots $`T_E(Q)`$ of $`T^2+T=1/j(E)`$. This identification is natural under isomorphisms and Galois action. Indeed, in the model $`y^2+xy=x^3+a`$ with $`a=1/j(E)`$, the label is $`x(Q)^4/a^{1/2}`$, and the automorphisms of an ordinary curve with this model fix the abscissa. [Eight-torsion calculation](eight-torsion-and-the-dyadic-score-on-one-ordinary-elliptic-curve.md#what-the-double-cover-parametrizes) · [Cyclic isogenies and the Fricke involution, Elkies](https://abel.math.harvard.edu/~elkies/M263.12/index.html)
+
+Since $`N`$ is odd, $`\phi`$ transports these two classes bijectively to those of $`E'`$. Thus $`U=T_E(Q)+T_{E'}(\phi Q)`$ is independent of $`Q`$. Switching classes adds one to both terms. The sum depends only on the isomorphism class of the generic isogeny, so every automorphism of the algebraic closure over $`K`$ fixes it. Moreover $`U^2+U=1/j(E)+1/j(E')`$ is a separable equation over $`K`$. Thus $`U`$ belongs to the separable closure of $`K`$ and is fixed by its Galois group, which gives $`U\in K`$. [The cyclic isogeny moduli problem in good characteristic, Milne](https://www.jmilne.org/math/CourseNotes/MFc.pdf#page=107)
+
+At the standard cusp the right side expands as $`X(q)+X(q^N)`$ and has zero constant term. Hence $`U`$ is regular there and has value zero or one. Choose $`U_N`$ from $`U,U+1`$ with value zero. The identity $`P^2+P=X`$ implies its expansion is $`P(q)+P(q^N)`$, by uniqueness of the solution with zero constant term. On reversing the isogeny the composite $`\widehat\phi\phi=[N]`$ acts on the original two classes. It exchanges them precisely when multiplication by $`N`$ represents the nonidentity in $`(\mathbb Z/8\mathbb Z)^\times/\{\pm1\}`$. Therefore $`U_N+w_N^*U_N=\delta_N`$. [Dual isogenies, Sutherland](https://math.mit.edu/classes/18.783/2013/LectureNotes7.pdf#page=2)
+
+The score series satisfies $`B=P`$ under persistence and $`B=P+P^{2^J}`$ at a finite drop. Thus $`F_N=U_N`$ in the first case and $`F_N=U_N+U_N^{2^J}`$ in the second. In the latter case the two values of $`\delta_N`$ satisfy $`\delta_N+\delta_N^{2^J}=0`$, proving the formula. At degree three, $`U_3=u`$ and reversal sends $`u`$ to $`1+u`$. The two cusp values $`F_3(\infty),F_3(0)`$ are consequently $`(0,1)`$ under persistence and $`(0,0)`$ at every finite first drop.
+
+For a fixed $`1<t<M(P_0)`$, replace $`c_h`$ by $`\mathbf1_{G_m\ge t^m}`$ at $`m=64\cdot2^h`$. These bits form an initial run of ones by the score inequalities. The run is infinite exactly when every nontorsion unit has measure at least $`t`$. The same proof applies to its generating function. An independent derivation of Fricke trace one from these minimizing scores at **one** degree $`N\equiv3,5\pmod8`$ would therefore prove a positive uniform gap. The formula computes the trace conditional on the run and leaves that arithmetic evaluation open.
