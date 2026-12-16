@@ -1,0 +1,120 @@
+# Signed partition cancellation at odd primes for the first drop
+
+There is a signed partition count attached to the actual Graeffe minima for which Euler's pentagonal theorem gives a uniform bound of **two** if the degree-ten benchmark always wins. If a first drop occurs, the same count grows at least as a positive power along a subsequence in some residue class at **every sufficiently large prime**. A bound of $N^{o(1)}$ on all classes at any unbounded set of primes would therefore rule out a first drop. The required cancellation for the actual minima remains open.
+
+Write $G_j=\min_P 2^{\deg P}\|P^{[j]}\|_1$ over minimal polynomials of nontorsion algebraic units. Here $P^{[j]}$ raises the roots to their $j$th powers with multiplicities. Write $S$ for the positive integers $m$ at which $(G_{64m^6}/1024)\bmod 2$ is one. The established score comparison gives two possibilities. If the degree-ten benchmark always attains the minimum at dyadic widths from 64 onward, then $S$ consists of every positive integer prime to 31. After a strict drop, $1\in S$ and $S$ is finite. For the first missing index $M$ prime to 31, all eligible indices below $M$ belong to $S$ and $\max S<bM$, with $b=(17/6)^{1/6}$. [Score comparison and transition interval](../2026-12-15/how-a-first-drop-changes-a-positive-fraction-of-the-modular-coefficients.md#from-one-missing-coefficient-to-a-finite-transition-interval)
+
+## The signed count and the bound of two
+
+For a prime $\ell$ and a set $S$ of positive integers prime to $\ell$, form
+
+~~~math
+ F_{\ell,S}(q)=\prod_{j\ge0}\prod_{m\in S}(1-q^{m\ell^j})
+             =\sum_{n\ge0}u_nq^n,\qquad
+ D_{r,h}(N)=\sum_{\substack{0\le n\le N\\ n\equiv h\bmod r}}u_n .
+~~~
+
+The allowed parts $m\ell^j$ are all distinct. Thus $D_{r,h}(N)$ counts partitions into distinct allowed parts, with sign $+1$ for an even number of parts and $-1$ for an odd number. Only finitely many parts enter at any fixed cutoff $N$. The products converge locally uniformly for $|q|<1$.
+
+Take $\ell=31$ for the score problem. Whenever $S$ contains every positive integer prime to $\ell$, unique factorization of each part into $\ell^jm$ gives
+
+~~~math
+ F_{\ell,S}(q)=\prod_{n\ge1}(1-q^n)
+      =\sum_{k\in\mathbb Z}(-1)^k q^{k(3k-1)/2}.
+~~~
+
+In particular $q^{1/24}F_{\ell,S}(q)$ is Dedekind's eta function. For an odd prime $r$ and a residue $h$, the congruence $k(3k-1)/2\equiv h\bmod r$ has at most two solutions modulo $r$, including at $r=3$ where it is linear. The restriction $k(3k-1)/2\le N$ cuts out an interval of integers. Within each solution class the signs alternate because $r$ is odd. Each class therefore contributes at most one in absolute value, proving $|D_{r,h}(N)|\le2$ for every $r,h,N$. [Euler's pentagonal theorem, DLMF 27.14.4](https://dlmf.nist.gov/27.14.E4)
+
+## Exact modularity and growth at the real cusp
+
+For finite nonempty $S$ the same series has the expansion, with $L=\log(1/t)$,
+~~~math
+ \log F_{\ell,S}(e^{-t})
+   =-\frac{|S|}{2\log\ell} L^2
+     +\left(\frac{\sum_{m\in S}\log m}{\log\ell}-\frac{|S|}{2}\right)L
+     +O_{S,\ell}(1),\qquad t\downarrow0.
+~~~
+Indeed for each $m$ sum $\log(m t\ell^j)$ over the integers $0\le j\le (L-\log m)/\log\ell$. Replacing these terms by $\log(1-e^{-mt\ell^j})$ costs $O(1)$ by the geometric sum of $mt\ell^j$. The remaining tail also costs $O(1)$ by exponential decay. The arithmetic progression gives the two displayed terms with bounded rounding error.
+
+At a cusp, the logarithm of the modulus of a nonzero meromorphic modular form of fixed weight and finite level has the shape $c/t+O(\log(1/t))$ along this ray. This follows from the leading nonzero term of its local Fourier expansion after inversion. Multiplication by a fixed real power of $q$ changes the logarithm by $O(t)$. The nonzero quadratic term above therefore excludes a meromorphic modular form, including in half-integral weight with the eta multiplier. In the full case $q^{1/24}F_{\ell,S}$ equals $\eta$ exactly. This gives a distinction on the real axis for the same series whose signed coefficients occur in the cancellation test. [Cusp expansions of modular forms, Milne, Chapter I](https://www.jmilne.org/math/CourseNotes/MF.pdf)
+
+## Growth forced by a finite set of parts
+
+Suppose $S$ is finite and nonempty. For every odd prime $r>\max S$ with $r\ne\ell$ put
+
+~~~math
+                 B_r=\frac{|S|\log r}{(r-1)\log\ell}>0 .
+~~~
+
+At least one class $h\bmod r$ satisfies
+
+~~~math
+      \limsup_{N\to\infty}
+         \frac{\log(1+|D_{r,h}(N)|)}{\log N}\ \ge B_r .
+~~~
+
+To see this, let $\zeta=e^{2\pi i/r}$ and let $O$ be an orbit of multiplication by $\ell$ on the nonzero residues modulo $r$. For $a\in O$, as $t\downarrow0$,
+
+~~~math
+ \log|F_{\ell,S}(\zeta^a e^{-t})|
+     =\beta_O\log(1/t)+O_{S,r,\ell}(1),\qquad
+ \beta_O=\frac{1}{|O|\log\ell}
+           \sum_{a'\in O}\sum_{m\in S}\log|1-\zeta^{a'm}|.
+~~~
+
+Indeed $P(z)=\prod_{m\in S}(1-z^m)$ has no zero at any $\zeta^{a'}$ in the orbit. The functions $\log|P(\zeta^{a'}e^{-v})|$ on $0\le v\le1$ have bounded first derivatives. For the factors with $v=\ell^jt\le1$, replacing $v$ by zero costs $O(\sum_{\ell^jt\le1}\ell^jt)=O(1)$. For the remaining factors $\log|P(\zeta^{a'}e^{-v})|=O_S(e^{-v})$ for $v\ge1$, and the geometric spacing gives another bounded error. The terms retained at zero are periodic in $j$ with mean $\beta_O\log\ell$.
+
+The average of $\beta_O$ over the nonzero residues, weighting each orbit by $|O|/(r-1)$, equals $B_r$. Indeed multiplication by each $m\in S$ permutes those residues and $\prod_{a=1}^{r-1}|1-\zeta^a|=r$ by evaluating the $r$th cyclotomic polynomial at one. Hence some orbit has $\beta_O\ge B_r$. If every residue-class upper exponent in the claim were less than $B_r$, all the sums $D_{r,h}(N)$ would be $O(N^\gamma)$ at one $0<\gamma<B_r$, since there are finitely many classes. Partial summation at every $\zeta^a$ would then give
+
+~~~math
+ |F_{\ell,S}(\zeta^a e^{-t})|
+ \le(1-e^{-t})\sum_{N\ge0}\sum_{h\bmod r}|D_{r,h}(N)|e^{-Nt}
+ =O(t^{-\gamma}).
+~~~
+
+This contradicts the lower bound on the selected orbit. For the first-drop selector the first prime $r>bM$, as $M\to\infty$, gives $B_r\ge(30/(31b)-o(1))\log M/\log31$, since $S$ contains all eligible indices below $M$. [Prime number theorem](https://dlmf.nist.gov/25.16.i)
+
+## A polynomial coefficient bound that would give a positive gap
+
+For $0<\lambda\le\log2$ use $\ell=2$ and the odd indices
+
+~~~math
+ S_\lambda=\{m\ge1:\ m\ {\rm odd},\ G_m\ge e^{\lambda m}\}.
+~~~
+
+Let $h_*=\inf_P\log M(P)$, with $M(P)$ the Mahler measure. If $h_*\ge\lambda$, every odd index belongs to $S_\lambda$. If $h_*<\lambda$, one smaller competitor excludes every sufficiently large index. Let $M$ be the first missing odd index, and take a winner at width $M$ of degree $d$ and log measure $H$. The score bounds give $M(\lambda-H)>d\log2$ and $G_j\le 4^d e^{jH}$, so every $j\ge2M$ is excluded. The set contains one since $G_1\ge 2$ in the indicated range. [Score inequalities for an ordinary threshold](a-fixed-nonreal-mellin-value-for-the-first-drop-at-level-31.md#the-two-arithmetic-applications)
+
+Write $u_n(\lambda)=[q^n]F_{2,S_\lambda}$ and put
+
+~~~math
+ A(\lambda)=\limsup_{n\to\infty}
+       \frac{\log(1+|u_n(\lambda)|)}{\log n}.
+~~~
+
+In the full case $A(\lambda)=0$. For finite $S_\lambda$ there are at most $|S_\lambda|(1+\log_2 n)$ allowed parts through $n$, so $A(\lambda)$ is finite. The signed coefficients also have a direct description using the binary digit sum $s_2$. Expanding the factors for each odd $m$ gives
+
+~~~math
+ u_n(\lambda)=
+     \sum_{\substack{k_m\ge0\\\sum_{m\in S_\lambda}m k_m=n}}
+                  (-1)^{\sum_{m\in S_\lambda}s_2(k_m)}.
+~~~
+
+For **every finite selector** the first omitted odd index $M$ itself gives
+
+~~~math
+                      A(\lambda)+1\ \ge\ \frac{\log M}{2\log2}.
+~~~
+
+Indeed $M\ge3$ and no selected index is a multiple of $M$. Take $\xi=e^{2\pi i/M}$. For every primitive root $\xi^a$ the odd integers $m<M$ select exactly one of each pair $k,M-k$ in $1,\ldots,M-1$. The two members have equal $|1-\xi^{ak}|$, so the product over these mandatory parts equals $\sqrt M$. For each additional selected $m$, the product of $|1-\xi^{am}|$ over all primitive residues $a$ is the absolute norm of a nonzero algebraic integer and is at least one. The orbit proof therefore works on the primitive residues modulo the possibly composite $M$. Some doubling orbit has $\beta_O\ge\log M/(2\log2)$. On the other hand, for every $\epsilon>0$ the coefficient bound defining $A(\lambda)$ gives $|F_{2,S_\lambda}(\xi^a e^{-t})|=O_{\lambda,\epsilon}(t^{-1-A(\lambda)-\epsilon})$. Combining the two estimates gives the claim.
+
+If $h_*=0$, these finite thresholds occur at every $\lambda>0$ in the indicated range, and they satisfy
+
+~~~math
+ \liminf_{\lambda\downarrow0}
+ \frac{A(\lambda)}{\lambda^{-1/3}\log(1/\lambda)}
+                 \ \ge\ \frac{(1/12)^{1/3}}{2\log2}.
+~~~
+
+For the winning polynomial at $M$, $M>d\log2/\lambda$ and $H<\lambda$. Its degree tends to infinity since at bounded degree there are only finitely many monic integer polynomials of measure at most two, and a nontorsion unit has positive log measure. Louboutin's version of the Dobrowolski bound gives $H\ge(9/4-o(1))(\log\log d/\log d)^3$. Writing $v=\log d$, this gives first $v\gg\lambda^{-1/3}$ and then $v\ge((9/4)^{1/3}-o(1))\lambda^{-1/3}\log v$. Substituting $\log v\ge\frac13\log(1/\lambda)-O(1)$ proves the displayed inequality. [Smyth, §4.2, on Louboutin's asymptotic bound](https://arxiv.org/pdf/math/0701397#page=5)
+
+Consequently a **single polynomial exponent** $K<\infty$ for which $|u_n(\lambda_j)|\le C_j(1+n)^K$ along any sequence $\lambda_j\downarrow0$ would prove $h_*>0$. The same conclusion holds for exponents $K_j=o(\lambda_j^{-1/3}\log(1/\lambda_j))$. Constants $C_j$ may vary freely. A positive gap gives $|u_n(\lambda)|\le1$ at every sufficiently small threshold. Establishing the stated upper bound for the arithmetic selectors remains open.
