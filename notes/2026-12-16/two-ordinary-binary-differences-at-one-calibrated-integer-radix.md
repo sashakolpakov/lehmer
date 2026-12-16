@@ -85,3 +85,70 @@ At $R$ the map $(a,c)\mapsto a+Rc$ from $S_w^2$ is injective. Bounding its image
  A_t(H)\le s_n\le H+O(\xi),\qquad \xi=\frac{b\log(2w)}{w}.
 ~~~
 The upper bound for $L$ uses $R\le q_0$, and the bound for $s_n$ uses $d<b$ and $n\ge w$. The constants are uniform for fixed $C$. Take $t$ to be a nearest integer to $1/(2H)$. In the reflected theta formula both arguments exceed a positive absolute multiple of $1/H$, giving $0\le H-A_t(H)\ll H e^{-c/H}$ for an absolute $c>0$. As $s_n\to0$ we have $H\to0$ because $A_1(H)\ge2H/3$ here. Finally $H\gg(\log(2b))^{-3}$ by the degree-height bound, so $\xi=o(H)$. Both finite quantities are asymptotic to $H$, as claimed. [Voutier's degree-height bound](https://arxiv.org/pdf/1211.3110#page=2)
+
+## A fixed short-word entropy deficit at every prime
+
+Fix $0<\eta<\log 2$, assume $\operatorname{ord}_p(x)\ge n$, and suppose the calibrated carry (1) occurs at $w=\lceil8B\rceil$. The weaker condition $|S_b(x)|\le 2^b e^{-\eta b}$ already gives $|S_n(x)|\ge p^{c_\eta-o(1)}$ at every sufficiently large prime, with an explicit $c_\eta>0$. It even suffices that the Shannon entropy of the fair width-$b$ sum is at most $b(\log2-\eta)$. As $\eta\downarrow0$ one can take
+
+~~~math
+ c_\eta\ \ge\ \frac{2\log 2-o(1)}{\log\log(1/\eta)} .
+~~~
+
+For $H\ge0$ put
+
+~~~math
+ J(H)=\log2-\log(1+\exp[-(e^{2H}-1)/2]),\qquad
+ F(H)=\max\{A_4(H),J(H)\}.
+~~~
+
+For a nontorsion unit $\alpha$ of log Mahler measure $H$ the fair native entropy at width $m$ is at least $mJ(H)$ by the binary suffix prediction bound. Together with the native collision estimate this gives $\log|S_m(\alpha)|\ge m F(H)$ at every width. [Binary suffix prediction, inequality (2)](../2026-12-13/decoding-a-binary-power-cube-from-its-real-relation-space.md#reading-one-sign-from-a-suffix)
+
+Under either deficit there is a width-$b$ signed collision, since injective fair binary words would have entropy $b\log2$. Take a marked irreducible factor $P$ as above. Initially $d<b$ and $H\le\tfrac12\log b$, which already makes the norm bound less than $p$ for every binary equality at $b$ and for the given two-row equality at $w$. Thus all short-word fibers and their fair probabilities agree with the native ones, and (2) and calibration give $H\ge1/8-o(1)$. The entropy deficit implies $J(H)\le\log2-\eta$, hence
+
+~~~math
+ H\le L_\eta=\tfrac12\log\big(1-2\log(e^\eta-1)\big).
+~~~
+
+All ordinary equalities lift through width $m=\min\{n,\lfloor(Q-2b\log n)/H\rfloor\}$ by the signed norm bound. Since $b\log n=o(Q)$, this gives a choice
+
+~~~math
+ c_\eta=\min_{1/8\le u\le L_\eta}\frac{F(u)}{\max\{\log2,u\}}>0 .
+~~~
+
+If $L_\eta<1/8$ the two hypotheses are incompatible for large $p$, and one may take $c_\eta=1$. Otherwise continuity absorbs the $o(1)$ in the lower endpoint. Finally $L_\eta=\tfrac12\log\log(1/\eta)+O(1)$ and $F(u)\to\log2$ as $u\to\infty$. Splitting the minimum at a large fixed $u$ proves the stated asymptotic lower bound.
+
+## A quantitative consequence with no short-support hypothesis
+
+At every sufficiently large prime and every $x$ with $\operatorname{ord}_p(x)\ge n$, a calibrated carry at $w=\lceil CB\rceil$ for fixed $C\ge8$ implies
+
+~~~math
+ \frac{\log |S_n(x)|}{n}\ \ge\
+ (\log2-o(1))\frac{\log\log q_*}{\log q_*}
+ \ \ge\ (\log2-o(1))\frac{\log B}{B}.
+~~~
+
+It suffices to treat sequences with $g=n^{-1}\log |S_n(x)|\to0$. The full-width inverse theorem supplies a monic irreducible unit polynomial marking $x$ with $H=o(1)$ and $d/n\le(1+o(1))g/\log(1/g)$. If the witnessed $U-q_*V$ vanished at its root, then $U$ and $V$ would both have nonzero native values since their reductions are nonzero. Norm divisibility (2) would give $d=O_C(b)$, and the calibration estimate above would imply $H\ge1/C-o(1)$. Hence the native value of $U-q_*V$ is nonzero and its norm is a multiple of $p$. This gives
+
+~~~math
+ Q\le d\log((q_*+1)w)+(w-1)H.
+~~~
+
+Here $wH=o(Q)$ and $\log w=o(\log q_*)$ since $\log q_*\ge B/b$. Consequently $g/\log(1/g)\ge(\log2-o(1))/\log q_*$. The inverse of $y\mapsto y/\log(1/y)$ is asymptotic to $z\mapsto z\log(1/z)$ at zero. The last displayed conclusion then follows from $q_*<2e^B$. [Full-width inverse theorem, inequality (1)](../2026-12-15/how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md)
+
+## The first width carrying at the calibrated radix
+
+Return to $|S_b(x)|\le e^{b/5}$ and $\operatorname{ord}_p(x)\ge n$. Let $W$ be the first width with $K_W(q_*)>1$. At every sufficiently large prime,
+
+~~~math
+ W\ll B\left(\frac{\log(3b)}{\log\log(3b)}\right)^3 .
+~~~
+
+Along every such sequence with $s_n\to0$, one has $W=(1+o(1))B/s_n$. Moreover, for each fixed $\delta>0$ and $u=\lceil(1+\delta)B/s_n\rceil$, **every** integer $2\le q\le q_*$ satisfies $\log K_u(q)\ge(\delta-o(1))B$.
+
+Indeed the earlier estimates give $d<b$, $H<1/4$ and $d\log q_*=B+O(b\log(3b))$. Voutier's bound gives $H\gg(\log\log(3b)/\log(3b))^3$, including bounded degrees by finiteness. For widths $u=O(B/H)$, the ordinary and two-row norm bounds remain below $p$ because $d\log((q_*+1)u)+uH=O(B+b\log(2B))=o(Q)$. A carry at $q_*$ requires $uH\ge B-O(b\log(2B))$ by (2). Conversely the same fiber count as (3) gives, simultaneously for $q\le q_*$,
+
+~~~math
+ \log K_u(q)\ge u(2A_t(H)-H)-B-O(b\log(2B)).
+~~~
+
+Taking $t=1$ and $u=\lceil4B/H\rceil$ makes this positive, proving the unconditional bound for $W$. Along a slow sequence $H\sim s_n$ and the earlier choice of $t$ gives $2A_t(H)-H=(1-o(1))H$. Applying the two inequalities at widths on either side of $B/s_n$ proves the first-width asymptotic and the exponential intersection bound. A uniform upper bound $W=O(B)$ remains open. [Voutier, effective degree-height estimate](https://arxiv.org/pdf/1211.3110#page=2)
