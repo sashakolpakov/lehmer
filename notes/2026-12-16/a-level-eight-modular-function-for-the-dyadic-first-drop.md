@@ -54,6 +54,24 @@ For finite $J$ this follows by telescoping and $P_J^*(0)=0$. For infinite $J$ it
 
 Consequently any independent proof that the value at $5/8$ is nonzero, or even that (1) fails to descend to $X_0(8)$, would prove persistence. At infinity the two candidate expansions can agree through arbitrarily long finite prefixes modulo two as $J$ varies. In fact the reduction of $P_J^*(W)$ first differs from $\bar V$ at $q^{2^J}$ with coefficient one. This exhibits the missing arithmetic input despite a common transformation law at fixed level.
 
+## An exact denominator at the cusp of ramification
+
+At the cusp $1/4$ we have $V=1/2$ and $W=1/4$ by the theta calculation below. The actual value $\mathcal B(1/4)$ is rational in both outcomes. It is $1/2$ under persistence. If the first drop is at $J$, its reduced denominator is exactly
+
+~~~math
+                         2^{\,2^{J+1}-J-1}.
+~~~
+
+Indeed, put $b_m=\binom{2m}{m}/4^m$. Then $C_{m-1}/4^m=(b_{m-1}-b_m)/2$, so for $M=2^J$ the finite lift gives $1-2\mathcal B(1/4)=b_{M-1}$. The exponent of two in $\binom{2k}{k}$ is the sum of the binary digits of $k$, by the factorial valuation formula. At $k=M-1$ this is $J$. Thus $b_{M-1}$ has reduced denominator $2^{2M-2-J}$, exceeding one for $J\ge3$. Subtraction from one keeps its numerator odd, and division by two supplies the remaining factor. In particular
+
+~~~math
+          J=\infty
+             \quad\Longleftrightarrow\quad
+                   2^{11}\mathcal B(1/4)\in\mathbb Z .
+~~~
+
+The first possible finite index $J=3$ already gives denominator $2^{12}$. The level-eight transformation law and integrality of the expansion at infinity allow every finite candidate $P_J^*(W)$, so the required bound at $1/4$ would need an additional arithmetic property of the actual minima.
+
 ## The boundary slope before taking parities
 
 The same construction accepts the full log scores. Put $a_h=\ln G_{64\cdot2^h}/(64\cdot2^h)$ and $h_*=\inf_P\ln M(P)$. Then $a_h$ decreases to $h_*$ by the dyadic score inequalities. Along the real branch write $4W=1-t^2$ and define, for $0\le t\le1$,
