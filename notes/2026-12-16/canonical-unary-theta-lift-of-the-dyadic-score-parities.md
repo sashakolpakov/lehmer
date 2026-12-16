@@ -108,6 +108,49 @@ For the actual step sequences the unknown additive constant can also be handled 
 
 In fact **a congruence on positive coefficients** suffices for these two step sequences. Suppose $4\mid N$ and some classical holomorphic $F\in M_{1/2}(\Gamma_1(N))$ has Fourier coefficients integral at a chosen prime above two whose reductions at all positive indices agree with the specified zero-or-one coefficients. The least possible $N$ is still eight under persistence and $8\cdot2^J$ at a finite drop. Under persistence the coefficient at index two is one, so its square class must occur and $2\mid N/4$. At a finite $J\ge3$, both square classes occur. In class $t=2^e$, $e=0,1$, the reduced coefficient at $2^e k^2$ is one precisely when $2^{r_e}\nmid k$, where $r_e=\lceil(J-e)/2\rceil$. The zeros are exactly the multiples of $2^{r_e}$, so every period of this function is divisible by $2^{r_e}$. Reduction preserves the period $B_{2^e}$ of the classical coefficients. Hence $2^{e+2r_e}\mid N/4$ for both $e$, and the larger of the two exponents is $J+1$. The integral canonical completions attain the claimed levels. Thus an independent construction of such a classical holomorphic lift at a specified level, together with the finite bit test above, would prove persistence without identifying the characteristic-zero Fourier coefficients. A congruence supplied by a meromorphic function has different hypotheses.
 
+## Two reciprocal candidates can have an exponentially late first drop
+
+The fixed-level cutoff can grow exponentially with the degrees even for a minimum computed from two explicit algebraic units. Let $Q(T)=T^3-T-1$, $Q^*(T)=1-T^2-T^3$, and $\theta$ be the plastic number, the real zero of $Q$. Write $P_t^\pm$ for the Salem factor of $F_t^\pm=T^tQ\pm Q^*$ when $t$ is sufficiently large. For each sufficiently large even $m$, use the benchmark $B=P_m^+$ and competitor $A=P_{5m}^-$. Both are irreducible reciprocal units of measure below $4/3$, each with a unique dominant conjugate. Let $e=\deg B$, $d=\deg A$. At width $w$ take the **restricted** minimum
+
+~~~math
+ G^{(m)}_w=\min\{2^e\|B^{[w]}\|_1,\ 2^d\|A^{[w]}\|_1\}.
+~~~
+
+On the grid $w=64\cdot2^j$, form the bits $(G^{(m)}_w/2^e)\bmod2$ and extend them by positive odd squares as above. If $N_m$ is the least weight-$1/2$ level of this series after adding a constant, then
+
+~~~math
+ N_m\asymp m\theta^m,\qquad \lim_{m\to\infty,\ 2\mid m}\frac{\ln N_m}{\max(d,e)}
+                 =\frac{\ln\theta}{5} .
+~~~
+
+The same least level is necessary for its realization by positive coefficients of a classical holomorphic form modulo a prime over two. This rules out a polynomial level bound in the candidate degrees based only on taking a genuine Graeffe minimum over reciprocal units of bounded measure. The unrestricted minimum also compares against the fixed degree-ten Lehmer polynomial, which eventually beats both members of these pairs.
+
+Here are details of the exterior roots and degrees. On the circle $|Q|=|Q^*|>0$, so Rouché applied with coefficient $\pm r$ in front of $Q^*$, $0<r<1$, gives at most one exterior root in the limit $r\uparrow1$. For the minus sign the exterior root $\lambda_t^-$ increases to $\theta$ from below for $t\ge8$. For the plus sign $F_t^+(\theta)=Q^*(\theta)<0$ and $F_t^+(\theta+\eta)>0$ for every fixed $\eta>0$ and sufficiently large $t$, yielding $\lambda_t^+\to\theta$ from above. Reciprocity up to sign and the unit constant term put the exterior root and its inverse in the same irreducible factor. All remaining factors are cyclotomic. For large $t$ the exterior root lies in $(1,4/3)$, excluding degree two by its integral trace, so the factor is Salem. [Exterior-root and reciprocal-factor argument](the-exact-modular-level-of-the-prime-parts-of-cyclic-resultants.md#a-salem-family-with-quadratic-lower-bounds-on-every-local-level) · [Salem's construction, Smyth, Section 3](https://www.maths.ed.ac.uk/~chris/papers/Salem_survey290115.pdf#page=6)
+
+For even $t$ the cyclotomic part has degree at most $36$, uniformly in both signs. Indeed a torsion root $z$ of order $r$ satisfies $z^t=R(z)$ for the fixed rational function $R=\mp Q^*/Q$. If $r$ is odd, $z^2$ is a conjugate, so $R(z^2)=R(z)^2$. If $r=2u$ with $u$ odd, $-z^2=z^{u+2}$ is a conjugate and evenness of $t$ gives $R(-z^2)=R(z)^2$. If $4\mid r$, $-z=z^{1+r/2}$ is a conjugate and $R(-z)=R(z)$. None of these identities holds as a rational-function identity. In the first two, the left side has simple poles and the right side has double poles. In the third the real pole $\theta$ of $R$ is sent to $-\theta$, where $R$ is regular. Clearing denominators produces three nonzero polynomials of degrees at most $12,12,6$. Thus there are at most $30$ distinct torsion roots. The polynomial $TQ(F_t^\pm)'-(tQ+TQ')F_t^\pm$ has degree at most six and is nonzero at a simple root of $Q$, since $Q,Q^*$ are coprime. Hence total multiplicity beyond distinct roots is at most six. In particular $e=m+O(1)$ and $d=5m+O(1)$.
+
+The positive number $\delta_m=\ln M(B)-\ln M(A)$ satisfies
+
+~~~math
+             \delta_m\sim \frac{\theta+1}{3\theta^2-1}\,\theta^{-m}.
+~~~
+
+Indeed $Q(\lambda_t^\pm)=\mp(\lambda_t^\pm)^{-t}Q^*(\lambda_t^\pm)$. The mean value theorem near $\theta$ gives $|\lambda_t^\pm-\theta|=O(b^{-t})$ for a fixed $1<b<\theta$, hence $(\lambda_t^\pm/\theta)^t\to1$. Substituting back and using $Q^*(\theta)=-\theta(\theta+1)$ and $Q'(\theta)=3\theta^2-1$ gives $\ln(\lambda_t^\pm/\theta)\sim\pm(\theta+1)\theta^{-t}/(3\theta^2-1)$. The minus root at $t=5m$ has the smaller displacement.
+
+The benchmark score divided by $2^e$ is odd at every dyadic width. In fact $T+1$ divides $F_m^+$ for even $m$, while $F_m^+(1)=-2$. Consequently $B(1)=\pm1$. Modulo two the multiset of reduced roots is preserved by the Frobenius power $w$, and the coefficient one-norm has the parity of evaluation at one. The competing score divided by $2^e$ is even since $d>e$, precluding ties. Set $R_w=2^d\|A^{[w]}\|_1/(2^e\|B^{[w]}\|_1)$. The Graeffe doubling inequality on $A$ and the elementary upper and lower score bounds on $B$ give $R_{2w}\le2^{3e-d}R_w^2$. As $d>3e$ eventually, the first strict improvement is permanent.
+
+Finally a drop at width $w$ requires $w\delta_m>(d-2e)\ln2$, and $w\delta_m>(2d-e)\ln2$ suffices, by the same score bounds. For large $m$ the first dyadic width $w_m$ is therefore strictly above $(d-2e)\ln2/\delta_m$ and at most $2(2d-e)\ln2/\delta_m$. Thus $w_m\asymp m\theta^m$. Its initial run has $J_m=\log_2(w_m/64)$ and the exact level is $8\cdot2^{J_m}=w_m/8$, as asserted. [Graeffe score bounds and doubling](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#the-change-between-two-consecutive-graeffe-transforms)
+
+For the **fixed degree-ten benchmark** $P_0$ there is an upper bound in the other direction. Suppose $1<\lambda<\tau$ is a Salem number of degree $D$ with minimal polynomial $P$. Let $w(\lambda)$ be the first width in $64,128,\ldots$ at which this particular competitor beats $P_0$. Along every sequence of distinct such numbers with $D\to\infty$,
+
+~~~math
+       \limsup \frac{\ln w(\lambda)}{D}\le\tfrac12\ln\tau .
+~~~
+
+The unrestricted minimum drops by that width as well. Indeed $|\operatorname{Res}(P,P_0)|\ge1$. The two factors $P_0(\lambda),P_0(1/\lambda)$ together have absolute product $O((\tau-\lambda)^2)$, by the mean value theorem at the two benchmark roots. The other $D-2$ conjugates equidistribute on the circle by Bilu's theorem since the Weil heights are at most $(\ln\tau)/D$. Averaging $\max(\ln|P_0|,-K)$ there and then sending $K\to\infty$ bounds the limsup of their mean log absolute value by $\ln\tau$ through Jensen's formula. Thus $\tau-\lambda\ge\exp[-(\tfrac12\ln\tau+o(1))D]$. A dyadic width $w$ with $w\ln(\tau/\lambda)>(2D-10)\ln2$ suffices by the score bounds. Such a width may be taken at most twice this threshold once the threshold exceeds $64$. [Bilu's equidistribution theorem](https://people.math.harvard.edu/~demarco/Math295/Bilu_equidistribution.pdf#page=1) · [Jensen's formula for Mahler measure](https://mathworld.wolfram.com/MahlerMeasure.html)
+
+An effective version follows by evaluating the same resultant at the ten roots of $P_0$. Reciprocity gives $P(1/\tau)=\tau^{-D}P(\tau)$, the eight compact evaluations have absolute value at most $\|P\|_1$, and $|P(\tau)|\le(\tau-\lambda)D\tau^{D-1}\|P\|_1$ by differentiation on $[\lambda,\tau]$. Hence $\tau-\lambda\ge\tau^{1-D/2}/(D\|P\|_1^5)$. The finite confluent Vandermonde bound at exponent one with $s=\lceil\sqrt D\rceil$ gives $\ln\|P\|_1=O(\sqrt D\ln(2D))$ uniformly here. This yields $\ln w(\lambda)\le(D/2)\ln\tau+O(\sqrt D\ln(2D))$. Both estimates require a supplied Salem competitor or a degree cutoff for that class. [Explicit coefficient bound, equation (1)](the-width-of-the-first-drop-for-units-of-small-measure.md#an-effective-bound-for-the-powered-coefficients)
+
 ## Best modular approximation of the full normalized minima
 
 For real bounded $w_j$ and $8\mid N$ measure the distance $d_N(w)$ from $b_w$ to the entire holomorphic space $M_{1/2}(\Gamma_1(N))$ by the supremum of the absolute differences of their positive Fourier coefficients, taking the infimum over the approximating form. Put $s=v_2(N)-2\ge1$, and let $\operatorname{osc}(S)=\sup S-\inf S$ for a bounded nonempty set of real numbers. Then

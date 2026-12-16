@@ -199,3 +199,46 @@ For an estimate that works when the full level is large, take **any** positive $
 For any $j\ge1$, the valuation of $R_{kj}$ contributed by one selected class is at least $d_r$: its last increment in the divisor sum equals $a_{r2^{v_2(kj)}}=d_r$. Thus the norm of $\prod_{j=1}^{J-1}(1-\alpha^{kj})^{J-j}$ is at least $2^{\delta dJ(J-1)/2}$. The Vandermonde circle bound used above gives the upper bound $J^{dJ/2}M(P)^{kJ(J^2-1)/6}$. Taking logarithms and dividing by $dJ(J-1)/2$ proves (6). In particular along any sequence with $H\to0$, the supremum of $\delta$ over all $k\le A d$ tends to zero for each fixed $A$.
 
 For the application in $\mathbb F_p$, put $n=\lceil\log_2p\rceil$, $s=\lfloor\log_2 n\rfloor$, and let $Y_j(x)$ count the distinct ordinary binary sums of the first $j$ powers of $x$. Assume $\operatorname{ord}_p(x)\ge n$ and $Y_s(x)\le e^{s/4}$. The short-prefix theorem supplies the nontorsion irreducible factor $P$ vanishing at $x$ modulo $p$ and gives $\ln Y_n(x)/n\ge(1-e^{-2H})/2$ at every sufficiently large prime under these hypotheses. Thus if its local levels satisfy the hypotheses of (6), the original multiplier has $Y_n(x)\ge\exp(n(1-e^{-2c})/2)$. Under either explicit exclusion following (5), the exponent in this last expression can instead be taken to be $(1-(10000/11763)^2)/2$. A uniform lower bound for the fraction of the marked degree captured at some $k=O(d)$ remains open. [Short-prefix theorem and native binary lower bound](the-first-drop-as-a-ratio-of-two-theta-coefficient-counts.md#what-a-short-binary-collision-supplies)
+
+## A Salem family with quadratic lower bounds on every local level
+
+Let $Q(T)=T^3-T-1$, $Q^*(T)=1-T^2-T^3$, and $F_m(T)=T^mQ(T)-Q^*(T)$ for $m\ge8$. There are irreducible reciprocal factors $P_m\mid F_m$ with degrees $d_m\to\infty$ and measures between Lehmer's number $\tau$ and the plastic number. At **each** rational prime $\ell$ and for **each** integer $k\ge1$, the local degree of the conjugates of a root of $P_m$ with residue order dividing $k$, counting multiplicity, is strictly less than
+
+~~~math
+                             6+\sqrt{12k}.                              \tag{7}
+~~~
+
+Consequently $N_\ell(P_m)>(d_m-6)^2/12$ whenever $d_m>6$. At every $k\le A d_m$ the proportion of degree captured by divisibility of local levels tends to zero, uniformly even in $\ell$, for each fixed $A$. This family satisfies power stability and the proper-subfield norm condition of dyadic winners. Its measures never improve on $\tau$. A small-level capture theorem for actual winners would need an additional property.
+
+Indeed $Q$ is the Pisot cubic with one exterior root $\theta\in(1,4/3)$ and two nonreal roots of modulus $\theta^{-1/2}$. On the unit circle $|Q|=|Q^*|>0$. For $0<r<1$, Rouché gives exactly one root of $T^m Q-rQ^*$ outside the circle, counted with multiplicity. By continuity, $F_m$ has at most one exterior root. Now $F_8=(T-1)P_0$ for the degree-ten benchmark, and $F_m(\theta)=-Q^*(\theta)=\theta(\theta+1)>0$. For $1<z<\theta$, $F_{m+1}(z)-F_m(z)=z^m(z-1)Q(z)<0$. Since $F_8$ has its exterior root $\lambda_8=\tau<\theta$, induction produces one exterior root $\lambda_{m+1}\in(\lambda_m,\theta)$. Its limit is $\theta$ because $Q(\lambda_m)=\lambda_m^{-m}Q^*(\lambda_m)\to0$. This is Salem's construction for the plastic seed. [Smyth, *Seventy years of Salem numbers*, Section 3](https://www.maths.ed.ac.uk/~chris/papers/Salem_survey290115.pdf#page=6)
+
+Antireciprocity of $F_m$ gives $1/\lambda_m$ as its sole interior root. The minimal polynomial $P_m$ of $\lambda_m$ is a unit polynomial, so it contains this interior root and is reciprocal. Other irreducible factors of $F_m$ are cyclotomic by Kronecker. Degree two is impossible since $\lambda_m+1/\lambda_m$ lies strictly between two and three. Thus $\lambda_m$ is Salem and $M(P_m)=\lambda_m$. The strictly increasing roots of bounded measure have unbounded degrees tending to infinity by bounded-degree finiteness. The unique dominant conjugate precludes a root-of-unity quotient of distinct conjugates, by sending one of them to $\lambda_m$ under a Galois automorphism.
+
+In $K=\mathbb Q(\lambda_m)$ let $\iota$ send $\lambda_m$ to its inverse. If a subfield contains some $y$ with $\iota(y)\ne y$, only the identity embedding of $K$ extends the distinguished embedding of that subfield. The other real embedding moves $y$, and a nonreal embedding $\sigma$ satisfies $\sigma(\iota(y))=\overline{\sigma(y)}$, so cannot fix the real value $y$. The number of extensions forces the subfield to be $K$. Hence every proper subfield is contained in the fixed field of $\iota$ and the relative norm of $\lambda_m$ to it is one. [Necessary subfield norms of winners](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#every-winner-improves-on-all-units-through-half-its-degree)
+
+For (7), reduce all polynomials modulo $\ell$. The cubics $Q,Q^*$ are coprime in every characteristic since $Q^*\equiv-T(T+1)\pmod Q$ and $Q(0)=Q(-1)=-1$. The cubic $Q$ always has a simple root: its derivative is $-1$ in characteristic three, and a triple root in any other characteristic would have to be zero by the quadratic coefficient. The polynomial
+
+~~~math
+ TQ F_m'-(mQ+TQ')F_m=(mQ+TQ')Q^*-TQ(Q^*)'
+~~~
+
+has degree at most six and is nonzero at a simple root of $Q$. It follows that $\deg\gcd(F_m,F_m')\le6$. In particular total multiplicity in excess of the number of distinct roots is at most six, even if $\ell$ divides a root multiplicity.
+
+Let $S$ be the squarefree part of $\gcd(P_m,T^k-1)$ and let $D=\deg S$. For $D>0$, $T$ is a unit of order dividing $k$ in the quotient by $S$, and $R=Q^*/Q$ equals $T^m$ there. As rational functions, $T$ and $R$ are multiplicatively independent: the valuation at a root of $Q$ first detects the exponent of $R$, then the valuation at zero detects the exponent of $T$. Take $J=\lfloor D/6\rfloor$ and $I=D-3J$. The $I(J+1)$ functions $T^i R^j$, $0\le i<I$, $0\le j\le J$, remain distinct modulo $S$. Clearing the common invertible denominator $Q^J$ gives distinct polynomials of degree at most $I-1+3J=D-1$. Their images all belong to the group of size at most $k$ generated by $T$. Hence $k\ge I(J+1)>D^2/12$. Restoring multiplicities costs at most six. Over an algebraic closure the reductions of the characteristic-zero conjugates carry exactly these multiplicities, and a place of local degree $e_v f_v$ contributes that many conjugates. This proves (7), also when $D=0$. Every residue order divides $N_\ell(P_m)$ by the local-level formula, giving the claimed level bound.
+
+There is a direct positive bound for the original prime-field binary word on this family. Let $n=\lceil\log_2 p\rceil$, $x\in\mathbb F_p^\times$, and $\operatorname{ord}_p(x)\ge n$. Then at **every** prime,
+
+~~~math
+       F_m(x)=0\pmod p,\quad 8\le m\le34n
+             \quad\Longrightarrow\quad Y_n(x)>e^{n/55}.             \tag{8}
+~~~
+
+For $n\le255$ successive addition of a nonzero two-point set gives $Y_n(x)\ge n+1>e^{n/55}$. At $n\ge256$ suppose $g=(\ln Y_n(x))/n\le1/55$. The fixed-scale inverse theorem gives a nontorsion unit $\alpha$ with minimal polynomial $P$ vanishing at $x$ modulo $p$, degree $d<n$, log measure $H$, and bounds $d\ln2/n\le g+10^{-7}$ and $(1-e^{-2H})/2\le g+10^{-7}$. Thus $H<0.0186$ and $d\ln6/n<0.048$. For the former bound use $1-e^{-2(0.0186)}\ge2(0.0186)-2(0.0186)^2>2(1/55+10^{-7})$. Since all nontorsion factors of $F_m$ have log measure at least $\ln\tau>0.0186$, $F_m(\alpha)\ne0$. The reductions may land on a cyclotomic factor of $F_m$; the same resultant still applies because $\alpha$ is nontorsion. Its nonzero absolute norm is divisible by $p$ and
+
+~~~math
+  \frac{\ln p}{n}\le \frac{d\ln6}{n}+\frac{m+3}{n}H
+       <0.048+(34+3/256)0.0186<0.681
+       <(255/256)\ln2<\frac{\ln p}{n},
+~~~
+
+using $\|F_m\|_1\le6$ and $p>2^{n-1}$. This proves (8). The same argument with the small-growth inverse $d/n,H=O(g)$ gives some positive exponent for every fixed range $8\le m\le A n$. [The all-prime fixed-scale inverse, equation (1)](../2026-12-15/a-short-relation-test-for-exponential-subset-growth-at-every-prime.md#a-common-integer-factor-for-short-modular-relations) · [Small-growth inverse, equation (1)](../2026-12-15/how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md)

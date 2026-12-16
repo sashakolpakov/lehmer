@@ -83,3 +83,43 @@ Use this powered unit as the fixed source in the construction above. For each fi
 ~~~
 
 Thus $g\ge H/3$ at every sufficiently large witnessing prime, while $g$ can be made arbitrarily small by the initial choice of $H$. In particular $V\le V_0+\log3$ implies $t(g)\le t_0$ and $B(g)\le B_0$. As before, intersect the surviving primes with the positive-density splitting primes for this fixed source. These marks establish the claimed sufficiency by contradiction. [Native atom estimate](a-short-relation-test-for-exponential-subset-growth-at-every-prime.md#the-relation-lattice-at-a-fixed-scale)
+
+## Combining growing grids with few distinct differences
+
+For a mask $J\subseteq\{0,\ldots,n-1\}$ let $D(J)=\{|i-j|:i,j\in J,\ i\ne j\}$. Prescribe a family $\mathcal F_n$ of masks and a probability law $\mu_n$ on masks. Write $D_n=\bigcup_{J\in\mathcal F_n}D(J)$ and $v_n=|D_n|+\mathbb E_{\mu_n}|D(J)|$. If $v_n=o(n)$, then on a density-one set of primes **every** scalar reduction $x$ of the fixed source $\alpha$ in this note admits a generator $y$ of the same subgroup such that
+~~~math
+ \frac{\ln Y_n(y)}n=s+o(1),\qquad
+ Y(J;y)=2^{|J|}\quad(J\in\mathcal F_n),\qquad
+ \Pr_{J\sim\mu_n}\{Y(J;y)=2^{|J|}\}=1-o(1).
+~~~
+Here $Y(J;y)$ counts the ordinary subset sums on precisely those sites. A collection of cubes or grids may itself be used as one mask by taking its union first. Every translate that fits in the original word has the same differences. For boxes with side lengths $L_{j,1},\dots,L_{j,k_j}$ the sum $\sum_j\prod_i(2L_{j,i}-1)=o(n)$ suffices to test every translate of every box. In particular $A_n$ prescribed cube shapes of dimension $k_n$ suffice under $A_n3^{k_n}=o(n)$. A fixed-rank grid may have $n/\omega(n)$ sites for any $\omega(n)\to\infty$. For the probabilistic assertion only the expected number of differences in one sampled mask is charged, allowing arbitrarily many candidate shapes.
+
+**Radical degrees and primes.** Put $K=\mathbb Q(\alpha)$. Let $B$ be a multiple of $2$, of the number of roots of unity in $K$, and of all primes $q$ for which $\alpha$ is a $q$th power in $K$. There are finitely many such primes by Northcott, since the roots have bounded degree and heights $h(\alpha)/q>0$. For every $m$ coprime to $B$, any $\beta^m=\alpha$ has degree $m$ over $K$. Indeed if its degree is $e<m$, its relative norm $u$ satisfies $u^m=\alpha^e$. For $h=\gcd(m,e)$ we get $u^{m/h}=\zeta\alpha^{e/h}$ for a root of unity $\zeta\in K$. For any prime $q\mid m/h$, $\zeta$ is a $q$th power in $K$ and $q\nmid e/h$. Thus $\alpha$ is a $q$th power in $K$, a contradiction. The same $B$ works for any fixed finite list of sources by taking a common multiple.
+
+On $X=2^{n-1}<p<2X$ take $\delta n\le m\le2\delta n$ with $0<\delta<1/4$. Write $B_z=\operatorname{lcm}(B,\prod_{q\le z}q)$ with primes $q$, and $\lambda_z=\varphi(B_z)/B_z$. Before testing $p$, there are $\lambda_z\delta n+O(B_z)$ integers $m$ coprime to $B_z$. With $\Pi_X$ the total number of dyadic primes, Brun–Titchmarsh and the prime number theorem give at most $6\Pi_X/(q-1)$ dyadic primes congruent to one modulo each prime $q\le n$ for large $X$. Thus the number of pairs $(p,m)$ still sharing a prime factor of $m$ and $p-1$ is at most
+~~~math
+  6\Pi_X\sum_{z<q\le n}\frac{\delta n/q+1}{q-1}
+       \le 6\Pi_X\left(\frac{\delta n}{\lfloor z\rfloor}+1+\ln(2n)\right).
+~~~
+Consequently, when $O(B_z)=o(\lambda_z\delta n)$, a fraction at most $24/(\lambda_z\lfloor z\rfloor)+24(1+\ln(2n))/(\lambda_z\delta n)$ of dyadic primes lose more than $\lambda_z\delta n/4$ choices. Every remaining prime has at least $\lambda_z\delta n/2$ eligible $m$. [Brun–Titchmarsh inequality](https://encyclopediaofmath.org/wiki/Brun-Titchmarsh_theorem)
+
+For a given positive $d<n$ at most $1/\delta$ degrees in the interval divide $d$, by counting the quotients $d/m$. Removing all degrees dividing an element of $D_n$ therefore costs at most $|D_n|/\delta$. Among the remaining degrees there is one for which the $\mu_n$-probability of dividing some member of $D(J)$ is at most
+~~~math
+       \frac{\mathbb E_{\mu_n}|D(J)|}
+            {\lambda_z\delta^2 n/2-|D_n|},
+~~~
+whenever this denominator is positive, by summing over degrees before averaging over masks. For $v_n=o(n)$ take $\delta\downarrow0$ and $z\to\infty$ sufficiently slowly that $v_n/(\lambda_z\delta^2 n)\to0$, $B_z+\ln(2n)=o(\lambda_z\delta n)$ and $\lambda_z z\to\infty$. Such choices follow by holding $z$ and $\delta$ fixed on successive stages; $\lambda_z\gg_B z^{-1/2}$ follows from the product over all odd integers $3,5,\ldots,\lfloor z\rfloor$ in place of only odd primes. This gives the asserted density and mask probability.
+
+**Transfer of every mask at the chosen degree.** At an eligible $m$ the unique $y^m=x$ in $\mathbb F_p^\times$ has the same order as $x$, and $P(T^m)$ is the minimal polynomial of $\beta$ over $\mathbb Q$. Any nonzero signed pattern using each residue modulo $m$ at most once has nonzero value at $\beta$, by independence of $1,\ldots,\beta^{m-1}$ over $K$. In the original window there are at most $(1+2\lceil n/m\rceil)^m$ such patterns, since at each residue one chooses no site or one signed site. Their nonzero norms have logarithms at most $dm\ln n+nH$. Simultaneously over all $m$ and the finite source list, deleting their dyadic prime divisors costs $o(\Pi_X)$ whenever
+~~~math
+               2\delta\ln(1+2\lceil1/\delta\rceil)<\ln2
+~~~
+with a fixed strict margin. In fact there are only $O(n)$ degrees and the remaining factors in the prime count are polynomial in $n$. This uniform sieve protects every mask whose differences avoid multiples of the selected degree. For $\delta\to0$ all radical lane lengths tend to infinity, so the product formula above gives $\ln J_m/n=s+o(1)$. The preceding pair-count sieve also applies to these $O(n)$ composite degrees since $J_m\le\exp((s+o(1))n)$ and $s<\ln2$. This proves the rate at $y$.
+
+**A positive difference-density threshold.** Suppose a fixed finite source list of native rates below $\eta$ has a scalar reduction satisfying a desired multiplicative order condition on at least a proportion $\rho>0$ of primes in every sufficiently large dyad. Choose $N_0$ so each source satisfies $\ln Y_j(\alpha)/j<\eta$ for all $j\ge N_0$. Take fixed $\delta<1/(4N_0)$ satisfying the strict norm-sieve inequality above, and then an integer $z$ with $24/(\lambda_z z)<\rho/4$. With
+~~~math
+                         c=\lambda_z\delta^2/8,
+~~~
+every prescribed family with $|D_n|\le cn$ is completely dissociated at a mark with $\ln Y_n(y)<\eta n$ and the same order condition on at least a proportion $\rho/2$ of dyadic primes eventually. Indeed all lane lengths are at least $N_0$, and the degree and norm sieves together discard less than $\rho/2$ of all primes. In fact at least $3\lambda_z\delta n/8$ eligible degrees survive at each retained prime. If the starting order exceeds $n$, these give that many distinct generators of the same exact order, all passing the whole family: equality of the two roots would make that order divide the difference of their degrees. This comparison is valid for any witnessing set, including a set of primes splitting in a prescribed fixed field. In the single-source case complete splitting in its normal closure gives a positive density; imposing order greater than $p^a$ for fixed $a<1/2$ discards only $o(\Pi_X)$ primes there by the norms of $\alpha^i-1$ for $i\le(2X)^a$.
+
+If the uniform gap fails, the finite-list theorem supplies such lists with arbitrarily small rates on a positive proportion of primes with order greater than $p^{1-\xi/2}$ for any fixed $0<\xi<1$. Start with log measures below $\eta/4$ and square each source and its reduction. This gives native rates below $\eta$ and yields square marks whose order is greater than $\max(\sqrt p,p^{1-\xi})$ and at most $(p-1)/2$ for sufficiently large $p$. The same-order radical still generates that square subgroup. Thus the difference threshold applies even in this order interval to the original $Y_n$; its constant depends on the chosen rate, source list and prime proportion. [High-order finite lists and prescribed splitting fields](../2026-12-09/testing-lehmer-only-at-orders-above-any-fixed-power-of-the-prime.md#a-direct-proof-with-a-finite-list-also-at-completely-split-primes)
