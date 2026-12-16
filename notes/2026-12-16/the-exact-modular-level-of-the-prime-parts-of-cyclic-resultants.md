@@ -60,6 +60,50 @@ Let $C_m(P)=2^d\|P^{[m]}\|_1$, where $P^{[m]}$ has the $m$th powers of the conju
 
 For the minimum $G_m$ over $P_0$ together with these excluded competitors, let $c_j=(G_{64j^6}/1024)\bmod2$. Since $G_m=C_m(P_0)$, all the roots of $P_0$ modulo two having order 31 yields $c_j=\mathbf1_{31\nmid j}$. The product $q^{-5}\prod_{j\ge1}(1-q^j)^{4c_j}$ therefore equals $(\eta(z)/\eta(31z))^4$. With the minimum over **all** competitors the same conclusion would require control of those with larger levels at every prime. [Benchmark parity calculation and the unrestricted alternative](../2026-12-15/a-level-31-modular-unit-for-the-first-graeffe-drop.md)
 
+## A level at three that excludes a strict improvement
+
+At three the exact level satisfies the stronger bound
+
+~~~math
+               \frac{N_3(P)}{d}\ln M(P)
+               \ \ge\ \frac1{24}\ln\frac{3^{17}}{220}.
+                                                                    \tag{3}
+~~~
+
+In particular $N_3(P)\le 17d/5$ gives $M(P)>11763/10000$. Every such competitor of degree at least twenty loses to the degree-ten benchmark at every width. The proof uses two readings of the local modular form. The same conclusion holds with $N_3(P)$ replaced by **any** positive $k$ with $V(k)\ge d$ and $V(3k)-V(k)\ge d$, where $V(n)=v_3(R_n)$.
+
+Indeed at $k=N_3(P)$ the divisor expansion gives $w(k)=w(3k)=d$, hence both valuation bounds. Put $\beta=\alpha^k$ and take the polynomial
+
+~~~math
+                 F(Z)=(1-Z)^{12}(1+Z+Z^2)^5(1+Z)^2 .
+~~~
+
+All its zeros are roots of unity. The absolute norms of the first two distinct factors at $\beta$ are $R_k$ and $R_{3k}/R_k$. Each is divisible by $3^d$, and the absolute norm of $1+\beta$ is a positive integer. Thus $|N_{\mathbb Q(\alpha)/\mathbb Q}F(\beta)|\ge 3^{17d}$.
+
+For $u=\cos\theta$, the absolute value on the unit circle equals
+
+~~~math
+          [2(1-u)]^6 |1+2u|^5\,2(1+u).
+~~~
+
+It vanishes at $u=-1,-1/2,1$. Its other extrema satisfy $24u^2+17u-5=0$ by logarithmic differentiation. The two roots lie in $[-93190,-93189]/100000$ and $[223,224]/1000$. On the first interval the expression is bounded by $(3.86380)^6(0.86380)^5(0.13622)<218$. On the second it is bounded by $(1.554)^6(1.448)^5(2.448)<220$. These terminating decimals are rational bounds. Applying the maximum modulus principle to $F$ and to its reversal gives $|F(z)|\le220\max(1,|z|)^{24}$. Taking the product over the conjugates gives (3), with $k$ in place of the level under the two valuation hypotheses. The benchmark comparison is the exact integer inequality $`3^{85}10000^{408}>220^5\,11763^{408}`$.
+
+One valuation gives a separate test. If $V(3k)\ge2d$, apply the two-sign inequality above to $1-\alpha^{3k}$ and $1+\alpha^{3k}$. Their absolute norms are at least $9^d$ and $1$, respectively. This gives $kH/d\ge\ln(41/2)/6$. Thus $k\le31d/10$ already gives $M(P)>11763/10000$, since $`41^5\,10000^{93}>2^5\,11763^{93}`$. These tests leave open the possible winners outside their ranges.
+
+There is also a condition involving only the reduction of $P$ modulo three. Write $u=\deg\gcd(\bar P,T^k-1)/d$ and $v=\deg\gcd(\bar P,(T^k-1)^2)/d$. In the residue algebra $\mathbb F_3[T]/(\bar P)$ these gcd degrees are the nullities of multiplication by $1-T^k$ and by $1+T^k+T^{2k}$, respectively. The latter polynomial reduces to $(T^k-1)^2$. Each nullity bounds below the three-adic valuation of the corresponding nonzero integral determinant, by Smith normal form. Keeping the two contributions to the norm of $F$ proves
+
+~~~math
+                  24(k/d)H\ge (12u+5v)\ln3-\ln220 .
+~~~
+
+Since $v\ge u$, already $k\le3d$ and $u\ge11/12$ exclude a drop at every width for $d\ge20$. The strict benchmark comparison follows from the integer inequality
+
+~~~math
+                3^{187}10000^{864}>220^{12}11763^{864}.
+~~~
+
+The unused fraction of the degree can have arbitrary residue orders, and the gcds count multiplicities.
+
 ## Combining primes with different levels
 
 For $J\ge2$ define $K_J(t)=\sum_{1\le k<J,\ t\mid k}(J-k)$. For every $P$,
