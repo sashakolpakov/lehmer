@@ -150,3 +150,57 @@ There is also a finite certificate in both directions on these scales. An odd re
 One may instead inspect a distant interval of consecutive coefficients without knowing the earlier ones. Write $a_v=v(3v-1)/2$ and $b_v=v(3v+1)/2$. In the eta case the $v-1$ intervening coefficients all vanish, since $a_v,b_v$ are consecutive generalized pentagonal numbers for $v\ge1$. In the finite case $D=\deg P=\sum_{m\in S}m\le M^2$ and there are never $D$ consecutive even coefficients. Otherwise the recurrence from $P F_\lambda=1$ propagates these zeros forward, contradicting periodicity and $u_0=1$. Thus an all-even gap $(a_v,b_v)$ certifies $M^2>v-1$ if a first omission exists. An upper bound for $M$ independent of the input has yet to be proved.
 
 For an unconditional modular instance one can restrict the score minimum to units whose splitting fields have solvable Galois group. The degree and height estimates in the linked proof give $\log M(\alpha)>10^{-152}$ for every such nontorsion unit. At $\lambda=10^{-152}$ the restricted product therefore equals $q^{-1/24}\eta(z)$ exactly, and the asserted vanishings hold in every degree. Removing the splitting-group hypothesis in this conclusion is open. [Explicit solvable height bound](the-proper-subfields-of-a-reciprocal-graeffe-winner.md)
+
+## A fixed odd Hecke norm with a uniform integral gap
+
+Fix $S=S_\lambda$, $F=F_{2,S}$, an odd prime $r$, and $\zeta_r=e^{2\pi i/r}$. For $t>0$ put $q=e^{-t}$ and use the real logarithm in
+
+~~~math
+ \mathcal H_r(t)=
+ \log\frac{F(q^{r^2})\prod_{a=0}^{r-1}F(\zeta_r^a q)}{F(q^r)^{r+1}} .
+~~~
+
+The product is positive by conjugate pairing. When $h_*\ge\lambda$, this log norm vanishes identically. When $h_*<\lambda$, it is strictly positive at **every** height, and already at $r=3$ it satisfies
+
+~~~math
+ \int_0^\infty\mathcal H_3(t)\,dt>\frac{8\zeta(2)}{45},
+ \qquad
+ \sup_{k\ge0}2^{-k}\mathcal H_3(2^{-k})>\frac1{40}.
+~~~
+
+Both bounds are independent of the first omitted odd index $M$. An upper bound at or below either displayed constant for the actual unrestricted scores at some positive $\lambda$ would therefore prove a positive gap.
+
+The selected odd indices are closed under odd divisors. Indeed the polynomial obtained by raising roots to the $k$th power has coefficient one-norm at most the $k$th power of the original norm, by multiplying its $k$ rotations and collecting coefficients at multiples of $k$. Using a winner at width $m$ gives $G_{km}\le G_m^k$. Set $S_r=\{m:rm\in S\}$ and $D=S\setminus S_r$. The set $D$ consists of the last selected terms of the chains $v,rv,r^2v,\ldots$ with $r\nmid v$. At full selection $D$ is empty. At finite selection every element $m$ of $D$ satisfies $M/r\le m<2M$.
+
+The root-of-unity product over $a$ for the factor $1-q^n$ is $1-q^{rn}$ if $r\nmid n$, and $(1-q^n)^r$ if $r\mid n$. Since $r$ is odd, divisibility of $2^jm$ by $r$ is exactly divisibility of $m$ by $r$. Cancellation of the common selector gives the exact positive formula
+
+~~~math
+ \mathcal H_r(t)=
+ \log\frac{F_{2,D}(q^{r^2})}{F_{2,D}(q^r)^r}
+ =r\sum_{m\in D}\sum_{j\ge0}
+       \sum_{\substack{k\ge1\\r\nmid k}}\frac{e^{-r2^jmkt}}{k}.
+~~~
+
+All products converge absolutely for $t>0$. The same Hecke norm at two vanishes for every selector because its completed exponents are invariant under doubling. At odd primes the formula specializes the general logarithmic Hecke norm to the terminal odd parts. [General Euler-product norm, equation (2)](a-positive-hecke-norm-for-the-first-drop-and-ordinary-binary-growth.md#the-norm-of-an-euler-product)
+
+For finite $S$, summing the integrals of the positive exponentials yields, at every real $s>0$,
+
+~~~math
+ \int_0^\infty t^{s-1}\mathcal H_r(t)\,dt
+ =\frac{r^{1-s}\Gamma(s)(1-r^{-s-1})\zeta(s+1)}{1-2^{-s}}
+       \sum_{m\in D}m^{-s}.
+~~~
+
+In particular the integral at $s=1$ equals $2(1-r^{-2})\zeta(2)\sum_{m\in D}1/m$. Every positive odd $v<M$ with $r\nmid v$ starts a distinct chain with a last selected term. For $r=3$ there are at least $M/5$ such starts. This is direct for $M=3,5$ and otherwise follows from $(M-1)/2-(M+2)/6\ge M/5$ for $M\ge7$. Since each terminal term is strictly less than $2M$, the reciprocal sum exceeds $1/10$, giving the integral bound.
+
+For late omissions there is a sharper constant. At $r=3$ the reciprocal sum equals $\sum_{m\in S}1/m-3\sum_{m\in S,\,3\mid m}1/m$. Every odd term below $M$ is present. Above that prefix, the greatest possible decrease comes from including all the odd multiples of three below $2M$ and no other optional terms. Writing $H_o(y)=\sum_{m<y,\,m\ {\rm odd}}1/m$ over positive $m$, this gives
+
+~~~math
+ \sum_{m\in D}\frac1m\ge
+ H_o(M)-H_o(M/3)-\frac23\big(H_o(2M/3)-H_o(M/3)\big)
+ =\frac{\log 3}{2}-\frac{\log 2}{3}+O(M^{-1}).
+~~~
+
+Thus if $h_*=0$, so $M\to\infty$ as $\lambda\downarrow0$, the lower limit of the integrals is at least $\tfrac{16}{9}\zeta(2)(\tfrac12\log3-\tfrac13\log2)$.
+
+At $t=1/(rM)$ the size of $\mathcal H_r(t)$ is bounded above and below by positive multiples of $M$ depending only on $r$. The first exponential per terminal term is at least $r e^{-2}$. There are $\gg_r M$ distinct starts by the same count. For the other direction, $m/M\ge1/r$ bounds the entire contribution per terminal term by $r e^{-1/r}(1-e^{-1/r})^{-2}$, using $2^j\ge j+1$ and the geometric series. There are at most $M$ terminal terms. Finally choose a dyadic $t$ in $[1/(6M),1/(3M)]$. With $r=3$ the first exponential at each such term gives $t\mathcal H_3(t)\ge3t e^{-6tM}|D|$. Since $a e^{-a}\ge2e^{-2}$ for $1\le a\le2$, the bound is at least $e^{-2}/5>1/40$. This proves the test on the prescribed dyadic heights.
