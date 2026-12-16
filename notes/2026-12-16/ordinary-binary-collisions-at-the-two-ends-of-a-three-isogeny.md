@@ -158,3 +158,78 @@ Here is a trace bound including nonunits, needed because a neighboring invariant
 Suppose all phases $`t y^i/p`$ at $`0\le i<n`$ have centered readings of magnitude at most $`v<1/\|Q\|_1`$, with $`t\ne0`$. Their recurrence $`Q`$ holds over the reals because each integer carry has magnitude less than one. They are therefore $`\mathrm{Tr}(\gamma\beta^i)`$ for some nonzero $`\gamma\in K`$, since the first $`D`$ rational readings specify a rational trace functional on a basis. This functional takes integer values on $`I_n`$. Fix an integer $`A>0`$ with $`A O_K\subseteq J_D`$ and an integer $`B>0`$ with $`B O_K^\vee\subseteq O_K`$, where the dual uses the field trace. For $`s=n-D+1`$, one has $`A O_K I_s\subseteq I_n`$ by multiplication and reduction. Thus $`AB\gamma I_s\subseteq O_K`$. Comparing covolumes and using the displayed index formula gives $`|N\gamma|\gg_Q b^n/p`$. Inverting the fixed Vandermonde matrix on the first and last $`D`$ readings gives $`|\sigma\gamma|\ll_Q v/\max(1,|\sigma\beta|^{n-1})`$. Multiplication over the embeddings proves $`v^D\gg_Q M(Q)^n/p`$.
 
 If the fair Fourier coefficient has modulus at least $`1-L`$, each of its cosine factors has modulus at least $`1-L`$, so every centered reading is $`O(\sqrt L)`$. For each candidate neighbor $`M(Q)^n\ge2^n\ge p`$. Thus sufficiently small $`L`$ contradicts the trace bound. Taking the minimum over the finite list gives the claimed uniform separation from one, with no order hypothesis on $`y`$.
+
+## Isogenies between powers of the prescribed multiplier
+
+Let $p>3$ be prime, $n=\lceil\log_2p\rceil$, $\operatorname{ord}_p(x)\ge n$, and $g=(\ln Y_n(x))/n$. If $\Phi_3(x^a,x^b)=0$ for some integers $1\le |a|,|b|\le n$, then
+~~~math
+                       Y_n(x)>\exp(n/128).
+~~~
+The same bound holds for arbitrary nonzero $a,b$ whenever the difference between the largest and smallest exponents of $\Phi_3(T^a,T^b)$ is at most $14n$. Both ends may be powers different from $x$. No prime averaging is needed.
+
+On a set of primes of relative density one, both exponents may grow to $p^\delta$ for every fixed $0<\delta<1/3$. In that range even one edge forces $Y_n(x)\ge e^{c_\delta n}$ with $c_\delta>0$. The proof below also covers a prescribed list of exponent pairs and other curves.
+
+### Intersecting a curve with its image under inversion
+
+For a fixed integer polynomial $F(U,V)$, suppose its zero locus in the two-dimensional torus has no curve component in common with $F(U^{-1},V^{-1})=0$ over the complex numbers. Let $a,b$ be nonzero integers and let $S$ be the exponent span of $F(T^a,T^b)$. This Laurent polynomial cannot vanish identically, since the parametrized subtorus is invariant under inversion. Suppose $F(x^a,x^b)=0$ in the prime field. Then along any eligible sequence with $g\to0$,
+~~~math
+                           gS/n\ \ge\ \ln2-o(1).                     \tag{1}
+~~~
+Thus every such fixed curve, with $|a|+|b|\le Cn$ for fixed $C$, forces a positive exponential rate at the original multiplier.
+
+To prove this, the all-prime inverse theorem supplies a nontorsion unit $\alpha$ whose minimal polynomial vanishes at $x$. With $d=[\mathbb Q(\alpha):\mathbb Q]$ and $H=\ln M(\alpha)$ it gives, for an absolute $C_0$ and all sufficiently small $g$,
+~~~math
+ H+(d/n)L\le g+C_0g^3,\qquad
+ L=\ln(1/g)-\ln\ln(1/g)-C_0.
+~~~
+In particular $H\to0$, and Smyth's theorem makes $\alpha^{-1}$ a conjugate of $\alpha$. [Measured inverse estimate](../2026-12-15/how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md) · [Smyth's nonreciprocal bound](https://doi.org/10.1112/blms/3.2.169)
+
+If $F(\alpha^a,\alpha^b)=0$, the point $(\alpha^a,\alpha^b)$ is in the intersection with the inverse curve by conjugation. Bézout gives a uniform degree bound on each coordinate, since all its conjugate pairs belong to that finite intersection. To pass the bound back through a possibly large power, put $K=\mathbb Q(\alpha^a)$ and $\gamma=\operatorname{Norm}_{\mathbb Q(\alpha)/K}\alpha$. Then $\gamma$ is a unit with $\gamma^a=(\alpha^a)^{[\mathbb Q(\alpha):K]}$, so it has infinite order. Multiplying the conjugates fiber by fiber gives $\ln M(\gamma)\le H$. Indeed $\log^+|z_1\cdots z_r|\le\sum_i\log^+|z_i|$ at each embedding of $K$, and each conjugate of $\gamma$ occurs at least once. Thus $K$ would contain a bounded-degree nontorsion unit of log measure at most $H$, contradicting the degree-dependent height bound for small $g$. [Voutier, Corollary 2](https://arxiv.org/pdf/1211.3110#page=4)
+
+Consequently $F(\alpha^a,\alpha^b)$ has nonzero integer norm divisible by $p$ for all sufficiently small $g$. Multiplication by a power of $\alpha$ preserves its absolute norm. Removing the lowest power of $T$ in the specialization gives
+~~~math
+           \ln p\le d\ln\|F\|_1+SH
+           \le n(g+C_0g^3)\max\{\ln\|F\|_1/L,S/n\},
+                                                         \tag{2}
+~~~
+where $\|F\|_1$ sums absolute coefficients. The inequality follows at each embedding from the coefficient sum and the degree $S$ of the shifted polynomial. Since $\ln p/n\to\ln2$, (1) follows.
+
+### Explicit bound at three
+
+The level-three correspondence is irreducible over the complex numbers, since it is the image of the connected modular curve $X_0(3)$. The table above shows that $F=\Phi_3$ and $F^*=U^4V^4 F(U^{-1},V^{-1})$ are distinct. Their $U^4$ coefficients are both one, whereas their $U^3V^3$ coefficients are $-1$ and $-770845966336000000$, respectively. They have no monomial factors. Thus their torus curves have finite intersection. The two total degrees are at most eight, so each coordinate has degree at most $64$. [Complex modular curves and modular polynomials, Elkies](https://people.math.harvard.edu/~elkies/xisog.pdf) · [Level-three coefficients](https://math.mit.edu/~drew/modpolys/jfiles/phi_j_3.txt)
+
+Assume $g\le1/128$. For $n<256$ the successive two-point additions give $Y_n\ge n+1>e^{n/128}$, so take $n\ge256$. The fixed-scale inverse at $g\le1/55$ gives a marked unit of degree $d<n$ satisfying
+~~~math
+       \ln Y_n(\alpha)\le n(g+10^{-7}),\qquad
+       (1-e^{-2H})/2\le g+10^{-7}.
+~~~
+Its first $d$ powers are rationally independent, giving $d\ln2\le n(g+10^{-7})$. Also $H<1/125$, since $1-e^{-2/125}\ge 2/125-(2/125)^2/2>2(1/128+10^{-7})$. The unit is reciprocal by Smyth. A native zero would yield the above nontorsion $\gamma$ with degree at most $64$ and log measure at most $H$. Its degree is at least two since rational units are torsion. Voutier gives $\ln M(\gamma)>2/\ln^3(192)>1/125$. Thus the norm in (2) is nonzero. [Fixed-scale inverse and estimate for native support](../2026-12-15/a-short-relation-test-for-exponential-subset-growth-at-every-prime.md#a-common-integer-factor-for-short-modular-relations)
+
+The coefficient table above gives $\|\Phi_3\|_1<2^{73}$. For $S\le14n$ the first inequality of (2) would give
+~~~math
+    (\ln p)/n\ <\ 73(1/128+10^{-7})+14/125
+        \ <\ 11/16\ <\ (255/256)\ln2 .
+~~~
+This contradicts $\ln p>(n-1)\ln2$. For the original range of strides the bidegree gives $S\le4(|a|+|b|)\le8n$.
+
+### Both exponents on a power scale
+
+Fix the curve $F$ of (1) and $0<\delta<1/3$. There is a set of primes of relative density one on which all eligible $x$ satisfying $F(x^a,x^b)=0$ for some $1\le|a|,|b|\le p^\delta$ satisfy $g>t$, for some $t=t(F,\delta)>0$. As $\delta$ increases to $1/3$, one can take any fixed multiple strictly smaller than two of
+~~~math
+       \sqrt{(1-3\delta)\ln2\,\ln(1/(1-3\delta))}.
+~~~
+For a fixed $\delta$, the prime set and the chosen lower bound work simultaneously over the entire exponent box.
+
+Indeed, on the dyad $2^{n-1}<p\le X=2^n$ the inverse theorem gives a common list of marked polynomials for all eligible $x$ with $g\le t$. For sufficiently small fixed $t$, its size for large $n$ is at most
+~~~math
+      \exp\left[\left(\tfrac18+o_{t\downarrow0}(1)\right)
+                      nt^2/\ln(1/t)\right].
+~~~
+Each mark has degree at most $n$ and $H\le t+O(t^3)$. For sufficiently small $t$ depending on $F$, reciprocity and the bounded-degree norm argument above exclude native equalities for every exponent pair. For a fixed polynomial on this list choose one root $\alpha$. Every modular hit contributes a prime factor to the nonzero norm of $F(\alpha^a,\alpha^b)$, even when the choice of modular root varies. If $T=\lfloor X^\delta\rfloor$, the log of each norm is $O_F(n+T)$ uniformly and there are at most $4T^2$ pairs with nonzero exponents. Hence for each polynomial there are $O_F(T^2(n+T)/n)$ possible dyadic primes. Multiplication by the list bound gives $o(X/n)$ such primes whenever
+~~~math
+       (\tfrac18+o_{t\downarrow0}(1))t^2/\ln(1/t)
+                     <(1-3\delta)\ln2 .
+~~~
+Summing the exceptional prime counts by dyads proves the density assertion. Substitution of the stated square-root quantity times any constant below two verifies the inequality as $\delta\uparrow1/3$. [All-prime catalogue bound, equation (3)](../2026-12-15/how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md)
+
+More generally, let a list of exponent pairs be prescribed for each dyad. One can replace $T^2(n+T)$ in this proof by the sum of $n+S$ over its pairs, up to a constant depending on $F$. Thus a rectangle $|a|\le p^u$, $|b|\le p^v$ with $u,v>0$ suffices whenever $u+v+\max(u,v)<1$. A list of $O(T)$ pairs with strides at most $T=p^\delta$ suffices for every $\delta<1/2$. These bounds concern every multiplier meeting the prescribed curve. Whether the multipliers avoiding all the tested pairs have uniform positive ordinary growth remains open.

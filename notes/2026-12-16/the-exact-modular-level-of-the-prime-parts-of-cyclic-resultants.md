@@ -153,3 +153,49 @@ For $t\le J/2$ the sum $K_J(t)$ is at least $J^2/(2t)-J/2\ge J^2/(4t)$, by writi
 ~~~
 
 In particular any sequence with $d\to\infty$ and $M(P)\to1$ must have this sum of logarithms divided by levels tending to zero. A uniform positive lower bound for the sum would suffice for a positive gap. No such lower bound follows from the individual modular transformation laws.
+
+## Local ramification at the exact level and growth of ordinary subset sums
+
+The exact modular level constrains where the two-adic valuations can concentrate. It also gives a sufficient test for exponential growth at a prescribed prime-field multiplier using only a positive fraction of the degree. The criterion requires that this fraction have a common multiple of its local levels of size comparable to the degree.
+
+Group the places $v$ of $\mathbb Q(\alpha)$ above two by the multiplicative order $r$ of the residue of $\alpha$. Let $d_v=e_v f_v$ be the local degree, $d_r=\sum_{v:\,r_v=r}d_v$, and $m_r$ the number of places of that order. Define
+~~~math
+ h_r=\max\{j\ge0:b_{r2^j}\ne0\},\qquad L_r=r2^{h_r}.
+~~~
+The set in the maximum contains zero since $a_r>0$. The least level is the least common multiple of the $L_r$. The local valuation calculation above gives
+~~~math
+ a_{r2^s}=d_r\qquad(s\ge h_r).
+~~~
+Indeed these valuations receive contributions only from places of order $r$. Beyond $h_r$ their successive differences vanish and their eventual value is $d_r$.
+
+Take $k$ divisible by $L_r$ and put $b=v_2(k)$. Normalize $v(2)=1$. Then for **every** place of order $r$,
+~~~math
+ v(\alpha^k-1)\ge 2^{-D_r},\qquad
+ D_r=\min\left\{m_r-1,\ \max\left(0,1+\max_{v:\,r_v=r}v_2(e_v)-b\right)\right\}.
+ \tag{4}
+~~~
+In particular $\alpha^k-1$ is divisible by two in the local integer ring if its residue order occurs at just one place. The same conclusion holds throughout the class if $2^b$ divides none of its ramification indices.
+
+To prove (4), set $t_{v,i}=v(\alpha^{2^i k}-1)$ for $i\ge0$. The local increments at each step have the exact mean
+~~~math
+ \sum_{v:\,r_v=r}d_v(t_{v,i+1}-t_{v,i})=a_{r2^{b+i+1}}=d_r .
+~~~
+The odd factor of $k/(r2^b)$ leaves the valuations unchanged. Factoring the difference of squares shows that the increment is $t_{v,i}$ if $t_{v,i}<1$, is one if $t_{v,i}>1$, and is at least one if $t_{v,i}=1$. Suppose some $t_{v,0}<2^{-j}$ for $j\ge0$. For each $0\le i\le j$ this place has $t_{v,i}=2^it_{v,0}<1$. Equality of the mean forces another place of the **same** residue order to contribute an increment strictly exceeding one. There $t_{v',i}=1$. A given place reaches one at most once, so these $j+1$ places are distinct and differ from the original place. Moreover $2^{b+i}$ divides the ramification index of the place compensating at step $i$. Indeed to reach exactly one after $b+i$ squarings from $\alpha^r$, its starting valuation must be $2^{-(b+i)}$, since every earlier valuation is less than one and doubles. This lies in $e_{v'}^{-1}\mathbb Z$. Thus $m_r\ge j+2$ and $b+j\le\max_{v':\,r_{v'}=r}v_2(e_{v'})$. Choosing $j=D_r$ contradicts at least one inequality, proving (4).
+
+Here is an explicit improvement for $k=N_2(P)$. Put $\eta=d^{-1}\sum_r d_r2^{-D_r}$. Then
+~~~math
+ \frac{kH}{d}>\frac{(36+4\eta)\ln2-\ln12500}{44}.
+ \tag{5}
+~~~
+Use the degree-$44$ polynomial $F(T)=(T^2-1)^{16}(T^2+1)^4(5T^4+6T^2+5)$, whose circle supremum is strictly below $12500$. The first two factors at $\beta=\alpha^k$ give at least $32d+4d$ powers of two in the norm by the two exact-level readings at $2k$ and $4k$. The last factor at $\beta=1+y$ has expansion $16+32y+36y^2+20y^3+5y^4$, of valuation at least $4\min(1,v(y))$. Its roots have square $(-3\pm4i)/5$, so none is an algebraic integer. Apply (4) and take norms to get the stated lower bound by the maximum principle. [Auxiliary polynomial and circle bound](applying-auxiliary-polynomials-to-partial-residue-periods.md#the-dyadic-constant)
+
+If $k\le5d/2$ and $\eta\ge17/20$, (5) gives $M(P)>11763/10000$, as follows from $2^{197}10000^{550}>12500^5\,11763^{550}$. For example the fraction condition holds if at least seven tenths of the degree belongs to classes with a single place and each remaining class has at most two places. If $\eta=1$, the exclusion extends to $k\le51d/20$ by $2^{200}10000^{561}>12500^5\,11763^{561}$. Both cases exclude a first drop at every width for $d\ge20$. Arbitrary wild ramification is permitted in the single-place classes.
+
+For an estimate that works when the full level is large, take **any** positive $k$. Let $\delta=d^{-1}\sum_{r:L_r\mid k}d_r$. Given $0<\delta_0\le\delta$, fix an integer $J\ge2$ such that $\ln J/(J-1)\le\delta_0\ln2/2$. If $k\le A d$ for a fixed $A>0$, then
+~~~math
+ H\ge c,\qquad c=\frac{3\delta_0\ln2}{2A(J+1)}>0.
+ \tag{6}
+~~~
+For any $j\ge1$, the valuation of $R_{kj}$ contributed by one selected class is at least $d_r$: its last increment in the divisor sum equals $a_{r2^{v_2(kj)}}=d_r$. Thus the norm of $\prod_{j=1}^{J-1}(1-\alpha^{kj})^{J-j}$ is at least $2^{\delta dJ(J-1)/2}$. The Vandermonde circle bound used above gives the upper bound $J^{dJ/2}M(P)^{kJ(J^2-1)/6}$. Taking logarithms and dividing by $dJ(J-1)/2$ proves (6). In particular along any sequence with $H\to0$, the supremum of $\delta$ over all $k\le A d$ tends to zero for each fixed $A$.
+
+For the application in $\mathbb F_p$, put $n=\lceil\log_2p\rceil$, $s=\lfloor\log_2 n\rfloor$, and let $Y_j(x)$ count the distinct ordinary binary sums of the first $j$ powers of $x$. Assume $\operatorname{ord}_p(x)\ge n$ and $Y_s(x)\le e^{s/4}$. The short-prefix theorem supplies the nontorsion irreducible factor $P$ vanishing at $x$ modulo $p$ and gives $\ln Y_n(x)/n\ge(1-e^{-2H})/2$ at every sufficiently large prime under these hypotheses. Thus if its local levels satisfy the hypotheses of (6), the original multiplier has $Y_n(x)\ge\exp(n(1-e^{-2c})/2)$. Under either explicit exclusion following (5), the exponent in this last expression can instead be taken to be $(1-(10000/11763)^2)/2$. A uniform lower bound for the fraction of the marked degree captured at some $k=O(d)$ remains open. [Short-prefix theorem and native binary lower bound](the-first-drop-as-a-ratio-of-two-theta-coefficient-counts.md#what-a-short-binary-collision-supplies)
