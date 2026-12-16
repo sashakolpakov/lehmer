@@ -5,7 +5,7 @@ Let $p$ be prime, $x\in\mathbb F_p^\times$, and $S_w$ the subset sums of $1,x,\l
                          2w\log(4w)<\log p,\qquad w\ge2.                \tag{1}
 ~~~
 
-* At every sufficiently large width satisfying (1), the **exact maximum** component size over all multipliers is $\Psi((3^w-1)/2)$, where $\Psi(t)=\#\{2^i3^j\le t:i,j\ge0\}$. The only maximizing multipliers are $3,-3,3^{-1},-3^{-1}$ modulo $p$. Their full-width ordinary subsets have at least $\tfrac12p^{\log2/\log3}$ distinct sums.
+* At every sufficiently large width satisfying (1), the **exact maximum** component size over all multipliers is $\Psi((3^w-1)/2)$, where $\Psi(t)=\#\{2^i3^j\le t:i,j\ge0\}$. The only maximizing multipliers are $\pm3,\pm1/3$ modulo $p$. Among all remaining multipliers the exact maximum is $w(w+1)/2$, attained only at $\pm3/2,\pm2/3$. At all eight multipliers the full-width ordinary subsets have at least $\tfrac12p^{\log2/\log3}$ distinct sums.
 * Fix $\delta>0$. If a component has at least $\delta w^2$ vertices, then for all sufficiently large $w$ the multiplier is a reduction of a member of an explicitly bounded finite list of nontorsion algebraic numbers depending only on $\delta$. The fair binary sum at width $n$ has largest atom at most $e^{-c_\delta n}$, so $|S_n|\ge e^{c_\delta n}$. There is no condition on the multiplicative order.
 * A path $v,2v,\ldots,2^k v$ with $k\ge\delta w$ gives the same conclusions even if the entire component has only $k+1$ vertices.
 
@@ -78,6 +78,18 @@ At $3/2$, the $3$-adic valuation of a signed word is its least occupied index $l
 In particular $i_v+j_v\le w-1$, giving at most $w(w+1)/2$ distinct labels.
 
 At $x=3$ the signed ternary words give the full integer interval $[-L,L]$ for $L=(3^w-1)/2$. Condition (1) gives $4L<p$, so multiplication by two or three connects two points of the interval precisely when their integer values have that relation. Every nonzero component is thus indexed by a sign and the part $a$ of an absolute value coprime to six. It contains exactly the numbers of that sign with absolute value $a2^i3^j\le L$. Its maximum size is $\Psi(L)$, with leading term $(\log3)w^2/(2\log2)$. The strict coefficient gap proves the extremal assertion, including uniqueness up to the stated symmetries. Finally the first $\lfloor\log_3p\rfloor$ powers of three already have distinct ordinary binary subset sums as integers below $p$. Inverting the base reverses and scales the full list. Negating it complements the bits at odd positions and translates the law. This proves the claimed full-width support bound for all four.
+
+## The second largest value over multipliers
+
+At $x=3/2$, multiply the signed words by $2^{w-1}$. The resulting integer weights are $2^{w-1-k}3^k$ for $0\le k<w$. For each $m\ge0$, the signed sums of $2^m,2^{m-1}3,\ldots,3^m$ contain every integer $t$ with $|t|\le2^{m+1}-1$. At $m=0$ the assertion holds. For $m\ge1$, choose $\varepsilon\in\{-1,0,1\}$ so that $t-\varepsilon2^m$ is divisible by three. The quotient has absolute value at most $\lfloor(2^{m+1}-1+2^m)/3\rfloor=2^m-1$, so the induction hypothesis supplies its remaining digits.
+
+For $i,j\ge0$ with $i+j\le w-1$, take $m=w-1-i-j$ and use a representation of one from this construction. On the sites $j,\ldots,w-1-i$ it represents the integer $2^i3^j$ in the scaled word. These triangularly many integers are positive and distinct modulo $p$ by (1). Successive divisions by two or three inside the triangle connect them all to one. The valuation bound above is therefore attained, and the sign and inverse symmetries give the same result at all four indicated multipliers.
+
+To separate them from every other case, put $h=H/d$ for an irreducible factor of a doubling edge. For $d\ge3$ use $u=\tfrac12\log(4/3)$ in the preceding Jensen estimate to obtain $h\le\tfrac12\log(4/3)+(\log6)/3<0.75$. At $d=2$, write the factor as $aT^2+bT+c$ with $a,c\ne0$. Both end coefficients have magnitude at most three after trimming the edge polynomial. If both roots are inside the closed unit disk or both are outside the open disk, $M(P)\le3$. Otherwise the roots are real, and with $R>1$ the absolute value of the exterior root, $M(P)=|a|R$. Cauchy's bound on the edge polynomial gives $R\le1+3/|a|$, since its leading coefficient is an integer multiple of $a$. Reversing both polynomials gives $M(P)\le |c|+3$ as well. Hence $M(P)\le5$ unless $|a|=|c|=3$.
+
+In that remaining case $R\le2$ and the other root has absolute value $1/R$. For $ac>0$ we have $|b|=3(R+R^{-1})\le7.5$, so $|b|\le7$ and $M(P)\le(7+\sqrt{13})/2$. For $ac<0$, $|b|=3(R-R^{-1})\le4.5$ gives $|b|\le4$ and $M(P)\le2+\sqrt{13}$. Thus every nonlinear factor satisfies $h\le\tfrac12\log(2+\sqrt{13})<0.863<\sqrt{\log2\log3}$. The other rational cases have $h\le\log2$. By (2) and the estimate for $\Psi(K)$, both bounds give a leading coefficient strictly below $1/2$ in the component size, with a uniform $O(w\log(2w))$ remainder. Components without a doubling edge have size $O(w)$. This proves the claimed uniqueness for all sufficiently large $w$.
+
+Finally at $3/2$ let $m=\lfloor\log_3p\rfloor$. After multiplying the first $m$ binary weights by $2^{m-1}$ their total is $3^m-2^m<p$. Their distinct two-adic valuations distinguish all $2^m$ subset sums as integers. Conditioning on the remaining bits gives a largest full-width atom at most $2^{-m}$ and the stated support bound. The same holds under sign and inversion.
 
 ## When the component occupies a decreasing fraction
 
