@@ -12,7 +12,7 @@ Set $E_m(q)=\prod_{j=1}^m(1-q^j)$ and take the finite sum
  V_t=1+\sum_{\substack{1\le m<N_t\\a_m\ge\lambda_t}}E_m(\zeta_{N_t}).
 ~~~
 
-The original threshold product determines every coefficient used by this transform. Indeed for $F(q)=\prod_{m\in S}(1-q^m)$, put $b_k=-[q^k]qF'(q)/F(q)$. The logarithmic derivative gives $b_k=\sum_{m\mid k}m\mathbf1_S(m)$, so Möbius inversion recovers $\mathbf1_S(m)=m^{-1}\sum_{d\mid m}\mu(m/d)b_d$. This distinguishes the quantum modular transform from the original Euler product while retaining exactly its arithmetic data.
+The original threshold product determines every coefficient used by this transform. Indeed for $F(q)=\prod_{m\in S}(1-q^m)$, put $b_k=-[q^k]qF'(q)/F(q)$. The logarithmic derivative gives $b_k=\sum_{m\mid k}m\mathbf1_S(m)$, so Möbius inversion recovers $\mathbf1_S(m)=m^{-1}\sum_{d\mid m}\mu(m/d)b_d$. Thus the quantum modular transform retains exactly the decisions encoded in the Euler product. The raw integer series $\sum_{m\ge1}G_m q^m$ has a separate obstruction to being an integral-weight meromorphic modular form on a finite-index subgroup. [Obstruction for the raw scores](why-the-integer-score-series-has-no-meromorphic-modular-model.md)
 
 Define $B_T=\max_{T\le t<2T}N_t^{-1}\ln(1+|V_t|)$ for positive integer $T$. Then the limit exists at every fixed threshold:
 
