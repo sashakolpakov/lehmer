@@ -1,0 +1,83 @@
+# The exact modular level of the prime parts of cyclic resultants
+
+For a nontorsion algebraic unit $\alpha$ of degree $d$, let $P$ be its minimal polynomial, $H=\ln M(P)$, and $R_n=|\operatorname{Norm}(\alpha^n-1)|$. These positive integers measure the values at one of the polynomials obtained by raising the conjugates to the $n$th power. Fix a rational prime $\ell$. Form the generating function of their valuations
+
+~~~math
+ V(n)=v_\ell(R_n),\qquad A(q)=\prod_{n\ge1}(1-q^n)^{24V(n)},\qquad q=e^{2\pi i z}.
+~~~
+
+There is an integer $u$ such that $q^u A(q)/A(q^\ell)$ is a meromorphic modular form of weight $12d$. Its least level on a group $\Gamma_0(N)$ is an explicit integer $N_\ell(P)$. The form determines every $V(n)$, including those arising from high prime powers. At two its level satisfies
+
+~~~math
+                    N_2(P)\,H\ \ge\ \tfrac14 d\ln 5.                 \tag{1}
+~~~
+
+Consequently every competitor of degree $d\ge20$ with $N_2(P)\le 12d/5$ loses to the degree-ten benchmark at **every** Graeffe width. The minimum over the benchmark and any collection of these competitors has exactly the level-31 generating function described below. The level of the form of an arbitrary competitor can exceed this range.
+
+## The finite discriminant quotient
+
+Let $a_t=v_\ell(|\operatorname{Res}(P,\Phi_t)|)$, where $\Phi_t$ is the cyclotomic polynomial. Put $a_{t/\ell}=0$ for $\ell\nmid t$. Define
+
+~~~math
+ b_t=a_t-a_{t/\ell},\qquad
+ w(n)=V(n)-\mathbf1_{\ell\mid n}V(n/\ell)=\sum_{t\mid n}b_t .
+~~~
+
+Here and below the term multiplied by the indicator is taken as zero when $\ell\nmid n$. The divisor identity follows by factoring $X^n-1$. The integers $w(n)$ are nonnegative since $\alpha^{n/\ell}-1$ divides $\alpha^n-1$ in the ring of integers when $\ell\mid n$.
+
+Only finitely many $b_t$ are nonzero, and $\sum_t b_t=d$. To see this, for each prime ideal $\mathfrak p\mid\ell$ of $\mathbb Q(\alpha)$ let $r$ be the multiplicative order of the residue of $\alpha$, $e=v_{\mathfrak p}(\ell)$ its ramification index for the integer-normalized valuation, and $f$ its residue degree. Put $s_j=v_{\mathfrak p}(\alpha^{r\ell^j}-1)$ for $j\ge0$, with $s_{-1}=0$. The local valuation of $\alpha^n-1$ is zero unless $r\mid n$. At $n=r\ell^j v$ with $\ell\nmid v$ it equals $s_j$, by factoring the power difference. Thus this place contributes $f(s_j-s_{j-1})$ to $a_{r\ell^j}$ and zero at every other index, by uniqueness of divisor inversion.
+
+In the expansion of $(1+t)^\ell-1$ the end terms have valuations $e+s$ and $\ell s$ when $v_{\mathfrak p}(t)=s>0$. All intermediate terms have valuation greater than $e+s$. Hence $s_{j+1}=\ell s_j$ below $s_j=e/(\ell-1)$, $s_{j+1}=s_j+e$ above it, and at equality $s_{j+1}\ge\ell s_j$. Define $B$ to be the least nonnegative integer with $\ell^B>d/(\ell-1)$. Since $e\le d$ and $s_0\ge1$, we have $s_B>e/(\ell-1)$. For $j\ge B+1$ the contribution to $a_{r\ell^j}$ is exactly $fe$. Its successive differences telescope to $fe$. Summing over the places proves both assertions about $b_t$ and bounds its support by the indices $r\ell^j$ with $0\le j\le B+1$. This argument also gives $V(n)=O_{P,\ell}(1+\ln n)$, so the products converge for $|q|<1$.
+
+Write $\Delta(z)=q\prod_{k\ge1}(1-q^k)^{24}$. The divisor identity gives
+
+~~~math
+ u=\sum_t t b_t,\qquad
+ F_{\ell,P}(z)=q^u\frac{A(q)}{A(q^\ell)}
+       =\prod_t\Delta(tz)^{b_t},\qquad
+ N_\ell(P)=\operatorname{lcm}\{t:b_t\ne0\}.
+~~~
+
+This gives modularity on $\Gamma_0(N_\ell(P))$ and weight $12d$. Poles at cusps are allowed. The Euler exponents of $q^{-u}F_{\ell,P}$ uniquely recover $w(n)$ by successively removing the factor of smallest remaining degree. Then $V(n)=\sum_{j=0}^{v_\ell(n)}w(n/\ell^j)$. [Modular transformation of the discriminant via the eta function](https://dlmf.nist.gov/23.18.E5)
+
+To prove minimality, apply inversion at the cusp zero. Up to a nonzero constant the weight-$12d$ transform is $\prod_t\Delta(z/t)^{b_t}$. If the original form has level $L$ on $\Gamma_0(L)$, the logarithmic derivative of this transform has period $L$. Its summands are constant multiples of $(b_t/t) E_2(z/t)$, since the logarithmic derivative of $\Delta$ is $2\pi i E_2$. At the largest remaining $t$, the term of frequency $1/t$ is nonzero and comes only from that summand. Uniqueness of Fourier coefficients forces $t\mid L$. Subtract this periodic summand and proceed in decreasing order of $t$. Thus $N_\ell(P)\mid L$. This proof also applies if the proposed transformation has a constant multiplier.
+
+For example $T^2-T-1$ and $T^2-3T+1$ have the same reduction modulo two. With $\phi=(1+\sqrt5)/2$ their respective roots are $\phi$ and $\phi^2$. Two is inert, the residue order is three, and $\phi^3-1=2\phi$, $\phi^3+1=2(\phi+1)$. The two forms are $\Delta(3z)^2$ and $\Delta(3z)^4/\Delta(6z)^2$. Their respective levels are three and six. The difference records the extra power of two in $R_3$ for the second polynomial.
+
+## A level bound that excludes a first drop
+
+Write $N=N_\ell(P)$. At each multiple of $N$, the divisor formula gives $w(kN)=\sum_t b_t=d$. In particular $V(N)\ge d$. Since $R_N\le 2^d e^{NH}$, this already gives $NH\ge d\ln(\ell/2)$ at every odd prime.
+
+For $\ell=2$ we also have $V(2N)\ge2d$ and $V(4N)-V(2N)=d$. The two integers $U=R_{2N}$ and $W=R_{4N}/R_{2N}$ therefore satisfy $U\ge2^{2d}$ and $W\ge2^d$. The two-sign inequality gives
+
+~~~math
+ U^{2/d}+W^{2/d}\le4 e^{4NH/d}.
+~~~
+
+Indeed, take the conjugates raised to the power $2N$ and replace each exterior value $z$ by $1/\bar z$. The products of $|1-z|$ and $|1+z|$ on the resulting list are $U e^{-2NH}$ and $W e^{-2NH}$. Hölder's inequality and $|1-z|^2+|1+z|^2\le4$ in the closed disk give the bound. The left side is at least $20$, proving (1). [Earlier two-sign inequality](../2026-12-14/two-cyclic-resultants-bound-the-real-salem-pair.md) · [Earlier measure bound for a full return modulo two](../../research/lehmer-mahler-measure/ramification-weighted-residue-orders.md)
+
+Let $C_m(P)=2^d\|P^{[m]}\|_1$, where $P^{[m]}$ has the $m$th powers of the conjugates as its roots, with multiplicity. The usual coefficient estimates give $2^d e^{mH}\le C_m(P)\le 4^d e^{mH}$. Let $P_0$ be the degree-ten Lehmer polynomial and $\tau=M(P_0)<1.1763$. If $N_2(P)\le12d/5$, then $M(P)\ge5^{5/48}>1.1763$. For $d\ge20$ this gives $C_m(P)>C_m(P_0)$ at every positive $m$. For $d\ge20$ the same conclusion holds whenever $d\ln(\ell/2)>N_\ell(P)\ln\tau$ at one odd prime.
+
+For the minimum $G_m$ over $P_0$ together with these excluded competitors, let $c_j=(G_{64j^6}/1024)\bmod2$. Since $G_m=C_m(P_0)$, all the roots of $P_0$ modulo two having order 31 yields $c_j=\mathbf1_{31\nmid j}$. The product $q^{-5}\prod_{j\ge1}(1-q^j)^{4c_j}$ therefore equals $(\eta(z)/\eta(31z))^4$. With the minimum over **all** competitors the same conclusion would require control of those with larger levels at every prime. [Benchmark parity calculation and the unrestricted alternative](../2026-12-15/a-level-31-modular-unit-for-the-first-graeffe-drop.md)
+
+## Combining primes with different levels
+
+For $J\ge2$ define $K_J(t)=\sum_{1\le k<J,\ t\mid k}(J-k)$. For every $P$,
+
+~~~math
+ \frac{J(J^2-1)}6 H
+ \ \ge\ d\sum_{\ell}\ln\ell\sum_{i\ge0} K_J(\ell^i N_\ell(P))
+                 -\frac{dJ}{2}\ln J .                                \tag{2}
+~~~
+
+For $N_\ell(P)\mid k$, the reconstruction formula for $V(k)$ contains $1+v_\ell(k/N_\ell(P))$ summands equal to $d$. The remaining terms are nonnegative. Every contributing prime divides some $R_k$ with $k<J$, so the prime sums are finite. Apply these valuation bounds to $\prod_{k=1}^{J-1}R_k^{J-k}$. The polynomial $\prod_{k=1}^{J-1}(1-Z^k)^{J-k}$ has degree $J(J^2-1)/6$ and supremum at most $J^{J/2}$ on the unit circle, by the Vandermonde determinant on $1,Z,\ldots,Z^{J-1}$ and Hadamard's inequality. The maximum principle applied inside the circle and to the reversed polynomial outside gives (2) after taking its norm at $\alpha$. [Earlier Vandermonde estimate for residue kernels](../2026-12-15/a-measure-bound-from-two-coefficients-of-the-parity-kernel-form.md)
+
+For $t\le J/2$ the sum $K_J(t)$ is at least $J^2/(2t)-J/2\ge J^2/(4t)$, by writing $J/t$ as its integer and fractional parts. Taking $J=d\ge2$ in (2) gives
+
+~~~math
+ H\ \ge\ \frac{3d^2}{2(d^2-1)}
+ \left(\sum_{N_\ell(P)\le d/2}\frac{\ln\ell}{N_\ell(P)}
+                       -\frac{2\ln d}{d}\right).
+~~~
+
+In particular any sequence with $d\to\infty$ and $M(P)\to1$ must have this sum of logarithms divided by levels tending to zero. A uniform positive lower bound for the sum would suffice for a positive gap. No such lower bound follows from the individual modular transformation laws.
