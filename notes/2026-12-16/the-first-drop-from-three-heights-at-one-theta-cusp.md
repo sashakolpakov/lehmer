@@ -47,6 +47,12 @@ If a degree-$D$ polynomial attains $h$, then $0\le e_j\le2D\log2$. The dyadic su
 
 In particular the comparison in (1) can use the fixed space spanned by $E_2(z)$ and $E_2(2z)$. Their two leading coefficients at zero are respectively $(-1,6/\pi)$ and $(-1/4,3/\pi)$, which are linearly independent. Some element of this two-dimensional quasimodular space matches $F$ to $o(1/y)$ unconditionally. Matching to $O(1)$ along a sequence is equivalent to attainment. Matching to $O(y^{-1+\delta})$ for any $\delta>0$ suffices for a positive gap. An ordinary holomorphic weight-two modular form at a fixed congruence level has zero $1/y$ coefficient at this cusp, so (1) and (3) exclude that last approximation by such a form in every case.
 
+There is a two-cusp formula using the actual scores in which even the unknown leading coefficient $a$ disappears:
+~~~math
+ h=\frac{\pi}{64}\lim_{y\downarrow0}y\left(F(iy)-9\operatorname{Re}F(1/3+iy)\right).
+~~~
+In fact if $b/c$ is reduced and $c$ is odd, the two terms in (1) at this cusp are $a/(c^2y^2)-8h/(\pi y)$. To see this, use $E(z)=(-E_2(z)+3E_2(2z)-2E_2(4z))/24$. At $z=b/c+it$ the weight-two transformation gives $E_2(kz)=-1/(c^2 k^2 t^2)+6/(\pi kt)+O_c(t^{-2}e^{-\delta_c/t})$ for $k=1,2,4$, with $\delta_c>0$. Here oddness of $c$ keeps the reduced denominator equal to $c$. Thus $E(b/c+it)$ has leading term $1/(64c^2t^2)$ and exponentially small remainder at zero. The error after that subtraction is $O_c(t^{-2})$ at infinity. The estimates are uniform over the finitely many dyadic translates of $b/c$ modulo one. Splitting $g_j=64h2^j+e_j$ now gives the $o(1/y)$ remainder for the $e_j$ exactly as in (2), using absolute values. For the linear part, $L=(E_2(2z)-E_2(z))/24$ has $1/t$ coefficient $-1/(8\pi)$ at the same cusp. Setting $c=3$ cancels the two leading poles and gives the displayed formula. A strictly positive lower bound on the upper limit of the scaled difference would already prove a positive gap. [Quasimodular transformation](https://www.its.caltech.edu/~matilde/Zagier123ModularForms.pdf)
+
 ## How much of a first drop is visible at a finite height
 
 Put $A(t)=E(it)-4E(2it)$ and define
@@ -123,3 +129,41 @@ The constant in (8) is sharp for the theta identities and the stated lower bound
 For the second formula substitute the first into (6). When $t=2^{j+1}y$, one has $ym_j=32t$, $X_j=X+\log(32t)$, and the bilateral sum of $tA(t)$ equals $1/(8\pi)$. On $|\log(32t)|\le\sqrt X$ the slowly varying factors at $X_j$ and $X$ have ratio tending uniformly to one. Outside this window $t A(t)$ decays faster than any fixed power of $X^{-1}$ in the dyadic sum, while the ratio of the factors is $O(X^4)$ for all $j\ge0$. Finite changes of weights contribute exponentially little. With $c=9/4$ the limit equals the right side of (8), and the normalized comparison scores tend to zero. The model uses adjustable weights in the same modular forms. Beating its bound for the true minima requires information about the competing polynomials.
 
 The theta identities give the signs and the fraction of a possible drop visible at each height. The remaining arithmetic estimate for a positive gap is to bound the left side of (8) strictly below the stated constant on one ray. For the sharper degree-ten benchmark it suffices to bound $D(y)$ strictly below $56\log2$ in the limit inferior.
+
+## Recovering an individual loss from one ray
+
+There is a single sequence of real weights $U_k$ which recovers **every** loss $b_j=2g_j-g_{j+1}$ from the theta averages on the ray $y_j=2^{-j-1}/3$. Set $b_j=0$ for $j<0$, and use $x_j=D(y_j)$ at every integer $j$, including negative indices. Those negative samples are actual evaluations at large heights. For $j\ge0$ and every integer $L\ge0$ the reconstruction satisfies
+
+~~~math
+       b_j=\sum_{k\in\mathbb Z}U_k x_{j+k},\qquad
+       \left|b_j-\sum_{|k|\le L}U_k x_{j+k}\right|
+                   \le 140g_0\,2^{j-L/2}.                              \tag{9}
+~~~
+
+The infinite sum converges absolutely. The same weights give zero at the negative input indices. In particular, if the finite sum in (9) plus its error bound is less than $56\log2$, the benchmark still wins at $m_j$ and at every earlier dyadic width. This follows from the persistence estimate following (7).
+
+To construct the inverse put $t=1/3$ and $W_k=\Theta(2^{k+1}t)-\Theta(2^kt)=8A(2^kt)$. Then (6) gives $x_j=\sum_k W_k b_{j+k}$. The weights are positive, with $\sum W_k=1$ and $\sum 2^kW_k=1/(\pi t)=3/\pi$ by the bilateral identities above. The central weight satisfies $W_0>27/50$. Indeed for $v=e^{-2\pi/3}$ one has $3/25<v<1/8$. These rational bounds follow, for instance, by using $209/100<2\pi/3<21/10$, bounding the lower exponential by its degree-seven Taylor sum and the upper one by its degree-eight sum plus $(21/10)^9/[9!(1-21/100)]$. Alternating terms in the defining theta series now give
+
+~~~math
+        W_0\ge (1-2v^2)^4-(1-2v+2v^4)^4
+             >(31/32)^4-(1-6/25+1/2048)^4>27/50 .
+~~~
+
+Write $\|C\|_{1,\lambda}=\sum_k|C_k|\lambda^k$ for a two-sided kernel. Hölder's inequality gives $\|W\|_{1,\lambda}\le1$ at $1\le\lambda\le2$. Write $\delta_0$ for the unit mass at zero and $R=W-W_0\delta_0$. The following convolution series converges absolutely in each of those norms and defines the same coefficients in all of them:
+
+~~~math
+       U=\frac1{W_0}\sum_{n\ge0}(-R/W_0)^{*n},
+       \qquad U*W=\delta_0,\qquad
+       \|U\|_{1,\lambda}\le (2W_0-1)^{-1}<25/2 .
+~~~
+
+This follows by the geometric series since $\|R\|_{1,\lambda}\le1-W_0$. In particular the function $\sum_k W_k z^k$ has no zeros in $1\le |z|\le2$. The same inverse acts on sequences of norm $\|s\|_{\infty,\lambda}=\sup_j\lambda^{-j}|s_j|$, with error amplification below $25/2$. For the actual losses $0\le b_j\le 2g_j\le2^{j+1}g_0$ at $j\ge0$, so $\|x\|_{\infty,2}\le(3/\pi)\,2g_0$. These bounds justify associating the absolutely convergent sums in $U*W$ against $b$.
+
+For the finite window, $\sum_k4^k W_k=1/(8t^2)=9/8$. Indeed $A(s)=E(is)-4E(2is)$ telescopes after multiplication by $4^k$ at $s=2^kt$, and $s^2E(is)\to1/64$ at zero. By Hölder, $\|W\|_{1,2\sqrt2}\le\sqrt{(3/\pi)(9/8)}<17/16$. Thus the same inverse series converges there with norm at most $(2W_0-17/16)^{-1}<400/7$. Using the norm at one for the negative tail and at $2\sqrt2$ for the positive tail gives
+
+~~~math
+ \sum_{|k|>L}|U_k|2^k
+     \le (25/2)\,2^{-L}+(400/7)\,2^{-L/2}<70\,2^{-L/2}.
+~~~
+
+Multiplication by $2^j\|x\|_{\infty,2}$ proves (9). Thus a window with $L\ge2j+2\log_2(140g_0/\eta)$ determines the loss to absolute error at most $\eta$ from exact samples. Proving a suitable bound for those samples at unbounded widths still requires an arithmetic estimate.

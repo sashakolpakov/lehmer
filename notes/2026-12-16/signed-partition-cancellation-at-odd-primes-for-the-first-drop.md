@@ -118,3 +118,35 @@ If $h_*=0$, these finite thresholds occur at every $\lambda>0$ in the indicated 
 For the winning polynomial at $M$, $M>d\log2/\lambda$ and $H<\lambda$. Its degree tends to infinity since at bounded degree there are only finitely many monic integer polynomials of measure at most two, and a nontorsion unit has positive log measure. Louboutin's version of the Dobrowolski bound gives $H\ge(9/4-o(1))(\log\log d/\log d)^3$. Writing $v=\log d$, this gives first $v\gg\lambda^{-1/3}$ and then $v\ge((9/4)^{1/3}-o(1))\lambda^{-1/3}\log v$. Substituting $\log v\ge\frac13\log(1/\lambda)-O(1)$ proves the displayed inequality. [Smyth, §4.2, on Louboutin's asymptotic bound](https://arxiv.org/pdf/math/0701397#page=5)
 
 Consequently a **single polynomial exponent** $K<\infty$ for which $|u_n(\lambda_j)|\le C_j(1+n)^K$ along any sequence $\lambda_j\downarrow0$ would prove $h_*>0$. The same conclusion holds for exponents $K_j=o(\lambda_j^{-1/3}\log(1/\lambda_j))$. Constants $C_j$ may vary freely. A positive gap gives $|u_n(\lambda)|\le1$ at every sufficiently small threshold. Establishing the stated upper bound for the arithmetic selectors remains open.
+
+## A single parity on the gaps of the eta series
+
+Keep $0<\lambda\le\log2$, and put $F_\lambda=F_{2,S_\lambda}$. Write $q=e^{2\pi i z}$. If $h_*\ge\lambda$, then $q^{1/24}F_\lambda(q)=\eta(z)$ and **every** coefficient $u_{24k^2}(\lambda)$, $k\ge1$, is zero. Indeed $24n+1$ is a square at every generalized pentagonal exponent $n$. At $n=24k^2$ it lies strictly between $(24k)^2$ and $(24k+1)^2$. [Euler's pentagonal theorem](https://dlmf.nist.gov/27.14.E4)
+
+If $h_*<\lambda$, the parities of $u_{24k^2}(\lambda)$ have a **positive natural density of ones** as $k$ varies. More precisely let $S=S_\lambda$, $s=|S|$, and $M$ be its first missing positive odd index. The preceding score bounds give $1\in S$ and $S\subset[1,2M)$. Over $\mathbb F_2$ we have the exact identity
+~~~math
+ F_\lambda(q)=\frac{1}{P(q)},\qquad P(q)=\prod_{m\in S}(1-q^m).
+~~~
+For each odd $m$ the binary expansion of an integer gives $\prod_{j\ge0}(1+q^{2^j m})=(1-q^m)^{-1}$ in this field. The parity sequence is purely periodic from index zero with least period
+~~~math
+ T=2^{\lceil\log_2 s\rceil}\operatorname{lcm}_{m\in S}m .
+~~~
+Indeed a period $v$ requires $P\mid 1-q^v$, and this divisibility suffices since $(1-q^v)/P$ has degree less than $v$. All factors $1-q^m$ have simple roots in characteristic two as $m$ is odd. Their orders require the odd part of $v$ to be divisible by every $m$. The largest root multiplicity in $P$ is $s$, attained at $1$, giving exactly the indicated power of two. This is the odd-parts case of the classical minimum-period formula for restricted partitions. [Kwong's theorem, as stated in Theorem 2.1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/V27i2p58/pdf/#page=4)
+
+The constant coefficient is one. Thus every $k$ divisible by $T$ gives $u_{24k^2}(\lambda)$ odd. The sequence in $k$ is itself periodic, proving the density assertion. In fact, writing $L_j=\operatorname{lcm}(1,\ldots,j)$, **one predetermined coefficient per scale** suffices:
+~~~math
+ u_{24L_j^2}(\lambda)\bmod2=
+ \begin{cases}
+ 0 & h_*\ge\lambda,\quad j\ge1,\\
+ 1 & h_*<\lambda,\quad j\ge2M.
+ \end{cases}
+~~~
+For the second line, $s\le M$, so the required power of two is at most $2M$, and all odd factors $m$ are less than $2M$. Hence $T\mid L_j$ throughout this range. Infinitely many even readings at one fixed positive $\lambda$ would prove a positive gap. At $\lambda=\log\tau$, with $\tau$ the degree-ten benchmark, that same assertion would exclude a first drop. This criterion asks for parity and requires no upper bound on the sizes of the signed coefficients.
+
+The index can be reduced to at most $4L_j$ with one square test independent of the scores. Use $n_j=L_j$ if $24L_j+1$ is not a square and $n_j=4L_j$ otherwise. In the latter case $24L_j+1=a^2$ with $a>1$, so $24n_j+1=4a^2-3$ lies strictly between $(2a-1)^2$ and $(2a)^2$. Thus $n_j$ is always in a gap of the eta series and is divisible by $L_j$. The same zero and odd conclusions hold at $n_j$.
+
+There is also a finite certificate in both directions on these scales. An odd reading rules out $h_*\ge\lambda$. An even reading excludes a first missing index $M\le j/2$. If one has a whole coefficient prefix, its first parity disagreement with the eta product occurs exactly at $M$. Indeed their quotient over $\mathbb F_2$ is the product of $1+q^m$ over omitted odd indices, with first nonconstant term $q^M$.
+
+One may instead inspect a distant interval of consecutive coefficients without knowing the earlier ones. Write $a_v=v(3v-1)/2$ and $b_v=v(3v+1)/2$. In the eta case the $v-1$ intervening coefficients all vanish, since $a_v,b_v$ are consecutive generalized pentagonal numbers for $v\ge1$. In the finite case $D=\deg P=\sum_{m\in S}m\le M^2$ and there are never $D$ consecutive even coefficients. Otherwise the recurrence from $P F_\lambda=1$ propagates these zeros forward, contradicting periodicity and $u_0=1$. Thus an all-even gap $(a_v,b_v)$ certifies $M^2>v-1$ if a first omission exists. An upper bound for $M$ independent of the input has yet to be proved.
+
+For an unconditional modular instance one can restrict the score minimum to units whose splitting fields have solvable Galois group. The degree and height estimates in the linked proof give $\log M(\alpha)>10^{-152}$ for every such nontorsion unit. At $\lambda=10^{-152}$ the restricted product therefore equals $q^{-1/24}\eta(z)$ exactly, and the asserted vanishings hold in every degree. Removing the splitting-group hypothesis in this conclusion is open. [Explicit solvable height bound](the-proper-subfields-of-a-reciprocal-graeffe-winner.md)
