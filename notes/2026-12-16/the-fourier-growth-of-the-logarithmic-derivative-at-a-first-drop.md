@@ -182,3 +182,42 @@ is a positive rational number. Its growth satisfies the exact identity
 To verify the upper direction of the lower limit, fix $`0<\delta<(\ell-h)/2`$. At each sufficiently large dyadic width $`m=64\cdot2^j`$ choose $`D=\lfloor m(\ell-h-\delta)/\ell\rfloor`$. The uniform upper score estimate gives failure at $`m`$. At $`m/2`$ the lower score bound still gives $`\ln G_{D,m/2}\ge(m/2)\ell`$, so $`m`$ is the first failure. Letting $`\delta`$ decrease to zero and using the strict lower bound on $`m_D`$ just proved gives $`\liminf m_D/D=\ell/(\ell-h)`$. The Catalan bounds, or just the final term and the geometric upper bound, give $`\ln A_D=(m_D/64)\ln2+O(\ln m_D)`$. This proves the identity.
 
 Consequently a positive uniform gap is equivalent to a lower limit **strictly greater than one** in this last formula. The unconditional lower limit bound is one. The analytic evaluation takes place at the same regular elliptic fiber for every $`D`$, and each individual value uses a finite sum. The required uniform strict excess is open. [The two coordinates above the same elliptic invariant](the-nonarchimedean-zeros-of-the-level-eight-catalan-lift.md#two-coordinates-on-the-elliptic-fiber-with-lambda-equal-to-minus-eight)
+
+## Polynomial samples detect the first drop from below
+
+Let $P\in\mathbb Z[T]$ be nonconstant and eventually positive, with $P(0)=0$, and let $E$ be any set of positive integers of natural density one. At a finite first drop, write $R$ for the radius of $D$ and $m_1,\ldots,m_s$ for the multiplicities of the zeros of $\mathcal B$ on $|q|=R$. Then
+
+~~~math
+ \limsup_{k\to\infty,\ k\in E}\big(-R^{P(k)}b_{P(k)}\big)
+      =\sum_{l=1}^s m_l,\qquad
+ \limsup_{k\to\infty,\ k\in E}|b_{P(k)}|^{1/P(k)}=1/R.
+~~~
+
+In particular, the **one-sided square-coefficient bound** $b_{k^2}\ge-\exp((\pi^2/8)k^2)$ at all sufficiently large $k$ outside a set of natural density zero would prove benchmark optimality. A finite drop has $1/R>\exp(\pi^2/8)$ and gives negative coefficients violating this bound at a positive lower density of square indices $k$. The density here is measured in the sampling parameter $k$.
+
+To prove the limits, write the nearest zeros as $Re^{2\pi i\theta_l}$. The principal-part formula above gives $R^j b_j=-\sum_l m_l e^{-2\pi i j\theta_l}+O((R/R')^j)$ for some $R'>R$. Choose a rational basis $1,\beta_1,\ldots,\beta_h$ of the span over $\mathbb Q$ of $1,\theta_1,\ldots,\theta_s$. For some integer $d\ge1$, all $d\theta_l$ are integer combinations of this basis. On $k=du$, the polynomial $Q(u)=P(du)/d$ has integer coefficients. The vectors $(Q(u)\beta_j)_{j=1}^h$ are equidistributed modulo one, since every nontrivial integer character gives a polynomial with irrational leading coefficient. A small open box around zero therefore captures a positive lower density of all $k$, and makes all $P(k)\theta_l$ arbitrarily close to integers. If $h=0$, every multiple of $d$ already gives equality of the phases. Removing a zero-density set preserves positive lower density in either case. The positive multiplicities give the first displayed limit and hence the second. [Weyl, *Über die Gleichverteilung von Zahlen mod. Eins*](https://doi.org/10.1007/BF01475864)
+
+### The radius and natural boundary of the square series
+
+For the same set $E$, keep the original powers of the variable and form $F_E(t)=\sum_{k\in E} b_{k^2}t^{k^2}$. At a finite drop its radius is exactly $R$. Under persistence its radius is exactly one. In both cases every point on the circle of convergence is singular.
+
+For the persistent radius, reduce the formal series modulo two. Write $A(q)=\sum_{m\ge1}q^{m^2}$. The defining theta quotient gives $\bar V=A+A^2$, since its denominator after dividing the numerator by two is $\theta(z)\equiv1$. Therefore
+
+~~~math
+ q\bar V'=\sum_{m\ {\rm odd}}q^{m^2}=A+A^4=\bar V+\bar V^2,
+ \qquad \bar D=1+\bar V.
+~~~
+
+The formal division is valid because $V/q$ is a unit. Every positive square coefficient $b_{k^2}$ is odd, since a positive square cannot be twice a square. Analyticity of $D$ in the open unit disk gives the matching upper bound on coefficient growth. For the finite radius use the polynomial-sample theorem with $P(T)=T^2$. In either branch the increasing nonzero exponents $n_j$ of $F_E$ satisfy $n_j\ge j^2$. After rescaling to radius one, Fabry's gap theorem gives a natural boundary. The persistent conclusion even holds for every infinite $E$. [Formal theta reduction](a-level-eight-modular-function-for-the-dyadic-first-drop.md#a-fixed-modular-curve-and-two-cusp-values) · [Fabry's gap theorem](https://www.numdam.org/articles/10.24033/asens.431/)
+
+At finite $J$ the radial blow-up can also be computed at a dense set of angles. For a rational $u$ of denominator $d$ in lowest terms let $G(u)=d^{-1}\sum_{j=0}^{d-1}e^{2\pi i u j^2}$. At every $\theta\in\mathbb R/\mathbb Z$ one has
+
+~~~math
+ \lim_{y\downarrow0}\sqrt y\,F_E\!\left(R e^{-y+2\pi i\theta}\right)
+     =-\frac{\sqrt\pi}{2}
+          \sum_{l:\,\theta-\theta_l\in\mathbb Q/\mathbb Z}m_l G(\theta-\theta_l).
+~~~
+
+Indeed the sequence $e^{2\pi i u k^2}$ has mean $G(u)$ for rational $u$ by periodicity and zero mean otherwise by Weyl's theorem. Deleting a set of density zero leaves these means unchanged when deleted terms are replaced by zero. Partial summation gives the same means under Gaussian weights $e^{-y k^2}$ normalized by their sum, which is asymptotic to $\sqrt\pi/(2\sqrt y)$ by a Riemann sum. The error from the principal-part formula is bounded by a summable geometric Gaussian, so it disappears after multiplication by $\sqrt y$.
+
+To see where the limit is nonzero, choose one class of phases differing by rationals, written $\theta_l=\theta_0+c_l/d$. Average its weighted Gauss sum at angles $\theta_0+a/d$ over all $a\bmod d$. Only residues with $d\mid j^2$ survive, and each contributes the full positive multiplicity of the class. Thus at least one $a$ gives a nonzero limit. Adding $b/q$ to that angle, for any odd prime $q\nmid d$ and $1\le b<q$, multiplies the limit by $G(b/q)$ by the Chinese remainder theorem. This factor has modulus $q^{-1/2}$, as seen by squaring the absolute value and summing in the invertible coordinates $(j-k,j+k)$ modulo $q$. These angles are dense and give nonzero inverse-square-root radial asymptotics.
