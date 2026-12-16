@@ -50,6 +50,26 @@ Write the surviving algebra as $\mathbb Q[T]/(D_0)$ for a primitive divisor $D_0
 
 In the final quotient each binary word lies in the ball of radius $\sqrt t$ by its literal coefficient vector. The images of all the words of one residue belong to a single translate of the weakly stable earlier lattice. In rank $d\le b$, such a translate meets this ball in at most $\exp(O(d\ln(2+t/d)))$ points. For example, the Gaussian mass at scale one is bounded by $C_0^d$ by the reverse Minkowski bound. Poisson summation bounds a translated Gaussian by the centered one and increasing the scale to $s\ge1$ costs at most $s^d$. Choose $s=\max(1,\sqrt{t/d})$ and use $e^{\pi t/s^2}\le e^{\pi d}$ to count the ball. The bound increases on replacing $d$ by $b$. Finally evaluation at $\alpha$ factors through this quotient and can only reduce the number of values. This proves (2). If only words with at most $m$ occupied sites are considered, the radius becomes $\sqrt m$ and (2) improves to $\exp(Cb\ln(2+m/b))$ for the very same $P$. [Gaussian estimate, Corollary 4.4](https://arxiv.org/html/2610.29238v2#S4.SS4)
 
+## An all-width estimate for reciprocal factors and Salem reductions
+
+When the given relation is itself a primitive irreducible polynomial $P$ of degree $d$, the determinant threshold (1) can be removed entirely. For $t\ge d$ put $D=\sqrt{\Delta_{t-1}(P)}$. Among length-$t$ words with at most $m$ occupied sites, the number of distinct values at a root of $P$ above any one modular residue is at most
+
+~~~math
+            \max(1,D/p)\exp\!\big(Cd\ln(2+m/d)\big).                    \tag{5}
+~~~
+
+Indeed take the minimizing sublattice in the earlier space before removing any ideal. Its shifted span is already the full field. The exterior-volume argument gives $p/D\le\lambda^d$ even when $\lambda\ge1$ or $D>p$. With $a=\max(1,(D/p)^{1/d})$ the lattice $aL_t$ is therefore weakly stable. Use the ball of radius $a\sqrt m$ and the Gaussian at scale $a\max(1,\sqrt{m/d})$. The increase in centered Gaussian mass from scale one costs at most this scale to the power $d$ by Poisson summation. This produces the single factor $a^d=\max(1,D/p)$ in (5).
+
+One consequence uses just $M=M(P)$ and the polynomial discriminant. Write $\operatorname{rd}(P)=|\operatorname{disc} P|^{1/d}$ and $u=t+d-1$. Then
+
+~~~math
+         D\ \le\ M^{u-1}\big(u/\operatorname{rd}(P)\big)^{d/2}.
+~~~
+
+For the normalization with nonmonic $P$, let $A$ be its absolute leading coefficient, and let $V$ be the $d$ by $u$ matrix of evaluation at the distinct roots, with columns their powers from $0$ to $u-1$. Its complementary maximal minors agree up to signs and a scalar with those of the $u$ by $t-1$ matrix of coefficient shifts of $P$, by orthogonality under the bilinear pairing. The scalar in the direction from evaluation minors to shift minors has magnitude $A^{t-1}/|\det V_0|$, where $V_0$ is the Vandermonde block of the first $d$ columns. This follows by looking at those columns and the complementary triangular block. Now $|\det V_0|=\sqrt{|\operatorname{disc}P|}/A^{d-1}$. Apply Cauchy–Binet and bound each row norm of $V$ at a root $\alpha_i$ by $\sqrt{u}\max(1,|\alpha_i|)^{u-1}$. The powers of $A$ cancel, giving the inequality also at $t=d$.
+
+In particular take any varying sequence of such $P$, including reciprocal polynomials and Salem polynomials, with $d=o(n)$, $M(P)\le2$, and $\operatorname{rd}(P)\ge c d$ for fixed $c>0$. At every scalar root modulo $p$, each residue contains at most $\exp(O_c(d\ln(2+n/d)))=\exp(o(n))$ different length-$n$ sums from the number field. Indeed $M^{u-1}/p\le 2^{O(d)}$ by $2^{n-1}\le p$. Thus modular reduction preserves the normalized logarithm of support and of peak probability up to $o(1)$, uniformly over these roots. This comparison still requires an independent lower bound for the number of algebraic sums to give a positive growth rate.
+
 ## An ordinary pair-sum equality bounds every endpoint probability
 
 Let $\theta>1$ be the real root of $T^3-T-1$, and put
@@ -88,6 +108,32 @@ The relation follows by multiplying the cubic by $T-1$. The polynomial is irredu
 A nonzero native difference has integral norm of magnitude $O(\theta^n)$ by the same three conjugate bounds, strictly less than $p$ for all sufficiently large $p$. It cannot vanish at $x$, so reduction preserves the entire native partition at this width. The same norm bound for $\theta^h-1$ excludes order $h\le n$. There are even a positive proportion of primes on which such a root exists and has order exceeding $(\ln p)^2$. Completely split primes for the cubic have positive density. Among primes up to $X$ the presence of a scalar root of order at most $(\ln X)^2$ requires divisibility of $\prod_{h\le(\ln X)^2}|N(\theta^h-1)|$, whose logarithm is $O((\ln X)^4)$. This removes a zero-density set. [Split primes and reduction of multiplicative orders](https://arxiv.org/pdf/1810.13363#page=4)
 
 Consequently the uniform exponent for the **support** in the short pair-sum class, measured as $\ln Y_n/\ln p$, is at least $\kappa/\ln2=0.337588\ldots$ in the lower limit and at most $\ln\theta/\ln2=0.40568\ldots$. The upper endpoint here describes the support of the cubic example. It does not determine the optimal exponent for the whole class.
+
+### Relations forced at orders above the square root
+
+The bound in terms of the factor degree also applies to pair equalities far outside the original word. At sufficiently large primes let $L$ be any integer with $2\sqrt p\le L\le\operatorname{ord}_p(x)$. Then **at least $cL^3/p$ distinct monic irreducible polynomials** have all of the following properties, for an absolute $c>0$:
+
+* They vanish at $x$ modulo $p$, define nonreciprocal algebraic units, and have measure at most two.
+* Each divides the polynomial of a nontrivial pair equality among the first $L$ powers whose common residue is nonzero. In particular each has degree below $L$.
+* For each fixed $\delta>0$, if $\ln Y_n(x)\le(\kappa-\delta)n$, **every** marked factor from these equalities has degree at least $c_\delta n$ for all sufficiently large $p$.
+
+Indeed the $L$ powers are distinct. Use only pairs of different sites. Among their $\binom L2$ unordered pairs at most $L/2$ have sum zero, since antipodes are disjoint pairs. The number $N'$ retained is at least $3L^2/8$ for $L\ge8$. Cauchy–Schwarz gives at least $(N'^2/(p-1)-N')/2\gg L^4/p$ unordered collisions of distinct pairs, since $N'\ge3p/2$. Each equality has four distinct sites. Its trimmed polynomial has unit extreme coefficients and coefficient norm two. The earlier reciprocal-factor argument excludes nontorsion reciprocal roots. A cyclotomic factor vanishing at $x$ would give coincident cross-pair sites or a zero pair sum also at $x$, by reducing the identities among the roots of unity. Thus every such polynomial has a marked nonreciprocal unit factor and all have measure at most two.
+
+Fix a nonreciprocal factor and one root $\alpha$, which is nontorsion. The equality at $\alpha$ gives
+
+~~~math
+               \alpha^{i-\ell}+\alpha^{j-\ell}-\alpha^{k-\ell}=1 .
+~~~
+
+Its solutions here are nondegenerate. Cancellation of two of the displayed terms would identify cross-pair exponents or give antipodal powers of a nontorsion number. The three displayed coordinates lie in the multiplicative group $\langle\alpha\rangle^3$, of rank three. The uniform unit-equation theorem bounds the number of such triples of differences by an absolute constant, and each has at most $L$ choices of $\ell$. So one irreducible factor accounts for $O(L)$ collisions, proving the distinct-factor count. [Evertse, Schlickewei and Schmidt, Theorem 1.1](https://annals.math.princeton.edu/2002/155-3/p04)
+
+For the last assertion use the mixed-conjugate bound for each such factor of degree $d$, with $J=4$, the entire width $n$, and the bounded prefactor as above. The argument gives
+
+~~~math
+      \ln Y_n(x)\ge \kappa n-\ln4-Cd\ln(2+4\sqrt{n/d}).
+~~~
+
+The last term divided by $n$ tends to zero with $d/n$, uniformly in the exponent span of the relation. This proves the claimed degree floor. For example, at orders at least $\lceil2\sqrt p\rceil$, an exponent below $\kappa-\delta$ forces $\gg\sqrt p$ different marked factors in this linear lower degree range and below $\lceil2\sqrt p\rceil$. Whether this many large-degree factors can coexist with arbitrarily slow growth of the original subset sums remains open.
 
 ## Other short sparse relations
 
