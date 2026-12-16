@@ -62,3 +62,14 @@ To prove (3), write $v(X)=\min_{1\le m\le 3X,\,m\ {\rm odd}}a_m$. An index $m\le
                          \le3\log(a_1/v(X)).
 ~~~
 At each width $j\le3X$ a winner has degree $d\le ja_1/\log2$. The effective degree bound for the Mahler measure of a nontorsion unit then gives $v(X)\gg(\log(2X))^{-3}$, with bounded degrees absorbed by finiteness. Consequently the partial sum is $O(\log\log X)$. For the tail, testing the winner at $3m$ also at $m$ gives $a_m\le6a_{3m}$, so $b_m\le\log6$. Integrating each exponential from $1/X$ gives at most $e^{-3m/X}$ times its integral from zero. The terms with $m>X$ therefore contribute $O(\sum_{m>X}e^{-3m/X}/m)=O(1)$. This gives (3). In the variable $u=\log\log(1/t)$ the accumulated mass through $u$ is $O(1+u)$, so integration by parts proves the weighted estimate. [Voutier's effective lower bound](https://arxiv.org/abs/1211.3110)
+
+The cutoff integral also measures the size of the individual score at width $X$. For integers $X\ge8$ one has
+~~~math
+ \int_{1/X}^\infty H(t)\,dt
+   =\frac{16}{9}\zeta(2)\sum_{m\le X,\,m\ {\rm odd}}\frac{b_m}{m}+O(1),
+ \qquad
+ \frac1{10}\log^+\frac{a_1}{8a_X}
+ \le\sum_{m\le X,\,m\ {\rm odd}}\frac{b_m}{m}
+ \le3\log\frac{6a_1}{a_X},
+~~~
+where $\log^+ x=\max(0,\log x)$. For the first assertion, the tail above $X$ was just bounded. Below $X$ the integral loses a factor $1-e^{-3\cdot 2^jkm/X}$ from each full summand. With $b_m\le\log6$ and $A=3\cdot2^jk$, splitting at $m=X/A$ gives $\sum_{m\le X}(1-e^{-Am/X})/m\ll1+\log A$. Its sum against $2^{-j}k^{-2}$ converges. For the lower bound choose an odd $j\in[X/4,X/2]$. Testing the winner at $X$ gives $a_j\le8a_X$. At every $a_j<\lambda\le a_1$ the first omission is at most $j$, so all terminal indices are below $2j\le X$ and contribute to the partial sum. For the upper bound, testing a winner at each $m\le3X$ gives $a_X\le6a_m$. Thus $v(X)\ge a_X/6$ in the preceding estimate. All error constants are absolute.
