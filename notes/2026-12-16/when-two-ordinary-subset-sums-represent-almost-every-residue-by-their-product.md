@@ -115,6 +115,41 @@ If $\ln Y=o(n)$, then $H\to0$ and $\ln Y/(nH)\to1$ by the native lower bound and
 
 There is a probability version on the same primes. Take each factor independently either uniformly from $S$ or by fair independent bits conditional on a nonzero endpoint. At $k=\lceil R\rceil$ the largest probability of an individual product is $p^{-1+o(1)}$ for either law. In the uniform case divide the preceding representation bound by $|S|^k$. In the fair case the native largest-atom theorem bounds every unconditioned endpoint mass, including zero, by $e^{-nJ(H)}$. Exact transfer holds at width $n$, so conditioning inflates masses by at most $(1-e^{-nJ(H)})^{-1}$. Each tuple has mass at most $p^{-1+o(1)}$ and each residue has only $p^{o(1)}$ tuples. The field size gives the reverse bound on the largest probability. For larger numbers of factors multiplicative convolution cannot increase it. [Native largest-atom theorem](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber)
 
+## Multiplicative orders and discrete logarithms at the original width
+
+Write $Y=|S_n(x)|$ and $g=(\ln Y)/n$. Fix $0\le u<\eta\le1$. At every sufficiently large prime satisfying the two initial hypotheses, choose any $a\in S_n(x)\cup\{0\}$ and put $D_a=(S_n(x)-a)\setminus\{0\}$. Either of the following conditions implies
+~~~math
+                  g\ge \frac{1-u/\eta}{2(1+\ln2)}-o(1).
+~~~
+
+* At least $Y^\eta$ elements of $D_a$ have multiplicative order at most $p^u$.
+* At least $Y^\eta$ elements of $D_a$ belong to one multiplicative coset progression of bounded rank and size at most $p^u$.
+
+The second test includes an interval of discrete logarithms in any chosen primitive base. A multiplicative coset progression of rank $j$ is a coset of a subgroup times $j$ finite geometric progressions. Its size counts distinct elements. The center, subgroup and progression may all depend on $p,x$. The error tends to zero uniformly for fixed $u,\eta$ and rank bound. Earlier estimates for small orders of fair binary words hold on density-one sets of primes, including results for arbitrary additive centers. Here the test counts distinct endpoints and applies at every sufficiently large filtered prime. [Earlier order estimate](../2026-12-15/multiplicative-orders-of-almost-all-ordinary-subset-sums.md) · [Earlier translated progressions](../2026-12-15/binary-subset-sums-in-multiplicative-progressions-from-two-translated-words.md)
+
+To prove the bound, take $k=\lfloor Q/((n-1)H)\rfloor$. The estimate for prescribed products above applies to $D_a$ with the same error. Indeed $a$ has a native binary lift, so every element of $D_a$ lifts to a nonzero signed word with coefficients of absolute value at most one. These lifts lie in the very same box of radii $n\max(1,|\sigma\alpha|)^{n-1}$ as the ordinary endpoints. The norm, divisor, generator and reduction estimates apply verbatim to this set of lifts. In particular every ordered $l$-fold product, $1\le l\le k$, has at most $\exp(O(l\ln Y\,\ln(2k)/\ln n))$ representations of any prescribed nonzero value.
+
+Let $M$ elements belong to a progression $P$ from the second test. Products of $k$ elements of $P$ occupy at most $k^j |P|$ residues. In each exponent coordinate the enlarged interval is covered by at most $k$ translates of the original one, even if the progression has several representations. Counting the $M^k$ ordered products gives
+~~~math
+        \frac{\ln M}{\ln Y}
+          \le \frac{uQ}{k\ln Y}
+                   +O\!\left(\frac{\ln(2k)}{\ln n}
+                             +\frac{j\ln(2k)}{k\ln Y}\right).
+~~~
+For the order test take the union of the subgroups of size at most $p^u$. The number of such subgroups is at most $\tau(p-1)=\exp(O(n/\ln n))=Y^{o(1)}$. Indeed prime divisors through $\sqrt n$ cost $O(\sqrt n\ln n)$ in the logarithm of the divisor count, and larger prime divisors have total multiplicity $O(n/\ln n)$. Here $\ln Y\gg n/(\ln(3b))^3$ by the native estimate. Applying the progression bound to the most occupied subgroup therefore costs $o(1)$ in the normalized logarithm.
+
+We have $Q>(n-1)\ln2$, $\ln(2k)=o(\ln n)$ and $g\ge J(H)\ge H(1-H)$. Consequently $Q/(k\ln Y)\le[(1-H)(1-H/\ln2)]^{-1}$. Under either test this gives $\eta(1-H)(1-H/\ln2)\le u+o(1)$. Expand the product and use $g\ge H/(2\ln2)$ to obtain the stated lower bound.
+
+There is also a conclusion along **every** filtered sequence with $g\to0$. For $0\le u<1$, $0<\delta<(1-u)/2$ and any positive integer $h=o(Q/\ln Y)$, the set $D_a$ contains a subset $B$ of size at least $Y^{(1-u)/2-\delta}$ such that **every nonempty signed product of at most $h$ distinct elements of $B$ has order greater than $p^u$**. In particular different subsets of $B$ of size at most $\lfloor h/2\rfloor$ have different products modulo every subgroup of size at most $p^u$.
+
+Indeed $k\ln Y\sim Q$ on this sequence. For $1\le r\le h$, let $v$ be the probability that the product of $r$ independent uniform elements of $D_a$ lies in a specified coset $zG$, $|G|\le p^u$. Take $q=\lfloor k/r\rfloor$ independent copies. All their products lying in $zG$ forces the combined product to lie in $z^qG$. Since $|D_a|=Y-1$ and $rq/k\to1$ uniformly, the prescribed-product bound gives
+~~~math
+       v^q\le \frac{p^u\exp(O(rq\ln Y\,\ln(2k)/\ln n))}
+                           {(Y-1)^{rq}},
+       \qquad v\le Y^{-r(1-u-o(1))}.
+~~~
+Now draw $\lceil Y^{(1-u)/2-\delta}\rceil$ independent labels uniformly from $D_a$. Their probability of any duplicate is $O(Y^{-u-2\delta})$. For any $l$ distinct label indices and any prescribed signs, condition on the smaller sign class and invert the product if necessary. Membership in $G$ requires the product of at least $l/2$ independent remaining labels to lie in one coset. There are at most $Y^{o(1)}$ subgroups to test. Summing the failure probabilities over signs, index choices and $1\le l\le h$ gives at most $Y^{o(1)}\sum_{l=1}^h Y^{-l(\delta-o(1))}=o(1)$. One draw therefore gives the required subset. The order and progression tests leave open whether some such concentration is forced at the multipliers of smallest growth.
+
 ## Almost every residue above the cardinality threshold
 
 On $X=2^{n-1}<p<2X$ consider the finite catalogue of possible $P$. There are at most $b3^b$ choices of marked factors of signed relations of width $b$. For each such nontorsion $P$ of the stated height, each $q\in\{1,b\}$ and width $m\le n^2$ with $mH\le0.8\ln X$, form the native distribution $\nu$ of the product of two independent uniform elements of $A$. Its squared mass is $E_\times(A)/N^4$. The order $\mathbb Z[\alpha]$ has absolute discriminant at most $d^d e^{2(d-1)H}$ by the conjugate Vandermonde determinant and Hadamard's inequality. For each ring homomorphism $\varphi:\mathbb Z[\alpha]\to\mathbb F_p$ let $\nu_\varphi$ be the reduced law and let $u_p$ be uniform on the field. The rectangular number-field large sieve and additive Parseval give
