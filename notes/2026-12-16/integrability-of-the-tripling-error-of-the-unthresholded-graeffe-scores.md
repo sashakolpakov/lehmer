@@ -73,3 +73,31 @@ The cutoff integral also measures the size of the individual score at width $X$.
  \le3\log\frac{6a_1}{a_X},
 ~~~
 where $\log^+ x=\max(0,\log x)$. For the first assertion, the tail above $X$ was just bounded. Below $X$ the integral loses a factor $1-e^{-3\cdot 2^jkm/X}$ from each full summand. With $b_m\le\log6$ and $A=3\cdot2^jk$, splitting at $m=X/A$ gives $\sum_{m\le X}(1-e^{-Am/X})/m\ll1+\log A$. Its sum against $2^{-j}k^{-2}$ converges. For the lower bound choose an odd $j\in[X/4,X/2]$. Testing the winner at $X$ gives $a_j\le8a_X$. At every $a_j<\lambda\le a_1$ the first omission is at most $j$, so all terminal indices are below $2j\le X$ and contribute to the partial sum. For the upper bound, testing a winner at each $m\le3X$ gives $a_X\le6a_m$. Thus $v(X)\ge a_X/6$ in the preceding estimate. All error constants are absolute.
+
+## The critical weight on prime widths
+
+The part of $V$ supported on odd primes converges unconditionally, even though the primes have divergent reciprocal sum. More precisely, with $b_m=\log(a_m/a_{3m})$ as above,
+
+~~~math
+ \sum_{p>2\ {\rm prime}}\frac{(\log p)^\theta}{p}\,b_p<\infty
+ \quad\text{for every fixed }\theta<1,\qquad
+ \sum_{p>2\ {\rm prime}}\frac{\log p}{p}\,b_p<\infty
+ \quad\Longleftrightarrow\quad h>0.
+~~~
+
+In a finite threshold set, every odd integer in $[2M/3,M)$ is terminal. It is selected and its triple is at least $2M$. Every terminal lies in $[M/3,2M)$. The layer integral for the prime sum therefore has integrand at most $O_\theta((\log M)^{\theta-1})$ by the prime number theorem. For $\theta=1$ and $M\to\infty$ its lower and upper bounds sharpen to $\log(3/2)+o(1)$ and $\log6+o(1)$, respectively, by partial summation of $\sum_{p\le x}\log p\sim x$. If $h>0$ the bounded integrand is integrated over a finite logarithmic interval. If $h=0$, small positive $\lambda$ give $M\to\infty$ and the lower bound at $\theta=1$ forces divergence. For $\theta<1$, the winner at $M$ has log measure $J<\lambda$ and degree $d<M\lambda/\log2$. Voutier's bound $J\gg(\log(2d))^{-3}$ yields $\log M\gg\lambda^{-1/3}$ at small $\lambda$. The upper bound is then $O_\theta(\lambda^{(1-\theta)/3})$, integrable against $d\lambda/\lambda$. [Prime number theorem](https://dlmf.nist.gov/25.16) · [Voutier's bound](https://arxiv.org/abs/1211.3110)
+
+In fact the unweighted subseries $\sum b_m/m$ is finite over odd $m$ having at most $K$ distinct prime factors for every fixed $K$. The Hardy–Ramanujan inequality bounds their number in $[M/3,2M)$ by $O_K(M(1+\log\log M)^{K-1}/\log M)$ for $K\ge1$ and large $M$. Thus the layer integrand is $O_K((\log M)^{-1/2})$, again integrable down to zero. This includes prime powers of arbitrary exponent. [Hardy and Ramanujan, Lemma B](https://ramanujan.sirinudi.org/Volumes/published/ram35.html)
+
+## One specified prime per geometric interval
+
+Let $p_j$ be the least odd prime at least $(4/3)^j$, $j\ge1$. Then
+
+~~~math
+       \sum_{j\ge1}\log\frac{a_{p_j}}{a_{3p_j}}<\infty
+       \quad\Longleftrightarrow\quad h>0 .
+~~~
+
+The prime number theorem gives $p_j/(4/3)^j\to1$. Successive ratios eventually lie strictly between a fixed number greater than one and $3/2$. For every sufficiently large first omission $M$, the last sampled prime below $M$ therefore belongs to $[2M/3,M)$. At least one sampled prime contributes to the layer integral, and the number in the entire possible interval $[M/3,2M)$ is bounded by an absolute constant. Finite initial repetitions have no effect on convergence. The same integration in $\lambda$ proves the assertion. Thus convergence on this fixed prime sequence alone would give a positive gap.
+
+For a dyadic sequence, take instead $q_j$ to be the least odd prime at least $2^j$ and use the errors $\log(a_{q_j}/a_{5q_j})$. Their sum is finite exactly when $h>0$. Indeed $a_{5m}\le a_m$ by root rotation, and the mandatory and possible intervals for the last selected odd terms under multiplication by five are $[2M/5,M)$ and $[M/5,2M)$. The limiting successive ratio of the $q_j$ is $2<5/2$, so the same argument applies.
