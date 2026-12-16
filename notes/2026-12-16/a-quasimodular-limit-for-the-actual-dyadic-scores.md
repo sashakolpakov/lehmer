@@ -131,3 +131,60 @@ It follows that if $2^{-j}a_j\to b$, then $N d_N(A)\to |b|/16$. For $b\ne0$ and 
 For $F$ the scaled best error actually decreases to the limit, since $Nd_N(F)=4\sum_{k\ge1}2^{-k}g_{J+k}/(64\cdot2^{J+k})$. A first drop forces $h<\ln\tau$ by the first-drop theorem. Thus (4) gives an error asymptotic to $4(\ln\tau-h)/N$ in that case. At the benchmark the preceding section gives the stronger $O(N^{-2})$ error.
 
 In particular an independent estimate $d_N(R)=o(1/N)$ along any unbounded dyadic subsequence would prove benchmark optimality. A positive lower bound on $Nd_N(F)$ at unbounded levels would prove a positive gap. The exact projection shows where either proof must use the arithmetic of the scores. At every finite level the optimal error comes entirely from the coefficients beyond the truncation. A bound resolving either alternative remains open.
+
+## The boundary of the Dirichlet series at a nonreal point
+
+Let $a_j=g_j/(64\cdot2^j)$ and let $w_j=a_{j-1}-a_j>0$ for $j\ge1$. Form the ordinary Dirichlet series of the Fourier coefficients of the completion $F$ defined above. Its values on a single vertical line detect both a positive gap and a first drop. Write
+~~~math
+ \mathcal L(s)=\sum_{n\ge1}\frac{[q^n]F}{n^s},\qquad
+ K(s)=\zeta(s)\zeta(s-1)(1-2^{-s}),\qquad
+ s_k=1+\frac{2\pi i k}{\ln2}\quad(k\in\mathbb Z\setminus\{0\}).
+~~~
+Then the limit from the right at each such point is
+~~~math
+ \lim_{\delta\downarrow0}\mathcal L(s_k+\delta)
+        =32\,h\,\zeta(s_k)\zeta(s_k-1).
+~~~
+Both zeta factors are nonzero. In particular the value measures the actual infimum $h$. It is zero exactly in the gapless case, and equals the same expression with $h=\ln M(P_0)$ exactly when the degree-ten benchmark persists. [Zeta zeros on the boundary lines](https://dlmf.nist.gov/25.10#i) · [First-drop equivalence](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-strict-decrease-below-the-benchmark-is-permanent)
+
+In fact for $\Re s>2$ absolute convergence and the divisor sum on odd Fourier indices give
+~~~math
+       \mathcal L(s)=64K(s)A(2^{1-s}),\qquad
+       A(z)=(1-z)\sum_{j\ge0}a_jz^j
+           =a_0-\sum_{j\ge1}w_jz^j .
+~~~
+The two Euler factors removed from $\zeta(s)\zeta(s-1)$ to sum over odd indices are $1-2^{-s}$ and $1-2^{1-s}$. This identity continues the Dirichlet series meromorphically to $\Re s>1$. Since $\sum_{j\ge1}w_j=a_0-h$, the last series for $A$ converges absolutely and uniformly on the closed unit disk. In particular $A(1)=h$. At $s_k$ the factor $1-2^{-s_k}$ equals $1/2$, which proves the limit. The normalized boundary value satisfies
+~~~math
+ \Re A(e^{i\theta})
+    =h+\sum_{j\ge1}w_j(1-\cos j\theta)
+    \ge h+w_1(1-\cos\theta).
+~~~
+Thus the minimum is strict away from $\theta=0$ modulo $2\pi$. The normalized trace is continuous even where $K$ is singular. The formula at each nonreal $s_k$ also holds under unrestricted approach from the open half-plane. [Dirichlet series and Euler products](https://dlmf.nist.gov/27.4)
+
+There is a test that only measures regularity of the boundary trace. Fix any $k\ne0$ and read
+~~~math
+ B(\theta)=\Re A(e^{i\theta})
+   =\Re\frac{\mathcal L(s_k-i\theta/\ln2)}
+                    {64K(s_k-i\theta/\ln2)}
+~~~
+near zero using the continuous boundary values above. For $0<\epsilon<1$, put
+~~~math
+ J(\epsilon)=\frac1\epsilon\int_0^\epsilon
+        \big(4B(\theta)-B(2\theta)-3B(0)\big)\,d\theta .
+~~~
+A bounded value of $J(\epsilon)/\epsilon^3$ along any sequence $\epsilon\downarrow0$ proves a positive gap. In particular a $C^{2,1}$ trace near one $s_k$ suffices, meaning that its second derivative is Lipschitz there. If the infimum is attained, $J(\epsilon)=O(\epsilon^4)$.
+
+To verify the test, use $4(1-\cos t)-(1-\cos 2t)=2(1-\cos t)^2$. After integration the weight of $w_j$ in $J(\epsilon)$ is nonnegative and equals $3-4\operatorname{sinc}(j\epsilon)+\operatorname{sinc}(2j\epsilon)$, with $\operatorname{sinc}(t)=\sin(t)/t$. This weight is at least $15/8$ for $j\epsilon\ge4$. Telescoping gives
+~~~math
+ J(\epsilon)\ge\frac{15}{8}
+       \big(a_{\lceil4/\epsilon\rceil-1}-h\big).
+~~~
+For the scores at $64\cdot2^j$, the degree-height estimate gives $a_j\ge(9/(4(\ln2)^3)-o(1))(\ln j/j)^3$. Consequently if $h=0$, then
+~~~math
+ \liminf_{\epsilon\downarrow0}
+ \frac{J(\epsilon)}{\epsilon^3(\ln(1/\epsilon))^3}
+    \ge \frac{135}{2048(\ln2)^3}.
+~~~
+For a $C^{2,1}$ trace, evenness of $B$ removes the linear term and the displayed difference cancels the quadratic term, leaving $J(\epsilon)=O(\epsilon^3)$. For an attaining polynomial the score bounds give $a_j-h=O(2^{-j})$, hence $\sum_j j^4w_j<\infty$ and the square-cosine kernel gives the asserted fourth-power bound. Continuity alone follows for every sequence of these minima. An independent upper estimate for this boundary difference at the stated scale is open. [Degree-height estimate for dyadic scores](the-dyadic-local-factor-of-the-unthresholded-score-series.md#why-the-dyadic-coefficients-detect-the-singularity) · [Voutier on Dobrowolski and Louboutin](https://arxiv.org/pdf/1211.3110#page=2)
+
+More generally, for each $0<\beta<4$ the estimate $J(\epsilon)=O(\epsilon^\beta)$ for all small $\epsilon$ is equivalent to $a_N-h=O(N^{-\beta})$. One direction follows from the lower bound with $\epsilon=4/(N+1)$. For the converse the integrated kernel is at most $\min(8,(j\epsilon)^4/10)$ by $2(1-\cos t)^2\le t^4/2$. At $N=\lfloor1/\epsilon\rfloor$, summation by parts and the assumed tail estimate give $\sum_{j\le N}j^4w_j=O(N^{4-\beta})$. The remaining weights sum to $a_N-h$. Together these are the claimed upper bound.

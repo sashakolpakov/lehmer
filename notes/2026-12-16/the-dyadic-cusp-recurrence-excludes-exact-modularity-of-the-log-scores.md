@@ -145,3 +145,45 @@ Here the omitted geometric tail costs at most two because $t_i\le1$. The degree-
 If $e_J=O(2^{-J})$, its summability gives $h>0$. Also $t_J=O(2^{-J})$, so $a_J-h=\sum_{i\ge J}a_i t_i=O(2^{-J})$. The lower score inequality now gives bounded winning degrees, and the subsequence argument above proves attainment. Conversely a polynomial of degree $d$ attaining $h$ gives $0\le a_J-h\le 2d\ln2/w_J$. Since $a_J\ge h>0$, the expression for $s_J$ gives $e_J=O(2^{-J})$.
 
 For the specific benchmark, $96g_J e_J\le30\ln2$ at every dyadic index if it always wins. A first drop implies $96g_J e_J\ge56\ln2$ at every sufficiently late index. In the first case the degree-ten score bounds give $u_J\le30\ln2$. In the second, persistence and the degree census give winning degree at least $56$ on the tail, hence $u_J\ge56\ln2$ there. The $D_{J+1}$ formula is a weighted mean with total weight one. Proving $\liminf_J 96g_J e_J<56\ln2$ would therefore exclude a first drop. The unconditional mean estimate allows both outcomes. [First-drop persistence and degree census](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-strict-decrease-below-the-benchmark-is-permanent)
+
+## Which rational translates and periodic coefficient masks are modular?
+
+For rational shifts $t_i$ and complex weights $b_i$, put $A(z)=\sum_i b_i F(z+t_i)$, with finitely many terms. Then $A$ is a holomorphic weight-two modular form on some congruence subgroup if and only if
+~~~math
+      \sum_{i:\ t_i\in t+\mathbb Z[1/2]} b_i=0
+                \qquad\text{for every }t\in\mathbb Q.                  \tag{4}
+~~~
+In particular $F(z+t)-F(z)$ is modular exactly for shifts with power-of-two denominator. Condition (4) also characterizes the sums representable by holomorphic quasimodular forms of mixed integral weights on congruence subgroups.
+
+If $t-t'$ has denominator $2^s$, the terms $E(2^j(z+t))$ and $E(2^j(z+t'))$ agree for every $j\ge s$ by periodicity. Thus $F(z+t)-F(z+t')$ is a finite sum of rational translates of weight-two modular forms. Rational translation preserves modularity after passage to a common congruence subgroup. Indeed conjugating $\Gamma(Nv^2)$ by translation with denominator $v$ gives a subgroup of $\Gamma(N)$, and the slash operator preserves holomorphy at cusps since the matrix sends rational cusps to rational cusps. Under (4), subtract one representative translate within each class to express $A$ as a sum of these differences. [Rational slash action and cusp holomorphy](https://people.maths.ox.ac.uk/newton/lec1.pdf#page=13)
+
+For the converse, take a reduced fraction $x$ with denominator $2^r v$, where $v$ is odd and $r\ge1$. In the leading radial term of $E_2(2^j(x+iy))$, the numerator of $x$ plays no role and $v$ contributes the factor $v^{-2}$, since $\gcd(2^r v,2^j)=2^{\min(r,j)}$. The termwise cusp computation above therefore gives
+~~~math
+             -24\cdot4^r\lim_{y\downarrow0}y^2 F(x+iy)=D_r/v^2.
+~~~
+Choose an odd $B$ for which each $t_i=j_i/B+s_i$ with $s_i\in\mathbb Z[1/2]$. Write $b(j)=\sum_{i:j_i\equiv j\bmod B} b_i$. For every integer $a$ and all sufficiently large $r$, the reduced denominator of $2^{-r}+a/B+t_i$ is $2^r B/\gcd(a+j_i,B)$. Clearing denominators gives an odd numerator congruent to $2^r(a+j_i)$ modulo $B$. With $K_B(j)=\gcd(j,B)^2/B^2$, it follows that
+~~~math
+    -24\cdot4^r\lim_{y\downarrow0} y^2 A(2^{-r}+a/B+iy)
+        =D_r\sum_{j\bmod B}b(j)K_B(a+j).                               \tag{5}
+~~~
+Every discrete Fourier coefficient of $K_B$ is strictly positive. In the unnormalized transform the coefficient at $k$ is
+~~~math
+       \frac{1}{B^2}\sum_{d\mid B,\ B/d\mid k} J_2(d)\,B/d>0,
+       \qquad J_2(d)=d^2\prod_{\ell\mid d,\ \ell\ \mathrm{prime}}
+                                  (1-\ell^{-2}).
+~~~
+Indeed $\sum_{d\mid n}J_2(d)=n^2$ by multiplication over prime powers, and the Fourier sum on multiples of $d$ is $B/d$ when $B/d\mid k$ and zero otherwise. The term $d=B$ is positive. If (4) fails, Fourier inversion now gives some $a$ for which the sum in (5) is nonzero, including the case $B=1$. For this $a$, the translated function has a nonzero multiple of $D_r$ as its normalized cusp sequence. The finite-index cusp argument above excludes a scalar meromorphic modular form of integral weight, since a nonzero finite limit of $y^2 A$ requires weight two, where the normalized sequence would be eventually periodic. Rational translates of a finite-index form again have finite index by commensurability of $\mathrm{SL}_2(\mathbb Z)$ with its rational conjugates.
+
+The same obstruction applies to mixed weights and arbitrary finite quasimodular depth. Rational translation preserves the graded quasimodular ring after changing level. To see this, write a holomorphic quasimodular form as a polynomial in $E_2$ with holomorphic modular coefficients. For $t\in\mathbb Q$, the difference $E_2(z+t)-E_2(z)$ is modular on a common subgroup because the corrections $-3/(\pi\operatorname{Im} z)$ of the two almost holomorphic Eisenstein series cancel. This difference has polynomial growth at each rational cusp, so its holomorphic Fourier expansion there has no pole. Consequently the translate by $a/B$ in (5) also admits a finite expansion in terms $f_w E_2^j$, with $f_w$ holomorphic modular of weight $w$. [Quasimodular ring over a congruence subgroup](https://doc.sagemath.org/html/en/reference/modfrm/sage/modular/quasimodform/ring.html) · [Almost holomorphic Eisenstein series](https://www.its.caltech.edu/~matilde/Zagier123ModularForms.pdf)
+
+Put $c=2^r$. Up to errors exponentially small in $1/y$ at each fixed $r$, the radial expansions at $1/c$ are $f_w(1/c+iy)=(i/(cy))^w A_w(r)$ and $E_2(1/c+iy)=-(cy)^{-2}+6/(\pi y)$. Each $A_w(r)$ is eventually periodic by the coset calculation above. For a term of total weight $k=w+2j$, the power $y^{-2}$ comes from choosing the simple pole in exactly $k-2$ of the $j$ factors of $E_2$. If $0\le k-2\le j$, multiplying its coefficient by $c^2$ gives a constant times $A_w(r)c^{k-2}$. Otherwise the coefficient is zero. The finite limit in (5) makes every higher pole cancel in the full sum. Its normalized $y^{-2}$ coefficient is consequently a polynomial in $c$ with eventually periodic coefficients, even when different weights occur.
+
+Finally $D_r=o(2^r)$. Indeed $g_j/2^j\to64h$ gives $u_j/2^j\to0$, and the formula for $D_r/2^r$ averages these normalized defects with summable geometric weights. On each residue class of a common period any polynomial in $2^r$ that is $o(2^r)$ is constant. Thus a quasimodular representation would make the nonzero multiple of $D_r$ in (5) eventually periodic, contradicting (1) and the nonperiodicity proof.
+
+For the equivalent coefficient statement let $w(n)$ have period $m=2^s B$, $B$ odd, and write $F=\sum_{n\ge1}a_n q^n$. Then
+~~~math
+     \sum_{n\ge1}w(n)a_nq^n\text{ is modular}
+          \quad\Longleftrightarrow\quad w(2^s l)=0
+                    \text{ for every integer }l.                       \tag{6}
+~~~
+Fourier inversion expresses the left side as $\sum_{j\bmod m}\widehat w(j)F(z+j/m)$, where $\widehat w(j)=m^{-1}\sum_{v\bmod m}w(v)e^{-2\pi i jv/m}$. Two shifts belong to the same class modulo $\mathbb Z[1/2]$ precisely when their indices agree modulo $B$. The sum of $\widehat w(j)$ over $j\equiv a\bmod B$ equals $B^{-1}\sum_{l\bmod B} w(2^s l)e^{-2\pi i al/B}$. All these sums vanish exactly under (6). In particular the section on $n\equiv a\pmod m$ is modular exactly when $2^s\nmid a$. This classification applies to the actual minima for both outcomes of the first drop.
