@@ -113,3 +113,34 @@ To prove this put $I_j=\lceil\log_2(1/e_j)\rceil$. For $I_j\le i<I_{j+1}$ we hav
 ~~~
 
 The degree-height inequality gives $a_{I_j-1}\gg(\ln s_j/s_j)^3$. If $e_jD_j=o((\ln s_j/s_j)^3)$, the sum on the right has the same little-oh bound because $s_{j+1}/s_j\to2$. Thus $h=0$ would contradict that inequality. Condition (3) implies the little-oh estimate. A uniform estimate of this size for the unrestricted minima remains open. [Degree-height estimate on the dyadic grid](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#quantitative-consequence-if-the-gap-vanishes)
+
+## A positive integral and its arithmetic upper bound
+
+Use a superscript $0$ for the same scores and functions computed with $P_0$ alone, and put $h=\inf_P\ln M(P)$. The excess $K-K^0$ has nonnegative coefficients. Before any first drop the coefficients agree. At a first strict loss of index $i$ one has $u_i-u_i^0=\ln(2^{10}\|P_0^{[64L_i]}\|_1/G_{64L_i})>0$, since the preceding scores agree. At every subsequent index $u_i\ge56\ln2$, while the elementary degree-ten bounds $10\ln2\le u_i^0\le30\ln2$ hold throughout. Thus $D_j\ge D_j^0$ at every point of the chain, with strict inequality at *every* point if a drop occurs.
+
+For $0<R\le1$ define the improper integral
+
+~~~math
+ \mathcal T(R)=4\int_0^R\frac{K(r)-K^0(r)}{r^2\sqrt{1-r}}\,dr .
+~~~
+
+The full integral recovers the exact measure deficit. There is also an unconditional saving for its truncation as $s=1-R\downarrow0$:
+
+~~~math
+ \mathcal T(1)=\ln\tau_0-h,\qquad
+ \mathcal T(1-s)\le\ln\tau_0-
+   (9/4-o(1))\left(\frac{\ln\ln(1/s)}{\ln(1/s)}\right)^3 .           \tag{4}
+~~~
+
+Indeed let $\epsilon_i=(u_i-u_i^0)/(64L_i)\ge0$ and put $m=L_i-1$. The term of $K-K^0$ with exponent $L_i$ has coefficient $m(m-1/2)c_m\epsilon_i$. Its contribution to $\mathcal T(1)$ is exactly $\epsilon_i$ since $4m(m-1/2)c_m\,\mathrm B(m,1/2)=1$ by the factorial formula for $c_m$ and the gamma recurrence. By positivity we may sum the integrals. The first $J$ coefficients contribute $a_J^0-a_J$ by telescoping and equality of the scores at width 64. Their limit is $\ln\tau_0-h$, which proves the first assertion.
+
+In the truncated integral the $i$th contribution is $\epsilon_i$ times the regularized incomplete beta integral $I_{1-s}(m,1/2)\le1$. For $m\ge2$ this weight is also $O(e^{-ms/4})$ uniformly. Indeed $\mathrm B(m,1/2)\asymp m^{-1/2}$ and after writing $v=1-r$ the numerator is at most $\int_s^1 e^{-(m-1)v}v^{-1/2}dv$. Splitting the exponential in half proves the bound. Choose $J$ with $2^J s$ between $(\ln\ln(1/s))^2$ and twice that value. The first $J$ terms contribute at most $a_J^0-a_J$. The remaining terms contribute $O(\ln\tau_0\, e^{-2^Js/4})$ by the total mass formula. Now $a_J^0\le\ln\tau_0+20\ln2/(64L_J)$. The degree-height bound gives $a_J\ge(9/4-o(1))(\ln\ln(64L_J)/\ln(64L_J))^3$, and $\ln(64L_J)\sim\ln(1/s)$. This proves (4). The saving holds throughout the isogeny chain but tends to zero toward its endpoint. An upper bound for $\mathcal T(1)$ strictly below $\ln\tau_0$ would give a positive uniform gap. [Degree-height estimate at dyadic widths](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#quantitative-consequence-if-the-gap-vanishes)
+
+The positive integral also bounds the combined excess of the discrete readings. Since $K-K^0$ is increasing on $(0,1)$, each increment from $1-e_j$ to $1-e_{j+1}$ supplies its full size to the integrand's numerator at all later radii. Summing these lower step functions in (4) and using $\int_{1-e_{j+1}}^1r^{-2}(1-r)^{-1/2}dr\ge2\sqrt{e_{j+1}}$ gives
+
+~~~math
+   \sum_{j\ge0}\sqrt{e_j e_{j+1}}\,(D_j-D_j^0)
+                \le16(\ln\tau_0-h)\le16\ln\tau_0 .
+~~~
+
+This is an unconditional upper bound for the actual increases across the chain. The weights tend to zero, so it does not give a bounded subsequence of the unweighted increments.
