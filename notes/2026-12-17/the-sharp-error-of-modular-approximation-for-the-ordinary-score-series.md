@@ -79,6 +79,33 @@ If $`d_0`$ attains the infimum, testing its polynomial gives $`a_m\le2d_0\ln2`$ 
 
 On the benchmark branch the torus is connected and the odd mean equals the benchmark integral, between $`11\ln2`$ and $`16\ln2`$ with a strict upper endpoint. After a drop every sufficiently late winner has log measure below the benchmark, by testing one fixed smaller unit at large widths. Such a winner has degree at least 56 by the low-degree comparison. This gives the lower bound on the odd mean. If $`h`$ is unattained then $`d_m\to\infty`$: a bounded-degree subsequence of winners would have bounded measure and hence range over a finite coefficient box, giving a recurring polynomial attaining $`h`$. In this case $`2g_m-g_{2m}\to\infty`$ and (1) divided by $`X\ln X`$ tends to infinity, since the sum of the kernel is $`\tfrac12 X\ln X+O(X)`$.
 
+## A lower bound for the first-drop width from one radius
+
+Write $`t_m=\ln(2^{10}\|P_0^{[m]}\|_1)`$ for the benchmark scores, $`\lambda=\ln M(P_0)`$ and $`u_m^0=2t_m-t_{2m}`$. For $`u_m=2g_m-g_{2m}`$ the excess $`u_m-u_m^0`$ is nonnegative at every ordinary width $`m\ge4096`$. Indeed, if $`g_m=t_m`$, then $`g_{2m}\le t_{2m}`$ suffices. At a strict loss the ordinary low-degree comparison forces a winning degree at least 56, so $`u_m\ge56\ln2`$. The benchmark bounds $`m\lambda+10\ln2\le t_m\le m\lambda+20\ln2`$ give $`u_m^0\le30\ln2`$. Thus every strict loss at these widths contributes at least $`26\ln2`$ to the excess. [Ordinary-width comparison](../2026-12-15/a-level-31-modular-unit-for-the-first-graeffe-drop.md#what-the-unrestricted-minimum-preserves)
+
+Define the corrected difference from the benchmark at the same radius by
+
+~~~math
+ R(X)=\sum_{m\ge4096}\frac{u_m-u_m^0}{\sinh(2m/X)} .
+~~~
+
+Equivalently, subtract the benchmark version of (1) from the actual three values and remove the first 4095 terms. If there is a first dyadic loss at width $`n\ge64`$, put $`M=\max(4096,4n)`$. Then at every $`X\ge2`$,
+
+~~~math
+                R(X)\ge 13(\ln2) X\ln\coth(M/X).                         \tag{4}
+~~~
+
+To see the onset at ordinary widths, take a winner at $`n`$ of degree $`d`$ and log measure $`H`$. The dyadic comparison gives $`d\ge56`$, while $`nH+d\ln2\le g_n<t_n\le n\lambda+20\ln2`$. Therefore at each integer $`m\ge4n`$ testing this unit gives $`g_m\le mH+2d\ln2<m\lambda`$, since $`4(d-20)>2d`$. All such widths lose to the benchmark. Retain the terms $`m\ge M`$ in the positive excess and integrate the decreasing kernel from $`M`$ to infinity to obtain (4). [Dyadic first-loss degree](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-strict-decrease-below-the-benchmark-is-permanent)
+
+In particular a bound $`R(X)\le A X`$ with $`A>0`$ at a **single** radius places any first dyadic loss at
+
+~~~math
+ n\ge \frac X4\mathop{\mathrm{arctanh}}
+            \left(\exp[-A/(13\ln2)]\right)
+~~~
+
+whenever the right side exceeds 1024. This conclusion concerns the index of an actual loss. Obtaining an upper bound of this size on an unbounded sequence of radii remains open.
+
 ## Optimality among fixed modular forms
 
 At either rational cusp $`q=1,-1`$ the radial expansion of any allowed $`F-hE`$ is a finite Laurent polynomial in $`X`$ up to an exponentially small error. This follows by taking its finite-depth transformation to that cusp and using its holomorphic Fourier expansions there. A subsequence with $`\|B-F\|_r=O(X\ln X)`$ therefore forces $`F-hE=O(X)`$ radially at both cusps, since $`B-hE=o(X^2)`$ uniformly. [Quasimodular transformations, Zagier, §5.3](https://www.its.caltech.edu/~matilde/Zagier123ModularForms.pdf#page=59)
