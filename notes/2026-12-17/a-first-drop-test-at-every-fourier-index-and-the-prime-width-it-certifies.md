@@ -49,6 +49,17 @@ After a drop, testing a smaller-measure unit shows that every sufficiently late 
 
 Pair $`2^vd`$ with $`2^vw/d`$. Their product is $`2^vN`$, so at least half the sampled widths exceed or equal $`\sqrt{2^vN}`$. On the benchmark branch use the upper bounds $`25\ln2+o(1)`$ on this half and $`27\ln2`$ elsewhere. After a drop use the lower bounds $`56\ln2`$ and $`2\ln2`$ respectively. This proves the separation and gives $`A_N\to\infty`$ across all indices if the infimum is unattained.
 
+## One inequality on a dyadic sequence
+
+Write $`G_m=\exp(g_m)`$ for the minimum integer score. At $`N=2^j`$ the Fourier coefficient has just one summand, $`u_N=\ln(G_N^2/G_{2N})`$. On the benchmark branch (3) gives $`G_{2m}\ge2^{-27}G_m^2`$ for every $`m`$. After a drop $`G_{2m}\le2^{-56}G_m^2`$ for all sufficiently large $`m`$. Hence the benchmark is optimal if and only if
+
+~~~math
+ G_{2^{j+1}}\ge 2^{-55}G_{2^j}^{\,2}
+ \qquad\text{for infinitely many }j .
+~~~
+
+At one width $`m`$, even $`G_{2m}>2^{-56}G_m^2`$ forces $`d_m<56`$. The proof of (4) below then uses that very width in place of $`L_N`$, giving (1) with $`L_N=m`$. This supplies the exponential finite-field conclusion before taking any limit.
+
 ## The measure margin and the prime widths
 
 Write $`\bar m_N=2^v\sigma_1(w)/\tau(w)`$ for the average sampled width. If $`A_N>27\ln2`$, a unit of degree at most $`20+2N\lambda/\ln2`$ has log measure below $`\lambda`$ by at least
