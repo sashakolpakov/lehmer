@@ -16,7 +16,7 @@ Let $`\alpha`$ be a nontorsion algebraic unit of degree $`d`$ with $`H=\ln M(\al
  u=\frac{\sqrt\pi\,\Gamma(3/4)}{\Gamma(1/4)}.
 ~~~
 
-The earlier coefficient-independent lower bound quoted for $`Th`$ was $`1/(4s!)`$. Stronger estimates were already available with an extra real-embedding hypothesis, or for a bounded span-to-degree ratio with small integer coefficients and degree-preserving powers. The estimate above applies to arbitrary coefficient sizes and also retains cancellations in each $`C_k`$. [Sparse-factor estimates and the earlier prime-cycle bounds](../2026-12-15/how-many-terms-a-short-signed-collision-needs-in-a-prime-cycle.md) · [Dobrowolski, Lemma 1](https://www.impan.pl/shop/publication/transaction/download/product/83526#page=3)
+The earlier coefficient-correlation theorem already gives $`Th\ge1/(81A^2)`$ with cancellation between rows, $`Th\ge1/(64s^2)`$ for one sparse row, and $`\liminf zA^2\ge1/2`$ as $`z\to0`$. Its separate maximum-coefficient bound can be stronger for unbalanced coefficients. The improvements here are the explicit $`1/12`$ in the correlation bound, the asymptotic constant for $`S`$, and the prime-field consequences below. [Earlier coefficient-correlation estimates](../../research/lehmer-mahler-measure/a-coefficient-correlation-bound-for-every-multiple-of-a-small-measure-factor.md) · [Earlier sparse-factor comparison](../2026-12-15/how-many-terms-a-short-signed-collision-needs-in-a-prime-cycle.md)
 
 ## The degree term for the powers
 
