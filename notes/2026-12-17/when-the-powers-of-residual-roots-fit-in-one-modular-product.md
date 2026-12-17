@@ -87,4 +87,18 @@ The congruence test for a given candidate has a finite certificate. The degree o
 
 For a squarefree example without an eta-product assumption, take $`k=\lceil(12/5)\sqrt{\ln d}\rceil`$. If all the first $`k`$ powers of the $`d`$ roots together give at most $`2d`$ distinct elements at one prime with $`\ln\ell\ge(5/3)\sqrt{\ln d}`$, then $`D=2`$ gives the same lower limit $`25/144`$. A sufficiently large degree winner below the benchmark must therefore have **more than** $`2d`$ distinct powered roots at every such squarefree reduction. This finite-power condition can apply even when completing all powers would cost many more roots.
 
+## Eta quotients with a denominator
+
+There is a quantitative version for normalized eta quotients with arbitrary integer exponents $`e_m`$. Define the denominator degree of the displayed representation by $`b_\ell=\sum_{m:e_m\lt0}m|e_m|`$. If the Euler series agrees with this quotient modulo $`\ell`$, its local polynomial satisfies
+
+~~~math
+ P(T)\prod_{m:e_m\lt0}(1-T^m)^{|e_m|}
+          =\prod_{m:e_m>0}(1-T^m)^{e_m}
+          \quad\text{in }\mathbb F_\ell[T].                           \tag{3}
+~~~
+
+Indeed the first coefficient of disagreement of two constant-term-one local series would survive in their Euler products. The numerator on the right of (3) contains all the roots of $`P`$ with their multiplicities, and its own multiplicity layers are closed under taking powers. The degrees in (3) give $`K_\ell(\infty)\le d+b_\ell`$. Conversely, a proposed identity (3) can be verified by matching series coefficients only through the common degree $`d+b_\ell`$, provided the proposed numerator has that degree.
+
+Thus primes with $`b_\ell\le\eta d`$ for fixed $`\eta\ge0`$ give (2) with $`D=1+\eta`$. In particular it suffices for their total log weight to be $`(5/6)(1+\eta)\sqrt{\ln d}`$ to obtain $`\liminf H\ge25/144`$. If $`\max_\ell b_\ell=o(d)`$, the same lower limit follows with total weight $`(5/6)\sqrt{\ln d}`$, by applying (2) for every fixed $`D>1`$ and letting $`D`$ decrease to one. Even a denominator of degree one matters. Every nonconstant numerator built from positive eta powers has a local root at one, so agreement with such a product forces $`\ell\mid P(1)`$. Dividing by the factor $`1-T`$ can cancel that root, allowing the test to apply when $`P(1)=\pm1`$.
+
 For the unrestricted first-drop question, it remains open whether every competing winner satisfies an estimate excluding it. The modular congruence in the introduction is a sufficient arithmetic condition. The benchmark's level-31 transformation law by itself supplies no such congruence for another polynomial.
