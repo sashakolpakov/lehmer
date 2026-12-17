@@ -144,7 +144,7 @@ The dependence on the number of dilations is genuine. For a fixed integer $d\ge2
 
 ## Which prime-field witnesses remain
 
-In the published binary counting criterion, let $\log$ be base two. A prime is $\epsilon$-bad if some $x$ of order at least $(\log p)^{\log\log\log p}$ has $|S_d(x)|\le p^\epsilon$ for every integer $d\le\log p$, where $S_d(x)$ uses the sites $0$ through $d$. The supports are nested. At an odd prime the largest of them is exactly the set of size $Y$ here, since $\lfloor\log_2 p\rfloor=n-1$. The equivalent assertion in Theorem 4(c) is that for every $\kappa>0$ there is an $\epsilon>0$ for which the number of $\epsilon$-bad primes up to $X$ is $O_\kappa(X^\kappa)$. [Breuillard and Varjú, Theorem 4](https://arxiv.org/pdf/1810.13363#page=3)
+In the published binary counting criterion, let $\log$ be base two. A prime is $\epsilon$-bad if some $x$ of order at least $(\log p)(\log\log\log p)$ has $|S_d(x)|\le p^\epsilon$ for every integer $d\le\log p$, where $S_d(x)$ uses the sites $0$ through $d$. The supports are nested. At an odd prime the largest of them is exactly the set of size $Y$ here, since $\lfloor\log_2 p\rfloor=n-1$. The equivalent assertion in Theorem 4(c) is that for every $\kappa>0$ there is an $\epsilon>0$ for which the number of $\epsilon$-bad primes up to $X$ is $O_\kappa(X^\kappa)$. [Breuillard and Varjú, Theorem 4](https://arxiv.org/html/1810.13363)
 
 In fact any sequence with $r>3n$ and $Y=o(p)$ must satisfy both
 
