@@ -31,7 +31,7 @@ If $`F`$ is a largest fiber, the number of distinct ordinary subset sums is at l
                    \ge \liminf_{n\to\infty}\frac{r}{n}\ge\frac{\ln2}{2}.
 ~~~
 
-For instance this holds whenever $`K`$ grows at most polynomially in $`n`$. Estimate (2) also gives $`r/n\ge(\ln2)/2-O_\delta((\ln n)^{-1/3})`$ if $`\ln(2K)\le b^{1-\delta}`$ for fixed $`0<\delta<1`$. Apply (2) with $`\epsilon=(2C/(\delta\ln b))^{1/3}`$ at all sufficiently large widths. A sequence with vanishing ordinary growth rate must therefore have For instance this holds whenever $`K`$ grows at most polynomially in $`n`$. Estimate (2) also gives $`r/n\ge(\ln2)/2-O_\delta((\ln n)^{-1/3})`$ if $`\ln(2K)\le b^{1-\delta}`$ for fixed $`0<\delta<1`$. Apply (2) with $`\epsilon=(2C/(\delta\ln b))^{1/3}`$ at all sufficiently large widths. \ln(2K)\gg b`$. [All-prime lower bound for the dissociated rank, equation (4)](../../research/lehmer-mahler-measure/gaussian-spectral-moments-of-short-geometric-progressions-in-every-prime-field.md#a-tail-estimate-from-a-dissociated-subset)
+For instance this holds whenever $`K`$ grows at most polynomially in $`n`$. Estimate (2) also gives $`r/n\ge(\ln2)/2-O_\delta((\ln n)^{-1/3})`$ if $`\ln(2K)\le b^{1-\delta}`$ for fixed $`0<\delta<1`$. Apply (2) with $`\epsilon=(2C/(\delta\ln b))^{1/3}`$ at all sufficiently large widths. A sequence with vanishing ordinary growth rate must therefore have $`\ln(2K)\gg b`$. [All-prime lower bound for the dissociated rank, equation (4)](../../research/lehmer-mahler-measure/gaussian-spectral-moments-of-short-geometric-progressions-in-every-prime-field.md#a-tail-estimate-from-a-dissociated-subset)
 
 ## A spectral estimate from translated dissociated masks
 
