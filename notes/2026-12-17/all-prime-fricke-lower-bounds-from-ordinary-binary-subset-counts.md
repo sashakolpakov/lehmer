@@ -114,3 +114,9 @@ To see this write $`Q=Q_{31}<4/7`$ and $`y=Q^M<1/16`$. Each omitted odd part con
 ~~~
 
 Here the restriction $`31\nmid m`$ can only remove terms from this upper bound. Subtraction from $`(16/17)y`$ leaves more than $`y/20`$. The absolute sum of all possible contributions from $`M`$ onward is at most $`y/((1-Q)(1-y))<(5/2)y`$. This proves both claims. The elementary bounds on $`Q`$ follow from $`\pi/\sqrt{31}>9/16`$ and $`\exp(9/16)>7/4`$ by the first five Taylor terms.
+
+## A single algebraicity question
+
+At the same real nome $`q_*=-Q_{31}`$ one has the following exact alternative, including for $`M<5`$. At persistence $`V_{31}(q_*)=31^6`$, since every factor and the monomial are positive there. After **any** omission $`V_{31}(q_*)`$ is transcendental. Indeed $`Q_{31}`$ is the value of $`(-1)^{i/\sqrt{31}}`$ obtained with logarithm $`i\pi`$, so $`q_*`$ is transcendental by Gelfond–Schneider. A finite selector gives a rational function over $`\mathbb Q`$ with a pole of order 30 at zero. If its value at $`q_*`$ were algebraic, clearing denominators would give a nonzero polynomial over the algebraic numbers vanishing at $`q_*`$. Thus proving algebraicity of this one value from the unrestricted scores would suffice for the sharp benchmark.
+
+The weaker positive-gap target has the same property. At $`q_0=e^{-2\pi/\sqrt2}`$ the full level-two value is $`2^6`$ by Fricke inversion. For every fixed $`1<\lambda\le2`$, a finite selector gives a rational function with a pole of order one, and $`q_0=(-1)^{i\sqrt2}`$ is transcendental. Hence proving $`V_\lambda(q_0)`$ algebraic for **some** fixed $`\lambda>1`$ in this range would establish a positive gap. Neither algebraicity assertion is established here. [Gelfond–Schneider theorem](https://mathworld.wolfram.com/GelfondsTheorem.html) · [Level-two inversion identity](fricke-averages-at-prime-orders-and-a-concavity-test-for-a-positive-gap.md#proof)
