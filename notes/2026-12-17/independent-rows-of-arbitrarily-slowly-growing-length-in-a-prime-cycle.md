@@ -94,3 +94,28 @@ The full assertion implies the test. Conversely, failure of the full assertion g
 at every sufficiently large $`n`$. The allowed deletion cannot remove all such primes on any unbounded sequence of widths. [All-prime inverse estimate, (1)](../2026-12-15/how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md)
 
 For (3), use (2) and $`(\ln k/\ln\ln k)^3/k\to0`$. It suffices to consider sequences where the normalized rate is bounded, so $`\ln Y_m(x)/m\to0`$. A nontrivial binary collision at width $`m`$ gives a trimmed monic signed polynomial with unit constant. Choose an irreducible factor marking $`x`$. Its degree $`d'\le m`$ and log measure $`H'\le(\ln m)/2`$ follow from Parseval and Jensen. An order above $`p^{1/2}`$ excludes a cyclotomic factor, since $`\varphi(t)\ge\sqrt{t/2}`$ and the order of a reduction divides the order of the root of unity. Every binary equality at $`x`$ at width $`m`$ lifts to the chosen unit. Otherwise the log absolute value of a nonzero norm divisible by $`p`$ would be at most $`d'\ln m+mH'=O(m\ln m)<\ln p`$. Thus $`Y_m(x)`$ equals the native count. Its log rate is at least $`I(H')`$ by the largest-atom bound, where $`I`$ is increasing, positive on the positive axis and satisfies $`I(h)/h\to1`$ at zero. Hence $`H'\to0`$ and $`d'\to\infty`$. Apply the definition of the arithmetic lower limit, eventual monotonicity of $`(\ln t/\ln\ln t)^3`$, and $`\ln m/\ln k\to1`$. This gives (3). [Native largest-atom bound](../../research/lehmer-mahler-measure/the-sharp-lehmer-bound-and-signed-polynomial-gcds.md#a-bound-on-the-largest-binary-word-fiber) · [Louboutin's constant as recorded by Voutier](https://arxiv.org/pdf/1211.3110#page=2)
+
+## The improved constant from the size of a digit box
+
+The cap in (1) raises the constant $`9/4`$ in (3) to **18**. More generally the constant is at least eight times the arithmetic lower limit specified after (3). For an exponential cap the same argument gives a positive ordinary binary exponent.
+
+To see the improvement it suffices as above to consider slow binary rows. Let $`P`$ be the marked factor of a nontrivial binary collision in the short row, of degree $`d'\le m`$ and log measure $`H'\le(\ln m)/2`$. For every integer $`1\le B\le C`$ with $`d'\ln(d'B)+(d'-1)H'<\ln p`$, the first $`d'`$ sites in that row distinguish all digit vectors in $`[0,B]^{d'}`$. Indeed a nonzero difference polynomial of degree below $`d'`$ cannot vanish at a root of $`P`$, and its nonzero integral norm has modulus below $`p`$. Apply (1) to these digit differences in all $`u`$ rows. They distinguish all $`(B+1)^{ud'}`$ tuples in the prime field. Thus
+
+~~~math
+                    d'\le\frac{\ln p}{u\ln(B+1)}.                        \tag{5}
+~~~
+
+For $`B=\lfloor e^{\sqrt k}\rfloor`$, the norm condition holds uniformly because $`k\le n^{1/3}`$ and its left side is $`O(k^{3/2}+k\ln k)=o(n)`$. Also $`n/u\le k`$. Hence $`d'\le(\ln2+o(1))\sqrt k`$. In the last step of the preceding proof let $`F(v)=(\ln v/\ln\ln v)^3`$. Now $`F(k)/F(d')\ge8-o(1)`$ by eventual monotonicity and the degree bound. This proves the factor of eight.
+
+At any sequence of fibers satisfying (1) with $`C\ge e^{\delta m}`$ for fixed $`\delta>0`$, take $`B=\lfloor e^{\delta m}\rfloor`$. The norm cost is $`O_\delta(m^2+m\ln m)=o(n)`$. Equation (5) gives $`d'\le(1+o(1))(\ln2)/\delta`$, since $`n/u<m+1`$. If the ordinary rates had a subsequence tending to zero, native transfer and the largest-atom estimate in the preceding proof would give $`H'\to0`$ at these bounded degrees. Bounded-degree finiteness rules this out. Thus such fibers have a positive lower rate depending only on $`\delta`$, including when the first short row has all its binary words distinct, in which case (2) gives rate $`\ln2+O(1/m)`$. This proves exponential growth in the entire exponential-cap range. The cap $`e^{\sqrt k}`$ in the equivalent unrestricted test still gives a rate tending to zero in its unconditional lower estimate.
+
+For a fixed source the exponential cap has a sharp threshold. Fix $`\alpha`$ as in the prime construction, with degree $`d`$ and $`H<\ln2`$. Maximize the integer cap $`C`$ in (1) over the dyad and fibers in the finite group test with $`P(x)=0`$, where $`P`$ is its minimal polynomial. Call this maximum $`C_n(\alpha)`$. Then
+
+~~~math
+       \lim_{n\to\infty}\frac{u}{n}\ln(1+C_n(\alpha))
+                              =\frac{\ln2-H}{d}.
+~~~
+
+For the lower bound use $`C=\lfloor\exp(\delta n/u)\rfloor`$ with fixed $`0<\delta<(\ln2-H)/d`$. The row embedding count in (4), before its error is absorbed, is at most $`\exp(n(H+d\delta)+O_\alpha(u\ln(2k)))`$. This still leaves exponential room in the prime sieve. The log norm per excluded value is at most $`du\ln(nC)+(n-1)H=O_\alpha(n\ln(2n))`$. Thus a proportion $`\gg_\alpha n^{-1/25}`$ of the original dyad realizes the cap, with the same high-order cosets.
+
+For the upper bound test the same formula for $`C`$ at any fixed $`\delta>(\ln2-H)/d`$. Native width-$`j`$ words with digits between zero and $`C`$ have at least $`(C-\|P\|_1-2)^d M(P)^{j-d}`$ distinct endpoints for $`j\ge d`$ and large $`C`$, by the rounded zonotope and shift-determinant estimate. For both $`j=m,m+1`$ these endpoints stay distinct at every marked $`x`$, since a nonzero row difference has log norm at most $`d\ln(Cj)+(j-1)H=o(\ln p)`$. If (1) held, multiplying the counts on the $`u`$ rows would put $`\exp(n(H+d\delta)-o_\alpha(n))>p`$ distinct residues in the field. It therefore fails at this cap and at every larger cap. [Native digit volume and Gram determinant](../2026-12-15/isolating-the-least-unit-measure-through-a-degree-by-shortening-the-prime-word.md#native-volume-and-reduction-including-nonmonic-sources)
