@@ -81,3 +81,47 @@ Since $`s\le a_t(\alpha)`$ and $`H=O(a)`$, substitution yields (1), with absolut
 ## Which later primes inherit the bound
 
 Fix this polynomial and take $`a_0`$ small enough that $`H<\ln(7/6)`$. Put $`K=\mathbb Q(\alpha)`$ and $`E=K(\sqrt\alpha)`$. Outside finitely many primes, each degree-one prime ideal of $`E`$ gives a square root of the reduction $`y`$ of $`\alpha`$, hence $`\mathop{\mathrm{ord}}_\ell y\le(\ell-1)/2`$. The degree-one prime ideals in $`(X,2X]`$ have total log weight $`X+o_E(X)`$. Those of order at most $`\sqrt\ell`$ cost at most $`(2H+o_E(1))X`$ by charging each at its exact order $`j\le\sqrt{2X}`$ to $`|\mathop{\mathrm{Res}}(P,T^j-1)|\le2^{\deg P}e^{jH}`$, with at most $`[E:K]\le2`$ lifts per marked root. Distinct roots of the same order at the same prime contribute with multiplicity in that resultant. Since $`2H<1`$, dividing by the fixed maximum number $`[E:\mathbb Q]`$ of degree-one primes per rational prime gives the asserted positive lower dyadic proportion. At sufficiently large $`\ell`$ the ordinary width exceeds $`t`$, so quotient and width monotonicity finish the argument. [Prime ideal and exact-order count](../2026-12-14/one-order-interval-for-near-maximal-exponential-sums.md#putting-roots-in-the-order-interval)
+
+## The degree and the ordinary binary counts at a prescribed later width
+
+The polynomial in (1) satisfies $`d=\deg P\ll na`$. Consequently, for every $`0<\epsilon\le1`$ and every integer
+
+~~~math
+ m\ge C_1\epsilon^{-1}n\ln(2n/\epsilon),\qquad X=2^{m-1},\qquad B=(d+1)\ln(2m),
+~~~
+
+there are at least $`X\exp(-C_2B)`$ rational primes $`X<\ell\le2X`$ admitting a square $`y\in\mathbb F_\ell^\times`$ with $`P(y)=0`$ and
+
+~~~math
+ \sqrt{\ell}\exp(-C_2 B)<\mathop{\mathrm{ord}}_\ell y\le(\ell-1)/2,
+ \qquad \frac{\ln Y_m(y)}m\le (1+\epsilon)a+C_3e^{-c/a}.                 \tag{2}
+~~~
+
+Here $`Y_m`$ counts ordinary binary subset sums. Each such root gives exactly the same partition of the $`2^m`$ words by equal sums as $`\alpha`$. All constants are absolute, for the same hypotheses on the original prime and a sufficiently small absolute $`a_0`$. The proof permits $`C_1`$ large enough that $`C_2 B\le (\ln X)/8`$ throughout.
+
+For the degree estimate, let $`W_s`$ be the orthogonal complement in $`\mathbb R^s`$ of the span of the coefficient vectors of multiples of $`P`$ of degree less than $`s`$. For $`s\ge d`$ the shifts of the monic $`P`$ give $`\dim W_s=d`$. The centered native return covariance is supported on $`W_s^\perp`$ and dominated by $`v I`$, so each diagonal of the orthogonal projection onto $`W_s`$ is at most the Gaussian variance deficit at that site. At length $`t`$ in (1), both endpoint deficits are at most $`2a_t(\alpha)/v`$. Indeed the single-site tilt proof uses the logarithm of the return ratio on deleting that site. Deleting either endpoint leaves return probability $`G_{t-1}(\alpha)`$, since the sum on the suffix is $`\alpha`$ times a length-$`t-1`$ sum. This argument also applies to nonreciprocal units. Each site of a $`2t`$ word is an endpoint of a length-$`t`$ subword. Extending its relation space by zeros embeds it in the longer relation space, so the corresponding diagonal of the complementary projection can only decrease. Taking the trace gives
+
+~~~math
+ d\le 2t\,\frac{2a_t(\alpha)}v\le\frac{16n}{v}(a+C e^{-c/a})\ll na .
+~~~
+
+The doubled interval is also used for the endpoint collision ratio of fair bits. [Earlier projection trace for binary collisions](../2026-12-09/a-single-terminal-collision-ratio-at-each-prime.md) · [Single-site Gaussian tilt bound](the-covariance-of-the-ordinary-relation-lattice-at-an-imaginary-quadratic-point.md#a-single-prescribed-site)
+
+For any reducing root $`y`$ in the dyad, a signed difference $`F`$ of two words of length $`m`$ with $`F(\alpha)\ne0`$ satisfies
+
+~~~math
+ 1\le |N_{K/\mathbb Q}F(\alpha)|\le m^d e^{(m-1)H}\lt X .
+~~~
+
+The last inequality uses $`H<\ln(7/6)`$ and $`d\ln(2m)\ll m/C`$ with an arbitrarily large fixed $`C`$ on increasing $`C_1`$, since $`d\le n`$. If it vanished at $`y`$, its nonzero norm would be divisible by $`\ell`$. Every native equality reduces to an equality at $`y`$. The power-basis zonotope bound gives $`\ln Y_m(\alpha)\le mH+2d\ln(2m)`$. Indeed its volume is at most the square root of $`\binom md`$ times the Gram determinant to the power $`1/2`$, and translating the unit cube to each distinct sum enlarges this volume by at most $`2^d`$. Hadamard in the conjugate coordinates bounds the Gram factor by $`m^{d/2}e^{(m-1)H}`$. With $`d\ll na`$ and $`n\ln(2m)/m\le c_1\epsilon`$ for arbitrarily small fixed $`c_1`$ on increasing $`C_1`$, (1) gives the second bound in (2). [Zonotope and discriminant bound](discriminants-and-the-length-of-a-score-prefix-certified-by-ordinary-subset-sums.md#volume-in-the-integral-power-basis)
+
+It remains to count available roots at this specific width. The field $`E=\mathbb Q(\sqrt\alpha)`$ has degree $`u\le2d`$ and absolute discriminant $`D_E\le (2d)^{2d}e^{4dH}`$. Indeed the minimal polynomial of $`\sqrt\alpha`$ divides the monic $`P(T^2)`$, whose measure is $`e^H`$. The Vandermonde bound on the polynomial discriminant gives the asserted field bound. Apply the uniform prime ideal theorem of Thorner and Zaman to the trivial extension $`E/E`$. The relative error in their Theorem 1.1 is arbitrarily small at $`X`$ and $`2X`$ on taking $`C_1`$ sufficiently large, since $`\ln X\gg d\ln(2d)`$. In the presence of an exceptional zero $`\beta`$, the dyadic main term is
+
+~~~math
+ \int_X^{2X}\frac{1-t^{\beta-1}}{\ln t}\,dt
+ \gg \frac X{\ln X}\min\{1,(1-\beta)\ln X\}.
+~~~
+
+This increment dominates an absolute positive fraction of the cumulative main term at $`2X`$, by bounding $`\mathop{\mathrm{Li}}(2X)-\mathop{\mathrm{Li}}((2X)^\beta)`$ by $`(2X-(2X)^\beta)/(\beta\ln(2X))`$. Their bound (1-4) gives $`(1-\beta)^{-1}\ll u^u\ln D_E+D_E^{1/u}`$. Without an exceptional zero the integrand is $`1/\ln t`$. In either case there are at least $`X\exp(-C_4 B)`$ prime ideals in the dyad, for an absolute $`C_4`$. [Thorner and Zaman, Theorem 1.1 and equation (1-4)](https://doi.org/10.2140/ant.2019.13.1039)
+
+At most $`O(u\sqrt X)`$ of these ideals have residue degree greater than one. Set $`J=\sqrt{2X}\exp(-C_5B)`$. By the exact-order norm count above, the number of degree-one ideals for which $`\alpha`$ has order at most $`J`$ is at most $`2\sum_{j\le J}(d\ln2+jH)/\ln X`$. Choosing $`C_5>C_4+2`$, then $`C_1`$ large, makes both discarded counts together less than half the lower bound. Every remaining prime ideal gives a square root of $`y`$ and order greater than $`J`$. At most $`u`$ ideals lie above one rational prime. Absorbing this factor into $`C_2`$ proves (2).
