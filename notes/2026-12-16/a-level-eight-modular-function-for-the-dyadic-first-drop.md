@@ -126,6 +126,40 @@ Doubling a winner of degree $d$ gives $a_{j-1}-a_j\ge d\ln(2)/(64\cdot2^j)$. Thu
 
 The integrand at $v=0$ has a removable singularity. The beta integral gives $4m(2m-1)\int_0^1v^{m-1}du=4^m/C_{m-1}$, proving the identity coefficientwise. In a small neighborhood of an interior point of a continuation arc, the dilated arguments $vz$ stay in the disk or the continuation neighborhood, giving the claimed continuation of the integral. This contradiction proves the boundary assertion. In particular $\Phi$ is transcendental over $\mathbb C(z)$. Its composition with $4W$ cannot be a meromorphic modular function on any congruence subgroup, since on a common finite cover both modular functions would be algebraically dependent. The one-sided error in (2) is still meaningful at this natural boundary. [Hadamard's gap theorem](https://encyclopediaofmath.org/wiki/Hadamard_theorem) · [Function fields of modular curves](https://www.jmilne.org/math/CourseNotes/MF.pdf)
 
+## Approximation along a single sequence approaching a cusp
+
+The unthresholded $F$ above has a quantitative obstruction to approximation at the cusp. No exponent of Hölder continuity is needed. Set $s=|t|$ and $L=\ln(1/s)$. Throughout $|1-t^2|\le1$, $\Re t>0$, one has
+
+~~~math
+ \liminf_{t\to0}
+   \left(\frac{L}{\ln L}\right)^3
+   \Re\!\left(\frac{F(0)-F(t)}{t}\right)\ \ge\ \frac{9}{64}.           \tag{3}
+~~~
+
+On the vertical path $z=1/4+iy$ this gives a test using **any fixed meromorphic germ** $A$ in the local parameter $t$, also allowing convergent Puiseux germs on a fixed finite cover. If
+
+~~~math
+ \liminf_{y\downarrow0}
+ \frac{|F(t(y))-A(t(y))|}
+ {|t(y)|\,y^3\bigl(\ln(1/y)\bigr)^3}
+       < \frac{576}{\pi^3},
+ \qquad\text{then}\qquad \inf_P\ln M(P)>0.                            \tag{4}
+~~~
+
+Thus one sequence of heights suffices. A modular function meromorphic at this cusp qualifies as a comparison germ on a common finite cover. In particular an error $o(|t(y)|y^3\ln^3(1/y))$ suffices. Establishing this accuracy from the unrestricted arithmetic scores remains open.
+
+To prove (3), the previously established degree-height estimate gives $a_h\ge(9/(4(\ln2)^3)-o(1))(\ln h/h)^3$. The shift of six in the dyadic index from $2^h$ to $64\cdot2^h$ preserves the constant. Put $H=\lfloor\log_2(L/s^2)\rfloor$ and $b=a_H$. Since $H\sim2L/\ln2$, we have
+
+~~~math
+                  b\ge(9/32-o(1))(\ln L/L)^3 .
+~~~
+
+Write $w_m=C_{m-1}4^{-m}$ and $z_0=1-t^2$. The difference $F(0)-F(t)$ has kernel $w_m(1-z_0^m)$. In its weights decompose $a=b+(a-b)_+-(b-a)_+$, with $a=a_{\lfloor\log_2m\rfloor}$. The constant contributes exactly $bt/2$ by the Catalan identity on the principal branch. The negative part is supported at $m>L/s^2$ by monotonicity, and $w_m=O(m^{-3/2})$ bounds its total absolute contribution by $O(bs/\sqrt L)$.
+
+For the positive part write $d_m=w_m(a-b)_+$, a decreasing nonnegative sequence. The real part of $\sum_m d_m(1-z_0^m)$ is nonnegative. To control its projection on $t$, use conjugation to take $\arg t\le0$. Then $z_0=\rho e^{i\theta}$ with $0\le\theta=O(s^2)$ and $\rho\le1$. For $\theta>0$ every partial sum $\sum_{m=1}^k\sin(m\theta)$ is at least $-\tfrac12\tan(\theta/4)$ by the finite cosine formula. Abel summation with the decreasing weights $d_m\rho^m$ gives $\sum_m d_m\rho^m\sin(m\theta)\ge-O(s^2)$. The same estimate holds at $\theta=0$. Projection on the direction of $t$ has real-part multiplier $\cos(\arg t)>0$ and sine-sum multiplier $\sin(-\arg t)\ge0$. After division by $s$ the positive part therefore contributes at least $-O(s)$ to the left-hand slope. Combining the three parts proves (3). [Degree-height estimate for the unrestricted scores](the-dyadic-local-factor-of-the-unthresholded-score-series.md#why-the-dyadic-coefficients-detect-the-singularity) · [Louboutin's bound as stated by Voutier](https://arxiv.org/pdf/1211.3110#page=2)
+
+If the gap vanishes, the cusp limit in (2) gives $F(t(y))=F(0)+o(s)$. Any Puiseux germ achieving a finite lower limit in (4) must then have constant $F(0)$, with every nonconstant term of exponent at most one absent. It consequently equals $F(0)+O(s^{1+\delta})$ for some $\delta>0$. By (3) the approximation error has lower limit at least $576/\pi^3$ in the normalization of (4), since $L\sim\pi/(16y)$. This proves (4). The argument leaves the comparison germ and sequence unspecified and requires a single germ for the entire sequence.
+
 ## The least possible weight at odd level
 
 For finite $J$, define $D=2^{J-1}$. The least weight of a holomorphic Katz form of any odd level with Fourier expansion $B$ in characteristic two is **exactly $12D$**. A level-one classical form realizes the bound after reduction. For infinite $J$, there is no such form of any integral weight at any odd level.
