@@ -35,6 +35,21 @@ A model takes the same value at the two points, so at least one error is at leas
 
 A weaker sufficient estimate dispenses with a model altogether. It suffices that $`|V(\gamma_c(iy))|`$ be unbounded along some sequence $`y\to\infty`$ with $`31\mid c`$. Equation (1) excludes even arbitrarily slow unbounded growth after a drop. On the full branch those values equal $`|V(iy)|`$. Proving unboundedness directly for the actual minima remains open.
 
+One can use a straight radius to a single prescribed root of unity. Put $`\zeta=e^{2\pi i/31}`$ and write $`V(q)`$ for the same periodic function in its disk coordinate. On the full branch, $`z=1/31+iy`$ is equivalent under $`\Gamma_0(31)`$ to $`-1/31+i/(31^2y)`$, by applying $`\gamma_{31}^{-1}`$. Taking $`r=e^{-2\pi y}`$ gives
+
+~~~math
+ \lim_{r\uparrow1}(-\ln r)\ln|V(r\zeta)|=\frac{120\pi^2}{31^2}.
+~~~
+
+On the finite branch $`V(r\zeta)`$ tends to a finite nonzero number, since $`\zeta^m\ne1`$ for every retained $`m`$. Thus mere unboundedness at this one root would suffice. Averaging the normalized logarithm over its conjugates gives an exact positive sum at each radius,
+
+~~~math
+ \frac1{30}\sum_{a=1}^{30}\ln\left|(r\zeta^a)^{30}V(r\zeta^a)\right|
+ =\frac{24}{30}\sum_{m\in S}\ln(1+r^m+\cdots+r^{30m}).
+~~~
+
+Indeed multiplication by $`m`$ permutes the nonzero classes modulo 31, and the product of $`1-r^m\zeta^{am}`$ over them is $`(1-r^{31m})/(1-r^m)`$. Each retained index contributes monotonically up to $`(24/30)\ln31`$ to this average. A verified finite set of retained indices therefore supplies a finite lower bound on either branch.
+
 ## Approximation inside the disk
 
 Let $`U(z)=\Delta(z)\Delta(3z)/\Delta(2z)^2`$. This weight-zero unit on $`\Gamma_0(6)`$ has constant term one. Finite products of integer powers of its rational translates $`U(z+a/b)`$ approximate **every** zero-free holomorphic function $`f(q)`$ on the open unit disk with $`f(0)=1`$, locally uniformly. In particular $`V/V_0`$ has such approximants on both arithmetic branches. Multiplying by $`V_0`$ gives genuine modular approximants with the prescribed leading pole of the selector. [Discriminant product and modular transformation](https://dlmf.nist.gov/27.14.iv)
