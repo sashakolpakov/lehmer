@@ -7,6 +7,8 @@ Use the minimum $`G_m=\min_P2^{\deg P}\|P^{[m]}\|_1`$ over minimal polynomials o
  R(t)=\frac{((3I-T_2)L)(e^{-t})}{Z(t)}.
 ~~~
 
+The same limiting constant and benchmark interval were established earlier by averaging $`2g_m-g_{2m}`$ directly. The Hecke identity here reads them from the unrestricted Lambert series with an odd-cofactor weight. [Earlier dyadic-defect cusp limit](../2026-12-15/the-cusp-limit-of-the-dyadic-defect-of-the-score.md)
+
 Both functions in the quotient are specified by the ordinary widths without thresholding or subtracting an unknown measure. The limit $`R_*=\lim_{t\downarrow0}R(t)`$ exists in the extended reals.
 
 * It is finite exactly when a unit attains the infimum of Mahler measure.
