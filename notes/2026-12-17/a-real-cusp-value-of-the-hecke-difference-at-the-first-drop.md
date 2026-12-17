@@ -15,6 +15,17 @@ Both functions in the quotient are specified by the ordinary widths without thre
 
 Thus an independent bound $`\liminf_{t\downarrow0}R(t)<56\log2`$ would exclude a first drop. An unspecified finite upper bound along a sequence would already prove attainment and hence a positive gap. The first-drop alternative uses the established degree census and the ordinary-width benchmark comparison. [Degree-ten benchmark and its ordinary-width score comparison](../2026-12-15/a-level-31-modular-unit-for-the-first-graeffe-drop.md#what-the-unrestricted-minimum-preserves) · [Low-degree census, Mossinghoff, Rhin and Wu](https://doi.org/10.1080/10586458.2008.10128872)
 
+Summing the geometric progression over odd $`k`$ gives a simpler formula for the same number. The proof below also identifies it with an ordinary Cesàro limit, allowing infinity in both limits.
+
+~~~math
+ R_*=\lim_{t\downarrow0}
+ \frac{\sum_{m\ge1}(2g_m-g_{2m})/\sinh(mt)}
+      {\sum_{m\ge1}1/\sinh(mt)}
+ =\lim_{M\to\infty}\frac1M\log\prod_{m=1}^{M}\frac{G_m^2}{G_{2m}} .
+~~~
+
+Thus it would suffice to prove that the geometric mean of these score ratios stays strictly below $`2^{56}`$ by a fixed margin on an unbounded sequence of cutoffs. On the benchmark branch its limit is smaller than $`2^{16}`$.
+
 ## What the cusp averages
 
 The divisor identity for the Hecke operator and the score inequality at twice a width give
