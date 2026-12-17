@@ -82,7 +82,7 @@ If the infimum of $H$ is zero, all these selectors are finite. Their first missi
                             \lambda^{-1/3}\ln(1/\lambda).
 ~~~
 
-Consequently the gapless alternative contradicts (4). Conversely any positive gap gives $V_\lambda=1$ at all sufficiently small thresholds. An upper bound as in (4) for the actual selectors remains open. [Louboutin's degree bound](https://doi.org/10.4064/aa-86-4-325-342)
+Consequently the gapless alternative contradicts (4). Conversely any positive gap gives $V_\lambda=1$ at all sufficiently small thresholds. An upper bound as in (4) for the actual selectors remains open. [Louboutin's degree bound, as stated by Voutier](https://matwbn.icm.edu.pl/ksiazki/aa/aa74/aa7417.pdf#page=2)
 
 ## The sharp logarithmic coefficient for a prime cyclic group
 
