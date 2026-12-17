@@ -100,3 +100,67 @@ Then $`I\ge-1/2`$ is equivalent to $`M(P)\ge b`$ for every nontorsion algebraic 
 Indeed, multiplying $`P^{[m]}(X)`$ by $`P^{[m]}(-X)`$ gives $`P^{[2m]}(X^2)`$ up to sign. The coefficient one-norm is submultiplicative, so a degree-$`d`$ minimizer at $`m`$ gives $`G_{2m}\le2^{-d}G_m^2\le G_m^2/4`$. Once $`r_J<1`$ the cap stays inactive and $`r_{J+k}\le4^{1-2^k}r_J^{2^k}`$ for every $`k\ge0`$. This is a summable tail with a bound independent of $`J`$, so both integral evaluations and their separation apply.
 
 Finally, $`2^dM(P)^m\le S_m(P)\le4^dM(P)^m`$. The first inequality uses $`M(P^{[m]})=M(P)^m\le\|P^{[m]}\|_1`$. The second follows by multiplying the one-norms of its linear factors. If every measure is at least $`b`$, all the ratios are one. If some fixed $`P`$ has measure below $`b`$, the upper estimate gives $`S_{w_j}(P)<b^{w_j}`$ for all sufficiently large $`j`$, forcing a first drop. This proves the equivalence. An independent lower bound $`I\ge-1/2`$ for these threshold ratios remains open.
+
+## The height at which Jacobi inversion loses a given fraction
+
+Write $`\Theta(t)=1+2\sum_{j\ge1}e^{-\pi j^2t}`$ and measure inversion for the actual ratios by
+
+~~~math
+ Q(t)=\frac{F(1/t)}{\sqrt t\,F(t)},\qquad t\ge1 .
+~~~
+
+If the benchmark persists, Jacobi inversion gives $`Q(t)=1`$ everywhere. After a first drop at index $`J`$, the quotient decreases strictly from one to zero. Its transition has an explicit shape. Put $`\ell=\tfrac12+\sum_{j\ge1}r_j`$. For $`t\ge1`$ one has, with an absolute error constant,
+
+~~~math
+ Q(t)=\mathrm{erf}\!\left(\frac{\sqrt\pi\,\ell}{\sqrt t}\right)+O(1/t),
+ \qquad
+ \ell=J-\tfrac12+r_J+\sum_{j>J}r_j .
+ \tag{2}
+~~~
+
+Here $`\mathrm{erf}(v)=(2/\sqrt\pi)\int_0^v e^{-s^2}\,ds`$. For each fixed $`0<\beta<1`$ there is a unique $`t_\beta>1`$ with $`Q(t_\beta)=\beta`$. As a uniform estimate for a putative first index $`J`$ tending to infinity,
+
+~~~math
+ \sqrt{t_\beta}=\frac{\sqrt\pi}{\mathrm{erf}^{-1}(\beta)}\,\ell
+                + O_\beta(1/J).
+ \tag{3}
+~~~
+
+Thus a fixed fractional failure of inversion occurs at height of order $`J^2`$. The same statements apply to the capped ratios for $`b=2^{1/128}`$ above. For those ratios persistence would prove the explicit measure gap $`M(P)\ge b`$.
+
+**Monotonicity.** The ratios are nonincreasing. Before a drop they equal one. Afterwards the one-step squaring bound gives $`r_{j+1}\le r_j^2/4`$ for either choice of ratios. Give the integers $`k`$ probabilities $`e^{-\pi k^2t}/\Theta(t)`$. For $`C(t)=F(t)/\Theta(t)`$, differentiation gives
+
+~~~math
+ C'(t)=-\pi\,\mathrm{Cov}_t(r_{|k|},k^2).
+~~~
+
+The covariance is strictly negative after a drop. Indeed, for two independent indices, the difference of their squared indices and the difference of their ratios have opposite signs whenever the ratios differ. The Gaussian probabilities are all positive. Jacobi inversion gives $`Q(t)=C(1/t)/C(t)`$, hence strict decrease. The summability of the ratios after a drop gives $`F(1/t)\to 2\ell`$ as $`t\to\infty`$, while $`F(t)\to1`$.
+
+**Uniform error.** Take a nonnegative integer random variable $`K`$ with $`\Pr(K\ge j)=r_j`$ for $`j\ge1`$. Such a variable exists after a drop by monotonicity and convergence to zero. It satisfies $`K\ge J-1`$ and $`\Pr(K\ge J+s)\le4^{1-2^s}`$ for $`s\ge1`$. In particular $`\mathbb E[(K-J)^2]`$ is absolutely bounded and $`\mathbb E(K+\tfrac12)=\ell`$. For $`f(x)=e^{-\pi x^2/t}`$ the weighted theta value is exactly the average of a finite Gaussian sum,
+
+~~~math
+ F(1/t)=\mathbb E\!\left[\sum_{k=-K}^{K} f(k)\right].
+~~~
+
+On the interval of length one centered at $`k`$, Taylor's formula about $`k`$ integrates its linear term to zero and bounds the remainder by the integral of $`|f''|`$ on that interval. Summing the disjoint intervals costs at most $`\int_{\mathbb R}|f''|=O(t^{-1/2})`$, uniformly in $`K`$. Put $`I(s)=2\int_0^s f(x)\,dx`$. The sum inside the expectation is therefore $`I(K+\tfrac12)+O(t^{-1/2})`$. Since $`\|I''\|_\infty=O(t^{-1/2})`$, Taylor's formula at the mean and the variance bound give
+
+~~~math
+ F(1/t)=I(\ell)+O(t^{-1/2})
+       =\sqrt t\,\mathrm{erf}\!\left(\frac{\sqrt\pi\,\ell}{\sqrt t}\right)
+         +O(t^{-1/2}).
+~~~
+
+As $`F(t)=1+O(e^{-\pi t})`$ for $`t\ge1`$, this proves (2). At heights $`t=c\ell^2`$, the main term is $`\mathrm{erf}(\sqrt{\pi/c})`$. Two fixed choices of $`c`$ bracket any fixed $`\beta`$ for all sufficiently large $`J`$. Thus $`t_\beta\asymp_\beta J^2`$, and inversion of (2) at $`\beta`$ gives (3).
+
+One explicit bound also holds for the earliest possible indices. If $`J\le k`$ with $`k\ge4`$, then $`F(1/t)\le2J+1+2/3`$ because $`\sum_{s\ge1}4^{1-2^s}\le1/3`$. Consequently $`Q(16k^2)<2/3`$. A proof of $`Q(t)\ge2/3`$ on any unbounded sequence of real heights would exclude every first drop. The needed lower estimate concerns the actual minimizing polynomials. Jacobi inversion gives it for the unweighted theta function. [Jacobi's transformation](https://dlmf.nist.gov/20.7.E32)
+
+At a fixed height, an initial stretch of equalities already guarantees an exponentially small error. If the first $`k`$ ratios equal one, the positive inversion identity above gives
+
+~~~math
+ 0\le 1-Q(t)
+ \le \frac{2}{\sqrt t}\sum_{j>k}e^{-\pi j^2/t}
+ \le \mathrm{erfc}\!\left(\frac{\sqrt\pi\,k}{\sqrt t}\right)
+ \qquad (t\ge1).
+~~~
+
+The last step bounds a decreasing sum by its integral, with $`\mathrm{erfc}(v)=1-\mathrm{erf}(v)`$. This estimate holds for every continuation allowed by the scores. It explains why agreement to high precision at a fixed height is compatible with a later drop.
