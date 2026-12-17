@@ -122,6 +122,35 @@ These statements distinguish two sufficient analytic estimates. A specified lowe
 
 The Taylor coefficients give a sign test as well. If they were eventually nonnegative, or eventually nonpositive, Pringsheim's theorem applied after removing a polynomial and choosing the sign would force a singularity at the real point $`11+\rho`$ whenever $`\rho<\infty`$. Formula (2) is regular at every real point. A drop gives $`\rho<\infty`$ by the dyadic pole theorem, including at small $`D`$. Thus every drop forces infinitely many strictly positive and infinitely many strictly negative Taylor coefficients. Establishing an eventual sign directly from the scores would exclude every drop.
 
+## An Abel mean that gives the residue without crossing the poles
+
+For real $`\sigma>11`$ take the continued $`R_s`$ when necessary and put
+
+~~~math
+ B(\sigma)=\lim_{r\uparrow1}(1-r)\sum_{k\ge0}r^k
+ R_{\sigma+(2k+1)\pi i/\ln 2},\qquad
+ C=(\ln2)\lim_{\sigma\downarrow11}(\sigma-11)B(\sigma).
+~~~
+
+These ordered limits exist. Without a drop $`C=0`$. After a first drop they give the nonzero dyadic rational
+
+~~~math
+          C=(-2^{-11})^a(-24)\tau(2^{a-1}),\qquad v_2(C)=-8a.       \tag{5}
+~~~
+
+In particular the reduced denominator of $`C`$ is exactly $`(D/128)^8`$. Proving $`B(\sigma)=o((\sigma-11)^{-1})`$ from the scores would exclude every drop.
+
+Indeed for each fixed $`\sigma>11`$ the denominator $`1+q^{11}y_q`$ of every odd Euler factor has a uniformly absolutely convergent geometric expansion on $`|y_q|=q^{-\sigma}`$. The dyadic factor is constant in $`k`$. A mixed term has no constant monomial in the odd variables. Its monomials have odd indices $`n>1`$, and their dependence on $`k`$ is proportional to $`z_n^k`$ with $`z_n=\exp(-2\pi i\ln n/\ln2)\ne1`$. Their Abel means vanish since $`(1-r)/(1-rz_n)\to0`$. Absolute convergence permits this averaging term by term. The sole surviving index is $`2^a`$, so (2) gives
+
+~~~math
+           B(\sigma)=
+              \frac{(-2^{-\sigma})^a
+                      (\tau(2^a)+2^{22-\sigma}\tau(2^{a-2}))}
+                   {1-2^{11-\sigma}} .
+~~~
+
+Taking the one-sided residue and using the Hecke recurrence proves (5). Its two-adic valuation follows from $`v_2(\tau(2^{a-1}))=3(a-1)`$. In the ordinary absolute value this also gives $`|C|\ge3(128/D)^8`$ because $`24/2^3=3`$. Thus an independent real upper bound $`|C|\le b`$ with $`b>0`$ certifies the subset-sum bound below through $`n\le2048(3/b)^{1/8}`$. Indeed a drop forces $`D\ge128(3/b)^{1/8}`$ and the benchmark at $`D/2`$ certifies $`n\le16D`$. With no drop every dyadic benchmark is available.
+
 ## A finite growth consequence of one denominator prime
 
 Let $`\ell\equiv3\pmod4`$ be prime and suppose $`\ell^k`$ divides the reduced denominator of $`R_{13}`$ for $`k\ge1`$. No factor $`q^2+1`$ is divisible by $`\ell`$. By (3) some active $`m`$ has $`\ell^b\mid m`$ with $`b=\lceil(k+2)/13\rceil`$. Its width satisfies $`64\ell^{4b}\le w(m)<17D/6`$. Since the benchmark holds at $`D/2`$, the score-to-support estimate implies, for every prime $`p`$ and every $`x\in\mathbb F_p^\times`$ of order at least $`n=\lceil\log_2 p\rceil`$,
