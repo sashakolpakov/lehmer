@@ -35,7 +35,7 @@ Take a maximizing $`s`$ from (1). Sorting its distinct prime divisors gives $`D\
 
 Insert this into (2) and use the simultaneous inverse bound to obtain $`2\ln p/n\le (R/D)(g+O(g^3))`$. Since $`\ln p/n\to\ln2`$ and $`g\to0`$ on the subsequence, (1) follows. This proof uses every prime supporting the prescribed order.
 
-## An unbounded improvement at actual primes
+## Comparison at actual primes of primorial order
 
 Take primorials $`r=\prod_{\ell\le z,\ \ell\ {\rm prime}}\ell`$ and set $`X=2^{r/\ln r}`$. For all sufficiently large such $`r`$, Siegel–Walfisz supplies a prime $`p\in[X,2X]`$ congruent to $`1`$ modulo $`r`$, since $`r\le(\ln X)^2`$. Every element of order $`r`$ there has $`R\sim\ln r`$. All primes up to $`y=(\ln R)/(2\ln\ln R)`$ divide $`r`$ for large $`z`$; indeed $`\ln r\le z\ln z`$. Their Euler product is at least $`\sum_{k\le y}1/k\ge\ln y`$, by expanding the product into reciprocals. Consequently every generator at this order satisfies
 
@@ -43,4 +43,4 @@ Take primorials $`r=\prod_{\ell\le z,\ \ell\ {\rm prime}}\ell`$ and set $`X=2^{r
               \ln Y_n(x)\ge (2\ln2-o(1))\frac{n^2}{r}\ln\ln R .
 ~~~
 
-This improves the general all-prime $`n^2/r`$ lower bound by a diverging factor on these inputs. The exponent divided by $`n`$ still tends to zero in the displayed lower bound, so a positive uniform rate for all larger orders remains open. [Siegel–Walfisz for prime progressions of polylogarithmic modulus](https://warwick.ac.uk/fac/sci/maths/people/staff/harper/elementarymethodsnotes2.pdf#page=11)
+The earlier cyclotomic-divisor argument already proves a gain of order $`\ln\ln R`$ on this primorial family. A later integer sieve gives the stronger bound $`\ln Y_n(x)\gg (n^2/r)\ln R`$ here, and proves it also for min-entropy. Formula (1) supplies the explicit leading lower-bound constant $`2\ln2`$ for its divisor maximum at every order. A uniform positive rate for all larger orders remains open. [Earlier divisor bound, equation (5)](../../research/lehmer-mahler-measure/binary-growth-from-the-order-or-a-moving-rational-return.md#a-gain-at-orders-with-many-small-prime-factors) · [Stronger sieve at the original width](../2026-12-16/sieving-cyclotomic-relations-at-the-original-binary-width.md) · [Siegel–Walfisz for primes in progressions](https://warwick.ac.uk/fac/sci/maths/people/staff/harper/elementarymethodsnotes2.pdf#page=11)
