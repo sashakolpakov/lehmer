@@ -89,3 +89,26 @@ To prove the cover, for each residue choose an integer $`a`$ so that $`aG(x)`$ e
 This extends to a family of arbitrarily many relations of *individual* one-norm at most $`B`$. Suppose $`J<p`$ and $`B<p`$. Among the family choose one polynomial $`F_0`$ with $`s_0`$ nonzero terms. It has at most $`s_0-1`$ distinct rational irreducible factors whose primitive reductions vanish at $`x`$. Indeed if its nonzero terms are $`c_iT^{e_i}`$, the first $`s_0`$ values $`((T\,d/dT)^kF_0)(x)`$ cannot all be zero modulo $`p`$. They are a Vandermonde matrix on the distinct $`e_i\bmod p`$ times the nonzero vector with entries $`c_i x^{e_i}`$. Thus $`\bar F_0`$ has root multiplicity at $`x`$ at most $`s_0-1`$, which bounds the number of marked factors by integral factorization. If the full family has no common marked factor, for each such factor of $`F_0`$ retain one relation omitting it. Together with $`F_0`$ this gives a subfamily of at most $`s_0`$ relations whose gcd is unmarked. In (3) we can therefore replace the total budget by $`s_0 B\le B^2`$, independently of the original number of relations.
 
 It follows that on any hypothetical sequence with $`\ln|S_n|/n\to0`$, for each fixed $`A,B`$ and all sufficiently large primes **all** nonzero modular relations with exponent span at most $`A n`$ and individual one-norm at most $`B`$ share a single irreducible rational factor vanishing at $`x`$, whenever any such relation exists. Strip initial powers of $`T`$ before applying the theorem, since $`x\ne0`$. The conclusion also applies to a measured budget at one input: as long as $`J,B<p`$ and $`|S_n|<p^{\ln2/(\lceil2J/n\rceil\ln(1+B^2))}`$, the same common factor is forced. A uniform positive rate in the common-factor case remains open.
+
+## A direct lift of the entire binary partition
+
+Take $`n\ge3`$ and $`\mathop{\mathrm{ord}}_p x\ge n`$. At every sufficiently large prime the following single count suffices to lift *all* binary equalities at the original width,
+
+~~~math
+ |S_n|\lt p^{\,\ln2/(2\ln(1+n^2))}.
+ \tag{4}
+~~~
+
+Indeed take all nonzero ternary relations in width $`n`$ as the family, with $`J=n-1`$ and $`B=n`$. At least one exists by (4) and pigeonhole. The preceding family argument supplies a common marked factor $`P`$. It divides a nonzero difference among the first $`j+1`$ positions where $`j=\lfloor\log_2|S_n|\rfloor`$: those positions give more words than the whole support has values. Trim the lowest power of $`T`$, which cannot be the marked factor. The resulting signed polynomial has unit endpoints, so $`P`$ can be taken monic with unit constant term and degree $`d\le j`$. Conversely every multiple of $`P`$ vanishes at $`x`$. At any complex root $`\alpha`$ of $`P`$, the equivalence of word equalities at $`\alpha`$ and $`x`$ is therefore exact in both directions.
+
+The root $`\alpha`$ is nontorsion. A cyclotomic factor would have degree at least $`\varphi(r)`$ for $`r=\mathop{\mathrm{ord}}_p x\ge n`$. The elementary bound $`\varphi(r)\ge r/(1+\log_2 r)`$ follows by multiplying $`q/(q-1)`$ over its distinct primes in increasing order. The right side is increasing for $`r\ge2`$ and at $`r=n`$ eventually exceeds $`\ln(p)/(2\ln(1+n^2))`$, whereas (4) gives $`d`$ strictly below this last expression.
+
+As an application, one recovers the unconditional asymptotic bound
+
+~~~math
+ \liminf_{p\to\infty}\ \min_{\mathop{\mathrm{ord}}_p x\ge n}
+ \frac{\ln |S_n|}{n}\left(\frac{\ln n}{\ln\ln n}\right)^3
+ \ \ge\ \frac94 .
+~~~
+
+Outside (4) the normalized expression tends to infinity. Inside (4) the native atom inequality gives $`\ln|S_n|/n\ge(1-e^{-2H})/2`$ for $`H=\ln M(P)`$. If the normalized expression stays bounded on a subsequence then $`H\to0`$, and the degrees tend to infinity by bounded-degree finiteness. Louboutin's bound gives $`H\ge(9/4-o(1))(\ln\ln d/\ln d)^3`$. The logarithmic ratio decreases eventually and $`d\le n`$, so the displayed lower bound follows. This proof transfers the binary partition by cofactor rounding and a multiplicity bound at a single residue. The rate on the right after undoing the normalization still tends to zero. [Earlier all-prime growth and curvature estimates](../2026-12-16/one-bit-growth-in-terms-of-the-measured-curvature-of-ordinary-subset-sums.md) · [Louboutin's bound in Smyth's survey, §4.2](https://webhomes.maths.ed.ac.uk/~chris/papers/Smyth240707.pdf#page=5)
