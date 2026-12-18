@@ -77,3 +77,37 @@ To compare the two means, approximate the even, $\pi$-periodic function $\psi(s)
 The approximant is a cosine series of even frequencies through $2K-2$, each coefficient of magnitude at most $2\ln(1/\varepsilon)$. At $s=\arccos |f(e^{i\theta})|$, the term $\cos(2js)$ is the Chebyshev polynomial $T_j(2|f(e^{i\theta})|^2-1)$. This gives a trigonometric polynomial in $\theta$ of degree at most $Kb$. The sum of the absolute Fourier coefficients of $U=2|f|^2-1$ is at most three. This norm is submultiplicative, so $T_{j+1}(U)=2UT_j(U)-T_{j-1}(U)$ bounds the norm of $T_j(U)$ by $7^j$. The difference between the two means of the entire approximant is therefore $O(7^K\ln(1/\varepsilon)(Kt)^{1/5})$ by (3).
 
 Take $K=\lfloor\ln(1/t)/(16\ln 7)\rfloor$ and $\varepsilon=K^{-(k-1)/k}$. For sufficiently small absolute $t_0$ we have $K\ge2$. The two main errors, $1/(K\varepsilon)$ and $k^2\varepsilon^{1/(k-1)}$, sum to $O(k^2K^{-1/k})$. The radial and Fourier errors are $O(K^{-1})$ uniformly in $k\ge2$. Restoring the coefficient norm proves (1).
+
+## A power saving from the additive structure of the Fourier support
+
+The right side of (1) can be sharpened to
+~~~math
+                     m(F)+C k^2 t^{1/(8k^2)}.                           \tag{4}
+~~~
+In particular the error tends to zero uniformly when $k^2\ln(2k)=o(\ln(1/t))$. Under the local certificate (2), for $0<\delta\le1$, this improves the lower bound for the original subset-sum exponent to
+~~~math
+       g\gg \min\left(1,\frac{1}{\ln(2J)},
+                    \frac1A\left(\frac{\delta}{C k^2}\right)^{8k^2}\right).
+~~~
+
+Indeed, write $\mathcal A$ for the exponent set of $F$, translated to contain zero. The trigonometric polynomial obtained by substituting $2|f|^2-1$ in the Jackson approximation above has frequencies in the $K$-fold sum of $\mathcal A-\mathcal A$. Each frequency is a sum of integer multiples of the $k-1$ positive exponents, with coefficients between $-K$ and $K$. Consequently there are at most $(2K+1)^{k-1}$ frequencies. On the circle the approximant has magnitude at most $\ln(1/\varepsilon)$, because the original convolution kernel is positive of integral one and its input takes values between $\ln\varepsilon$ and zero. Parseval and Cauchy–Schwarz bound the sum of the absolute Fourier coefficients by $(2K+1)^{(k-1)/2}\ln(1/\varepsilon)$. Coincidences of frequencies only reduce the count.
+
+Use $K=\lfloor t^{-1/(8k)}\rfloor$ and $\varepsilon=K^{-(k-1)/k}$. When $K\ge3$ the frequency factor is at most $K^{k-1}$. By (3) the Fourier comparison costs at most $C t^{3/40}\ln(1/t)$, and the radial error is $O(tK)$. Both are $O(t^{1/(8k^2)})$ uniformly in $k\ge2$. The clipping and approximation errors are $O(k^2K^{-1/k})$, proving (4). If $K<3$, integrate the stated circle sublevel bound all the way up to one to get $-m(f)\le12k^2$. The resultant for normalized $f$ has log per degree at most $t$, and $t^{1/(8k^2)}>3^{-1/k}$. Enlarging the absolute constant proves (4) also in that range. The subset-sum assertion follows from $t\le2Ag$ in the marked-factor argument for (2).
+
+### Two terms give a nearly quadratic dependence on the local excess
+
+For a binomial $F=A+B T^b$ with $AB\ne0$ and $t$ sufficiently small the bound improves further to
+~~~math
+                d^{-1}\ln|\mathop{\mathrm{Res}}(P,F)|
+       \le \ln\max(|A|,|B|)+C\sqrt t\,\ln^{5/2}(e/t).                 \tag{5}
+~~~
+Consequently (2) for two terms gives the bound above for $g$ with its last entry replaced by $c\delta^2/(A\ln^5(e/\delta))$. This applies in particular to local common factors with $T^b-1$, where the baseline term vanishes.
+
+Let $\beta=\alpha^b$, with absolute height $t$ and degree $D$, where $\alpha$ is any root of $P$. The conjugate mean is unchanged by passing from the field of $\alpha$ to that of $\beta$. Exchange the two coefficients by replacing $\beta$ with its inverse if necessary. This costs zero in the log norm because $\beta$ is a unit. After division by the larger coefficient we may write $1-c\beta$ with $|c|\le1$ and real $c$. At a conjugate $w$ fold its radius to obtain $z=e^{i\arg w}\min(|w|,|w|^{-1})$. Then $|1-cw|\le\max(1,|w|)|1-cz|$. For an exterior point square the two sides after division by $|w|$. The difference of the squares is $(1-c^2)(1-|w|^{-2})\ge0$.
+
+Take $\rho=1-t$ and let $s_j$ be the mean of $z^j$ over these conjugates. The discriminant computation above, retaining every frequency, gives
+~~~math
+             \sum_{j\ge1}\frac{\rho^j}{j}|s_j|^2
+        \le 2t-\tfrac12\ln\rho+D^{-1}\ln(1/t).
+~~~
+Voutier gives $D^{-1}\ll t\ln^3(e/t)$. For $D\ge1/t$ this is immediate, and otherwise use $Dt\ge2/\ln^3(3D)$. Bound $|1-cz|\le\rho^{-1/2}|1-\rho c z|$, expand the smooth logarithm, and apply Cauchy–Schwarz with the displayed energy. The other squared factor is at most $\sum_{j\ge1}\rho^j/j=\ln(1/t)$. Adding the radial cost $t$ proves (5). Inverting the increasing small-$`t`$ majorant gives $t\gg\delta^2/\ln^5(e/\delta)$ when the excess is at least $\delta$. This follows also by substituting a sufficiently small absolute constant times that expression into (5). [Voutier, Corollary 2](https://arxiv.org/pdf/1211.3110#page=4)
