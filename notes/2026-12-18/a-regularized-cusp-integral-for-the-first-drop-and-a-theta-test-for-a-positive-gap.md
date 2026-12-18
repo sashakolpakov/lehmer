@@ -105,10 +105,25 @@ A mismatched constant or slope, including an infinite slope, makes the left side
 
 At each fixed $u>0$, the ratio of $a_{\lceil\sqrt{u/t}\rceil}$ to $t^{3/2}\ln^3(1/t)$ has limit inferior at least $c_0/(8u^{3/2})$. Fatou's lemma therefore bounds the normalized error from below by $c_0\sqrt\pi/4$, since $`\int_0^\infty(1-e^{-u})u^{-3/2}\,du=2\sqrt\pi`$. This lower bound holds along every sequence of heights in the gapless case, proving the criterion.
 
+One can eliminate both fitted constants by using just three positive heights on a fixed dyadic sequence. Put $L(t)=t^{3/2}\ln^3(1/t)$ for $0<t<1$ and define
+
+~~~math
+ T(t)=2\Theta(t)-3\Theta(2t)+\Theta(4t).
+~~~
+
+Each summand has kernel $e^{-u}(1-e^{-u})^2(2+e^{-u})\ge0$ at $u=tj^2$. For any fixed $0<t_0<1$, put $t_k=t_0 2^{-k}$. If $h=0$ then
+
+~~~math
+ \limsup_{k\to\infty}\frac{T(t_k)}{L(t_k)}
+   \ge (2^{3/2}-1)\,\frac{c_0\sqrt\pi(\sqrt2-1)}{2}.                \tag{5}
+~~~
+
+For the proof set $D(t)=\Theta(0)-2\Theta(t)+\Theta(2t)$. Its kernel $(1-e^{-u})^2$ is increasing. The tail integral used above now has integrand $2(e^{-u}-e^{-2u})(a_{\lceil\sqrt{u/t}\rceil}-h)$. Fatou's lemma gives $\liminf D(t)/L(t)\ge c_0\sqrt\pi(\sqrt2-1)/2$ when $h=0$. Indeed $`\int_0^\infty (e^{-u}-e^{-2u})u^{-3/2}\,du=2\sqrt\pi(\sqrt2-1)`$. Since $T(t)=D(2t)-D(t)$ and $D(0)=0$, we have $D(t_k)=\sum_{l\ge1}T(t_{k+l})$. The ratio $\sum_{l\ge1}L(t_{k+l})/L(t_k)$ tends to $1/(2^{3/2}-1)$ by geometric domination. This proves (5). The constant $\Theta(0)$ has disappeared from the test. An independent bound $T(t_k)=O(t_k^{3/2})$ on just one dyadic sequence would in particular prove a positive gap. When the infimum is attained the exponential bound on $\mu_j$ gives $T(t)=O(t^2)$.
+
 The integrated test can also be made without fitting parameters. It suffices that
 
 ~~~math
-    \int_0^{1/4}\frac{\Theta''(t)}{\sqrt{t}\,\ln^4(e/t)}\,dt<\infty. \tag{5}
+    \int_0^{1/4}\frac{\Theta''(t)}{\sqrt{t}\,\ln^4(e/t)}\,dt<\infty. \tag{6}
 ~~~
 
-All terms of $\Theta''(t)=\sum_{j\ge1}j^4\mu_j e^{-tj^2}$ are nonnegative. Termwise integration and $u=tj^2$ give a weight comparable to $j^3/(1+\ln j)^4$, by the same split at $u=j$ used in (3), now with kernel $u^{-1/2}e^{-u}$. Thus (2), (3) and (5) are equivalent. For the least winning degree $d_j$ at width $m_j$, the score comparisons give $d_j\ln2/(2m_j)\le\mu_j\le3d_{j+1}\ln2/m_{j+1}$. Since consecutive weights in (3) have ratio tending to one, the same conditions are equivalent to $\sum_{j\ge2} j^3 d_j/[m_j(1+\ln j)^4]<\infty$. This identifies the part of the curvature that the degree estimates must bound. Establishing (4) or (5) for the actual minima remains open. [Two-sided comparison for winning degrees](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#the-change-between-two-consecutive-graeffe-transforms)
+All terms of $\Theta''(t)=\sum_{j\ge1}j^4\mu_j e^{-tj^2}$ are nonnegative. Termwise integration and $u=tj^2$ give a weight comparable to $j^3/(1+\ln j)^4$, by the same split at $u=j$ used in (3), now with kernel $u^{-1/2}e^{-u}$. Thus (2), (3) and (6) are equivalent. For the least winning degree $d_j$ at width $m_j$, the score comparisons give $d_j\ln2/(2m_j)\le\mu_j\le3d_{j+1}\ln2/m_{j+1}$. Since consecutive weights in (3) have ratio tending to one, the same conditions are equivalent to $\sum_{j\ge2} j^3 d_j/[m_j(1+\ln j)^4]<\infty$. This identifies the part of the curvature that the degree estimates must bound. Establishing (4), a strict upper bound below the right side of (5), or (6) for the actual minima remains open. [Two-sided comparison for winning degrees](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#the-change-between-two-consecutive-graeffe-transforms)
