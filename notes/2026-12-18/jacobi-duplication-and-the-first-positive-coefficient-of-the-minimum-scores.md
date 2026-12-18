@@ -98,6 +98,49 @@ For any $\lambda>1$, replace the weights by $v_0=1$ and $v_n=\min(1,G_{bn^2}/\la
 
 This version uses only the score inequalities and the degree lower bound two. In the first case $G_m\ge e^{mh}$ gives $v_n=1$ throughout. Otherwise let $L$ be the first loss, which exists by the score limit. Its degree-$`d`$ winner has $(M(P)/\lambda)^{bL^2}<2^{-d}$, so $v_n\le2^{2d-dn^2/L^2}\le1/16$ at every $n\ge2L$. At every strict loss the fourth-power inequality gives $v_{2n}\le2^{-3d}v_n^4\le v_n^4/64$. The same positive lattice sum and the same count at $s=1/(17L^2)$ prove the bound for $L\ge2$. The coefficient at five suffices when $L=1$. Thus proving a bound of $1/100$ for any single $\lambda>1$ would give $h\ge\ln\lambda$ independently of the benchmark.
 
+## The sign and scale of the theta inversion error
+
+Write $a_n=w_n$ for the benchmark comparison or $a_n=v_n$ for the comparison with a fixed $\lambda>1$. In both cases $a_0=1$ and $0<a_n\le1$. Set
+
+~~~math
+ f(s)=\sum_{n\in\mathbb Z}a_{|n|}e^{-sn^2},\qquad
+ E(s)=f(\pi^2/s)-\sqrt{s/\pi}\,f(s)\qquad(0\lt s\le\pi).
+~~~
+
+If all the weights equal one, $E$ vanishes by theta inversion. In either comparison, if a loss occurs, $E(s)>0$ at every $0\lt s<\pi$ and $E(s)\to1$ as $s\downarrow0$. More precisely,
+
+~~~math
+ E(s)=2\sum_{n\ge1}(1-a_n)
+ \left(\sqrt{s/\pi}\,e^{-sn^2}-e^{-\pi^2 n^2/s}\right),
+ \qquad 0\le E(s)\le1-\sqrt{s/\pi}.
+~~~
+
+Subtract the full Gaussian identity to obtain the formula. With $u=\pi/s>1$, the logarithm of the ratio of the first kernel in parentheses to the second is $\pi n^2(u-u^{-1})-\tfrac12\ln u>0$, since $u-u^{-1}\ge2\ln u$. Replacing all the deficits by one gives the upper bound by the same Gaussian identity. Thus each strict loss contributes with the same sign at every height below the fixed point. [Jacobi inversion](https://dlmf.nist.gov/20.7#viii)
+
+There is a uniform estimate for the first index $L$ with $a_L<1$. Put $S=1+2\sum_{n\ge1}a_n$. After a loss,
+
+~~~math
+ 2L-1\le S<4.03L,\qquad
+ \lim_{s\downarrow0}\sqrt{\pi/s}\,(1-E(s))=S.
+~~~
+
+Indeed the competitor at $L$ gives $a_n\le 2^{-4-8(n-2L)/L}$ for every $n\ge2L$. For the threshold weights this follows from the bound $2^{2d-dn^2/L^2}$ above and $d\ge2$. For the benchmark weights use $2^{2d-10-(d-20)n^2/L^2}$ and $d\ge56$. All indices below $L$ have weight one. Summing the geometric tail and using $1/(1-e^{-x})\le1+1/x$ gives
+
+~~~math
+ S\le4L-1+\tfrac18(1+L/(8\ln2))<4.03L .
+~~~
+
+Hence $f(s)\to S$ while $f(\pi^2/s)=1+O(e^{-\pi^2/s})$. This gives the stated limit and identifies the scale at which the inversion error becomes large. For example,
+
+~~~math
+ E\!\left(\frac{\pi}{100L^2}\right)>\frac12,\qquad
+ E(s)<\frac18\quad\text{whenever }sL^2\ge\pi,\quad 0\lt s\le\pi .
+~~~
+
+The first estimate uses $f(\pi^2/s)\ge1$ and $f(s)\le S$. For the second, discard the negative exponential in the positive kernel and sum from $L$. Integral comparison gives $E(s)\le(2\sqrt{s/\pi}+1/(L\sqrt{\pi s}))e^{-sL^2}\le(2+1/\pi)e^{-\pi}<1/8$. Continuity now puts a half-height crossing between $\pi/(100L^2)$ and $\pi/L^2$.
+
+For the positive-gap question, it suffices to find one fixed $\lambda>1$, a constant $\eta>0$ and arbitrarily small $s$ for which $E(s)\le1-\eta$. Indeed $h<\ln\lambda$ forces a loss and hence $E(s)\to1$, whereas $h\ge\ln\lambda$ gives $E=0$. The required arithmetic bound on the weights at this cusp remains open.
+
 ## Where 48 binary digits of the modular identity survive
 
 Suppose no prime congruent to one modulo four divides $n$. This includes every $n=2^j$. A different progression gives an exact rational coefficient,
