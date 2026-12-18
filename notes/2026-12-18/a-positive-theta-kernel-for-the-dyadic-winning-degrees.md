@@ -74,7 +74,7 @@ For the lower degree bound, test the winner of degree $d_J$ and log measure $H_J
 
 ## A first-drop test at the same width
 
-If the degree-ten benchmark always wins, the degree-ten score bounds give $\Delta_j\le30\ln2$ and therefore $C_J\le30\ln2$ for every $J$. If a first drop has occurred by width $m_J$, then every winner at and after that width has degree at least 56. Hence
+If the degree-ten benchmark always wins, its coefficient estimate below gives $\Delta_j<23\ln2$ and therefore $C_J<23\ln2$ for every $J$. If a first drop has occurred by width $m_J$, then every winner at and after that width has degree at least 56. Hence
 
 ~~~math
  C_J\ge56\ln2\sum_{j\ge J}p_J(j)
@@ -91,3 +91,51 @@ For the tail estimate use $\mathbf1_{X<1}\le(4/3)(X-1)(X-2)$ on the dyadic suppo
 Indeed the alternating theta series gives $\vartheta_4(0\mid 2i/\pi)<1-2e^{-2}+2e^{-8}<731/1000$. For the last inequality, $36/5<e^2<37/5$ follows by summing through degree five and bounding the remaining exponential series by its first term times $1/(1-2/7)$. Thus $e^8>2500$ and $1-10/37+1/1250<731/1000$. Finally $(731/1000)^4<2/7$.
 
 Consequently $C_J\le40\ln2$ certifies persistence through $m_J$, and a proof of this bound along an unbounded sequence of $J$ would exclude every drop. The degree threshold of 56 uses the established low-degree census. The integral identities use no enumeration. Bounding the actual integrals from above along such a sequence remains open. [Persistence and the degree threshold](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-strict-decrease-below-the-benchmark-is-permanent)
+
+## A coefficient bound when the benchmark wins twice
+
+Let $P_0=T^{10}+T^9-T^7-T^6-T^5-T^4-T^3+T+1$. At every integer width $m\ge64$, its power polynomials $Q_m=P_0^{[m]}$ satisfy
+
+~~~math
+ \frac{\|Q_m\|_1^2}{\|Q_{2m}\|_1}<2^{13}.                    \tag{4}
+~~~
+
+The real roots of $P_0$ are $\tau,\tau^{-1}$ with $\tau>1$, and the eight remaining roots form four conjugate pairs on the unit circle. Write $r=\tau^m$ and $c_i=\cos(m\theta_i)$ for these four pairs. We have $r>64$, since $P_0(11/10)=-10741979489/10^{10}<0$ and $(11/10)^{64}>64$. Factor
+
+~~~math
+ Q_m=(T^2-(r+r^{-1})T+1)C_m,\qquad
+ C_m=\prod_{i=1}^4(T^2-2c_iT+1).
+~~~
+
+The factor at $2m$ uses $2c_i^2-1$ in place of $c_i$. Put $x_i=|c_i|$. Submultiplicativity gives $\|C_m\|_1\le\prod_i 2(1+x_i)$. For $0<t<1$ the doubled factors at $-t$ are strictly positive, with product $C_{2m}(-t)=\prod_i((1-t)^2+4t x_i^2)$. To convert this evaluation into a norm bound, write $C_{2m}=\sum_{h=0}^8 u_h T^h$. Reciprocity gives $u_h=u_{8-h}$, so
+
+~~~math
+ C_{2m}(-t)\le\sum_{h=0}^8 |u_h|t^h
+   =\frac12\sum_{h=0}^8 |u_h|(t^h+t^{8-h})
+   \le\frac{1+t^8}{2}\|C_{2m}\|_1 .
+~~~
+
+The last inequality uses $(1-t^h)(1-t^{8-h})\ge0$. Cauchy–Schwarz gives
+
+~~~math
+ \frac{4(1+x)^2}{(1-t)^2+4t x^2}\le\frac4{(1-t)^2}+\frac1t.
+~~~
+
+At $t=1/4$ the right side is $100/9$. Taking the product over the four pairs bounds $\|C_m\|_1^2/\|C_{2m}\|_1$ by $(1+4^{-8})(100/9)^4/2$. The sharp bound for these four unit-circle pairs also follows from the earlier extremal norm calculation. [Sharp circle-pair bound](../2026-12-15/the-sharp-coefficient-norm-ratio-for-circle-pairs.md) · [The unit-circle factors at two consecutive widths](../2026-12-17/the-return-to-one-of-the-hecke-generating-function.md#a-two-width-bound-for-the-benchmark)
+
+For the real pair, $\|Q_m\|_1\le(r+2+r^{-1})\|C_m\|_1$. Applying the reverse triangle inequality to the middle term of the quadratic at $2m$ gives
+
+~~~math
+ \|Q_{2m}\|_1\ge(r^2+r^{-2})\|TC_{2m}\|_1-\|(1+T^2)C_{2m}\|_1
+   \ge (r-r^{-1})^2\|C_{2m}\|_1.
+~~~
+
+The resulting ratio of real factors is $((r+1)/(r-1))^2<(65/63)^2$. Together the estimates give (4), since
+
+~~~math
+ \frac{1+4^{-8}}{2}\left(\frac{100}{9}\right)^4
+             \left(\frac{65}{63}\right)^2
+    =\frac{108161650390625}{13332791808}<8192 .
+~~~
+
+If $P_0$ attains both minima at $m_j$ and $2m_j$, then $\Delta_j=10\ln2+\ln(\|Q_{m_j}\|_1^2/\|Q_{2m_j}\|_1)<23\ln2$. This includes ties at either width. Under persistence, summing against $p_J(j)$ gives the asserted bound for $C_J$. The scaled error of the level-four fit also satisfies $g_j e_j=\sum_{k\ge1}4^{-k}\Delta_{j+k-1}<(23/3)\ln2$, since the weights sum to $1/3$. [Positive formula for the scaled modular error](the-accumulated-error-of-a-level-four-modular-fit-to-the-dyadic-scores.md)
