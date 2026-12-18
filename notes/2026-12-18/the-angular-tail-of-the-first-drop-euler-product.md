@@ -87,3 +87,24 @@ To see the upper-height bound, put $V_0=\Delta(z)/\Delta(31z)$. The two products
 ```
 
 At the higher threshold $a'=5/(8\cdot31^2)$ the normalized length for $V_0$ tends to $60\sqrt{3/5}>30$. Fix $y_0$ small enough that it exceeds 30 for every $0<y\le y_0$. If $My\ge A$ for a large absolute $A$, the scaled logarithmic error above is less than $60\pi(a'-a)$, giving $F(y)>30$ as well. On the other hand the arithmetic transition bound gives $\max S<(17/6)^{1/6}M$. Hence $y\ln|V|\le 60\pi y^2+24(17/6)^{1/6}My\ln2$. After decreasing $y_0$ if necessary, $F(y)=0$ whenever $My\le b$ for a sufficiently small absolute $b>0$. These two implications place the first dyadic crossing within the stated constant factors, including when $j=0$.
+
+## Reading the original dyadic width on a linear scale
+
+The same result holds for the product $V_{\rm lin}$ with exponent $24a_m$ at the $`m`$th factor, where $a_m=(G_{4096m}/1024)\bmod 2$. In particular the first angular crossing on this schedule locates the **original** dyadic first-drop width $D$ within an absolute factor, including drops before width $4096$. On the full branch $V_{\rm lin}=\Delta(z)/\Delta(31z)$. After a drop put
+
+~~~math
+ M_{\rm lin}=\min\{m\ge1:31\nmid m,\ a_m=0\}.
+~~~
+
+The arithmetic input is that, at these ordinary widths prime to $31$ after dividing by $4096$, a missing bit is exactly a strict loss to the benchmark. A loss at such a width $w$, or at the first dyadic width $D$, forces a loss at every integer width $s\ge17w/6$ or $s\ge17D/6$, respectively. Indeed, for a winner of degree $d\ge56$ and measure $u$, the loss implies $w\ln(\tau/u)>(d-20)\ln2$. Multiplying by $s/w\ge17/6\ge(2d-10)/(d-20)$ gives $2^{2d}u^s<2^{10}\tau^s$, placing the same candidate below the benchmark. [Linear parity comparison](../2026-12-15/a-level-31-modular-unit-for-the-first-graeffe-drop.md#what-the-unrestricted-minimum-preserves) · [Degree bound and propagation from the actual dyadic width](../2026-12-17/the-critical-period-at-the-original-dyadic-first-drop.md#which-widths-the-bits-detect)
+
+Thus all active indices of $V_{\rm lin}$ are below $17M_{\rm lin}/6$. The angular argument above used only equality with the benchmark factors through index $M-1$ and an upper bound $O(M)$ on the number of active indices after a loss. It therefore gives exactly the same limits, with first crossing at $y\asymp1/M_{\rm lin}$. This also covers $M_{\rm lin}=1$ and empty support.
+
+Starting from $4096M_{\rm lin}$, the first dyadic width at or above $17(4096M_{\rm lin})/6$ is less than twice that value. Starting from $D$, at least one of the two integers beginning at $\lceil17D/(6\cdot4096)\rceil$ is prime to $31$. Consequently
+
+~~~math
+ D<\frac{17}{3}\,4096M_{\rm lin},\qquad
+ M_{\rm lin}\le\left\lceil\frac{17D}{6\cdot4096}\right\rceil+1.
+~~~
+
+If the first crossing is at $y_0 2^{-j}$, these inequalities give $2^j\asymp 1+D/4096$. The constants are independent of the winning unit and of the first-drop width. To exclude every drop it suffices, on this linear schedule, to show that the angular statistic has positive upper limit as $y$ decreases to zero.
