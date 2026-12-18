@@ -91,6 +91,8 @@ Then for each nontorsion unit $\alpha$ of log Mahler measure $H$ and every $n$,
 ~~~
 Poisson summation makes $f_R$ increasing. Indeed $e^{-RH}\Theta((R/2)e^{-2RH})/\Theta(R/2)$ is the ratio of $\sum_j\exp(-e^{2RH}j^2/R)$ to its value at $H=0$.
 
+The arithmetic progression estimate for general masks also gives the first inequality of (5) for a consecutive mask, with an additional nonnegative rank term. We give the strip proof here to track the constants in (1) and the dependence on the number of independent words below. [Earlier rank correction and field-degree construction](../../research/lehmer-mahler-measure/what-one-slow-binary-endpoint-costs-on-every-subset-of-its-sites.md#a-finite-bound-retaining-the-rank-in-each-arithmetic-progression)
+
 We first explain why an arbitrary integer $R$ is available. For some $k\ge1$,
 ~~~math
                  k/[\mathbb Q(\alpha):\mathbb Q(\alpha^k)]=R .
