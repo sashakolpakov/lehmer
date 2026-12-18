@@ -4,6 +4,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+The Abel lower bound reaches $4\sqrt2$ at **all** multipliers in the joint limit $\epsilon\downarrow0$, $\limsup\epsilon\ln n\le (2\ln2-1)/\sqrt2$. For every finite value of the latter limit superior the bound is strictly above $16/3$. The iterated limit in which the prime grows first remains open. [Initial positions and one marked factor](notes/2026-12-18/an-abel-bound-from-the-initial-binary-positions-and-one-marked-factor.md)
+
 **The entropy curve at a prime.** If the entropy $a$ at width $n=\lceil\log_2 p\rceil$ is small compared with $n$, a single polynomial of degree $O(a)$ describes every later width. Its divisors give lines whose minimum, capped at $\ln p$, is within $O(a(1+\ln(v/n)))$ of the entropy at width $v\ge n$. With at most $b$ distinct positive slopes, the normalized Abel deficit has limit inferior at least $16/(3\sqrt{1-(2b+1)^{-2}})$. The irreducible case gives $4\sqrt2$ and still decides uniform exponential growth. [Entropy and support bounds, Abel constants and the remaining case](notes/2026-12-18/the-whole-entropy-curve-from-divisors-of-one-short-polynomial.md)
 
 One short Gram determinant controls the later determinant ratios of **every factor**. If the largest probability of a binary sum at width $n$ is $e^{-A}$ with $A/n$ small, a polynomial vanishing at the multiplier gives $\tfrac12\ln(\Delta_j(P)/\Delta_{j-1}(P))=\ln M(P)+O(A/j)$ for all its irreducible factors $P$ and all $j\ge2n$. [Proof and application to ordinary sums](notes/2026-12-18/the-gram-increments-of-every-factor-from-one-short-block.md)
