@@ -52,3 +52,83 @@ Every triple of occupied sites in the original relation spans at least $`b`$. Th
 ~~~
 
 Putting $`u=\ln(1/H)`$ first gives $`2u\le\ln W+\ln u+O(1)`$, hence $`u\le(1/2+o(1))\ln W`$. Using $`H\le g+O(e^{-c/g})`$ proves the claimed limit inferior. The theorem does not ensure such a collision for every high-order multiplier. [Smallest triple span at small measure](the-smallest-three-site-span-at-a-slow-multiplier.md)
+
+## A bound in terms of the reduced numerator and denominator
+
+Keep both occupied residue classes, write $`-A=GU`$, $`B=GV`$ in $`\mathbb Z[T]`$, and choose $`G`$ monic with $`U,V`$ coprime. Define
+
+~~~math
+ s=\max(\deg U,\deg V),\qquad
+ h_V=\ln M(V),\qquad h_1=\max(h_V,\ln\theta_0).
+~~~
+
+Let $`v_0=x^b`$ in the prime field. Suppose $`G(v_0)\ne0`$, so that the two reduced rows still give the collision $`U(v_0)=x^jV(v_0)`$. The following estimates are independent of the degrees of $`A,B,G`$.
+
+* For every fixed upper bound on $`s`$, there is a positive lower bound on $`g`$.
+* On sequences with $`s\to\infty`$,
+  ~~~math
+                 \liminf g\sqrt{\frac{s\ln s}{h_1}}\ge\frac1{\sqrt{10}} .
+  ~~~
+
+There is also a bound without the cancellation hypothesis. For every two-row collision with $`W\to\infty`$, the same lower limit holds with $`W`$ in place of $`s`$, keeping $`h_1`$ from the reduced denominator. Even the minimum value $`\ln\theta_0`$ improves the constant in the first theorem. If $`k`$ irreducible nonreciprocal factors other than $`T`$ occur in $`V`$, counted with multiplicity, then $`h_1\ge k\ln\theta_0`$. The proof counts them all in one auxiliary integer alphabet. The subset sums at $`x`$ continue to use binary digits.
+
+### Compressing two signed rows at once
+
+A simultaneous signed presentation of any length gives a nonzero integer polynomial $`J`$ of degree less than $`m=(s+2)^3`$ for which the coefficient vectors of $`JU,JV`$ have joint Euclidean norm at most $`(s+2)^{C_0}`$, for an absolute $`C_0`$. We may require $`\deg J\le\deg G`$. The case $`\deg G<m`$ follows by taking $`J=G`$, since the signed rows then have at most $`2(m+s)`$ nonzero coefficients.
+
+For the general construction let $`f(r)`$ be the circular mean of $`\ln(|U(z)|^2+|V(z)|^2)/2`$ on $`|z|=r`$. The composition $`u\mapsto f(e^u)`$ is convex because the function being averaged is subharmonic. Its slopes are at most $`s`$ since its growth at infinity is $`su+O(1)`$. The constant coefficient of $`G`$ is a unit because at least one of the signed rows has constant coefficient of modulus one. At $`r=\exp(-1/(s+1))`$, both signed rows have modulus at most $`1/(1-r)`$. Subtracting the nonnegative mean of $`\ln|G|`$ by Jensen gives
+
+~~~math
+          h_V\le f(1)\le f(r)-s\ln r\le \ln(C(s+2))
+~~~
+
+for an absolute $`C`$. The first inequality uses the unit leading coefficient of $`V`$.
+
+All roots of $`U,V`$ have modulus at most two by the leading coefficient bound for a signed polynomial: above radius two its leading term dominates the remaining geometric series. Their one-norms are at most $`3^s`$. On the unit circle,
+
+~~~math
+    \ln\sqrt{|U|^2+|V|^2}\ge -C_1(s+1)^2 .
+~~~
+
+Indeed the determinant of the Sylvester matrix is a nonzero integer. Its adjugate produces a polynomial Bézout identity with this determinant on the right. Every column of the matrix has Euclidean norm at most $`3^s`$, so Hadamard bounds every entry of the adjugate by $`(3^s)^{2s}`$. Evaluating the identity on the circle gives the claim with an absolute constant. A constant numerator or denominator already has modulus one.
+
+Put $`L=m+s`$. On $`\mathbb C^L`$ let the cyclic shift with a unit twist act as multiplication by $`T`$ modulo $`T^L-\omega`$, where $`|\omega|=1`$. Its orthonormal eigenbasis is indexed by $`\zeta^L=\omega`$. Simultaneous multiplication by $`U,V`$ into two output copies has singular values $`\sqrt{|U(\zeta)|^2+|V(\zeta)|^2}`$. Averaging over $`\omega`$ lets us choose a twist for which the log of their product is at most $`Lf(1)`$. By the lower bound on the smallest singular value, the log of the product of the largest $`m`$ is at most $`Lf(1)+C_1s(s+1)^2`$.
+
+The restriction to the first $`m`$ input coordinates gives the ordinary integer coefficient matrix of the simultaneous shifts of $`U,V`$ because there is no wrap. Its column volume is at most the product of those largest $`m`$ singular values, by taking the $`m`$th exterior power. Thus the $`m`$th root of the column lattice covolume is $`O((s+2)^{C_2})`$ for an absolute constant. Minkowski's first theorem in its real span gives a nonzero vector of length at most $`\sqrt m`$ times this root, as claimed. [Minkowski's first theorem](https://www.csa.iisc.ac.in/~chandan/courses/CNT/notes/lec15.pdf#page=1)
+
+### Lifting after cancellation
+
+In the theorem using $`s`$, put $`u=\max(s,2)`$. In the theorem using $`W`$, put $`u=\max(W,2)`$. To prove the limit inferior, consider only a subsequence with bounded $`g\sqrt{u\ln u/h_1}`$. Since $`h_1=O(\ln(s+2))`$, this gives $`g=O(u^{-1/2})`$ as $`u\to\infty`$. In bounded $`s`$ for the first theorem take a putative subsequence $`g\to0`$. The moving lift gives $`H\le g+O(e^{-c/g})`$ and $`d/n=O(g/\ln(1/g))`$. The relative norm and degree estimate above show that $`D`$ grows faster than every fixed power of $`u`$ in the unbounded case, and $`D\to\infty`$ in the bounded case.
+
+When cancellation is assumed, the compressed relation with rows $`JU,JV`$ vanishes at $`x`$ because the reduced relation does. Its span stays in the original word by $`\deg J\le\deg G`$. It has polynomial one-norm in $`s+2`$ by the Euclidean bound and its number of possible sites. When using $`W`$ without cancellation, use the original rows and set $`J=G`$ instead. Then the one-norm is at most $`2(W+1)`$ and $`\deg J\le W`$. In either version a nonzero resultant with the marked minimal polynomial would be divisible by $`p`$, yet its log modulus is at most $`O(d\ln(u+2))+nH=o(n)`$. This lifts the relation. Since $`\deg J<D`$, its value at $`\beta`$ is nonzero, and we have the reduced equality $`\alpha^j=U(\beta)/V(\beta)`$. In particular the **original signed relation** holds at $`\alpha`$, even if its weight exceeds the weight used in the lift.
+
+Reciprocity now gives the exact Laurent identity for $`U,V`$ by degree $`2s<D`$. The rational function cannot be a signed monomial, as above. Consequently $`C=V/T^{\mathrm{ord}_0 V}`$ has positive degree $`v`$, both outer coefficients are units, and all its irreducible factors are nonreciprocal. In this regime $`h_V=h_1\ge\ln\theta_0`$. Multiplying $`C`$ by a sign makes it monic. [Moving degree estimate](../2026-12-15/how-many-collision-factors-can-occur-at-a-slow-prime-multiplier.md#the-simultaneous-cost-of-the-degree-and-measure)
+
+### Counting modulo the whole denominator
+
+For $`m_1>v`$ let $`A_1`$ be the integer matrix of reduction of $`1,T,\ldots,T^{m_1-1}`$ in the power basis of $`\mathbb Z[T]/C`$. Its first $`v`$ columns are the identity. Its integer kernel has basis the $`m_1-v`$ shifts of $`C`$ by monic division. The column volume of this kernel basis equals $`\det(A_1 A_1^*)^{1/2}`$. Indeed if $`A_1=[I,B_1]`$, then the columns of $`[-B_1;I]`$ are another integer basis of the kernel, and $`\det(I+B_1^*B_1)=\det(I+B_1B_1^*)`$.
+
+This volume is at least $`M(C)^{m_1-v}`$. In the Gram matrix of the shifts, replace each expanding root $`\xi`$ of $`C`$ by $`1/\overline\xi`$ and multiply the leading coefficient by $`|\xi|`$. The modulus on the circle and hence every Gram entry stay unchanged. The triangular minor of the new shifts at their leading sites has absolute determinant $`M(C)^{m_1-v}`$. [Shift determinant bound](../../research/lehmer-mahler-measure/the-mahler-threshold-for-logarithmic-diameter-in-a-prime-cycle.md#the-determinant-at-the-last-equal-pair)
+
+Cauchy–Binet applied to $`A_1`$ now gives $`v`$ columns with determinant of absolute value at least
+
+~~~math
+                    M(C)^{m_1-v}\binom{m_1}{v}^{-1/2}.
+~~~
+
+Adjoin the corresponding $`v`$ coordinate vectors in $`\mathbb Z^{m_1}`$ to the shifts of $`C`$. The resulting lattice has index equal to that absolute determinant by first quotienting by the kernel. Its square basis matrix has maximum absolute row sum at most $`\|C\|_1+1`$. Every coset has a representative with maximum coordinate modulus at most $`K_1=\lceil(\|C\|_1+1)/2\rceil`$ by rounding in basis coordinates. Any representatives from distinct cosets represent distinct polynomials modulo $`C`$. Thus this coefficient cap provides at least the displayed number of row choices distinguished modulo the **entire** denominator, with multiplicities.
+
+Choose $`m_1,r`$ with $`m_1+(r-1)s\le D`$. Independent choices of these rows in the rectangle $`\sum_{\ell<r}\alpha^{j\ell}F_\ell(\beta)`$ give distinct endpoints. Clearing the denominator in a collision with highest differing row $`\ell`$ gives a polynomial identity by the degree bound, just as for the binary rectangle above. Reduction modulo $`C`$ leaves $`U^\ell`$ times the difference of the top row polynomials, which cannot vanish because $`U`$ is invertible over $`\mathbb Q[T]/C`$. For integral polynomials, rational divisibility by the monic $`C`$ is integral divisibility. The field norm count used in (1) consequently gives
+
+~~~math
+ r\left((m_1-v)h_1-\tfrac12\ln\binom{m_1}{v}\right)
+ \le D\ln(8K_1m_1r)+\big(b(m_1-1)+j(r-1)\big)H/a .             \tag{2}
+~~~
+
+For $`u\to\infty`$ take $`m_1=\lfloor D/\sqrt{u}\rfloor`$ and $`r=1+\lfloor(D-m_1)/\lceil u\rceil\rfloor`$. Here $`s,v\le u`$, $`\ln K_1=O(u+1)`$, and $`D`$ dominates all powers of $`u`$. The losses on the left of (2) are $`o(m_1r)`$ since $`h_1=O(\ln(u+2))`$. The field box term is also $`o(m_1r)`$, and $`r\sim D/u`$, $`r/m_1\to0`$. Hence $`H\ge (1-o(1))h_1 d/(bu)`$. The original signed relation at $`\alpha`$ has all its triples of span at least $`b`$, so the spacing bound gives
+
+~~~math
+                   u H^2\ln(1/H)\ge(1-o(1))h_1/20 .
+~~~
+
+Since $`h_1\ge\ln\theta_0`$, we have $`\ln(1/H)\le(1/2+o(1))\ln u`$. Using $`H\le g+O(e^{-c/g})`$ proves the stated limits. In bounded $`s`$ use $`m_1=\lfloor D/2\rfloor`$ and $`r=1+\lfloor(D-m_1)/u\rfloor`$ in (2). Its left side is $`\gg_u D^2`$, so $`bH/d\gg_u1`$. The same spacing bound gives $`bH/d=O(H^2\ln(1/H))\to0`$, a contradiction. [Spacing for the lifted signed relation](the-smallest-three-site-span-at-a-slow-multiplier.md#a-circle-estimate-uniform-in-the-number-of-sites)
