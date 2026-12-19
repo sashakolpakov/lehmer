@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian bound from one Abel average.** Take the ordinary subset sums $B$ of $1,y,\ldots,y^{n-1}$ in an $n$-bit prime field. Put $P_i=|B+y^i\cdot B|$, $F(i)=\ln(P_i/|B|)$, $G(i)=\ln(P_{n+i}/P_n)$ and $Q=\ln(|B|^2/P_n)$. Let $N$ be the first positive $i$ with $F(i)\ge Q$. When $0<Q\le(\ln|B|)/2$ and $N\ge8$, the [finite theorem](notes/2026-12-19/one-abel-value-for-an-ordinary-sumset-triangle.md) gives
+
+~~~math
+ \begin{gathered}
+  J=\frac1N\sum_{i=1}^{N}(1-1/N)^{i-1}
+           \left(2F(i)-G(i)-\frac iN F(N)\right)\ge0,
+  \\ \max_{1\le i\le N}\max\left(
+       \left|F(i)-iQ/N\right|,\left|G(i)-iQ/N\right|
+        \right)\ll\sqrt{QJ}.
+ \end{gathered}
+~~~
+
+If uniform growth fails, the selected near-minima have $N\sim nQ/\ln|B|$ and $J=o(Q)$. A fixed positive lower bound on $J/Q$ for the [specified finite inputs](notes/2026-12-19/one-abel-value-for-an-ordinary-sumset-triangle.md#a-single-rational-inequality-still-to-prove) would prove the conjecture. This bound remains open.
+
+There is also a [test using only ordinary prefix sizes](notes/2026-12-19/one-abel-value-for-an-ordinary-sumset-triangle.md#a-power-saving-from-overlaps-alone). Put $L_m=\ln|B_m|$, $S=L_n$, $\rho=S/n$, $b=\lfloor Q/\rho\rfloor$. On the selected sequence every interval of $1\le i\le b$ new positions starting at $n\le m\le2n-i$ gives $|L_{m+i}-L_m-i\rho|\ll Q\rho^{1/15}$. Forcing even one deviation of size $Q\rho^{1/16}$ on each sufficiently slow eligible input would suffice.
+
+**Exact recovery with a common alphabet.** At those near-minima a [single subset](notes/2026-12-19/a-single-alphabet-for-every-disjoint-placement-up-to-the-field-size.md) of $B$ of log size $\ln|B|-Q+o(Q)$ would give distinct sums on every known list of disjoint shifts up to length $n\ln p/\ln|B|$. The loss $Q+o(Q)$ is optimal. The [unequal gap theorem](notes/2026-12-19/decoding-with-one-unlabeled-letter-and-unequal-gaps.md) permits any one position to use the full alphabet, with one additive labeling rule for the remaining positions. The proof uses [independent partial sums](notes/2026-12-19/an-exterior-power-bound-at-independent-cuts-of-a-subset-sum.md) in a congruence lattice.
+
+**Common returns and sparse relations.** For the shorter two-block fibers the [spacing estimate](notes/2026-12-19/exponentially-small-loss-for-separated-common-returns.md) bounds the number of possible differences in a collision. One can also [keep one alphabet for exact recovery](notes/2026-12-19/one-alphabet-of-common-returns-for-arbitrarily-many-blocks.md), [measure accumulation on long intervals](notes/2026-12-19/the-accumulation-of-collisions-in-repeated-largest-fibers.md) and [bound the number of factorizations of each nonzero product](notes/2026-12-19/factoring-a-nonzero-product-of-common-returns.md). A [weighted projection](notes/2026-12-19/a-weighted-projection-and-the-inverse-cube-in-the-sparse-pressure.md) gives an inverse cube in the exponential bound on sparse signed returns.
+
 **A fixed separation between the two crossings.** Suppose uniform growth fails. At the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion) let $B_v$ be the subset sums of $1,y,\ldots,y^{v-1}$. Put $\rho=\ln|B_n|/n$. Take the last $w\le n$ with $\ln|B_w|\ge 5w\rho/4$. Write $B=B_w$ and take $C$ from the weights $y^i(1+i y^{3n})$ on the same prefix. With $m(X)$ the first positive $l$ such that $|X+2^l\cdot X|\ge|X|^{3/2}$, the [prefix theorem](notes/2026-12-19/a-fixed-ratio-of-six-fifths-at-two-subset-sum-crossings.md) gives
 
 ~~~math
