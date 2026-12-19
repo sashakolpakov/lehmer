@@ -4,6 +4,33 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A strict Abel lower bound.** Let $B$ be the binary sums on the first $n=2^j$ powers of the selected multiplier $y$ at an $n$-bit prime. Set $S=\ln |B|$, $\rho=S/n$ and $f(k)=\ln |B+2^k\cdot B|-S$. At the first $m$ with $f(m)\ge S/2$, put $N=2m$. If uniform exponential growth fails, the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion) satisfy
+
+~~~math
+ \liminf\frac{N^2 A_N}S
+      \ge\frac{1-e^{-1}}{\ln2}\sum_{k\ge1}\ln(1+2^{-k})>0.792,
+ \qquad
+ A_N=\frac1N\sum_{k=1}^{N-1}(1-1/N)^{k-1}
+                        \left(f(k)-\frac kN f(N)\right).
+~~~
+
+The [proof](notes/2026-12-19/a-strict-lower-bound-at-the-four-digit-crossing.md) uses the initial dilates and a bound for the middle of a subadditive sum after trimming both ends. The lower bound is still too small to contradict the available upper bound. A [sharper one-sided estimate](notes/2026-12-19/the-dimension-cost-at-the-four-digit-crossing.md) keeps track of the extra dimensions coming from cyclotomic factors. [Restricting one input to a single stride](notes/2026-12-19/mixed-four-digit-counts-and-the-index-of-a-power-order.md) also measures the index of a power order.
+
+The [correction to the linear term](notes/2026-12-19/the-abel-excess-from-a-congruence-on-the-cyclotomic-factors.md) reduces to one congruence on the cyclotomic factors, with two endpoint terms accounting for the cap at the number of input pairs. This gives a [finite upper bound](notes/2026-12-19/the-abel-excess-from-a-congruence-on-the-cyclotomic-factors.md#what-this-leaves-to-bound) on the same sequence. Write $Q=2S-\ln|B+y^n\cdot B|$ and $T=\ln(1/\rho)$. If $bB$ denotes the sum of $b$ copies, put $`b_0=\min\{b\ge2:\ln|bB|\ge n/8\}`$ and $d_0=(n/8-S)/\ln b_0$. Then
+
+~~~math
+             A_N\ll d_0+Q\rho+\sqrt{d_0 Q\rho T}.
+~~~
+
+**Two finite counts bound the signed return series.** Put $R=(T/\rho)^{1/3}/\ln T$, $k=\lfloor n/(4R)\rfloor$ and $a=2^{\lfloor m/2\rfloor}$. Let $Z_w(x)$ count the signed words of length $w$ summing to zero at $y$, with a factor $x$ for each nonzero digit. Then on the same sequence
+
+~~~math
+ \sup_{1\le w\le n}\frac{\ln Z_w(\rho/2)}{w\rho}
+ \le \frac{\ln|B+a y^k\cdot B|-\ln|B+a\cdot B|}{k\rho}+o(1).
+~~~
+
+The [general bound and its proof](notes/2026-12-19/reading-the-contracting-radii-with-four-digits.md#a-consequence-for-the-signed-return-series) use a [comparison of singular values and root moduli](notes/2026-12-19/a-radial-cut-for-all-singular-values-of-a-long-shift.md) at a moving radius. The normalized increase on the right measures the contracting mass above a cutoff, with a linear deduction for each root above it. It can still approach one in the estimates.
+
 **Four digits and the first crossing.** Let $B$ be the binary sums on the first $n=2^j$ powers of a multiplier $y$ at an $n$-bit prime. Write $S=\ln|B|$, $Q=2S-\ln|B+y^n B|$, $\rho=S/n$ and $T=\ln(1/\rho)$. For $k\ge1$ use
 
 ~~~math
