@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A loss on a positive fraction of all strides.** At a prime $p$ with bit length $n\le N$ form $B$ from all $n$ powers of $y$ starting at one, with binary digits and $y$ of order at least $n$. Put $S=\ln|B|$, $Q=2S-\ln|B+y^n\cdot B|$, and let $U_k$ be the largest intersection of $B$ with a translate of $x\cdot B$ for $x^k=y$, using one if there is no root. Fix a sufficiently small absolute $\eta>0$ and assume $\eta/3\le S/n\le\eta$. At least a fraction $\ln2-o(1)$ of the integers $2\le k\le(\ln\ln N)^2$ satisfy
+
+~~~math
+                    S-\ln U_k+Q\ge\min(\eta/8,1/k)\ln p .
+~~~
+
+The same lower bound holds with exponential weights. With $O(\ln\ln N)$ strides, weighting prime powers $q^j$ by $\ln q$ gives a loss on at least half the weight up to $o(1)$. The upper limit of the worst weighted average determines the exponent in the degree bound. A uniform saving at one fixed Abel argument would prove the gap and remains open. [Optimal weights and the summable error](notes/2026-12-19/the-best-weights-on-a-finite-list-of-strides.md) · [Averages and exact limits](notes/2026-12-19/abel-and-cesaro-averages-of-all-strides-at-the-full-bit-length.md) · [Height of a dilate from one intersection](notes/2026-12-19/the-height-of-a-dilate-from-the-loss-in-one-affine-intersection.md) · [One field for all large intersections](notes/2026-12-19/one-field-for-all-dilates-with-large-translated-intersection.md) · [Order indices and congruence losses](notes/2026-12-19/the-order-index-detected-by-affine-intersections-of-binary-sums.md)
+
+**A sum of dyadic dilates.** For $y=z^{2^J}$ use $J=\lceil3\log_2\ln n\rceil$. At sufficiently large bit length and $0<S/n\le10^{-30}$, adding the dilates of $B$ by $1,z,z^2,z^4,\ldots,z^{2^J}$ gives log size at least $(2-2\exp(-1/(10^5 S/n)))S$. The proof lifts both addition and multiplication. Repeated roots of the lifted polynomial modulo two give an additional bound at each step. [The two tables and the fixed-length question](notes/2026-12-19/lifting-the-addition-and-multiplication-tables-of-binary-dilates.md) · [Repeated roots along the entire chain](notes/2026-12-19/the-cost-of-repeated-roots-in-a-sum-of-dyadic-dilates.md) · [A separate angular bound at distinct prime ratios](notes/2026-12-19/a-quadratic-angular-bound-at-distinct-prime-ratios.md)
+
 **One binary set tests many strides.** Let $n$ be the prime's bit length, $K=\lceil5\ln\ln n\rceil$, $W=1+K(K-1)/2$, $m=\lfloor n/W\rfloor$. Form the binary sums $B$ of the first $m$ powers of $y$, of order at least $m$. If $\ln|B|/m\le10^{-30}$, then for every sufficiently large $n$ some $2\le k\le K$ satisfies
 
 ~~~math
