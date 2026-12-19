@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A calibrated Abel lower bound.** Suppose uniform exponential growth fails. At the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion), let $B$ be the binary sums on the first $n=2^j$ powers of $y$ at the original prime. Write $S=\ln|B|$, $\rho=S/n$, $T=\ln(1/\rho)$ and $Q=2S-\ln|B+y^n\cdot B|$. The integer $d$ is [read from a binary collision](notes/2026-12-19/calibrating-the-abel-mean-with-coprime-rational-bases.md#reading-the-exact-degree-before-choosing-the-scalars). Put
+
+~~~math
+     \Xi=d+Q\rho/T,\qquad \Omega=\Xi+\sqrt{dQ\rho},
+               \qquad N\asymp\sqrt{S/d}\quad(N\text{ even}).
+~~~
+
+Choose $a>b$ from a [list of pairwise coprime integers](notes/2026-12-19/calibrating-the-abel-mean-with-coprime-rational-bases.md#the-finite-test) close to $\exp(S/(Nd))$. Set $f(l)=\ln|b^l\cdot B+a^l\cdot B|-S$. For any fixed sufficiently small $\epsilon>0$ we can retain a fraction $1-\epsilon$ of the list so that every pair left satisfies
+
+~~~math
+ \frac{d^2}{\Xi}\ll_\epsilon
+    \mathcal A(N)\ll\Omega,\qquad
+    \mathcal A(M)=\frac1M\sum_{l=1}^{N-1}(1-1/M)^{l-1}
+                              \left(f(l)-\frac lN f(N)\right).
+~~~
+
+The [shorter averages](notes/2026-12-19/calibrating-the-abel-mean-with-coprime-rational-bases.md#a-dimension-scale-lower-bound-at-shorter-abel-lengths) satisfy $\mathcal A(M)\ge(\ln2-o(1))d$ for $2\le M\le M_0$ whenever $M_0=o(Nd/\Xi)$, after dropping a vanishing fraction of the list. This uses the nonnegative partial sums in the Tauberian argument. The endpoint is within $o(d)$ of the predicted cap in the linear term, so the lower bound survives removing the rounding gain from the last step.
+
+For $2\le M\le(n/S)^{1/3}$, fix any $\delta>0$ below $\ln2$ and count disjoint pairs with $\mathcal A(M)\le(\ln2-\delta)d$ at some integer $M$ of their choice. In the full list of size $R$, at most $O_\delta(R/T)$ [such pairs can be disjoint](notes/2026-12-19/calibrating-the-abel-mean-with-coprime-rational-bases.md#a-finite-obstruction-using-disjoint-pairs). Forcing $R/\sqrt T$ of them at every sufficiently small near-minimum would give uniform growth. That step is open.
+
+The [composite stride argument](notes/2026-12-19/averaging-all-strides-to-bound-the-cyclotomic-correction.md) also improves the upper bound at the original dyadic crossing to $O(\Omega)$. Further estimates apply to [pairs of nearby primes](notes/2026-12-19/a-rational-base-with-a-larger-first-crossing-abel-mean.md) and [shifts by powers of the original multiplier](notes/2026-12-19/an-abel-gain-at-a-shifted-four-digit-crossing.md). The upper and lower bounds still overlap.
+
 **A strict Abel lower bound.** Let $B$ be the binary sums on the first $n=2^j$ powers of the selected multiplier $y$ at an $n$-bit prime. Set $S=\ln |B|$, $\rho=S/n$ and $f(k)=\ln |B+2^k\cdot B|-S$. At the first $m$ with $f(m)\ge S/2$, put $N=2m$. If uniform exponential growth fails, the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion) satisfy
 
 ~~~math
