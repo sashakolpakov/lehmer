@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A spectral gap on small subsets of a prime cycle.** On an $n$-bit prime field, $n=2^j$, take a multiplier $y$ of order at least $n$. Keep the edges within a set $E$ of the three moves $x\mapsto yx+c$ for $c=-1,0,1$, with weights $1/4,1/2,1/4$. The [Perron root test](notes/2026-12-19/the-perron-root-on-the-states-of-returning-words.md#a-test-with-no-subset-sums-in-the-statement) shows that uniform exponential growth is equivalent to a uniform upper bound below one on the spectral radius for every strongly connected $E$ containing zero with $\ln|E|\le n/j$. This bound remains open.
+
+If growth fails, a sequence of these graphs must have Perron roots tending to one. Let $f$ be the square root of the pointwise product of the positive left and right Perron vectors, normalized to Euclidean norm one and extended by zero. With $Tf(x)=f(x+1)$ and $Mf(x)=f(y^{-1}x)$, the [two generator estimates](notes/2026-12-19/two-generator-energies-of-the-square-root-of-the-stationary-law.md) give the necessary limits
+
+~~~math
+       \frac{\|(M-I)f\|_2}{\|(T-I)f\|_2^2}\to\frac12,\qquad
+       \frac{\|(T+T^{-1}-2I)f\|_2^2}{\|(T-I)f\|_2^4}\to3 .
+~~~
+
+The [transition law](notes/2026-12-19/the-transition-law-on-a-finite-graph-of-carries.md) gives a quadratic relation between the bias and the chance of a nonzero step. The [joint Gaussian limit](notes/2026-12-19/a-gaussian-test-for-a-small-part-of-one-prime-cycle.md) gives the correlation profile of $f$. The [Fourier calculation](notes/2026-12-19/the-angles-of-the-expanding-roots-in-one-prime-cycle.md) identifies the angular measure of the expanding roots from correlations and gives a four-translation test involving only the graph.
+
+**Positive lower bounds for the Abel averages below.** At the selected near-minima, [varying the positions of two unit cells](notes/2026-12-19/a-radial-lower-bound-for-the-ordinary-sumset-triangle.md) gives $J\gg d^2/Q$ and $J_{\rm in}\ge(\pi^2/24-o(1))d^2/Q$ for degree $d$. These are positive but still fall short of a fixed fraction of $Q$. The [pressure bound at a cut](notes/2026-12-19/the-pressure-loss-at-every-cut-of-a-sparse-return.md) controls the probability of splitting a returning word into two returns. At a suitable prime of the same bit length, [the common returns themselves can serve as bases](notes/2026-12-19/using-the-digits-themselves-as-bases-at-the-field-size.md) for one shared alphabet up to the field size.
+
 **A Tauberian bound from one Abel average.** Take the ordinary subset sums $B$ of $1,y,\ldots,y^{n-1}$ in an $n$-bit prime field. Put $P_i=|B+y^i\cdot B|$, $F(i)=\ln(P_i/|B|)$, $G(i)=\ln(P_{n+i}/P_n)$ and $Q=\ln(|B|^2/P_n)$. Let $N$ be the first positive $i$ with $F(i)\ge Q$. When $0<Q\le(\ln|B|)/2$ and $N\ge8$, the [finite theorem](notes/2026-12-19/one-abel-value-for-an-ordinary-sumset-triangle.md) gives
 
 ~~~math
