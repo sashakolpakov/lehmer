@@ -4,6 +4,40 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A question using only integer counts.** The [standalone test](notes/2026-12-19/an-integer-test-against-one-row-of-pascals-triangle.md#standalone-question) compares the fraction $J(j)$ of matches retained under a random difference of two binary sums on $j$ powers with a row of Pascal's triangle. Let $R$ count heads in $2k^2$ independent fair tosses. At scale $k$ use the total discrepancy
+
+~~~math
+       \sum_{j=1}^{2k^3}\left|J(j)-\Pr\big(2(R-k^2)^2\ge jk\big)\right| .
+~~~
+
+Uniform growth forces a lower bound proportional to $k$. If growth fails, this discrepancy stays bounded by an absolute constant at some eligible multiplier for arbitrarily large primes at **every** sufficiently large $k$. Proving that it exceeds $\lfloor\sqrt k\rfloor$ for every eligible multiplier at all sufficiently large primes, for arbitrarily large $k$, would settle the conjecture. The [dichotomy](notes/2026-12-19/an-integer-test-against-one-row-of-pascals-triangle.md#proof-of-the-dichotomy) is proved. The lower bound in the standalone test remains open.
+
+**Two shifts give a test for uniform growth.** For the [ordinary omitted returns](notes/2026-12-19/a-power-saving-test-using-only-matches-between-binary-subsets.md#the-finite-question) write $C_j=Z^{-1}\sum_{s,x}\sqrt{F_s(x)F_s(x+j)}$ and $e=1-C_1$. Along every sequence of odd primes and multipliers of order at least the bit length with $e\to0$, the [unconditional bound](notes/2026-12-19/the-entropy-and-the-first-two-differences-at-ordinary-cuts.md#one-ratio-at-one-displacement-with-no-auxiliary-checks) gives
+
+~~~math
+                 \liminf\frac{8e-2(1-C_2)}{e^2}\ge 12 .
+~~~
+
+If uniform exponential subset growth fails, then for every sufficiently small $h>0$ and every finite $M\ge2$ there are arbitrarily large primes with eligible multipliers satisfying the [stronger simultaneous constraints](notes/2026-12-19/a-cubic-tolerance-at-two-shifts-and-the-whole-unit-translation-profile.md)
+
+~~~math
+       e=h+O(h^2),\qquad |C_2-C_1^4|\ll e^3,\qquad
+           \sum_{j=1}^M |C_j-C_1^{j^2}|\ll\sqrt e .
+~~~
+
+This would attain twelve in the limit. Ruling out the cubic accuracy at two shifts alone would settle the problem. This remains open.
+
+**Abel averages and individual lengths.** For the match fraction $J(j)$ with the first $j$ powers in order, take the [rate E from single powers and their doubles](notes/2026-12-19/two-terms-of-the-abel-minimum-and-a-tauberian-bound-for-individual-lengths.md#the-finite-statistic) through a chosen length $N$. With $G(u)=2\Phi(-\sqrt u)$ the normal tail, the total shortfall $\sum_{j=0}^N(G(jE)-J(j))_+$ is bounded absolutely. Under failure of growth there are examples with the sum of **absolute** errors bounded independently of $N$ as well. Put $N=\lceil 1/t\rceil$ and $\rho=(t/\pi)^{1/3}$. At every prime,
+
+~~~math
+        2\sqrt{E/\pi}+t\sum_{j\ge0}(1-t)^j J(j)
+                   \ge 3\rho-\tfrac32\rho^2-O(t).
+~~~
+
+The [Tauberian estimate](notes/2026-12-19/two-terms-of-the-abel-minimum-and-a-tauberian-bound-for-individual-lengths.md#from-the-abel-sum-back-to-individual-lengths) recovers the individual match profile from near equality. The [original price D](notes/2026-12-19/two-terms-of-the-abel-minimum-and-a-tauberian-bound-for-individual-lengths.md#returning-to-the-price-at-one) has a corresponding two-term bound under a finite restriction.
+
+The [normal tail inequality](notes/2026-12-19/a-normal-tail-lower-bound-for-matched-subsets-in-an-abelian-group.md) applies to arbitrary probability arrays. Its applications include the [exponent with the normal tail factor](notes/2026-12-19/the-pi-over-eight-bound-with-the-normal-tail-factor.md), the [sharp second difference coefficient for free arrays](notes/2026-12-19/a-second-difference-bound-at-the-minimum-match-count.md) and [the improvement for returns with an algebraic lift](notes/2026-12-19/the-second-difference-of-calibrated-ordinary-cuts.md). The [determinant formula](notes/2026-12-19/the-exact-match-profile-through-logarithmically-many-decay-times.md) and [tilted path estimate](notes/2026-12-19/tilting-two-binary-paths-to-recover-the-square-root-coefficient.md) give results for correlated powers.
+
 **A lower bound for matches at every prime.** At a missing digit in a pair of binary words with equal sum, let $D$ be the fraction of matches lost by translating the partial difference by one. Let $J(m)$ be the fraction retained on translating by the difference of two independent subset sums on $m$ powers. The [definitions use integer counts](notes/2026-12-19/a-power-saving-test-using-only-matches-between-binary-subsets.md#the-finite-question). For every odd prime and multiplier of order at least the bit length, the [lower bound](notes/2026-12-19/a-sharp-order-lower-bound-for-matches-of-ordinary-binary-subsets.md) gives
 
 ~~~math
