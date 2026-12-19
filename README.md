@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One binary set tests many strides.** Let $n$ be the prime's bit length, $K=\lceil5\ln\ln n\rceil$, $W=1+K(K-1)/2$, $m=\lfloor n/W\rfloor$. Form the binary sums $B$ of the first $m$ powers of $y$, of order at least $m$. If $\ln|B|/m\le10^{-30}$, then for every sufficiently large $n$ some $2\le k\le K$ satisfies
+
+~~~math
+             |B\cap(z+x\cdot B)|\le\sqrt{|B|}
+                     \qquad(x^k=y,\ \text{all }z).
+~~~
+
+A fixed $K$ would suffice for uniform exponential growth. In fact for fixed $K$ an input violating this at every stride exists exactly when $`h\mathop{\mathrm{lcm}}(1,\ldots,K)<10^{-30}`$, where $h$ is the infimum of log Mahler measures. One root per successful stride can be lifted in a common number field. [The two orders of Abel limits](notes/2026-12-19/one-binary-set-and-the-least-common-multiple-of-all-successful-strides.md#a-uniform-abel-estimate-for-one-input-at-a-time) · [Proof, fixed interval and full-width version](notes/2026-12-19/one-binary-set-and-the-least-common-multiple-of-all-successful-strides.md#a-simultaneous-test-in-the-prime-cycle) · [The individual cutoff and the generating function](notes/2026-12-19/the-exact-stride-cutoff-for-one-affine-intersection-at-full-width.md#the-generating-function) · [Independent shifts and two affine maps](notes/2026-12-19/independent-shifts-in-a-direct-sum-inside-the-binary-support.md#a-test-using-only-two-affine-maps) · [Short intervals in a cyclotomic cycle](notes/2026-12-19/short-intervals-in-a-cyclotomic-cycle.md)
+
+**Two further bounds.** For degree records with small log measure $H$, the loss in log support on joining two blocks of a word read at the first $m$ powers grows linearly in $m$ through $m\le cH^{-1/2}$ at sufficiently large widths. The result also holds for Abel averages. A separate lower bound on the coefficient ratios uses concentrated Frobenius actions, including the case of subfields with dihedral normal closure. [Two blocks and the Abel mean](notes/2026-12-19/the-two-block-loss-on-all-consecutive-powers-by-counting-shared-rows.md) · [Frobenius estimate](notes/2026-12-19/a-frobenius-bound-for-all-subsets-of-conjugates-at-a-degree-record.md#application-to-the-coefficient-ratios)
+
 **A Tauberian estimate from one prime cycle.** One prime and one word length realize the full list of minimum counts as the digit interval grows. The rounded base-two logarithm of the sumset doubling ratio is a nonincreasing integer. Its decreases give a product with positive Taylor coefficients. Write $p_r$ for the consecutive ratios of the exponential generating coefficients in the limit and $\phi$ for the logarithmic derivative of the product including its exponential factor. Then
 
 ~~~math
