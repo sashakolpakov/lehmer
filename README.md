@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A common slope at a sharp cutoff and under Abel averaging.** At a multiplier $y$ modulo a prime of bit length $n$, write $V_w(I)$ for the log number of distinct tuples obtained by evaluating one binary polynomial of length $w$ at the powers $y^i$ for $i\in I$. Put $B_k=2V_n([1,k])-V_{2n}([1,k])$, $B_0=0$ and $`\rho=V_n(\{1\})/n`$. Failure of uniform exponential growth would give a sequence of near-minimizers with $\rho\to0$, and fixed numbers $c_a\ge0$ of total mass at most one, such that for every $\ln(2m)=o(\ln(1/\rho))$,
+
+~~~math
+    \frac1m\sum_{k=1}^m\left|
+         \frac{B_k-B_{k-1}}{B_1}-1+\sum_{a\mid k,\ a\ge2}c_a
+    \right|\longrightarrow0 .
+~~~
+
+Thus at increasing cutoffs the sharp slope $B_m/(mB_1)$ and the Abel mean of the normalized increments both tend to $1-\sum_{a\ge2}c_a/a\in[1/2,1]$. At every fixed nontrivial root of unity both averages of the twisted increments have the same real, nonpositive limit. The [proof for the increments](notes/2026-12-19/the-same-abel-slope-at-all-intermediate-scales.md#mean-absolute-error-along-every-ordering) works in any ordering using the [divisor law for arbitrary lists](notes/2026-12-19/a-uniform-divisor-law-for-growing-lists-of-powers.md). On any [growing list of pairwise coprime strides](notes/2026-12-19/a-uniform-divisor-law-for-growing-lists-of-powers.md#sparse-lists-of-pairwise-coprime-strides) the slope per reading tends to one, even for sparse lists. The [disk and linear program tests](notes/2026-12-19/the-same-abel-slope-at-all-intermediate-scales.md#two-finite-tests-without-unknown-coefficients) still require a separation estimate.
+
+Further constraints concern [deleting low angular frequencies](notes/2026-12-19/a-bound-on-the-negative-angular-overlap.md), [independent positions and sums with dilates](notes/2026-12-19/adding-several-phases-at-a-single-return.md) and [many orders of reading a common mask](notes/2026-12-19/many-readings-on-the-same-mask-at-a-near-minimum.md).
+
 **A Tauberian test at one argument.** For binary sums at a multiplier $y$ let $S$ be the log count in width $n$, $Q$ twice that minus the log count in width $2n$, and $\rho=S/n$. Put $V(I)$ equal to the log number of different tuples obtained by reading the same $n$ bits at the powers $y^v$ for $v\in I$, and $W(I)=\sum_{v\in I}v$. Set
 
 ~~~math
