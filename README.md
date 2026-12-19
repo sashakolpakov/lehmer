@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A rank test for ordinary binary sums.** Let $B$ be the binary sums of the first $n=2^j$ powers of a multiplier $y$ at a prime of bit length $n$. Set $S=\ln|B|$, $Q=2S-\ln|B+y^n B|$ and $T=\ln(n/S)$. Split the word into $q$ residue classes of positions. If uniform growth fails, selected near-minima with $T\to\infty$ admit a prime $q$ between $e^{\sqrt{\ln T}}$ and $T/(\ln T)^2$ with the following property. Apply **any** matrix with $q$ columns and entries $-1,0,1$ to the column of $q$ partial sums. For rank $r$,
+
+~~~math
+   \begin{aligned}
+     \ln\#\{\text{binary outputs}\}&=r S+O(Q/\ln\ln T),
+     \\ \ln\#\{\text{distinct signed input columns giving zero}\}
+                                       &=(q-r)S+O(Q/\ln\ln T).
+   \end{aligned}
+~~~
+
+At this same prime modulus there is a [single set of changes](notes/2026-12-19/an-ordinary-rank-test-on-the-residue-classes-of-a-word.md#independent-additions-in-the-original-binary-set) with log size $Q+O(Q/\ln\ln T)$. Any $q$ shifts of that set by powers of $y$ through exponent $n$, with either sign, can be added independently inside $B$ after translation.
+
+The [rank estimate](notes/2026-12-19/an-ordinary-rank-test-on-the-residue-classes-of-a-word.md) allows polynomial entries and bounds the sum of the worst errors divided by $q$ over **all** primes in the interval. The missing step is [forcing a large error](notes/2026-12-19/an-ordinary-rank-test-on-the-residue-classes-of-a-word.md#what-would-prove-uniform-growth).
+
+For each $q$ with $q\ln T=o(T)$, if restricting the positions to multiples of $q$ costs $D$ in log count, then the signed values representable separately on every residue class have log count $S-2D+o(Q)$. This follows from [a complementary pair of Fourier projections](notes/2026-12-19/the-cost-of-every-cyclic-fourier-projection-of-a-binary-word.md). A [simultaneous version](notes/2026-12-19/the-same-signed-word-balanced-at-every-small-modulus.md) counts one word balanced at many moduli. Further results force [a Cartesian product inside a permuted binary image](notes/2026-12-19/independent-signed-returns-at-the-wraps-of-many-permutations.md) and [angular energy below the earlier cutoff when a deficit persists](notes/2026-12-19/angular-energy-below-the-usual-cutoff-from-a-loss-at-short-powers.md).
+
 **One distribution for all sparse lists.** For a list $I$ of distinct strides at a multiplier $y$, let $V_w(I)$ be the log count of distinct tuples obtained by evaluating one binary polynomial of length $w$ at all the $y^i$ for $i\in I$. Set $B(I)=2V_n(I)-V_{2n}(I)$, $`Q=B(\{1\})`$ and $`\rho=V_n(\{1\})/n`$. If uniform growth fails, at selected near-minima with $\rho\to0$ there are nonnegative weights of total mass at most one satisfying
 
 ~~~math
