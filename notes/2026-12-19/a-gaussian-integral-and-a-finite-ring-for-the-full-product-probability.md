@@ -200,7 +200,7 @@ For the unrestricted lower bound, every native $P_\beta$ exceeding $3/M$ gives a
 
 The numerator and denominator have nonzero reductions, since the inputs are distinct and the nonzero output difference lifts exactly. Therefore $\beta$ is a unit at the chosen prime of reduction. The translating parameter, determined by any one successful pair and output, also reduces. Use $\lambda$ equal to the inverse reduction of $\beta$ and reduce every successful pair. This proves the lower bound upon taking a sequence approaching the supremum in (2), since $\beta=1$ already gives $\exp(-o(S))$ there by (3). This finishes both theorems.
 
-## A sufficient integral estimate
+## What an integral bound would have to beat
 
 Already the single multiplier $\beta=1$ gives a positive test without any arithmetic factor. Write $P_1^{\rm field}$ for the probability at scale one when separate translates are permitted as in the price estimate. We have $\Pi_1(L)\le P_1^{\rm field}(L)$. By [the discriminant bound (1)](the-price-of-multiplying-into-a-longer-word.md#the-estimate) for $P_1^{\rm field}$ and (3) here,
 
@@ -266,4 +266,91 @@ The first bound uses (9) at $L=1$ and the discriminant estimate just proved. The
                         +\sum_{i>k}\mu_i+o(R).
 ~~~
 
-In particular if the sum beyond $k$ is $o(R)$ on a subsequence, then $k\ge(2-o(1))R/\ln n$. Indeed the first bound gives $k\gg R/\ln n$ and hence $\ln k=\ln n-O(\ln j)$ by the lower bound on $Q$ and $n=2^j$. Substituting back gives the assertion. Thus a tail estimate only needs to hold for one of the two operators to give this obstruction. A bound forcing a contradiction to (11) remains open.
+In particular if the sum beyond $k$ is $o(R)$ on a subsequence, then $k\ge(2-o(1))R/\ln n$. Indeed the first bound gives $k\gg R/\ln n$ and hence $\ln k=\ln n-O(\ln j)$ by the lower bound on $Q$ and $n=2^j$. Substituting back gives the assertion. The next calculation explains why this necessary tail condition alone has no arithmetic force.
+
+## Which part of the spectral bound is automatic?
+
+There is an independent lower bound for both determinants in (11) which holds for **arbitrary Euclidean metrics** on the input and output of coordinatewise multiplication. This distinction matters for attempts to prove the gap by estimating the tail. We give the exact formula, including a correction for correlations between the embeddings.
+
+Let $F,G$ be the matrices of all $d$ embeddings in orthonormal real input and output bases, respectively, extended to complex coordinates. The conjugate embeddings are separate rows. Write
+
+~~~math
+      A_0=FF^*,\qquad B_0=GG^*,\qquad
+      R_0=\ln\det A_0-\tfrac12\ln\det B_0,\qquad
+      \mathcal A(H)=\ln\frac{\prod_i H_{ii}}{\det H}.
+~~~
+
+The functional $\mathcal A$ on positive definite matrices is nonnegative by Hadamard's inequality. In the power basis the absolute embedding determinant is $e^{g_P}$, so in our metrics
+
+~~~math
+          R_0=2D_n-D_{2n}+g_P=Q+g_P+o(Q).
+~~~
+
+For the entrywise product $\circ$ one has the exact identities
+
+~~~math
+ \begin{aligned}
+      2\pi C_{\rm out}&=G^{-1}(A_0\circ A_0)(G^{-1})^*,
+      \\ 2\pi C_{\rm in}&=F^*(\overline{A_0}\circ B_0^{-1})F .
+ \end{aligned}                                                        \tag{12}
+~~~
+
+Indeed $`M_U=G^{-1}\mathop{\mathrm{diag}}(FU)F`$ and
+$`\mathbb E[(FU)(FU)^*]=A_0/(2\pi)`$. The conjugation in the second line accounts for the order of the two factors.
+
+If $H,J$ are positive definite, then
+$\det(H\circ J)\ge\det H\prod_i J_{ii}$. To see this take Gram vectors $h_i,j_i$ and use the vectors $h_i\otimes j_i$. Their successive distances to the spans of their predecessors are at least the corresponding distances for $h_i$ times $`\|j_i\|`$, by projecting off the full tensor product of the preceding first span with the second space. Interchanging $H,J$ is allowed. Thus (12) gives
+
+~~~math
+ \begin{aligned}
+    \tfrac12\ln\det(2\pi C_{\rm out})
+          &\ge R_0+\tfrac12\mathcal A(A_0),
+    \\ \tfrac12\ln\det(2\pi C_{\rm in})
+          &\ge R_0+\tfrac12\max\{\mathcal A(A_0),\mathcal A(B_0^{-1})\}.
+ \end{aligned}                                                        \tag{13}
+~~~
+
+In particular (11) up to $O(d)+o(Q)$ is already forced once the volume ratio $R_0$ is specified. A bare lower bound on the positive spectrum cannot distinguish the hypothetical sequence. The useful additional restriction from the actual power columns is obtained by keeping the exact trace from (10). Put
+
+~~~math
+         \chi=\frac1{n^2}\sum_{0\le i,j\lt n}
+                      \frac{\lambda_{i+j}^2}{\omega_i\omega_j}
+                          \in(0,1].
+~~~
+
+Applying arithmetic-geometric mean to the input determinant gives
+
+~~~math
+ \boxed{\displaystyle
+  R_0+\tfrac12\max\{\mathcal A(A_0),\mathcal A(B_0^{-1})\}
+               +\tfrac d2\ln(1/\chi)\le d\ln(n/\sqrt d).}           \tag{14}
+~~~
+
+There is no asymptotic error in (14). For example, if $d\ln(n/\sqrt d)=Q+g_P+o(Q)$, both correlation costs and $d\ln(1/\chi)$ must be $o(Q)$. The restriction simultaneously concerns the input Gram matrix and the **inverse** output Gram matrix.
+
+## A direct obstruction to a purely real integral argument
+
+Even the leading integral upper bound at scale one has a real-variable proof. For arbitrary metrics as in (12), let $N(v)=\prod_\sigma \sigma v$ on the real embedding algebra and put $D=R_0+\ln|N(\beta)|-d\ln L$. Then for every $0<t<1$,
+
+~~~math
+       \ln I_L(\beta)\le -t D+d\ln\left(\frac{C}{1-t}\right)          \tag{15}
+~~~
+
+with an absolute $C$. In the integrated determinant formula the product of all singular values of $M_{\beta U}/L$ is
+$`|\det F|\,|N(\beta)N(U)|/(L^d|\det G|)`$. Since $\sqrt{1+s^2}\ge s^t$ for $s\ge0$, it remains to show
+
+~~~math
+             \mathbb E |N(U)|^{-t}
+                 \le |\det F|^{-t}\left(\frac{C}{1-t}\right)^d .
+~~~
+
+Replace each complex pair by its real and imaginary parts. The resulting real matrix has absolute determinant $2^{-r_2}|\det F|$ for $r_2$ pairs. For a complex coordinate with parts $a,b$, $|a+ib|^2\ge2|ab|$, canceling the factor from this basis change. Orthogonally triangularize the real rows by Gram–Schmidt. Conditional on preceding coordinates, the next linear form is a translated one-dimensional Gaussian scaled by the next diagonal length. Its negative moment of order $t$ is bounded by that length to the power $-t$ times $C/(1-t)$, uniformly in the translation, by splitting the normalized integral at absolute value one. Integrating in reverse order proves the moment estimate and (15).
+
+For $D>2d$ take $t=1-d/D$ and otherwise use $I_L(\beta)\le1$. Hence
+
+~~~math
+        \ln I_L(\beta)\le -D_+
+                        +O\big(d\ln(2+D_+/d)\big).
+~~~
+
+This recovers the scale-one obstruction for $\beta=1$ directly. Proving a stronger lower bound from the size of the real spaces and their volumes alone is therefore impossible. A proof along these lines would have to use additional conditions on the multiplication and the metrics coming from a minimizing integral polynomial. Excluding those polynomials remains open.
