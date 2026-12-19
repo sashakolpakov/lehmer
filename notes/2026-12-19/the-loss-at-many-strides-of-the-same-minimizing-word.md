@@ -44,7 +44,7 @@ such that on $\mathcal L\setminus\mathcal E$, simultaneously for **every** nonem
                  \le d_j(I)\le(2+o(1)) b_j .                           \tag{2}
 ~~~
 
-In particular every such list of diverging average exponent, even a single growing odd prime power, measures the same loss up to relative error tending to zero. No degree hypothesis is imposed on the minimizing lift. There is a related assertion for **all** individual strides. On the same nonexceptional indices there are integers $1\le r_j(v)\le v$ for $1\le v\le Q_j$, with $r_j(v)=1$ on $\mathcal P_j$ and $r_j(v)\mid v$ when $v^6 b_j\le c_0$, such that
+In particular every such list of diverging average exponent, even a single growing odd prime power, measures the same loss up to relative error tending to zero. No degree hypothesis is imposed on the minimizing lift. There is a related assertion for **all** individual strides. On the same nonexceptional indices there are integers $1\le r_j(v)\le v$ for $1\le v\le Q_j$, with $r_j(v)=1$ on $\mathcal P_j$ and $r_j(v)\mid v$ throughout this range, such that
 
 ~~~math
       \boxed{\displaystyle
@@ -72,7 +72,7 @@ At any other tested index, for $k=0,\ldots,l_j$ let $m=2^k n$. We have $L_m\le m
 
 ## The joint bounds
 
-For each $v$ let $G_v$ have the roots $z^v$ for $P(z)=0$, taking the largest multiplicity in each fiber. By the [fiber theorem (1)–(3) and (11)](one-representative-per-power-fiber-at-a-binary-minimum.md), the nonempty fibers all have the same size $r_j(v)$ and the multiplicities in each fiber are equal. Indeed $Q_j a\le(2+o(1))c_0$, so the argument at the start of (11) applies. When $v^6 b_j\le c_0$ the stronger divisibility assertion (2) there holds. The theorem also proves injectivity at odd prime powers. At two, noninjectivity would give a full sign pairing, which is [excluded](one-representative-per-power-fiber-at-a-binary-minimum.md#excluding-the-sign-pairing) since $b_j\to0$ along the tested indices. Thus
+For each $v$ let $G_v$ have the roots $z^v$ for $P(z)=0$, taking the largest multiplicity in each fiber. By the [fiber theorem (1)–(3) and (11)](one-representative-per-power-fiber-at-a-binary-minimum.md), the nonempty fibers all have the same size $r_j(v)$ and the multiplicities in each fiber are equal. Indeed $Q_j a\le(2+o(1))c_0$, so the argument at the start of (11) applies. The [composite power theorem (12)](composite-powers-at-a-minimizing-multiplier.md#removing-squarefreeness-from-divisibility) gives divisibility throughout this range after decreasing $c_0$. The fiber theorem also proves injectivity at odd prime powers. At two, noninjectivity would give a full sign pairing, which is [excluded](one-representative-per-power-fiber-at-a-binary-minimum.md#excluding-the-sign-pairing) since $b_j\to0$ along the tested indices. Thus
 
 ~~~math
         h_v=\ln M(G_v)=\frac{vH}{r_j(v)},\qquad
@@ -232,3 +232,55 @@ Finally $A_j\to\infty$, $A_j\le Q_j$ eventually, and the sum of all allowed expo
 If uniform growth holds, the [minimum comparison](a-single-power-and-a-tauberian-bound-for-the-minimum-ordinary-support.md#lifting-the-counts-and-comparing-widths) gives a positive limit of $s_j$, and $b_j\le\delta_{j+1}$ gives convergence even over all indices. Otherwise $s_j\to0$ and (10) proves divergence in (9).
 
 In particular, for $\rho=4/3$ it would suffice to bound the retained Abel sum above by $C+\theta T(z)$ for some $\theta<1/6$ along any sequence $z\uparrow1$. This upper bound remains open. Each record involves a finite experiment. The number of records to control is still unbounded.
+
+## Reading the integer at every stride
+
+There is a completely finite extension to composite strides. Keep the same hypotheses as (2), the same exception (4), and decrease $c_0$ by an absolute factor if necessary. Define $k_j(v)$ as the integer nearest to $`V_j(\{v\})/S_j`$, rounding ties up. For **every** $1\le v\le Q_j$, eventually,
+
+~~~math
+        \boxed{\displaystyle k_j(v)=\frac{v}{r_j(v)},\qquad
+                  k_j(v)\mid v,\qquad
+                  k_j(v)\gg\ln(1+v).}                                \tag{14}
+~~~
+
+Consequently for every nonempty $I\subseteq[1,Q_j]$ with $s_j\sum_{v\in I}v\le c_0$ and diverging average exponent,
+
+~~~math
+       \boxed{\displaystyle
+           1-\frac{V_j(I)}{S_j\sum_{v\in I} k_j(v)}
+                                  =(2+o(1))b_j .}                     \tag{15}
+~~~
+
+This includes a single arbitrary growing composite stride. In particular the test does not require deciding which power maps are injective.
+
+Indeed (3) and divisibility show that the error in rounding to $v/r_j(v)$ is at most $(2+o(1))b_j v+O(b_j)<1/2$. For odd prime powers $p^d$ in range, $r_j(p^d)=1$. For powers of two we claim
+
+~~~math
+                            r_j(2^d)\le2.                             \tag{16}
+~~~
+
+Suppose $q=2^d$ is the first violation. We have $r_j(2)=1$ by exclusion of the sign pairing. Therefore $r_j(q)=4$, since each fiber is a union of at most two fibers at the preceding exponent. Label the occupied positions in a $q$-orbit by a four-element set $A\subseteq\mathbb Z/q\mathbb Z$. There is no antipodal pair in $A$, since that would be a collision at exponent two.
+
+For $x\in A$ list its three differences $z-x$ with $z\ne x$. The [rotation counts (5) and (8)](composite-powers-at-a-minimizing-multiplier.md#correlations-of-differences) allow arbitrary shifts here, including nonunits. Indeed for each fixed shift the list of rotated polynomials is permuted under Galois action as the common multiplier runs over the units modulo $q$. Apply the count to those three differences. At $x$ the unit multiplier one works, so at every $y\in A$ some odd multiplier $u$ takes all three differences into $A-y$. Thus the affine permutations of $A$ are transitive.
+
+An affine permutation $f(z)=uz+c$ with $u\equiv1\bmod4$ fixes every point of $A$. Otherwise for a moved point $z$ the nonzero displacement $f(z)-z$ has some valuation below $d-1$, or already gives its antipode. On squaring the permutation the displacement at $z$ is multiplied by $1+u$ of valuation one. Repeated squaring therefore reaches the antipode. This contradiction proves the assertion. The subgroup with multiplier one modulo four has index at most two, so transitivity on four points is impossible. This proves (16).
+
+For $p^d\mid v$, a $v$-fiber contains at most $v/p^d$ fibers at $p^d$. Thus $k_j(v)\ge p^d/r_j(p^d)\ge p^d/2$. In particular $v$ divides $`\mathop{\mathrm{lcm}}(1,\ldots,2k_j(v))`$. Its logarithm is $O(k_j(v))$ by the elementary Chebyshev bound. Directly, the ratio of the lcms through $2m$ and through $m$ divides $\binom{2m}{m}$ by counting the prime powers in $(m,2m]$. Summing over doublings proves (14).
+
+Finally (6)–(7) place $V_j(I)$ between $nH\sum_{v\in I}k_j(v)$ and this quantity plus $C|I|X$. The average of the $k_j(v)$ must diverge. If that average were bounded, at least half the indices would have bounded $k_j(v)$ and hence bounded $v$. Distinctness then bounds the size of the set, which in turn bounds every $k_j(v)$ and every $v$. Using (5) now proves (15).
+
+## A combined test at all losses
+
+Retain the records from (8)–(9) and make two additional checks, using any fixed $0<\epsilon<1$.
+
+* At **every** record, including the large losses, require the [earlier-list comparisons (1)–(3)](ordinary-sums-and-the-large-record-losses.md#the-finite-test) at tolerance $\epsilon$.
+* On the small-loss branch set $B_j=\lfloor\min(1/s_j,1/b_j)^{1/3}\rfloor$. For $B_j\ge4$, round at each $1\le v\le B_j$ as above. Require $k_j(v)$ to be a positive divisor of $v$, and for every nonempty $I\subseteq[1,B_j]$ with average exponent at least $\sqrt{B_j}$ require
+
+~~~math
+       \left|1-\frac{V_j(I)}{S_j\sum_{v\in I} k_j(v)}-2b_j\right|
+                                                    \le\epsilon b_j.
+~~~
+
+Call the new set $\mathcal D'$. The equivalence (9) and both lower bounds (10) hold with $\mathcal D'$ throughout. For the first check the total discarded loss from index $J$ onwards is $O_\epsilon(J^{-2})$ under $s_j\to0$. For the second, $B_j\to\infty$ on the small-loss branch, $B_j\le Q_j$ eventually, and $s_j B_j(B_j+1)\to0$. Equations (14)–(15) therefore leave only finitely many failures outside (4). Those in (4) cost $o(t_N)$ by (1). Abel summation gives the second assertion of (10) as before.
+
+Thus the remaining summability problem can be posed on records passing both checks. This still requires an upper bound on an infinite series.
