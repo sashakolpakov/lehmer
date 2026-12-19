@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two first crossings in the same prime field.** At the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion) under failure of uniform growth, take the subset sums $B,C$ of the lists $y^i$ and $`y^i(1+i\,y^{3n})`$ for $0\le i<n$. Write $S=\ln|B|$ and $Q=2S-\ln|B+y^n\cdot B|$. For $X=B,C$ let $m(X)$ be the first positive $l$ for which $|X+2^l\cdot X|\ge |X|^{3/2}$. Both crossings exist and the [Abel excess](notes/2026-12-19/the-abel-excess-with-one-derivative-and-the-full-sequence-of-crossings.md#a-test-using-just-the-prime-field) for $C$ at $2m(C)$ satisfies
+
+~~~math
+   \frac{A_2}{1-2/e}
+       = S\left(\frac{m(C)}{m(B)}-1\right)+o(Q)
+       = \frac12\ln\frac{|C|}{|B|^2}+o(Q)
+       \in [Q/2-o(Q),Q+o(Q)].
+~~~
+
+The [single-group encoding](notes/2026-12-19/the-abel-excess-with-one-derivative-and-the-full-sequence-of-crossings.md#the-same-test-inside-a-single-cyclic-group) keeps the value and first derivative of the binary polynomial. [Second differences of Gram determinants](notes/2026-12-19/second-differences-of-the-gram-determinant-in-root-multiplicity.md) show that [each additional derivative](notes/2026-12-19/each-additional-derivative-costs-more-than-the-previous-one.md) increases the marginal log count by order $Q$ through a growing range. The [exclusion needed for a proof](notes/2026-12-19/the-abel-excess-with-one-derivative-and-the-full-sequence-of-crossings.md#two-first-crossings-suffice) is open.
+
+**Other estimates.** [Using the same residue twice](notes/2026-12-19/using-the-same-residue-on-both-sides-of-a-four-digit-sum.md) gives a lower bound for every short coprime pair, including $n,n-1$. A [cubic bound on sparse signed returns](notes/2026-12-19/a-cubic-bound-for-sparse-signed-returns.md) gives distinct binary sums with high probability on a random set of $o(S^{2/3})$ sites on the selected sequence. At the degree bound, [orthogonal removal of cyclotomic directions](notes/2026-12-19/near-orthogonality-to-cyclotomic-directions-at-the-degree-bound.md) preserves the negative Frobenius pairing under the stated power and measure hypotheses.
+
 **A calibrated Abel lower bound.** Suppose uniform exponential growth fails. At the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion), let $B$ be the binary sums on the first $n=2^j$ powers of $y$ at the original prime. Write $S=\ln|B|$, $\rho=S/n$, $T=\ln(1/\rho)$ and $Q=2S-\ln|B+y^n\cdot B|$. The integer $d$ is [read from a binary collision](notes/2026-12-19/calibrating-the-abel-mean-with-coprime-rational-bases.md#reading-the-exact-degree-before-choosing-the-scalars). Put
 
 ~~~math
