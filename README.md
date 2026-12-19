@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A finite Tauberian test.** For the graph on a prime cycle below, let $y$ be the multiplier, $e^{-h}$ the Perron root and $f$ the square root of the stationary probability. Record how far the overlap of $f$ with its translate by $y^k$ has fallen below one, keeping the largest drop so far. For a generating polynomial $A$ of these records, [two Abel values](notes/2026-12-19/two-abel-values-for-a-sharp-translation-threshold.md) give a nonnegative variance $V(z)=A(z^2)-A(z)^2$. At $z=\exp(-h/\ln(1/h))$, failure of growth forces $V(z)\to0$ and $A(z)\le e^{-1/2}+o(1)$ on the selected graphs. The [remaining inequality](notes/2026-12-19/two-abel-values-for-a-sharp-translation-threshold.md#a-positive-inequality-that-would-suffice) asks for a uniform positive lower bound on $h+V(z)+(A(z)-e^{-1/2})_+^2$. This remains open.
+
+**The first drop under translation.** If uniform exponential growth fails, take the selected graphs below, with Perron root $e^{-h}$ and normalized vector $f$. Fix $0<q<1$ and put $T=\ln(1/h)$. Find the first integer $1\le k\le T^2/h$ at which the overlap of $f$ with its translate by $y^k$ is at most $q$. Call it $D_q$, using infinity for no crossing. The [first crossing theorem](notes/2026-12-19/the-first-translation-drop-measures-the-largest-root.md) gives
+
+~~~math
+            \frac{T}{2hD_q}
+              =\frac{\max_\sigma\ln|\sigma\beta|}{\ln M(\beta)}+o(1)
+~~~
+
+for the lifting unit $\beta$. Thus a finite calculation on the graph reads off the fraction of log measure carried by a largest root. The proof uses [long translations in arbitrary dimension](notes/2026-12-19/long-translations-with-any-number-of-expanding-roots.md). With [one expanding real root](notes/2026-12-19/long-translations-for-one-expanding-real-root.md) it is also possible to locate the transition for $y^k(1-y)^m$.
+
+**Multiplication and its Abel average.** The [mass change along prescribed walks](notes/2026-12-19/transport-of-the-perron-law-through-an-inverse-decay-time.md) and the [joint Gaussian limit](notes/2026-12-19/two-independent-gaussian-projections-at-the-inverse-decay-time.md) give an [explicit overlap formula](notes/2026-12-19/the-full-multiplication-profile-and-the-hyperbolic-secant.md) through $R/h$ multiplications for every fixed $R$. In particular $\langle f,M^k f\rangle\ge 1/\cosh(kh)-o(1)$, with equality up to $o(1)$ for Salem lifts. Positivity gives a [spectral mass bound down to one eigenangle](notes/2026-12-19/the-full-multiplication-profile-and-the-hyperbolic-secant.md#shrinking-arcs-down-to-one-eigenangle).
+
+The [Fourier orbit product](notes/2026-12-19/escape-of-the-perron-fourier-orbit-at-the-field-size.md) drops below $\exp(-c/H)$ at every nonzero frequency by time $\lceil\ln p/H\rceil$ for $H=\ln M(\beta)$. At any fixed fraction $1-\epsilon$ of that time there are still $p^{\epsilon+o(1)}$ frequencies with product close to one. The [cubic correction to the bias](notes/2026-12-19/the-cubic-correction-to-the-transition-bias.md) improves the cost bound on finite carry graphs to $h\ge H-O(H^4)$. These necessary conditions still allow $H$ to tend to zero.
+
 **A spectral gap on small subsets of a prime cycle.** On an $n$-bit prime field, $n=2^j$, take a multiplier $y$ of order at least $n$. Keep the edges within a set $E$ of the three moves $x\mapsto yx+c$ for $c=-1,0,1$, with weights $1/4,1/2,1/4$. The [Perron root test](notes/2026-12-19/the-perron-root-on-the-states-of-returning-words.md#a-test-with-no-subset-sums-in-the-statement) shows that uniform exponential growth is equivalent to a uniform upper bound below one on the spectral radius for every strongly connected $E$ containing zero with $\ln|E|\le n/j$. This bound remains open.
 
 If growth fails, a sequence of these graphs must have Perron roots tending to one. Let $f$ be the square root of the pointwise product of the positive left and right Perron vectors, normalized to Euclidean norm one and extended by zero. With $Tf(x)=f(x+1)$ and $Mf(x)=f(y^{-1}x)$, the [two generator estimates](notes/2026-12-19/two-generator-energies-of-the-square-root-of-the-stationary-law.md) give the necessary limits
