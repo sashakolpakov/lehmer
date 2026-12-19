@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Products at the original prime width.** Let $B$ be the set of binary sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$ with $x$ of order at least $n$. Write $S=\ln|B|$, $\rho=S/n$, $C=B+x^n\cdot B$, $Q=2S-\ln|C|$. At every prime, if a translate of $B$ contains a subset of nonzero elements of size at least $|B|^\delta$ with product set of size at most its own size raised to $1+\epsilon_\delta$, then $S\ge c_\delta n$. Here $\delta>0$ is fixed and $\epsilon_\delta=2^{-\lceil4/\delta\rceil-2}$.
+
+If uniform growth fails, there are infinitely many $n=2^j$ at which every minimizer over eligible pairs has $Q\gg S/(j(\ln j)^2)$ and the following property. Choose $a,b$ independently and uniformly among the distinct values of $B$. For some absolute $\gamma>0$, set $L=\lfloor\rho^{-\gamma}\rfloor$. Then
+
+~~~math
+      \max_{\substack{u,v,z\in\mathbb F_p\\ \lambda\in\mathbb F_p^\times}}
+         \Pr\big((a-u)(b-v)\in z+\lambda\cdot(LC)\big)\le e^{-Q/4}.
+~~~
+
+Here $u,v,z$ are arbitrary, $\lambda$ is nonzero, and $LC$ uses digits through $L$ on $2n$ sites. A lower bound beating this for arbitrarily small fixed $\gamma$ would prove uniform growth. For the signed values shared at every start, growth under multiplication recovers the full leading term of the Abel series of rate decreases if the series diverges. [Selection and probability bound](notes/2026-12-19/how-often-a-product-fits-in-a-longer-word-at-the-original-prime-width.md) · [Products and cubes at every prime](notes/2026-12-19/products-of-two-ordinary-binary-sums-at-every-prime.md) · [Common inputs and heights](notes/2026-12-19/common-losses-at-several-native-dilates.md) · [Signed values and the Abel limit](notes/2026-12-19/the-multiplicative-energy-of-common-signed-returns.md) · [First crossings at every stride](notes/2026-12-19/intersections-at-the-first-crossing-of-a-binary-rate.md) · [Prime averages in angular bands](notes/2026-12-19/prime-dilations-in-a-band-of-angular-frequencies.md)
+
 **A loss on a positive fraction of all strides.** At a prime $p$ with bit length $n\le N$ form $B$ from all $n$ powers of $y$ starting at one, with binary digits and $y$ of order at least $n$. Put $S=\ln|B|$, $Q=2S-\ln|B+y^n\cdot B|$, and let $U_k$ be the largest intersection of $B$ with a translate of $x\cdot B$ for $x^k=y$, using one if there is no root. Fix a sufficiently small absolute $\eta>0$ and assume $\eta/3\le S/n\le\eta$. At least a fraction $\ln2-o(1)$ of the integers $2\le k\le(\ln\ln N)^2$ satisfy
 
 ~~~math
