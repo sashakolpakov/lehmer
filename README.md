@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One distribution for all sparse lists.** For a list $I$ of distinct strides at a multiplier $y$, let $V_w(I)$ be the log count of distinct tuples obtained by evaluating one binary polynomial of length $w$ at all the $y^i$ for $i\in I$. Set $B(I)=2V_n(I)-V_{2n}(I)$, $`Q=B(\{1\})`$ and $`\rho=V_n(\{1\})/n`$. If uniform growth fails, at selected near-minima with $\rho\to0$ there are nonnegative weights of total mass at most one satisfying
+
+~~~math
+   \frac{B(I)}{|I|Q}
+       =1-\sum_{a\ge2,\ 1\le b\le a}\lambda_{ab}
+                  \frac{\#\{t\in\mathbb Z_{\ge1}:ta,tb\in I\}}{|I|}+o(1).
+~~~
+
+One choice per experiment works for **every** nonempty list with $\ln(2\max I)=o(\ln(1/\rho))$. The loss from one is bounded by the largest fraction divisible by a single prime, up to $o(1)$. The [proof by sampling products](notes/2026-12-19/one-distribution-of-divisors-and-ratios-for-every-sparse-list.md#a-finite-inequality-for-products-of-samples) allows repeated factors. On dilating an arbitrary starting list, the [Abel and cutoff averages](notes/2026-12-19/one-distribution-of-divisors-and-ratios-for-every-sparse-list.md#a-divisor-sum-along-every-family-of-dilations) agree at all growing scales in range, and almost every prime dilation preserves the starting value up to $o(1)$. For a positive growth theorem it suffices to force a fixed violation of the [inequality for mixtures of lists](notes/2026-12-19/one-distribution-of-divisors-and-ratios-for-every-sparse-list.md#a-finite-obstruction-using-several-lists) at every eligible near-minimum.
+
 **A common slope at a sharp cutoff and under Abel averaging.** At a multiplier $y$ modulo a prime of bit length $n$, write $V_w(I)$ for the log number of distinct tuples obtained by evaluating one binary polynomial of length $w$ at the powers $y^i$ for $i\in I$. Put $B_k=2V_n([1,k])-V_{2n}([1,k])$, $B_0=0$ and $`\rho=V_n(\{1\})/n`$. Failure of uniform exponential growth would give a sequence of near-minimizers with $\rho\to0$, and fixed numbers $c_a\ge0$ of total mass at most one, such that for every $\ln(2m)=o(\ln(1/\rho))$,
 
 ~~~math
