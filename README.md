@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One coefficient suffices.** For the [integer counts](notes/2026-12-19/an-integer-test-against-one-row-of-pascals-triangle.md#standalone-question) let $D=1-L(1)/L(0)$, $pb=\sum_a L(a)/L(0)$, and $n$ be the bit length of the prime. At every eligible multiplier with $pb\le n^{\lceil\log_2 n\rceil}$, the [one-coefficient theorem](notes/2026-12-19/a-sharp-bound-from-one-coefficient-of-the-match-series.md#the-bound-and-its-conditional-sharpness) gives, for some absolute $\eta>0$,
+
+~~~math
+     J(k)+1000\,k D^2\ge q_*-O(k^{-\eta}),\qquad
+     q_*=\min_{v\ge0}\left(2\Phi(-\sqrt v)+\frac{4000}{\pi}v\right)<1 .
+~~~
+
+Here $\Phi$ is the standard normal distribution function. If uniform exponential growth fails, this bound is attained up to the power error at arbitrarily large primes for every sufficiently large $k$. [Near equality](notes/2026-12-19/a-sharp-bound-from-one-coefficient-of-the-match-series.md#a-quantitative-inverse-statement) forces the entire centered profile in normalized absolute error. Replacing the right side by **one** for arbitrarily large $k$ and all sufficiently large primes would prove the conjecture. That improvement remains open.
+
+**One Abel value controls all lengths.** For the [ordinary subset counts](notes/2026-12-19/an-integer-test-against-one-row-of-pascals-triangle.md#standalone-question) put $D=1-L(1)/L(0)$, $h=\pi D^2/4$, and $b=\lim_{j\to\infty}J(j)$. Let $n$ be the bit length of $p$. Along any sequence with $D\to0$ and $pb\le n^{\lceil\log_2 n\rceil}$, fix $s\ge10^5$ and put $t=sh$. The [Tauberian converse](notes/2026-12-19/a-tauberian-converse-at-one-abel-parameter.md#a-statement-in-terms-of-subset-counts) proves that
+
+~~~math
+       t\sum_{j\ge0}(1-t)^j J(j)
+                 \longrightarrow 1-\frac1{\sqrt{1+2s}}
+       \quad\Longleftrightarrow\quad
+       h\sum_{j\ge1}\left|J(j)-b-2\Phi(-\sqrt{jh})\right|
+                 \longrightarrow0 .
+~~~
+
+Here $\Phi$ is the standard normal distribution function. Up to an additive error bounded by a fixed positive power of $h$, the excess over the displayed limit controls the normalized absolute error in both directions. It also measures the [probability of an angular separation at most h](notes/2026-12-19/a-tauberian-converse-at-one-abel-parameter.md#a-power-error-and-the-angular-interpretation) between two independent expanding conjugates of the lift, selected with weights proportional to log modulus. The [whole series](notes/2026-12-19/the-entire-match-series-in-one-prime-field.md) is a finite calculation. Failure of uniform exponential growth would give examples attaining the limit. Excluding them remains open.
+
+**Structure forced by agreement.** The [low degree lift](notes/2026-12-19/the-low-degree-lift-for-a-long-binomial-comparison.md) recovers every equality of binary sums from a short block when the binomial comparison extends through $\lfloor p/n^{\lceil\log_2 n\rceil}\rfloor$. Its proof uses [multiscale entropy](notes/2026-12-19/entropy-on-many-scales-from-the-shortfalls-against-pascals-triangle.md) and the [constant Fourier term](notes/2026-12-19/recovering-the-subset-count-from-the-constant-character.md), which also bounds the [cost of a block at any length](notes/2026-12-19/the-return-cost-of-a-block-from-the-constant-character.md). There is a [lower bound on the constant term](notes/2026-12-19/a-large-constant-character-forced-by-agreement-with-the-binomial-tails.md) even for one-sided shortfalls alone. Comparing $y$ and $y^2$ forces [an exact split by parity and angular dispersion](notes/2026-12-19/a-single-squaring-for-two-binomial-comparisons.md). Using a [power of two near the square of the test scale](notes/2026-12-19/recovering-a-power-substitution-from-two-match-series.md) recovers the growth rate to second order for bounded discrepancy. Under failure, [many root degrees occur simultaneously](notes/2026-12-19/a-positive-proportion-of-root-degrees-in-the-same-prime-field.md) at a positive proportion of primes in each sufficiently large bit length. For individual translations the [signed cubic term](notes/2026-12-19/the-signed-cubic-defect-and-the-whole-translation-profile.md) determines the first correction across all shifts.
+
 **A question using only integer counts.** The [standalone test](notes/2026-12-19/an-integer-test-against-one-row-of-pascals-triangle.md#standalone-question) compares the fraction $J(j)$ of matches retained under a random difference of two binary sums on $j$ powers with a row of Pascal's triangle. Let $R$ count heads in $2k^2$ independent fair tosses. At scale $k$ use the total discrepancy
 
 ~~~math
