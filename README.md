@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian test at one argument.** For binary sums at a multiplier $y$ let $S$ be the log count in width $n$, $Q$ twice that minus the log count in width $2n$, and $\rho=S/n$. Put $V(I)$ equal to the log number of different tuples obtained by reading the same $n$ bits at the powers $y^v$ for $v\in I$, and $W(I)=\sum_{v\in I}v$. Set
+
+~~~math
+ D_k=\max_{0\lt W(I)\le k}\{S W(I)-V(I)\},\qquad
+ A(M)=(1-e^{-1/M})\sum_{k\ge1} e^{-(k-1)/M-D_k/(kQ)} .
+~~~
+
+If uniform growth fails, infinitely many bit lengths $n=2^j$ admit a multiplier within $o(Q)$ of the minimum log count, at the original minimizing prime, with $A(\rho^{-1/2})\to e^{-1}$. The same limit holds using only singletons. A [Tauberian inequality](notes/2026-12-19/a-tauberian-inequality-for-the-largest-loss-in-joint-binary-readings.md#the-coefficients-at-any-multiplier) bounds every earlier loss from this average by dilating the same list. Proving fixed separation from $e^{-1}$ for either version in the [one-argument test](notes/2026-12-19/a-tauberian-inequality-for-the-largest-loss-in-joint-binary-readings.md#a-sufficient-estimate-at-just-one-argument) remains open.
+
+A [determinant comparison](notes/2026-12-19/splitting-a-single-density-to-contract-colliding-powers.md) removes power collisions with geometrically decreasing degree costs. At the resulting [near-minimum](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md), all lists with $\rho W(I)\le c$ satisfy $V(I)\ge (S-Q-o(Q))W(I)$, including composite strides. Related estimates concern [simultaneous signed returns](notes/2026-12-19/simultaneous-returns-at-the-irreducible-selection.md), [Gram correlations across powers](notes/2026-12-19/gram-correlations-of-distinct-powers-at-one-minimum.md) and [negative correlations on the surviving angular bands](notes/2026-12-19/overlap-of-the-surviving-angular-prime-bands.md).
+
 **How often a product fits in twice the width.** If uniform exponential growth fails, there are infinitely many prime bit lengths $n=2^j$ with the following property. Minimize the size of the binary set $B$ on $1,x,\ldots,x^{n-1}$ over $n$-bit primes and multipliers of order at least $n$. Put $C=B+x^n\cdot B$ and $Q=2\ln|B|-\ln|C|$. Draw $a,b$ independently and uniformly among the distinct values in $B$. For $LC$ the sum of $L$ copies, maximize the probability that $(a-u)(b-v)$ lies in $z+\lambda\cdot(LC)$ over the shifts and nonzero scale. Denote it by $\Pi(L)$. This probability can be computed to within $o(Q)$ in the logarithm by a real Gaussian integral and a count of zero products in a finite ring. Restricting the two shifts to $B$ gives the same accuracy, even compared with allowing the target translate to depend on $b$.
 
 The selection gives a single irreducible nontorsion factor $P$ of degree $d$, with field $K$ of discriminant $\Delta_K$. For $1\le L\le n$ and $h=(Q+\tfrac12\ln|\Delta_K|-d\ln L)_+$,
