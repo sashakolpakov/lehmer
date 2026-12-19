@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Four digits and the first crossing.** Let $B$ be the binary sums on the first $n=2^j$ powers of a multiplier $y$ at an $n$-bit prime. Write $S=\ln|B|$, $Q=2S-\ln|B+y^n B|$, $\rho=S/n$ and $T=\ln(1/\rho)$. For $k\ge1$ use
+
+~~~math
+   R_k=2S-\ln|B+2^k\cdot B|,\qquad
+             m=\min\{k\ge1:R_k\le S/2\}.
+~~~
+
+If uniform exponential growth fails, selected near-minima with $\rho\to0$ have $m\to\infty$ and satisfy
+
+~~~math
+       R_k=S(1-k/(2m))_++O(Q\rho^{1/3}/T)
+                 \qquad (1\le k\le m/(4\rho)).
+~~~
+
+At this crossing the sharp average of $R_k/S$ through $m$ tends to $3/4$. Its Abel mean with ratio $e^{-1/m}$ tends to $(1+e^{-2})/2$. The [proof for four digits](notes/2026-12-19/counting-solutions-by-the-successive-minima-of-the-integer-equations.md#the-abel-mean-and-a-sharp-cutoff-using-only-four-digits) also gives a [sufficient separation inequality](notes/2026-12-19/counting-solutions-by-the-successive-minima-of-the-integer-equations.md#a-test-with-four-digits) that remains open.
+
+There is also an [unconditional Tauberian converse](notes/2026-12-19/one-abel-average-controls-every-smaller-dilate-of-a-binary-sumset.md). Subtract the line joining zero to the final value of $f(k)=S-R_k$ and take one truncated Abel average $A_N$ of the differences at $1-1/N$. For any centrally symmetric finite set and any group automorphism this average is nonnegative. The maximum error through $N$ is $O(\sqrt{S A_N})$ and the error on the middle half is $O(A_N)$. At $N=2m$ a single estimate $A_{2m}=o(S)$ recovers the whole linear part of the profile.
+
+The [matrix theorem](notes/2026-12-19/counting-solutions-by-the-successive-minima-of-the-integer-equations.md#a-finite-test) counts images and solutions using the successive minima of the integer kernel of the equations. It uses a [power saving for ordinary binary support](notes/2026-12-19/a-power-saving-for-ordinary-binary-words-on-rotated-polynomials.md#binary-support-and-the-volume-of-the-projection), which also removes the extra digits from the simultaneous balance formula for every family of moduli with log least common multiple $o(T)$. Further estimates cover [independently shifted intervals](notes/2026-12-19/the-rank-of-every-moving-window-for-shifted-residue-classes.md) and [residue losses from congruent polynomials](notes/2026-12-19/prime-residue-losses-from-congruent-polynomial-readings.md).
+
 **A rank test for ordinary binary sums.** Let $B$ be the binary sums of the first $n=2^j$ powers of a multiplier $y$ at a prime of bit length $n$. Set $S=\ln|B|$, $Q=2S-\ln|B+y^n B|$ and $T=\ln(n/S)$. Split the word into $q$ residue classes of positions. If uniform growth fails, selected near-minima with $T\to\infty$ admit a prime $q$ between $e^{\sqrt{\ln T}}$ and $T/(\ln T)^2$ with the following property. Apply **any** matrix with $q$ columns and entries $-1,0,1$ to the column of $q$ partial sums. For rank $r$,
 
 ~~~math
