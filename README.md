@@ -4,6 +4,12 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**What a random half of a returning word must look like.** In the small critical value case take a family of signed returns at weight $k\sim aN$ whose count reaches $(2/a)^k$ up to $e^{o(k)}$. Choose a word uniformly and retain half its terms at random. The signed half has relative entropy $o(k)$ from an unrestricted random signed word of the same weight. Its sum has entropy $k+o(k)$, and deleting $o(k)$ sites makes all its ordinary subset sums distinct with probability tending to one. [The half-word theorem and packing bound](notes/2026-12-18/the-entropy-of-half-of-a-critical-return.md)
+
+**A primitive coefficient or two Fourier levels.** Either primitive words alone reach that count at a weight asymptotic to $aN$, or some fixed $0<u<1$ and $1-u$ both achieve the critical Fourier tail exponent along a subsequence. If the large critical value case can be excluded for all the candidate units, the same frequencies must also achieve the prescribed averages in residue classes simultaneously up to any stride cutoff $Q=o(1/a)$. [The complementary averages and stride conditions](notes/2026-12-18/primitive-returns-or-complementary-fourier-averages.md)
+
+**The other extreme of the fourth moment.** The normalized moment of the contracting projection is at most $H/(e^{4H}-1)$. Approaching the limiting maximum $1/4$ forces the same sharp sparse pressure as approaching zero. [The projection estimate and one marked position](notes/2026-12-18/the-sparse-pressure-at-maximal-projection-fourth-moment.md)
+
 **A single weight in a prime cycle.** Let $a$ be the log number of ordinary subset sums per position. For the slow examples that a failure of uniform growth would force, choose a prefix length $N$ by the first crossing in the signed generating function. Fix $0<\delta<1/10$. Either the anchored primitive count at one large weight $k$ is at least $((2+\delta^3/3200)/a)^{k-1}$, or at a single weight $|k/(aN)-1|\le\delta$ there are at least
 
 ~~~math
