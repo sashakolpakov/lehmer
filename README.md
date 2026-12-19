@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian estimate from one prime cycle.** One prime and one word length realize the full list of minimum counts as the digit interval grows. The rounded base-two logarithm of the sumset doubling ratio is a nonincreasing integer. Its decreases give a product with positive Taylor coefficients. Write $p_r$ for the consecutive ratios of the exponential generating coefficients in the limit and $\phi$ for the logarithmic derivative of the product including its exponential factor. Then
+
+~~~math
+       0\le p_r-\phi((r+1)/p_r)\le\min\{p_r/(r+1),p_r-p_{r+1}\},\qquad
+                      p_r\downarrow h ,
+~~~
+
+where $h$ is the infimum of log Mahler measure. The comparison errors sum to at most $p_0-h$. The squared ratios from the finite cycle differ from $p_r^2$ by $O((r+1)2^{-J})$. A positive lower bound independent of $r$ remains open. [The product and two coefficients](notes/2026-12-19/a-tauberian-bound-for-the-coefficient-ratios-of-one-prime-cycle.md#constructing-the-coefficients) · [The finite experiment and the sum over decreases](notes/2026-12-19/one-prime-and-the-decreases-of-rounded-doubling-ratios.md#a-finite-experiment) · [One common input for several shorter words](notes/2026-12-19/doubling-on-the-same-input-across-a-block-of-near-maximal-minima.md#growth-and-the-cost-of-joint-constraints)
+
+**All powers at a minimizing multiplier.** For the digit-support minimum below, every positive power of the lifted unit retains its degree. Its norm to every proper subfield is a root of unity. The same conclusions hold for the frequency, transform and peak minima at sufficiently small rates. [Norm comparison](notes/2026-12-19/radial-widths-and-all-powers-of-a-minimizing-digit-set.md#the-norm-to-every-proper-subfield) · [The other three minima](notes/2026-12-19/the-angular-widths-of-the-frequency-and-peak-minimizers.md#statement) · [Uniqueness of the nontorsion factor](notes/2026-12-19/the-nontorsion-factor-at-all-near-maximal-winners.md#setup-and-conclusions)
+
 **One sumset doubling tests the gap.** Put $n=2^j$. At primes of $2^n$ bits and multipliers of order at least $2^n$, minimize the size of $B$, the set of sums on the first $n$ powers with digits from zero to $\lceil\sqrt n\rceil-1$. Use any tie. Uniform exponential binary growth is equivalent to convergence of
 
 ~~~math
