@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**From a generating function to coefficient windows.** Write $R_{n,k}$ for the number of signed returns with $k$ nonzero terms among the first $n$ powers of a unit of log measure $H$. Under a fourth-moment condition on the contracting conjugates, as $H\to0$,
+
+~~~math
+    \frac{1}{nH}\ln\sum_k R_{n,k}(\lambda H/2)^k
+                       \le (\lambda-1)_+ + o(1)
+~~~
+
+at every width for each fixed $\lambda\ge0$. Equality up to $o(1)$ holds when $d\ln(2n)=o(nH)$ in degree $d$. At these widths the growth exponent of the weighted count near $k=c nH$ at $\lambda=1$ is zero for $0\le c\le1$ and $-(c\ln c-c+1)$ above one. The flat part follows by padding shorter returns. [The full conditional bound and its coefficient consequence](notes/2026-12-18/the-full-sparse-pressure-from-a-fourth-moment-of-the-contracting-modes.md) · [A low-activity estimate for every unit](notes/2026-12-18/a-contour-shift-and-a-zero-interval-for-the-sparse-pressure.md#a-logarithmic-improvement-at-low-activity-without-any-spreading-hypothesis)
+
+**Which returns still need an upper bound.** The same transition for a growing number of independent signings on one support has no fourth-moment condition. In a prime cycle, failure of uniform growth forces many separated signings on one sparse support and a lower bound on the determinant measuring how much information the partial sums can carry across an omitted interval. Excluding such configurations of primitive returns remains open. [Shared supports](notes/2026-12-18/the-sparse-moment-transition-for-growing-numbers-of-signings.md) · [Separated signings](notes/2026-12-18/many-separated-orientations-on-one-sparse-support.md) · [Entropy across a gap](notes/2026-12-18/the-entropy-of-a-return-across-a-gap.md)
+
 **A coefficient test on short intervals.** Fix any integer function $f(n)$ tending to infinity, however slowly, with $f(n)\le n$. Count signed sums of powers of $x$ that vanish modulo $p$ and contain no nonempty proper vanishing subsum. Normalize the first exponent to zero and its sign to plus. If uniform growth fails, at every sufficiently large bit length $n$ there are examples with ordinary rate $a$ tending to zero and at least $(1.95/a)^{t-1}$ such patterns on the first $f(n)$ positions for a single large weight $t$. Every counted pattern has a gap of at least $1/a$ between consecutive occupied positions. [The coefficient and its precise weight range](notes/2026-12-18/primitive-returns-beyond-an-exponential-weight-cutoff.md#one-coefficient-on-an-arbitrarily-slowly-growing-interval)
 
 **How many positions a primitive return needs.** Let $a$ be the log count per bit of ordinary subset sums at $x$ on $n=\lceil\log_2p\rceil$ positions, with $`\mathrm{ord}_p(x)\ge n`$. Write $S_q$ for the log count at $x^q$ and $`\Delta=\min_{q\ge2}(S_1-S_q/q)`$. For each fixed $0\lt\epsilon\lt1/10$ and sufficiently small $a\le5H_n/4$, with $H_n$ the least positive log measure up to degree $n$, some weight $t$ satisfies
