@@ -107,6 +107,37 @@ Crucially, take residues by the **whole** projected modular kernel $P\Lambda_I$.
 
 This proves (1). Multiplying separate modular support sizes would be unjustified. Only the real projection and its rounding matrix have been split.
 
+## Only cyclic rotations are needed
+
+For the support bound one can replace the permutation by **one cyclic rotation** of the ordinary order $0,1,\ldots,j-1$ from the least significant bit. The bounds in this version are
+
+~~~math
+ \boxed{\displaystyle
+   \ln Y(I)\ge\min\{nH_{n-1},\,cm/2\},\qquad
+   -\ln\max_y\Pr\left(\sum_{i\in I}b_i x^i=y\right)
+                \ge \tfrac1{48}\min\{nH_{n-1},\,um/2\}.}               \tag{2a}
+~~~
+
+The coefficient on $nH_{n-1}$ stays one. In particular no field computation is needed to test the conclusion. There are just $j$ possible starting bits.
+
+In the nonzero minimizer case let $G=[K_0:K_j]=2^v$. Here $v<j$ since the original degree is below $n$. We claim
+
+~~~math
+                   G/2\le [K_0:K_b]\le G \qquad(v\le b\le j).
+~~~
+
+Indeed let $2^h$ be the largest power of two for which the minimal polynomial of $\alpha$ has the form $P_0(T^{2^h})$. The first $h$ steps are quadratic by irreducibility, and $\delta=\alpha^{2^h}$ has no conjugate $-\delta$ by maximality. Thus $[K_h:K_j]\le2$ by the [power-of-two degree bound (3)](../2026-12-18/a-squared-logarithm-degree-bound-at-the-original-multiplier.md#field-degrees-along-the-powers-of-two). Briefly, over $\mathbb Q(\delta^{2^s})$ the Galois group on the $2^s$-th roots acts on the indices as $i\mapsto ai+b'$ modulo $2^s$ with $a$ odd, indexing $\delta$ by zero. If $a=1\bmod4$ and $b'\ne0\bmod 2^s$, iteration $2^{s-1-\nu_2(b')}$ times takes zero to $2^{s-1}$, since the geometric sum of $2^k$ terms has valuation $k$ by successive doubling. That would yield the excluded conjugate. The subgroup with $a=1\bmod4$ has index at most two for $s\ge2$, and $s=1$ is immediate. It follows that $h\le v\le h+1$, proving the claim.
+
+Start the rotation at bit $v$. It suffices to assign zeros since the other slices are translates in the exponent. Before wrapping, at depth $a\le j-v$, put $b=v+a$ and $q=2^b$. The slice consists of the first $G$ offsets in every block of $q$ positions. Use just the first $g=[K_0:K_b]$ offsets in each block. These give a power basis over $K_b$ by definition of the degree. The smaller set has $m'=gn/q\ge m/2$ sites. Its progression multiplier has log measure $qH/g$, so
+
+~~~math
+                      m'\cdot qH/g=nH .
+~~~
+
+The splitting and two estimates above apply with $m'$ sites, $g$ progressions and $q/g$ in place of $L$. Restoring the omitted sites cannot decrease support or increase peak probability, proving (2a).
+
+After wrapping, every available power is a member of $1,\alpha,\ldots,\alpha^{G-1}$, a basis over $K_j$. Thus there is no native relation, as required. This proves (2a) at every depth.
+
 ## Many positions with no signed relation
 
 There is a depth at which **each** slice has at least $m/2000$ positions with all their binary sums different, where
@@ -130,7 +161,7 @@ There is no loss of a factor $\ln(1/H_{N-1})$ here. The argument uses the suppor
 Now restrict to $2^{n-1}<p<2^n$, still with $n=2^j$, and put
 
 ~~~math
-       \tau=2^{-54}\ln2\lt c,\qquad \tau_j=\tau(1-1/j)\qquad(j\ge2).
+       \tau=2^{-54}\ln2\lt c/2,\qquad \tau_j=\tau(1-1/j)\qquad(j\ge2).
 ~~~
 
 A set of $m$ sites passes if $\ln Y(I)\ge m\tau_j$. This uses just the integer comparison
@@ -142,9 +173,9 @@ A set of $m$ sites passes if $\ln Y(I)\ge m\tau_j$. This uses just the integer c
 Define two integers between zero and $j$.
 
 * $K_j^-$ is the least $a$ such that **at every eligible pair** there is some passing set of $n/2^a$ sites, chosen freely.
-* $K_j^+$ is the least $a$ such that **at every eligible pair** there is a permutation of the address bits for which all slices at every depth from $a$ through $j$ pass.
+* $K_j^+$ is the least $a$ such that **at every eligible pair** there is a **cyclic rotation** of the address bits for which all slices at every depth from $a$ through $j$ pass.
 
-Both exist by using singletons. For each permutation and depth it suffices to test the assignment of all zeros. Any other fixed assignment translates the exponents by a common integer, multiplying every reading by a nonzero scalar.
+Both exist by using singletons. For each rotation and depth it suffices to test the assignment of all zeros. Any other fixed assignment translates the exponents by a common integer, multiplying every reading by a nonzero scalar.
 
 Define the comparison integers
 
@@ -158,7 +189,7 @@ They are nondecreasing. The [degree lower bound](../2026-12-18/a-tauberian-test-
                 \boxed{d_{j-l_j}\le K_j^-\le K_j^+\le d_j.}          \tag{3}
 ~~~
 
-The upper bound is (1). For the lower bound suppose $a<d_{j-l_j}$. Choose a unit attaining $h=H_{2^{j-l_j}-1}$ in degree $D<n/j^9$. Then $2^a h<\tau_{j-l_j}$. The [uniform prime root estimate (17)](../2026-12-18/a-tauberian-test-from-two-binary-collisions-at-the-same-multiplier.md#a-median-degree-in-the-finite-experiment) gives a reducing root at some eligible pair, since $D\ln n=o(n)$ and $h<\tau$. The whole word there has
+The upper bound is (2a). For the lower bound suppose $a<d_{j-l_j}$. Choose a unit attaining $h=H_{2^{j-l_j}-1}$ in degree $D<n/j^9$. Then $2^a h<\tau_{j-l_j}$. The [uniform prime root estimate (17)](../2026-12-18/a-tauberian-test-from-two-binary-collisions-at-the-same-multiplier.md#a-median-degree-in-the-finite-experiment) gives a reducing root at some eligible pair, since $D\ln n=o(n)$ and $h<\tau$. The whole word there has
 
 ~~~math
                  \ln Y([0,n))\le nh+O(D\ln n).
@@ -201,7 +232,7 @@ To prove this, put $d_0=d_1=0$, $\Delta_i=d_i-d_{i-1}$ for $i\ge1$. Let $D(z)=(1
              0\le D(z)-A(z)\ll t\ln^2(1/t)                          \tag{5}
 ~~~
 
-as $t\downarrow0$. In fact the upper bound $K_j^+\le d_j$ holds at every $j$ by (1) or the singleton test. Cut at $M=\lceil t^{-2}\rceil$, with a negligible tail since $d_j=O(\ln j)$. Apart from finitely many initial terms, the unweighted sum of the differences through $M$ is at most $l_M d_M$, since each increase is charged at most $l_M$ times. Multiply by $1-z\le t$.
+as $t\downarrow0$. In fact the upper bound $K_j^+\le d_j$ holds at every $j$ by (2a) or the singleton test. Cut at $M=\lceil t^{-2}\rceil$, with a negligible tail since $d_j=O(\ln j)$. Apart from finitely many initial terms, the unweighted sum of the differences through $M$ is at most $l_M d_M$, since each increase is charged at most $l_M$ times. Multiply by $1-z\le t$.
 
 If $H_\infty>0$, monotonicity and the threshold from below give the stated eventual value for $d_j$ even in case of equality. Use (3) to conclude. Otherwise there are arbitrarily large $k$ with $\Delta_k\ge1$. At $z=2^{-1/k}$,
 
@@ -222,3 +253,21 @@ Put $E_j=1$ if $K_{2j}^- > K_j^+$, and zero otherwise. In the positive-gap case 
 ~~~
 
 Indeed $2j-l_{2j}\ge k$ there. Thus the upper density of these comparisons is at least $1/2$, and their normalized Abel mean has limsup at least $1/4$ by taking $z=4^{-1/k}$ and summing the geometric weights on this interval. Even a proof that these comparisons hold on a set of upper density strictly less than $1/2$ would suffice. No such upper bound is obtained here.
+
+## Almost all comparisons at shorter intervals
+
+There is an unconditional estimate if the later test uses at most a polynomial in $\log_2 n$ times the earlier width. Put $s_j=\lceil20\log_2 j\rceil$. Mark an index when
+
+~~~math
+                          K_{j+s_j}^- > K_j^+.                         \tag{6}
+~~~
+
+The two widths are $n$ and a number between $n(\log_2 n)^{20}$ and $2n(\log_2 n)^{20}$. Then
+
+1. At most $O((\ln J)^2)$ indices through $J$ are marked.
+2. If the gap is zero, there are arbitrarily large $k$ for which **every** index in $[k-\lfloor10\log_2 k\rfloor,k)$ is marked.
+3. If the gap is positive, only finitely many indices are marked.
+
+For the first assertion, (3) charges each large marked $j$ to some jump of $d$ in $(j-l_j,j+s_j]$. Up to $J$ there are at most $d_{J+s_J}=O(\ln J)$ such jumps. Each can be charged at most $l_J+s_J$ times. For the second, use any large jump at $k$. Throughout the stated interval $j+s_j-l_{j+s_j}\ge k$ since $s_j-l_{j+s_j}=(11+o(1))\log_2 k$. Hence $K_{j+s_j}^-\ge d_k>d_j\ge K_j^+$. The last assertion follows from eventual constancy.
+
+The estimate also holds if both sides of (6) are replaced by the corresponding rotation tests $K^+$. For that version there are at most $j(j+1)$ masks to test per pair at the first width. Thus it suffices to rule out these consecutive runs for the rotation tests. The unconditional count controls the total number of marked indices and leaves their possible concentration unresolved.
