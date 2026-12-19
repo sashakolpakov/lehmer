@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A single weight in a prime cycle.** Let $a$ be the log number of ordinary subset sums per position. For the slow examples that a failure of uniform growth would force, choose a prefix length $N$ by the first crossing in the signed generating function. Fix $0<\delta<1/10$. Either the anchored primitive count at one large weight $k$ is at least $((2+\delta^3/3200)/a)^{k-1}$, or at a single weight $|k/(aN)-1|\le\delta$ there are at least
+
+~~~math
+             (2/a)^k e^{-\delta^2 k}
+~~~
+
+distinct supports with a returning signing. Every nonempty vanishing subsum of this signing is large and crosses an omitted interval. Each support has at most $e^{\delta^2 k}$ returning signings and at least $2^k e^{-\delta^2 k}$ distinct ordinary subset sums. [The two cases and their exact hypotheses](notes/2026-12-18/a-single-weight-at-the-critical-value-or-more-primitive-returns.md)
+
+**When the second case is forced.** For the exact reductions with log measure $H\sim a$ and no root-of-unity quotients of distinct conjugates, the second case holds if every set of $O(d(H/\ln(1/H))^{1/3})$ contracting conjugates carries $o(H)$ of the logarithmic mass. The proof derives the fourth-moment hypothesis below from the integer product of differences of conjugate products. [The arithmetic estimate](notes/2026-12-18/the-fourth-moment-from-products-of-conjugates.md)
+
 **From a generating function to coefficient windows.** Write $R_{n,k}$ for the number of signed returns with $k$ nonzero terms among the first $n$ powers of a unit of log measure $H$. Under a fourth-moment condition on the contracting conjugates, as $H\to0$,
 
 ~~~math
