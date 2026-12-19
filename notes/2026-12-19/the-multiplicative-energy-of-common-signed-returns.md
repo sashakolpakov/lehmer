@@ -130,7 +130,7 @@ Keep a largest class for the simultaneous discrepancy lists of all $L$ coordinat
         \ln N\le\mathcal F_j(J')-L\mathcal F_j(I)+O_L(EY).          \tag{7}
 ~~~
 
-Indeed the maximizing lattice in $I$ is primitive in $R$ because $I$ is primitive. Projecting off $L$ copies of that maximizer preserves distinctness. Adjoining those copies to lifts of a sublattice bounds the projected functional by the displayed difference. The Gaussian estimate at scale one and threshold zero costs $O(Ld)$ including the norms of the points, absorbed in (7).
+Indeed the maximizing lattice in $I$ is primitive in $R$ because $I$ is primitive. Projecting off $L$ copies of that maximizer preserves distinctness. Adjoining those copies to lifts of a sublattice bounds the projected functional by the displayed difference. The Gaussian estimate at a sufficiently small fixed scale and threshold zero costs $O(Ld)$ including the norms of the points, absorbed in (7).
 
 Take greatest-rank maximizers in $J'$. Both contractions carry them into the next maximizer, so at some $j$ in the range the rational span is stable under $U$. Otherwise the rank grows at every step, and rank $Ld$ already gives invariance. By (7) and the hypothesis in (6) this maximizer contains a point with $\pi v_0\ne0$, since the functional is additive on orthogonal products.
 

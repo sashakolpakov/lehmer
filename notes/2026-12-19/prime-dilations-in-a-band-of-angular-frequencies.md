@@ -1,6 +1,6 @@
 # Prime dilations in a band of angular frequencies
 
-The [joint determinant bound at prime ratios](a-quadratic-angular-bound-at-distinct-prime-ratios.md) forces a large interaction between different powers. Here we localize it to a dyadic band in which **every sampled frequency is distinct**. Near the usual degree bound, a positive fraction of the original angular energy must see a prime average with the opposite sign and an amplification of at least a constant times $\sqrt{\ln\ln d}$ over the quadratic mean divided by the square root of the number of primes.
+The [joint determinant bound at prime ratios](a-quadratic-angular-bound-at-distinct-prime-ratios.md) forces a large interaction between different powers. Here we localize it to a dyadic band in which **every sampled frequency is distinct**. Near the usual degree bound, a set of centers of angular energy at least order $\ln d/\ln\ln d$ must see a prime average with the opposite sign and an amplification of at least a constant times $\sqrt{\ln\ln d}$ over the quadratic mean divided by the square root of the number of primes.
 
 A uniform bound on a normalized matrix norm on just the bands with large indices prime to all the selected primes would improve the usual lower bound on log Mahler measure by a factor $\ln\ln d$. A second version gives an exponent-two criterion. We prove the localization and the quantitative implications. The required uniform norm bound remains open.
 
@@ -61,25 +61,33 @@ Indeed $\sum_{n\in I}1/n\asymp1$ on these bands. No estimate at all is needed on
 
 Suppose $H\le C_0(L/J)^3$ with $C_0$ fixed. There is a constant $c_0>0$ depending only on $C_0$ such that at $X=\lfloor c_0 J^2\rfloor$ we have $R(X)\gg_{C_0} L$. The following is a pointwise version of the obstruction.
 
-**Theorem 2.** For any $1\le h\le L$ integral, partition $\mathcal P$ into $h$ groups of sizes differing by at most one. There is a set $\mathcal N$ of centers from regular bands with $s_n\ne0$ and
+**Theorem 2.** Let $\mathcal A$ be the union of the regular bands at this $X$. Put
+
+~~~math
+   B=1+\frac{J}{L^2}\sum_{n\in\mathcal A}
+                \left|\frac1b\sum_{p\in\mathcal P}\frac{s_{pn}}{\sqrt{dn}}\right|^2
+        \ll_{C_0} L .
+~~~
+
+There is a set $\mathcal N$ of centers from regular bands with $s_n\ne0$ and
 
 ~~~math
                   \sum_{n\in\mathcal N}\frac{|s_n|^2}{dn}
-                         \gg_{C_0} J .                               \tag{2}
+                         \gg_{C_0} J/B .                               \tag{2}
 ~~~
 
-For each $n\in\mathcal N$ at least $c h$ of the groups $\mathcal Q$ simultaneously satisfy, writing $q=|\mathcal Q|$,
+On these centers the group $\mathcal Q=\mathcal P$ satisfies, writing $q=|\mathcal Q|$,
 
 ~~~math
    \boxed{\begin{aligned}
         c\frac LJ &\le -\frac{\sum_{p\in\mathcal Q}s_{pn}}{q s_n}
-                        \le C\frac LJ ,
+                        \le C B\frac LJ ,
         \\ \frac1q\sum_{p\in\mathcal Q}|s_{pn}|^2
-                      &\le C |s_n|^2 .
+                      &\le C B |s_n|^2 .
    \end{aligned}}                                                     \tag{3}
 ~~~
 
-Here $c,C>0$ depend only on $C_0$. In particular on each such group,
+Furthermore, for each integer $1\le h\le L$, there is a partition into $h$ groups of sizes differing by at most one and a set of centers satisfying (2) such that each center satisfies (3) for at least $c h$ groups. For each such group,
 
 ~~~math
         -\mathop{\mathrm{sgn}}(s_n)
@@ -88,7 +96,9 @@ Here $c,C>0$ depend only on $C_0$. In particular on each such group,
                                   \gg_{C_0}\sqrt{L/h}.                \tag{4}
 ~~~
 
-For $h=1$ this gives amplification at least a constant times $\sqrt L$. For $h=\lfloor\sqrt L\rfloor$ one obtains at least a constant times $L^{1/4}$ on at least order $\sqrt L$ disjoint groups at the same center. All the indices $pn$ over all these centers and groups are distinct, since the centers are prime to every active prime.
+Here $c,C>0$ depend only on $C_0$. For $h=1$ this gives amplification at least a constant times $\sqrt L$. For $h=\lfloor\sqrt L\rfloor$ one obtains at least a constant times $L^{1/4}$ on at least order $\sqrt L$ disjoint groups at the same center. All the indices $pn$ over all these centers and groups are distinct, since the centers are prime to every active prime.
+
+The unconditional lower bound in (2) is of order $J/L$. A lower bound of order $J$ follows if $B$ is bounded. For any prescribed balanced partition into $1\le h\le L$ groups the latter conclusion with (3)–(4) and $B$ replaced by one follows if the mean over groups of their respective squared norms on $1\le n\lt K$ is $O_{C_0}(L^2/J)$. The off-diagonal estimate available unconditionally at this prime scale is $O_{C_0}(L^3/J)$. The [second prime test](iteration-of-the-angular-prime-averages.md#the-energy-with-the-opposite-sign) shows that $B$ is bounded if the maximum ratio on regular bands above the cutoff $2^{\lfloor\delta\log_2 d\rfloor}$ of that test for a sufficiently small fixed $\delta>0$ is $O_{C_0}(L)$.
 
 ## Angular tests at two cutoffs
 
@@ -225,47 +235,48 @@ Indeed the absolute contribution of a collection of bands to the summed left sid
 
 by (8). Use all bands for (12) and just the regular ones for the first term of (13). This version allows any subset of the tested $X$ with $XH>L/32$ to be dropped from the corresponding outer maxima, retaining the baseline one. Equations (8) and (9) then give the stated control by the original maxima on all remaining $X$.
 
-## Retaining a positive fraction of the angular energy
+## How much energy has the opposite sign
 
-Assume $H\le C_0(L/J)^3$. Take $X=\lfloor c_0 J^2\rfloor$ with $c_0$ small enough that $c_0 C_0\le c_3$. Equation (13) gives $R(X)\gg_{C_0}L$. In fact for some $\epsilon>0$ depending only on $C_0$,
+Assume $H\le C_0(L/J)^3$. Take $X=\lfloor c_0 J^2\rfloor$ with $c_0$ small enough that $c_0 C_0\le c_3$. Equation (13) gives $R(X)\gg_{C_0}L$. For some $\epsilon>0$ depending only on $C_0$,
 
 ~~~math
         \sum_{\substack{I\ {\rm regular}\\ R_I\ge\epsilon L}}
-                          \lambda(I)\gg_{C_0} J .
+                          \lambda(I)\gg_{C_0} J/B .
 ~~~
 
-Indeed the other regular bands contribute at most $O(J\sqrt{b\epsilon L})$ by the average estimate. For small enough $\epsilon$ this is below $bL/4$. The omitted centers cost at most $bL/2$ by the proof of (13). Apply Cauchy–Schwarz and (7) to the bands left over. Their mass is at least a constant times $b^2 L^2/(bJ+b^2 XH)\gg_{C_0}J$. Thus even convergence of $R_I/L$ to zero in the measure $\lambda(I)/J$ on regular bands, at every fixed scale $X=\lfloor c_0 J^2\rfloor$ with $0\lt c_0\le1$, would exclude this regime.
-
-For a group $\mathcal Q$ as in Theorem 2 we have $q\asymp c_0 J^2/(L h)$. The cost of centers in $\mathcal B$ in the sum of (6) over this group, divided by $q L$, is at most
-
-~~~math
-        C\left(\frac{J^2}{q L^3}+\frac{J XH}{L^3}\right)^{1/2}
-        \le C'\left(\frac{1}{c_0 L}+c_0 C_0\right)^{1/2}
-~~~
-
-by (7), (9) and $h\le L$. Choose $c_0$ sufficiently small and then $d$ sufficiently large so this is below $1/2$.
+Indeed the other regular bands contribute at most $O(J\sqrt{b\epsilon L})$ by the average estimate. For small enough $\epsilon$ this is below $bL/4$. The omitted centers cost at most $bL/2$ by the proof of (13). Cauchy–Schwarz on the regular centers and the definition of $B$ give the stated lower bound. By (7), $B\ll 1+(J/L^2)(J/b+XH)\ll_{C_0} L$.
 
 On regular centers with $s_n\ne0$ write
 
 ~~~math
-    D_n=-\frac{\sum_{p\in\mathcal Q}s_{pn}}{q s_n},\qquad
-    E_n=\frac{\sum_{p\in\mathcal Q}|s_{pn}|^2}{q |s_n|^2},
+    D_n=-\frac{\sum_{p\in\mathcal P}s_{pn}}{b s_n},\qquad
+    E_n=\frac{\sum_{p\in\mathcal P}|s_{pn}|^2}{b |s_n|^2},
                       \qquad \lambda_n=|a_n|^2 .
 ~~~
 
-The retained part of (6) and the estimates (5), (7) give
+The retained part of (6), the diagonal bounds in (7) and the definition of $B$ give
 
 ~~~math
  \begin{aligned}
     \sum_n w_n(K)\lambda_n D_n &\ge L/2,\qquad
     \sum_n \lambda_n\ll J,\qquad \sum_n\lambda_n E_n\ll J,
     \\ \sum_n\lambda_n D_n^2
-             &\ll J/q+XH\ll_{C_0} L^2/J .
+             &\le B L^2/J .
  \end{aligned}                                                       \tag{14}
 ~~~
 
-The first sum loses at most $O(\epsilon L)$ by dropping $D_n\lt\epsilon L/J$. It loses at most $O_{C_0}(L/M)$ by dropping $D_n>M L/J$ by the last estimate. Dropping $E_n>M$ costs at most $O_{C_0}(L/\sqrt M)$ by Markov's inequality and Cauchy–Schwarz. Thus for sufficiently small $\epsilon$ and sufficiently large $M$, the centers satisfying (3) retain at least $L/4$ in that sum. Since $D_n\le M L/J$ there, their total $\lambda_n$ is at least $J/(4M)$.
+Restrict to $D_n\ge\epsilon(1+\sqrt{E_n})L/J$. The discarded contribution is at most $O(\epsilon L)$ by Cauchy–Schwarz. Removing $D_n>M B L/J$ costs at most $L/M$ by the last estimate. Removing $E_n>MB$ costs at most $O(L/\sqrt M)$ by Markov's inequality and Cauchy–Schwarz. For sufficiently small $\epsilon$ and large $M$ the remaining sum is at least $L/4$. These centers satisfy (2) by the upper bound on $D_n$, and (3)–(4) for $h=1$ by the retained inequalities.
 
-Count incidences between these centers and the $h$ groups with weights $\lambda_n$. The total is at least $hJ/(4M)$ and the weight of all centers is $O(J)$. Removing centers belonging to fewer than $c h$ groups leaves at least half the incidence weight for sufficiently small $c$. This proves (2) and (3) on one common set of centers. Finally (4) follows by dividing the lower bound on $D_n$ by $\sqrt{E_n/q}$.
+Take a uniformly random balanced partition into $h$ groups. At any retained center each group of size $q$ gives a random mean $D'$ and mean square $E'$ defined as $D_n,E_n$ on that group. Sampling without replacement gives
+
+~~~math
+    \mathbb E D'=D_n,\qquad
+    \mathbb E (D')^2\le D_n^2+E_n/q\ll_{C_0} D_n^2,
+                    \qquad \mathbb E E'=E_n ,
+~~~
+
+since $q\gg_{C_0} J^2/L^2$ and $D_n\ge\epsilon\sqrt{E_n}L/J$. The event $D'\ge D_n/2$ has probability bounded below by Cauchy–Schwarz, since its contribution to the mean is at least $D_n/2$. On an event of probability still bounded below we have also $D'\le C D_n$ and $E'\le C E_n$ by Markov applied to $(D')^2,E'$. These imply (3)–(4), since $q\asymp_{C_0}J^2/(Lh)$. The expected incidence count with weights $\lambda_n$ is thus at least a constant times $h$ times the weight of the retained centers. Choose a partition attaining at least this much. Discarding centers with fewer than $c h$ successful groups leaves at least a constant fraction of that weight. This gives (2)–(4).
+
+For the assertion about a given partition under the additional hypothesis, a positive fraction of the groups have squared norm $O_{C_0}(L^2/J)$. On each such group the omitted centers cost $O_{C_0}(L/\sqrt L)$ in its **mean** correlation by (9). Thus (14) applies separately to the group means with $B$ replaced by a constant. The same selection then retains weight $\gg_{C_0}J$ for each of these groups. Count weighted incidences as above, using the total weight $O(J)$ to get the required common set.
 
 The estimates require simultaneous alignment on distinct frequencies even after all multiples of the active primes have been removed. They do not rule out such alignment for the conjugates of an algebraic unit.

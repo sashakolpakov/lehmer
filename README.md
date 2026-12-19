@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How often a product fits in twice the width.** If uniform exponential growth fails, there are infinitely many prime bit lengths $n=2^j$ with the following property. Minimize the size of the binary set $B$ on $1,x,\ldots,x^{n-1}$ over $n$-bit primes and multipliers of order at least $n$. Put $C=B+x^n\cdot B$ and $Q=2\ln|B|-\ln|C|$. Draw $a,b$ independently and uniformly among the distinct values in $B$. For $LC$ the sum of $L$ copies, maximize the probability that $(a-u)(b-v)$ lies in $z+\lambda\cdot(LC)$ over the shifts and nonzero scale. Denote it by $\Pi(L)$. This probability can be computed to within $o(Q)$ in the logarithm by a real Gaussian integral and a count of zero products in a finite ring. Restricting the two shifts to $B$ gives the same accuracy, even compared with allowing the target translate to depend on $b$.
+
+The selection gives a single irreducible nontorsion factor $P$ of degree $d$, with field $K$ of discriminant $\Delta_K$. For $1\le L\le n$ and $h=(Q+\tfrac12\ln|\Delta_K|-d\ln L)_+$,
+
+~~~math
+    -d\ln^+\!\left(\frac{n}{L\sqrt d}\right)-o(Q)
+             \le\ln\Pi(L)\le -h+o(Q+h).
+~~~
+
+In particular the full $Q$ enters the upper bound at $L=1$. The Gaussian integral gives a necessary lower bound on the log determinants of two explicit positive operators. An upper bound contradicting it would prove uniform growth. [Gaussian integral and finite ring](notes/2026-12-19/a-gaussian-integral-and-a-finite-ring-for-the-full-product-probability.md) · [Zero products at integer scales](notes/2026-12-19/counting-zero-products-at-the-original-prime-width.md) · [Discriminant term](notes/2026-12-19/the-price-of-multiplying-into-a-longer-word.md) · [Fourier covering](notes/2026-12-19/combinatorial-coverings-for-products-of-binary-sums.md) · [Alphabet sizes and ideal quotients](notes/2026-12-19/native-coverings-for-products-of-two-binary-words.md) · [Selecting a single irreducible factor](notes/2026-12-19/selecting-an-irreducible-polynomial-at-the-original-prime-width.md)
+
+**Angular estimates.** The [prime-average test](notes/2026-12-19/iteration-of-the-angular-prime-averages.md) now permits removal of all frequencies below a fixed small power of the degree. For units with no torsion quotients between distinct conjugates and $\ln M\le C_0(\ln\ln d/\ln d)^3$, a correction to [the opposite-sign estimate](notes/2026-12-19/prime-dilations-in-a-band-of-angular-frequencies.md) gives opposite-sign energy at least a constant times $\ln d/\ln\ln d$ at prime scale $(\ln d)^2$. At this scale the stronger $\ln d$ estimate requires additional control of the prime averages.
+
 **Products at the original prime width.** Let $B$ be the set of binary sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$ with $x$ of order at least $n$. Write $S=\ln|B|$, $\rho=S/n$, $C=B+x^n\cdot B$, $Q=2S-\ln|C|$. At every prime, if a translate of $B$ contains a subset of nonzero elements of size at least $|B|^\delta$ with product set of size at most its own size raised to $1+\epsilon_\delta$, then $S\ge c_\delta n$. Here $\delta>0$ is fixed and $\epsilon_\delta=2^{-\lceil4/\delta\rceil-2}$.
 
 If uniform growth fails, there are infinitely many $n=2^j$ at which every minimizer over eligible pairs has $Q\gg S/(j(\ln j)^2)$ and the following property. Choose $a,b$ independently and uniformly among the distinct values of $B$. For some absolute $\gamma>0$, set $L=\lfloor\rho^{-\gamma}\rfloor$. Then
