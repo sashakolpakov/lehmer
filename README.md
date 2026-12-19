@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A fixed separation between the two crossings.** Suppose uniform growth fails. At the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion) let $B_v$ be the subset sums of $1,y,\ldots,y^{v-1}$. Put $\rho=\ln|B_n|/n$. Take the last $w\le n$ with $\ln|B_w|\ge 5w\rho/4$. Write $B=B_w$ and take $C$ from the weights $y^i(1+i y^{3n})$ on the same prefix. With $m(X)$ the first positive $l$ such that $|X+2^l\cdot X|\ge|X|^{3/2}$, the [prefix theorem](notes/2026-12-19/a-fixed-ratio-of-six-fifths-at-two-subset-sum-crossings.md) gives
+
+~~~math
+  \frac{m(C)}{m(B)}\to\frac65,\qquad
+  \frac{\ln|C|}{\ln|B|}\to\frac{12}5,\qquad
+  \frac{\mathcal A(C)}{\ln|B|}\to\frac{1+5/e-6e^{-5/6}}5>0 .
+~~~
+
+Here $\mathcal A$ is the [truncated Abel excess](notes/2026-12-19/a-fixed-ratio-of-six-fifths-at-two-subset-sum-crossings.md#an-abel-limit-with-a-nonzero-constant) at twice the first crossing. There is also a [test using ordinary sums alone](notes/2026-12-19/one-and-three-for-the-shifts-of-two-common-return-sets.md#one-remaining-inequality-involving-ordinary-sums-only). The common set $X=(B-B)\cap y^w\cdot(B-B)$ must have size $|B|^{1/5+o(1)}$, small doubling and almost quadratic growth on adding $y^{\lfloor w/4\rfloor}\cdot X$. A uniform power saving for that last sumset would prove the conjecture. It remains open.
+
+**Arbitrary selections of blocks.** One can also use the last $v\le n/2$ with $\ln|B_{2v}|\ge3v\rho$. Let $W$ consist of first coordinates in any largest fiber of $(a,c)\mapsto a+y^v c$ on $B_v^2$. Then $\ln|W|\sim(\ln|B_v|)/2$ and $|W-W|=|W|^{1+o(1)}$. Yet [every nonempty set of positions](notes/2026-12-19/one-and-three-for-the-shifts-of-two-common-return-sets.md#arbitrary-masks-up-to-the-size-of-the-field) in the first $(1-\epsilon)\ln p/\ln|W|$ blocks must give log support $(1+o(1))|I|\ln|W|$ for the sum of the corresponding $y^{vi}\cdot W$. Finding one such $I$ with a fixed fractional loss would suffice.
+
+Further estimates give [decay faster than every power for the limiting sparse return pressure](notes/2026-12-19/all-orders-decay-of-the-sparse-return-pressure.md), [weighted subset counts for an Euler derivative](notes/2026-12-19/the-binary-image-of-an-euler-derivative-and-its-residue-index.md) and [recovery of one block from the total and additional powers](notes/2026-12-19/recovering-one-half-from-a-total-and-frobenius-readings.md).
+
 **Two first crossings in the same prime field.** At the [selected near-minima](notes/2026-12-19/all-short-strides-at-one-near-minimum-in-the-original-prime.md#the-finite-conclusion) under failure of uniform growth, take the subset sums $B,C$ of the lists $y^i$ and $`y^i(1+i\,y^{3n})`$ for $0\le i<n$. Write $S=\ln|B|$ and $Q=2S-\ln|B+y^n\cdot B|$. For $X=B,C$ let $m(X)$ be the first positive $l$ for which $|X+2^l\cdot X|\ge |X|^{3/2}$. Both crossings exist and the [Abel excess](notes/2026-12-19/the-abel-excess-with-one-derivative-and-the-full-sequence-of-crossings.md#a-test-using-just-the-prime-field) for $C$ at $2m(C)$ satisfies
 
 ~~~math
