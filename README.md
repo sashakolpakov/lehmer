@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A lower bound for matches at every prime.** At a missing digit in a pair of binary words with equal sum, let $D$ be the fraction of matches lost by translating the partial difference by one. Let $J(m)$ be the fraction retained on translating by the difference of two independent subset sums on $m$ powers. The [definitions use integer counts](notes/2026-12-19/a-power-saving-test-using-only-matches-between-binary-subsets.md#the-finite-question). For every odd prime and multiplier of order at least the bit length, the [lower bound](notes/2026-12-19/a-sharp-order-lower-bound-for-matches-of-ordinary-binary-subsets.md) gives
+
+~~~math
+                     J(m)+D\ge c\sqrt{\frac{\ln m}{m}}
+                                 \qquad(m\ge2)
+~~~
+
+with an absolute $c>0$. If uniform exponential growth fails, [independent copies inside a single prime cycle](notes/2026-12-19/a-square-root-test-for-matches-at-every-large-block-length.md) give the reverse inequality with constant $2/\sqrt\pi+o(1)$ at every large $m$ and arbitrarily large primes. In particular the order of the bound is now determined under that hypothesis.
+
+**The remaining coefficient.** For some absolute $c,C>0$ the [exponential estimate](notes/2026-12-19/a-square-root-test-for-matches-at-every-large-block-length.md#a-single-coefficient-in-the-exponential-bound) gives $J(m)+D\ge c\exp(-C m D^2)$ for all $m\ge1$. Proving this with $C=\pi/8$ and some absolute $c>0$ would settle uniform growth. This remains open.
+
+**Abel average.** Set $A(t)=t\sum_{m\ge0}(1-t)^m J(m)$. The [finite summation and bounds](notes/2026-12-19/the-abel-average-of-integer-matches-and-the-one-third-power.md) give $K(t)\gg t^{1/3}$ for the limit inferior over primes of the minimum of $D+A(t)$ over eligible multipliers. Failure of uniform growth forces $\limsup_{t\downarrow0}K(t)/t^{1/3}\le3/\sqrt[3]\pi$.
+
+The proofs use [prefix projections](notes/2026-12-19/a-square-root-bound-for-matches-at-ordinary-binary-cuts.md), [resampling a binary word](notes/2026-12-19/resampling-one-leg-of-an-ordinary-return-to-count-matches.md) and [unequal exponents on overlapping blocks](notes/2026-12-19/a-sharp-order-lower-bound-for-matches-of-ordinary-binary-subsets.md#unequal-exponents-on-overlapping-blocks). There are also [bounds for all lengths and masks at once](notes/2026-12-19/a-square-root-bound-for-the-loss-of-all-matches.md#all-lengths-at-once), [sharp asymptotics conditional on Salem units tending to one](notes/2026-12-19/exact-matching-asymptotics-at-salem-cuts.md) and a [sharp cube bound for general arrays](notes/2026-12-19/the-cube-bound-for-matches-and-its-sharpness.md). The earlier power test below is superseded by these estimates.
+
 **A counting inequality that would suffice.** The [match test](notes/2026-12-19/a-power-saving-test-using-only-matches-between-binary-subsets.md#the-finite-question) uses integer counts of pairs of binary subsets at a missing digit. Let $D(m)$ be the fraction of matches lost when shifting by the worst single power among the first $m$, chosen separately at each cut. Let $J(m)$ be the fraction retained when shifting by the difference of two independent subset sums on those $m$ powers. For $m\ge2$ the elementary bound is $J(m)+D(m)\ge 2/m$. It would suffice to prove
 
 ~~~math
