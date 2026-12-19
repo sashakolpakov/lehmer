@@ -11,7 +11,7 @@ Let $\beta$ be a nontorsion algebraic unit of degree $d$ and log Mahler measure 
                  =\#\{q\ge1:q/e_q\le T\}\ll T .}                     \tag{1}
 ~~~
 
-The second count includes every $1\le q\le T$. It has no upper cutoff on the exponent. The sum and count use the simultaneous action on the powers of **one** unit. The earlier [divisor list](../2026-12-18/a-divisor-list-for-all-powers-of-small-log-measure.md) gives $T^{1+o(1)}$ for the count.
+The second count includes every $1\le q\le T$. It has no upper cutoff on the exponent. The sum and count use the simultaneous action on the powers of **one** unit. This is another proof of the [uniform power averages](../2026-12-18/uniform-averages-of-the-degree-loss-over-all-powers.md) in the form needed for a comparison within one field. A [twist argument](a-quadratic-bound-on-every-dense-list-of-powers.md#counting-all-the-exponents-at-once) treats a more general height normalization. The earlier [divisor list](../2026-12-18/a-divisor-list-for-all-powers-of-small-log-measure.md) gives $T^{1+o(1)}$ for the count.
 
 ## A convergent sum over cyclic subgroups
 
