@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One Tauberian test in prime cycles.** At an $n$-bit odd prime $p$ take $x$ of order at least $n$. Let $S$ be the set of ordinary binary sums on the first $n$ powers of $x$. Count choices of $p,x,y,t$ with $y\in\mathbb F_p$ and $1\le t\le n$ for which $S+yS+\cdots+y^{t-1}S$ has $|S|^t$ elements. At cutoff $K$ give each choice with $n\le K$ weight $2^{-4n^2}$, and let $w_t$ be the total at size $t$. Write $L_i=\sum_t w_t(t!)^i$. Each $2^{4K^2} L_i$ is an integer counting $i$ independent orderings of the slots with extra free bits.
+
+Let $j$ be the last index from $2$ through $K-1$ at which the maximizer of $w_t(t!)^j$ changes when $j$ increases by one, breaking ties toward larger sizes. Use $H_K=1$ if there is no change. The [single ratio test](notes/2026-12-20/a-bounded-ratio-of-three-counts-of-ordered-dilates.md#a-single-ratio-with-step-two) gives
+
+~~~math
+          H_K=\frac{L_{j-1}L_{j+3}}{L_{j+1}^2},\qquad
+          \liminf_{K\to\infty}H_K<\infty
+               \quad\Longleftrightarrow\quad
+            \exists c>0\ \ \forall(p,x)\quad |S|\ge p^c .
+~~~
+
+Any fixed bound $H_K\le C$ for arbitrarily large $K$ gives $c=1/(2\lfloor4C\rfloor+3)$. This bound remains open. The [ordinary consecutive ratios](notes/2026-12-20/a-bounded-ratio-of-three-counts-of-ordered-dilates.md#three-integer-counts) tend to one outside a set of density zero even if growth fails, so controlling typical indices alone cannot suffice.
+
+For the original collision generating function below, a [variance test at argument one half](notes/2026-12-20/positive-variance-excess-at-one-half.md#a-finite-test-at-one-rational-argument) uses only $k\le n\le3k$. A power saving over a linear bound on the mean positive variance excess in dyadic blocks would suffice for uniform growth.
+
 **Where the derivative weights concentrate.** In the finite test below, failure of the gap would force the [weighted length and degree to concentrate](notes/2026-12-20/concentration-of-the-length-and-degree-in-the-binary-derivative-test.md#a-restriction-on-failure-of-the-linear-bound). For infinitely many $D=2^j$, throughout $D j^2(\ln j)^3\le k\le D j^4$, the length would be asymptotic to $k/(2h_D)$ with high probability. Here $h_D$ is the minimum log measure through degree $D$. Degrees through $D/2$ would carry at most $\exp(-ck/(j(\ln j)^2))$ of the weight for some absolute $c>0$.
 
 The [Fourier transform of the last column](notes/2026-12-20/the-fourier-profile-of-the-last-column-at-the-derivative-threshold.md#a-circle-law-and-a-peak-count) of the inverse matrix below gives a second test. If the gap fails, on the same intervals $(\sqrt3/(2\pi)+o(1))k$ values have magnitude at least one, grouped into $o(k)$ runs on any rotation of the $n$-point grid. Proving that for some fixed $0<b<2$ only $o(k)$ values have magnitude at least $b$ with high probability at every large order would settle the gap.
