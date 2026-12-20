@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Three neighbouring subset counts.** For an odd $n$-bit prime and $x$ of order at least $n$, take $m=\lfloor n/2048\rfloor$. Sample a uniform subset of $x,x^2,\ldots,x^m$. Write $Y$ for its sum and $B(v)$ for the number of subsets giving residue $v$. The [three-count theorem](notes/2026-12-20/three-neighbouring-counts-of-ordinary-subsets.md#the-inequality-on-a-prime-cycle) reduces the problem to proving, for some fixed $\epsilon>0$,
+
+~~~math
+       \Pr\{B(Y-1)B(Y+1)\le(1-\epsilon)B(Y)^2\}\ge\epsilon .
+~~~
+
+It suffices to prove this at every eligible input on an unbounded sequence of bit lengths. The bound is open. The [inverse estimate](notes/2026-12-20/three-neighbouring-counts-of-ordinary-subsets.md#why-the-factor-is-four) and [Abel comparison](notes/2026-12-20/three-neighbouring-counts-of-ordinary-subsets.md#a-lower-bound-and-an-abel-comparison) quantify how small the typical deficit can be.
+
+If uniform growth fails, one can choose inputs at every sufficiently large width with $`s=(\ln|\{v:B(v)>0\}|)/m\to0`$ on which, for any fixed $A>0$,
+
+~~~math
+      \frac{B(Y+j-1)B(Y+j+1)}{B(Y+j)^2}
+                  =1-8s+o(s)\qquad(|j|\le A/\sqrt s)
+~~~
+
+uniformly in probability. With probability tending to one [every minor of any fixed bounded size](notes/2026-12-20/the-curvature-of-ordinary-subset-counts-on-a-growing-box.md#consequences-on-a-line) of the matrix with entries $B(Y+i-j)$ in this window is strictly positive. The proof uses [polynomial approximation of translation](notes/2026-12-20/polynomial-approximation-to-translation-on-a-smoothed-sum-of-signs.md) and [interpolation of the first digit information](notes/2026-12-20/predicting-the-first-binary-digit-to-every-fixed-order.md#interpolating-an-entropy-test). The [ordered-sum version](notes/2026-12-20/hermite-polynomials-in-the-counts-after-forcing-several-powers.md) gives Hermite limits as successively more sample slots are forced to equal one.
+
 **One prescribed length.** At an odd $n$-bit prime take $x$ of order at least $n$ and set $c=10^{-5}$ and $k=\lfloor cn\rfloor$. Sample $k$ powers independently and uniformly from $1,x,\ldots,x^{n-1}$ and read their sum modulo the prime. Let $E$ be its total variation distance from the law with one slot forced to contribute $1$. With equal prior probabilities the best success probability for telling these laws apart is $(1+E)/2$.
 
 The [fixed-density inverse theorem](notes/2026-12-20/one-fixed-density-and-the-square-of-the-endpoint-distance.md#a-single-comparison-of-integer-counts) shows that along any sequence with $E\to0$ there is a nontorsion unit reducing to $x$, of degree $o(n)$, with log Mahler measure
