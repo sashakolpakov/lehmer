@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**From one Abel average down to ordinary digits.** Let $A$ be the binary sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$, with $x$ of order at least $n$. Put $m\to\infty$, $\ln m=o(n)$ and $D=\ln p/\ln m$. If the Abel average of the log increments at $m$ is $(1+o(1))D$, then after omitting any $O(D)$ positions from the added list to form $A_I$, [every nonempty subset of every earlier sumset](notes/2026-12-20/from-one-abel-average-to-the-binary-level-by-integer-dilation.md#all-starting-sets-and-all-earlier-caps) satisfies
+
+~~~math
+      \ln\frac{|Y+jA_I|}{|Y|}
+          \ge (1-o(1))D\ln\frac{b+j+1}{b+1}
+            \qquad(Y\subseteq bA,\ 0\le b\lt b+j\le 2m).
+~~~
+
+An [integer dilation](notes/2026-12-20/from-one-abel-average-to-the-binary-level-by-integer-dilation.md#a-finite-comparison-between-different-radii) transfers this bound to $b=0,1$ as well. The minimum is [asymptotically sharp above a cutoff](notes/2026-12-20/from-one-abel-average-to-the-binary-level-by-integer-dilation.md#an-interval-of-sharp-estimates-reaching-below-every-fixed-power) of $m^{o(1)}$. At $b=0$, $j=1$ the guaranteed exponent is still sublinear in $n$.
+
+**Matching edges of opposite signs.** At $m=\lfloor n/\ln n\rfloor$, join an edge leaving $mA$ to an edge entering it if they have the same direction and their starting points differ by an element of $k(A-A)$. For $k=o(\sqrt m)$, a maximal Abel average forces [every matching to cover a vanishing fraction of the boundary](notes/2026-12-20/a-matching-of-opposite-boundary-edges-at-short-distances.md#a-sufficient-theorem-using-only-finite-sets). The displacement may vary from pair to pair. The proof builds [one flow that survives all allowed omissions](notes/2026-12-20/a-single-flow-for-every-choice-of-omitted-powers.md#a-pointwise-conclusion). Proving a uniform positive matching fraction when the boundary is large would suffice for the gap.
+
+**Directional counts and Fourier mass.** At the same maximum, the [distribution of boundary directions](notes/2026-12-20/directional-boundaries-from-the-bases-of-a-projected-cube.md#the-distribution-of-directions) is determined up to vanishing total variation by absolute determinants of projected columns. It is [stable under shifts at the original width](notes/2026-12-20/shift-invariance-of-the-directional-profile-at-full-width.md#statement). Under the squared Fourier spectrum of $mA$, the number of phases beyond distance $1/m$ from zero has mean $(1/\pi^2+o(1))D$, yet the [probability of a much smaller count](notes/2026-12-20/the-entropy-gain-from-smoothing-in-every-direction.md#an-exceptional-set-that-cannot-be-exponentially-small) of $o(D)$ must be at least $\exp(-o(D))$.
+
 **A routing problem on the Cayley graph.** Let $A$ be the ordinary subset sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$, with $x$ of order at least $n$. Draw edges $y\to y+x^i$. Start one path at every vertex of $mA$ and require each to exit $mA$, with no shared edges. Write $T$ for the first $m$ at which this is impossible. The [sharp threshold](notes/2026-12-20/a-sharp-edge-boundary-threshold-for-the-cayley-graph-of-the-powers.md#a-threshold-using-only-the-edges-of-the-powers) is
 
 ~~~math
