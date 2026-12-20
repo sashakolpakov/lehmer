@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One matrix of ordinary binary collisions.** At each $n$-bit prime $p$ take every $x$ of order at least $n$. Draw two independent uniform binary words of length $n$ and let $D$ be their difference, viewed as a column or a coefficient polynomial. With $e$ the last coordinate vector, set
+
+~~~math
+ \begin{aligned}
+    K_{p,x}&=\mathbb E[D D^{\mathsf T}\mathbf1_{D(x)=0\bmod p}],
+      \qquad L=2^{\lfloor 47n/200\rfloor},
+    \\ z_{p,x}&=1-e^{\mathsf T}(I+LK_{p,x})^{-1}e .
+ \end{aligned}
+~~~
+
+The [consecutive moment ratio](notes/2026-12-20/the-mahler-infimum-in-a-matrix-of-ordinary-binary-collisions.md#a-rational-finite-experiment) $\sum_{p,x}z_{p,x}^{n+1}/\sum_{p,x}z_{p,x}^n$ tends to $e^{-2h}$, where $h$ is the infimum of log Mahler measures of nontorsion units. **The open step** is a fixed fractional drop for arbitrarily large $n$. Both sums use exactly the same matrices. The proof includes an [individual estimate at every prime](notes/2026-12-20/the-mahler-infimum-in-a-matrix-of-ordinary-binary-collisions.md#what-a-small-binary-support-forces-at-each-prime) when binary sums collide often. For any $n$ distinct complex roots of unity, the [collision probability](notes/2026-12-20/an-ordinary-collision-bound-on-every-complex-cycle.md#any-set-of-distinct-roots-of-unity) is at most $e^{-0.166n}$, enough to handle the original order range.
+
+There is a [Tauberian test at one](notes/2026-12-20/the-mahler-infimum-in-a-matrix-of-ordinary-binary-collisions.md#a-tauberian-test-at-one). Divide $\sum_{p,x}z_{p,x}^n$ by the number of $n$-bit primes to get $b_n$. Give $k\le n\le k\lceil\log_2 k\rceil^3$ weight proportional to $\binom nk b_n$. Then $(k+1)/\mathbb E(n-k)$ tends to $e^{2h}-1$. Thus a linear upper bound on the mean length along any unbounded sequence of $k$ would suffice.
+
+The same matrix [bounds the overlap after translating by the next power](notes/2026-12-20/the-cost-of-one-translation-for-ordinary-binary-sums.md#a-matrix-inequality-at-every-prime). With [one short frequency](notes/2026-12-20/the-cost-of-one-translation-for-ordinary-binary-sums.md#the-minimum-at-every-large-bit-length) the minimum fractional loss is between $1-e^{-h}$ and $2(1-e^{-h})$ up to vanishing errors. There are also [bounds for estimating the new bit from the sum](notes/2026-12-20/one-ordinary-bit-at-every-prime-with-a-frequent-collision.md#bounds-at-the-original-width) at every prime where ordinary collisions are frequent, with no frequency condition.
+
 **One translation in one prime field.** At an $n$-bit prime take $x$ of order at least $n$. Let $\mu$ be the law of the sum of $n^8$ independent ordinary binary sums on $1,x,\ldots,x^{n-1}$. Put $w=\sum_y\mu(y)^2$ and
 
 ~~~math
