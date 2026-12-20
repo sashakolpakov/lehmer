@@ -4,6 +4,12 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A single interval of consecutive positions.** On the cycle of $m$ positions, take $j=\lceil m/b\rceil$ independent uniform windows of length $b=2^s\ge4$. In each window draw two independent uniform positions, one on each side. Condition on the two sums of powers of $x$ agreeing modulo the $m$-bit prime $p$, where $x$ has order at least $m$. Write $\Psi$ for the expected fraction of the cycle covered by the windows.
+
+The [one-interval theorem](notes/2026-12-20/one-pair-per-window-and-the-distribution-of-covered-positions.md#a-test-using-one-interval) proves $\Psi\gg 1/\sqrt b$. A positive lower bound independent of $b$ is equivalent to uniform exponential growth of ordinary binary sums. The [three-count version](notes/2026-12-20/one-pair-per-window-and-the-distribution-of-covered-positions.md#a-variance-involving-three-counts) asks for a strict upper bound below one on a variance. The [mixed version](notes/2026-12-20/one-pair-per-window-and-the-distribution-of-covered-positions.md#with-most-of-the-slots-left-free) allows an arbitrarily small fixed fraction of positions to be paired in windows.
+
+For the original lists below, [poor covers are exponentially rare among sets of shifts](notes/2026-12-20/counting-the-sets-of-shifts-that-cover-little-of-the-cycle.md#the-two-estimates). A [cluster of contracting conjugates](notes/2026-12-20/consecutive-shifts-from-an-angular-cluster-of-contracting-roots.md#the-statement-for-returning-lists) allows consecutive shifts after taking a fixed power. For a hypothetical sequence of Salem lifts of log measure $g\to0$ at sufficiently large widths, the [least expected covered fraction](notes/2026-12-20/the-covered-fraction-at-moving-lengths-for-a-salem-lift.md#the-leading-term-at-a-salem-lift) is asymptotic to $\sqrt{2g}$ and occurs at list length asymptotic to $mg^{3/2}/(2\sqrt2)$. The existence of such a sequence remains open.
+
 **How much of a cycle do the shifts of one list cover?** Take an $m$-bit prime $p$ and $x$ of order at least $m$. Choose a uniform pair of ordered lists $L,R$ of $j$ positions in $[0,m)$, allowing repetitions, conditioned on $\sum_s x^{L_s}=\sum_s x^{R_s}\pmod p$. Let $I(L)$ be the set of positions used on the left. Fix any set $B$ of $b=2^s\ge4$ nonnegative integers, put $j=\lceil m/b\rceil$ and add modulo $m$. The [covering criterion (9)](notes/2026-12-20/the-sum-of-a-returning-list-and-a-set-of-positions.md#testing-only-a-sparse-set-of-lengths) is
 
 ~~~math
