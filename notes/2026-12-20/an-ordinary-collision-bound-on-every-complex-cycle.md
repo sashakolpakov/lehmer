@@ -10,6 +10,8 @@ Let $z_1,\ldots,z_n$ be distinct complex roots of unity and let $B_i,B'_i$ be in
        \le e^{-0.166 n}.}                                             \tag{1}
 ~~~
 
+The [earlier estimate](../2026-12-18/a-uniform-collision-bound-for-distinct-roots-of-unity.md) gives the stronger exponent $0.229$. Here we give an alternative estimate with a self-contained proof of the Gaussian correlation step and a rational check of the numerical bounds.
+
 This includes $1,\zeta,\ldots,\zeta^{n-1}$ at every root of unity of order at least $n$. The constant exceeds the [log measure of the degree-ten example](../2026-12-15/a-logarithm-free-dyadic-degree-test-from-graeffe-coefficients.md#a-coefficient-below-the-lehmer-branch-certifies-a-smaller-measure). The proof estimates a Gaussian sum on the full cycle and passes to every subset of its positions. We give all numerical checks below.
 
 ## Passing from a subset to a cycle
