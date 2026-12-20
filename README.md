@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One coefficient from repeated indices in equal sums.** Let $p$ be an $n$-bit prime, let $x$ have order at least $n$, and put $m=\lfloor n/2\rfloor$. Count pairs of ordered lists of $j$ indices in $[0,m)$ with equal sums of the corresponding powers modulo $p$, allowing repetitions. Write $A_j$ for this count and $B_j$ for the count with the first two indices on the left equal. Put
+
+~~~math
+      M_j=A_j/m^{2j},\qquad
+      q=\min\{j\ge1:(2j)^{2j}M_j\ge(2j)!\}.
+~~~
+
+Retain the inputs with $M_{m4^{\lfloor\sqrt m\rfloor}}\ge2^{-m/2}$. At every sufficiently large retained input the [coefficient estimate](notes/2026-12-20/the-phases-at-a-fraction-of-the-factorial-crossing.md#a-sharp-abelian-bound-and-its-converse) gives, for an absolute $c>0$,
+
+~~~math
+     \boxed{\displaystyle
+       C_0=\frac{A_q}{q A_{q-1}}\sum_{j=2}^q
+                   \left(\frac{jB_j}{q A_j}\right)^2
+                         \le 1-cq/m.}
+~~~
+
+**Replacing $cq/m$ by an absolute positive constant is equivalent to uniform exponential growth.** This is open. Inserting $(1-j/q)^h$ in the sum defines $C_h$. If growth fails, a single sequence of retained inputs has $C_h\to1/(h+1)$ for every fixed $h$, and the generating functions converge to $-\ln(1-z)/z$ for $0<z<1$. Under uniform growth $C_h\ll(h+1)^{-2}$ and the generating functions are uniformly bounded at one. Each finite generating function is regular there. The [Tauberian converse](notes/2026-12-20/the-phases-at-a-fraction-of-the-factorial-crossing.md#a-tauberian-converse-on-a-moving-interval) recovers the behavior of the repeats at lengths comparable to $q/T$ when the change in the generating function from $1-1/T$ to $1-1/(2T)$ approaches $\ln2$. A [finite bound for this change](notes/2026-12-20/the-phases-at-a-fraction-of-the-factorial-crossing.md#a-finite-range-of-rational-arguments) saves at least a constant times $\sqrt{(q/m)\ln(em/q)}$ uniformly for $T\ge2$.
+
+The proof uses a [conditional distribution of phases](notes/2026-12-20/the-phases-at-a-fraction-of-the-factorial-crossing.md#a-statement-independent-of-minimization). If $x$ lifts to a unit of degree $d$ and log measure $H\to0$, with $d\ln(3m)=o(mH)$ and $(mH-\ln p)_+=o(mH)$, the proportion of frequencies at which the exponential sum has modulus at least $\theta m$ is $\exp(-\theta mH+o(mH))$ for each fixed $0<\theta<1$. Measured relative to the mean direction, the empirical phase distribution on this event converges in probability to mass $\theta$ at one and uniform mass $1-\theta$ on the circle. In particular at $j/q\to1/2$, [two specified slots](notes/2026-12-20/the-phases-at-a-fraction-of-the-factorial-crossing.md#repeated-positions-in-an-equal-sum) in a random returning pair coincide with probability asymptotic to $2/m$ on the same side and $4/m$ on opposite sides.
+
+**Further estimates for binary sums and returns.** The [multiplicities at all Rényi orders](notes/2026-12-20/the-multiplicities-of-binary-sums-at-every-renyi-order.md#statement) describe the passage from counting distinct sums to measuring binary collisions, including in arbitrary ideal quotients. The [return estimates from linear time](notes/2026-12-20/return-counts-from-linear-time-and-the-near-maximal-frequency-tail.md#statement) extend the count below to every $1\le R\le n$ with error $O(A+HR\ln(en/R))$. A separate [deterministic rule for the carries](notes/2026-12-20/recording-the-integer-carries-of-a-random-frequency.md#a-sparse-record-for-each-individual-word) needs only $O(HR)$ nonzero corrections after an initial record for a word of squared phase energy at most $R$. For disjoint returns there are [fractional moment and tail estimates for signings of one set](notes/2026-12-20/fractional-moments-of-balanced-signings-on-a-random-set.md#the-signing-law) and a [discriminant bound on the Bessel correction](notes/2026-12-20/amplifying-disjoint-sets-at-the-factorial-crossing.md#the-gain-and-its-dependence-on-the-degree).
+
 **Counting near-maximal exponential sums.** Let $x$ be a root modulo $p$ of the minimal polynomial of a nontorsion unit of degree $d$ and log measure $H$. Put $A=d\ln(3d)$. For $H\to0$ and $A=o(\ln p)$, let $N_n(R)$ count the frequencies modulo $p$ at which the exponential sum on $1,x,\ldots,x^{n-1}$ has modulus at least $n-R$. The [count at every length](notes/2026-12-20/the-window-for-a-small-frequency-in-a-prime-cycle.md#counting-the-near-maximal-exponential-sums) satisfies, uniformly for $1\le R\le C/H$,
 
 ~~~math
