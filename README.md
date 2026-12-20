@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting eigenvalues near one.** At an $n$-bit prime, take the walk that adds the difference of two independent uniform powers among $1,x,\ldots,x^{n-1}$, with $x$ of order at least $n$. Let $M_j$ be its return probability and $r$ the first $j\ge1$ with $4^j M_j\ge1$. Its eigenvalues $\lambda_a$ are squared absolute values of the normalized exponential sums. At $r=o(n)$ the [first crossing with all positions distinct](notes/2026-12-20/the-first-crossing-of-a-positive-cayley-walk-and-disjoint-equal-sums.md#one-ordinary-graph) occurs at $r+O(1+(r^2/n)\ln(en/r))$. If $d$ is the codimension at the [first relation threshold](notes/2026-12-20/the-full-rank-at-the-first-relation-threshold-of-one-third-of-the-word.md#a-bound-at-the-original-width), the [count near one](notes/2026-12-20/counting-eigenvalues-near-one-at-the-first-cayley-return-crossing.md#the-part-of-the-trace-close-to-one) gives
+
+~~~math
+     \frac{\sum_{1-\lambda_a\le z d/r}\lambda_a^r}{\sum_a\lambda_a^r}
+         \le(Cz)^{(d-1)/2}\qquad(r/n\le z\le1),\qquad
+     1-\frac{M_{r+1}}{M_r}\gg\frac dr.
+~~~
+
+There is an absolute $c>0$ with $d\ge\exp(c(n/r)^{1/3}\ln(n/r))$. For the full conjecture it suffices to obtain any fixed positive drop at this first crossing whenever $r\le\delta n$ for some absolute $\delta>0$. The bound above can still tend to zero.
+
+**One recurrence for all low-energy frequencies.** Let $p$ be an $n$-bit prime and let $x$ have order at least $n$. Write $S$ for the log number of subset sums of the first $n$ powers and $E(a)=\sum_{i<n}([a x^i]_p/p)^2$ with centered residues. If $S/n$ is sufficiently small, [one monic integer polynomial](notes/2026-12-20/one-real-recurrence-at-energy-inverse-to-the-binary-growth-rate.md#the-bound-at-the-original-width) annihilates **over the reals** all the rows $`([a x^i]_p/p)_{i<n}`$ of energy at most $cn/S$. Its degree is $O(S)$ and its log Mahler measure is $O(S/n)$. The [periodic version](notes/2026-12-20/one-real-recurrence-at-energy-inverse-to-the-binary-growth-rate.md#periodic-characters) gives binary peak cost at least a constant times $\min(n,q)/(1+E)$ from a nonconstant character of prime period $q$ and energy $E$. At $q=n$ the previous denominator was $(1+E)^2$.
+
+**From the generating function to the first crossing.** Let $d_B$ be the degree needed for the rows of energy at most $B$, and put $`B_*=\gamma n/S`$ for a sufficiently small absolute $\gamma>0$. At every sparse first crossing $l$ defined below, the [coefficient comparison and the Poisson return estimate](notes/2026-12-20/the-degree-of-the-common-real-recurrence-from-the-poisson-return-probability.md#a-bound-at-every-sparse-first-crossing) give
+
+~~~math
+       S\ge(l-1)\ln4+\frac{\ln2}{2}d_{B_*}
+                         +\frac12\int_1^{B_*}d_B\,\frac{dB}{B}-o(1).
+~~~
+
+If uniform exponential growth fails, some sequence must have $S\sim l\ln4$ and both extra terms $o(S)$. A positive lower bound proportional to $S$ for their sum on this sequence would suffice. Such a bound remains open. The proofs use [two independent blocks of columns](notes/2026-12-20/ordinary-binary-sums-from-two-nonsingular-blocks-of-centered-residues.md#two-square-blocks) and [the rank of a Poisson sample](notes/2026-12-20/a-fixed-energy-test-from-the-rank-of-random-columns.md#a-question-in-the-prime-cycle).
+
+**Further bounds on equal sums.** A [conditional covariance estimate](notes/2026-12-20/the-covariance-of-an-exact-size-signed-return.md#a-bound-in-every-direction) gives a [drop after projection](notes/2026-12-20/a-strict-drop-from-every-stable-projection-at-the-original-width.md#a-finite-rank-test) and a [stronger choice of rank at the original width](notes/2026-12-20/the-full-rank-at-the-first-relation-threshold-of-one-third-of-the-word.md#a-bound-at-the-original-width). There is also a [degree-dependent bound away from the unit circle](notes/2026-12-20/a-width-independent-drop-from-a-hyperbolic-character-orbit.md#the-bound). In the [full periodic quotient](notes/2026-12-20/disjoint-equal-sums-on-the-full-periodic-group.md#periods-and-coefficients) the limiting formula for consecutive coefficients extends to every prescribed pair of sites above the transition.
+
 **A strict drop in the fraction of equal sums.** With the notation below, whenever $1\le h=o(n)$ and $4^hD_h\ge1$, we have [a quantitative upper bound on the next size](notes/2026-12-20/a-strict-drop-at-every-sparse-crossing-of-disjoint-equal-sums.md#the-upper-bound-on-the-next-size) for an absolute $c>0$,
 
 ~~~math
