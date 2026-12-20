@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abelian estimate and a Tauberian converse for binary collisions.** Write $S$ for the subset sums of the first $n$ powers of $x$ at an odd $n$-bit prime $p$ with $\mathop{\rm ord}_p(x)\ge n$, and $s=|S|$. Fix a nonzero slope $y$. Draw $b,c,d$ independently and uniformly from $S$. Call the trial a success if $c\ne d$ and $b+y(c-d)\in S$. Write $q_y$ for its probability.
+
+If the gap fails, then for every fixed $D\ge100$, a positive proportion of the primes at every sufficiently large bit length admit an $x$ with $p^{1/(D+1)}<s<p^{1/D}$ and
+
+~~~math
+          [z^j]\sum_{y\ne0}\frac{q_y^3}{1-(1-q_y)z}
+               =\sum_{y\ne0}q_y^3(1-q_y)^j
+               \asymp \frac1j\qquad(1\le j\le s).
+~~~
+
+The [proof for individual coefficients](notes/2026-12-20/one-coefficient-of-a-positive-series-of-collision-counts.md#a-tauberian-converse-including-the-endpoint) uses the change in the series between $1-1/m$ and $1-1/(2m)$. A second experiment at the same inputs discards every slope with a two-slot collision. It has the same coefficient bounds with four initial successes. The [next trial](notes/2026-12-20/one-coefficient-of-a-positive-series-of-collision-counts.md#a-prediction-for-the-next-trial-with-leading-constant-one) has conditional success probability $(1+o(1))/j$ at some $j$ between $\lceil\ln n\rceil$ and its cube.
+
+The arithmetic estimates count [linear relations](notes/2026-12-20/the-critical-moment-of-ratios-of-binary-differences.md#one-equation-in-the-prime-field) and [quadratic relations](notes/2026-12-20/the-critical-cubic-moment-when-two-slots-are-independent.md#a-second-critical-exponent) separately. At those inputs the number of nonzero $y$ with $|S+yS+y^2S|\le sX$ is comparable to $X+(X/s)^3$ for $C\le X<s^2$. A [single pair collision](notes/2026-12-20/how-many-geometric-sums-grow-slowly.md#the-size-of-the-exceptional-set) also determines the size at every later fixed number of slots up to constant factors.
+
+A sufficient estimate still open is $o(s^6\ln s)$ solutions in $S^8$ to $(a-b)(g-h)=(c-d)(e-f)\ne0$ in just one such band, uniformly for all eligible $x$ there at almost all primes along unbounded bit lengths. At $D=100$ this would give $s>p^{1/10100}$ at every eligible input.
+
+**Three results on the transition below.** The [exceptional proportion](notes/2026-12-20/a-power-saving-for-the-exceptional-geometric-lists.md#the-transition) can be reduced to a negative power of $p$, even for lists of length a positive power of $p$. The [prescribed-root theorem](notes/2026-12-20/the-first-covering-integer-at-a-prescribed-root.md#a-test-at-one-prescribed-scalar) forces the transition at a specified power of $x$. The [subinterval estimates](notes/2026-12-20/linear-growth-on-all-subintervals-of-a-binary-word.md#recovering-every-length-from-one-integer) recover growth at every shorter length from one binomial average.
+
 **When independent sums start covering the field.** Let $S$ be the set of binary sums of the first $n$ powers of $x$ at an odd $n$-bit prime $p$, with $x$ of order at least $n$. Write $T=\ln p/\ln |S|$. For a nonzero scalar $y$ consider
 
 ~~~math
