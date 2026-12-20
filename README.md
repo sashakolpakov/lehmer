@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A uniform bound on the contribution from large degrees.** At an odd $n$-bit prime $p$ take $x$ of order at least $n$. Let $S$ consist of the distinct subset sums of $1,x,\ldots,x^{n-1}$ and write $s=|S|$. Write $T$ for the number of solutions of $a-b=c-d$ in $S^4$ divided by $s^3$. Let $R_m$ count solutions in $S^8$ of
+
+~~~math
+                (a-b)(g-h)=x^m(c-d)(e-f)\ne0
+~~~
+
+divided by $s^6$. When $s^{68}\le 2^n$, the [degree estimate](notes/2026-12-20/additive-energy-decays-in-the-degree-of-the-binary-remainder.md#uniform-bound-at-a-single-prime) gives a nontorsion unit of degree $d$ reducing to $x$ with $T\le e^{-d/16}$. The [shifted count](notes/2026-12-20/an-eight-variable-correlation-at-the-original-prime.md#a-bound-with-no-exceptional-primes) then satisfies, at **every prime**,
+
+~~~math
+      T^{K_n}s^{-m/n}\le R_m\le T^{-K_n}s^{-m/n},
+        \qquad 0\le m\le n/2,\qquad K_n=\lceil192\ln(2n)\rceil .
+~~~
+
+For any fixed integer $r\ge68$, sum $T R_0/\ln s$ over all eligible $x$ with $s^r\le2^n$, and average over the $n$-bit primes. The [total contribution from degrees at least D](notes/2026-12-20/the-total-contribution-of-large-degrees-to-binary-collisions.md#the-critical-moment-with-one-additional-additive-equation) is $O(e^{-D/18})$ uniformly in $n$. The same proof gives a formula for this average in terms of binary readings in number fields. A zero lower limit at one $r$ would give $s>p^{1/r}$ at every eligible input. The tail bound gives absolute error control. Showing that the lower limit is zero remains open.
+
+There is also an [archimedean formula](notes/2026-12-20/the-archimedean-bound-on-the-critical-coefficient.md#the-coefficient-at-a-fixed-field) for the critical coefficient at full density in the maximal order. For units with [a conjugate on the unit circle](notes/2026-12-20/filling-the-embedding-body-with-a-neutral-conjugate.md#a-fixed-interval-of-measures), a degree tail holds even without the factor $T$ when the width limit is taken first and the log measure is at most $1/102400$. A [three-slope estimate](notes/2026-12-20/three-simultaneous-energies-after-the-same-shift.md#a-bound-uniform-in-the-prime-and-degree) controls shifted ratios by a different argument.
+
 **An Abelian estimate and a Tauberian converse for binary collisions.** Write $S$ for the subset sums of the first $n$ powers of $x$ at an odd $n$-bit prime $p$ with $\mathop{\rm ord}_p(x)\ge n$, and $s=|S|$. Fix a nonzero slope $y$. Draw $b,c,d$ independently and uniformly from $S$. Call the trial a success if $c\ne d$ and $b+y(c-d)\in S$. Write $q_y$ for its probability.
 
 If the gap fails, then for every fixed $D\ge100$, a positive proportion of the primes at every sufficiently large bit length admit an $x$ with $p^{1/(D+1)}<s<p^{1/D}$ and
