@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One signed word in many equations.** At an $n$-bit prime take the first $n$ powers of a multiplier of order at least $n$. In each of $h$ rows independently keep each position with probability one half. Uniform exponential growth is [equivalent to finding a fixed number of rows](notes/2026-12-20/the-number-of-random-equations-needed-to-separate-the-powers.md#a-criterion-at-every-prime) for which some choice of masks excludes every simultaneous signed return using at least half the positions. At every sufficiently large prime $O((\ln n/\ln\ln n)^3)$ rows suffice to make all binary sums distinct after deleting $o(n)$ positions with high probability. The fixed bound remains open.
+
+Let $N_k$ count the simultaneous returns with exactly $k$ nonzero signs. On the long inputs forced by failure of growth, let $S$ be the log ordinary binary count and take $h\to\infty$ with $hS/n\to c$. For $k/n\to\rho>0$ the [individual coefficient and its probability of being positive](notes/2026-12-20/the-number-of-random-equations-needed-to-separate-the-powers.md#exact-rates-when-the-single-sum-has-small-growth) satisfy
+
+~~~math
+        \ln\mathbb E N_k=-n I_c(\rho)+o(n),\qquad
+        \ln\Pr(N_k>0)=-n\max(I_c(\rho),0)+o(n),
+~~~
+
+where $I_c$ is linear up to $1-e^{-c}$ and equals $c+\rho\ln(\rho/2)+(1-\rho)\ln(1-\rho)$ above it. The [largest binary fiber](notes/2026-12-20/random-binary-masks-recover-the-lattice-cost-for-every-list.md#the-largest-fiber) has subexponential size starting at $c=\ln2$. Exponential suppression of every fixed positive fraction of nonzero signs starts strictly above $\ln3$. The proof balances the support on a small family of sets before taking second moments.
+
+For one equation we also give [typical estimates uniform over enlargements](notes/2026-12-20/typical-ternary-returns-and-joint-equations-on-overlapping-masks.md), [a sufficient bound on minimal supports in a restricted size interval](notes/2026-12-20/covering-a-random-mask-by-minimal-returns-at-logarithmic-arity.md#a-sufficient-inequality-on-minimal-supports-alone) and [Fourier tail bounds from bias at each position](notes/2026-12-20/the-cost-of-the-phase-bias-at-each-position-of-a-large-fourier-set.md#three-tail-estimates).
+
 **One fixed fraction and the Tauberian estimate.** Take any $m$-bit prime and any multiplier of order at least $m$. Choose exactly $k=\lfloor m/2\rfloor$ of the first $m$ powers uniformly and give them independent uniform coefficients in $`\{-1,0,1\}`$. [Uniform exponential growth is equivalent](notes/2026-12-20/tauberian-inversion-for-ternary-returns-at-one-fixed-sampling-fraction.md#a-single-experiment-in-the-prime-cycle) to the probability $D_k$ of sum zero being at most $e^{-cm}$ for some absolute $c>0$. If independent sampling at density $k/m$ gives probability $e^{-L}$ with $L=o(k)$, the [individual coefficient](notes/2026-12-20/tauberian-inversion-for-ternary-returns-at-one-fixed-sampling-fraction.md#a-uniform-comparison) satisfies
 
 ~~~math
