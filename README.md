@@ -25,6 +25,25 @@ The threshold can be lowered. If $A$ is the set of all ordinary subset sums, the
 
 Thus **any fixed positive excess over $1/8$ at one positive sampling density suffices**. The [converse](notes/2026-12-20/how-any-fixed-excess-of-unused-marks-forces-exponential-growth.md#a-converse-for-arbitrary-families-of-lists) also holds for arbitrary lists in abelian groups. For the powers, the remaining inputs have $d/n\to0$.
 
+An [exponentially small excess now suffices](notes/2026-12-20/an-exponentially-small-excess-at-one-prescribed-size.md#a-test-with-two-rational-probabilities). Set $K_j=-\frac12\ln T_j$. The remaining inequality can be taken to be
+
+~~~math
+                    B_j-\tfrac18\ge c\exp(-3j/(4K_j))
+~~~
+
+for some fixed $c>0$ and $0\lt\delta\lt1/3$, at $j=\lceil\delta n\rceil$ for every eligible input on an unbounded set of bit lengths. This uses [information in an ordered prefix](notes/2026-12-20/the-information-in-a-prefix-of-an-agreeing-triple.md), a [two-sided estimate by translation distances](notes/2026-12-20/the-two-sided-cost-of-an-unused-mark-in-translation-energy.md) and a Fourier comparison averaged over the deleted sites. The [dimension estimate at the first active thresholds](notes/2026-12-20/the-dimension-at-the-first-relation-in-a-shorter-window.md) covers more inputs by allowing the lattice threshold to go to zero. The uniform inequality is open.
+
+**An Abel average and an individual block.** At a fixed nontorsion algebraic unit of degree $d$ and log measure $H$, let $A_n(z)$ be $e^{2nH}$ times the probability of three equal sums with independent retention probability $z/2$. At small fixed $z$, the [limiting marked probability](notes/2026-12-20/the-long-width-excess-of-unused-marks-at-a-fixed-unit.md#finite-blocks-and-a-quantitative-abel-limit) exceeds $1/8$ exactly when some $A_n(z)>1$. This holds for every hyperbolic unit with $H\lt\ln2$.
+
+If the [Abel average of the log counts](notes/2026-12-20/the-first-block-and-an-abel-test-for-the-excess-of-unused-marks.md#two-tests-with-ordinary-subsets) is nonnegative at mean length $m$, a [quantitative extraction](notes/2026-12-20/the-first-block-and-an-abel-test-for-the-excess-of-unused-marks.md#extracting-a-block-at-the-original-density) gives a strictly successful block at the same density. As $H\to0$, both the first possible block length and the mean length needed for the Abel test obey
+
+~~~math
+         m\gg_z \left(d\ln(1/H)+k/H\right)H^{-1/2}
+                   \exp\left(\frac{3z(2-z)}{8H}\right),
+~~~
+
+where $k$ counts conjugates on the unit circle. The missing direction is an upper bound on how long one has to wait.
+
 On the long reductions that would arise under failure, let $S$ be the natural log of the number of distinct sums of all subsets. At **every** $j/S\to\lambda>0$ the [pointwise limit](notes/2026-12-20/a-pointwise-ratio-for-random-subsets-of-available-positions.md#pointwise-recovery-at-all-real-orders) is
 
 ~~~math
