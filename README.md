@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A sharp threshold for the two end quarters.** At an $n$-bit prime, use the first $n$ powers of a multiplier of order at least $n$. Let $T(W)$ count balanced zero signings of the positions in $W$, and take $k=4q$ with $q$ the first factorial crossing below. Write $X,Y$ for the numbers of selected sites in the first and last $\lfloor n/4\rfloor$ positions. Give each $k$-set weight
+
+~~~math
+                      3^{X+Y}4^{k-X-Y}T(W)^2 .
+~~~
+
+If uniform exponential growth fails, there are inputs with $k\to\infty$ and $k/n\to0$ on which **every fixed interval of positive length inside $[-1/6,1/6]$** receives probability $e^{-o(k)}$ for $(X-Y)/k$. Outside any fixed enlargement of this interval the probability is exponentially small. Thus an [exponential upper bound at just the threshold one eighth](notes/2026-12-20/the-sharp-lower-tail-and-variance-of-a-prefix-at-the-crossing.md#a-finite-inequality-using-integer-weights) would suffice. This bound is open.
+
+The [proof for the full interval of imbalances](notes/2026-12-20/the-sharp-lower-tail-and-variance-of-a-prefix-at-the-crossing.md#every-imbalance-between-the-two-extremes) also gives a variance divided by $k$ that must become unbounded under a vanishing change of the weights. On a shorter initial interval the [generating polynomial has a prescribed count of complex zeros in an annulus about one](notes/2026-12-20/zeros-of-the-prefix-count-at-the-factorial-crossing.md#two-polynomials-in-the-prime-cycle), with length and radii given by finite counts. Both results also hold at $2q$ with the first power of $T$.
+
+Without changing the weights on individual positions, the [first-position lower bound at selected widths](notes/2026-12-20/how-a-short-prefix-changes-the-first-position-of-a-signing.md#a-lower-bound-without-any-extra-weight) is $(1/2-o(1))(4q/n)^2$ under the two-signing law. The [estimate at every sparse crossing](notes/2026-12-20/a-lower-bound-at-the-first-position-from-the-second-moment-of-signings.md#the-finite-estimate) uses the second moment of $T$. Related results give the [exact response to a fixed increase of the prefix weights](notes/2026-12-20/how-a-short-prefix-changes-the-first-position-of-a-signing.md#an-exact-response-for-every-fixed-positive-increase) and a [lower bound for the first multiplicative moment](notes/2026-12-20/a-lower-bound-for-the-first-multiplicative-moment.md#the-lower-bound).
+
 **A Tauberian bound at every prime.** Let $T(W)$ count balanced zero signings of the powers on a set $W$ of positions, and let $q$ be the first factorial crossing defined below. For a uniform $k$-set put $a=k/n$ and $G_j(z)=\mathbb E[T^j z^{\min W}]/\mathbb E[T^j]$. There are absolute constants $\delta,C>0$ such that for every sufficiently large eligible prime, $j=1,2$, every even $2q\le k\le\delta n$ and $1\le A\le1/a$,
 
 ~~~math
