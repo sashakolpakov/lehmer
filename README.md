@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Sampling the slow multiplicative classes with one prime divisor.** Take $p$ uniform among the $n$-bit primes, $q$ the first prime at least $2^{n/1024}$, and $0<a\le1/1000$. Call $x$ slow when its order is at least $n$ and the first $n$ powers have fewer than $e^{an}$ distinct subset sums. Join two slow multipliers when some nonzero signed powers with absolute exponents at most $n^8$ agree. Write $C_p$ for the number of components. Then
+
+~~~math
+    q(q-1)\Pr\!\left(\exists\text{ slow }x:
+                  q\mid\frac{p-1}{\mathop{\rm ord}_p(x)}\right)
+                  =\mathbb E C_p+O(2^{-n/1200}).
+~~~
+
+The [comparison for every component size](notes/2026-12-20/one-prime-divisor-samples-all-the-slow-multiplicative-classes.md#the-finite-comparison) includes all the multipliers in the original group. It uses a [prime ideal estimate at exponential degrees](notes/2026-12-20/prime-ideal-counts-at-exponential-degrees.md) from [Cureton and Thorner, Theorem 1.1](https://hexagonmath.org/pdf/2610.00200v2#page=3). The probability is at most $q^{-2}\exp(O(n/\ln n))$. A bound of $O(q^{-2})$ for any one such $a$ along a subsequence would prove the gap.
+
+**Counting small polynomials and taking the Abelian limit.** Among monic irreducible nontorsion unit polynomials of degree at most $D$ and log measure at most $H\le1$, the [logarithm of one plus the sum of degrees](notes/2026-12-20/a-linear-height-bound-for-the-logarithm-of-the-polynomial-count.md) is $O(HD/\ln(2D))$ with an absolute constant. This removes the factor $\ln(e/H)$ from the earlier small-height estimate. It permits an [ordinary overlap series](notes/2026-12-20/an-abelian-limit-with-a-smaller-power-of-the-doubling-constant.md#the-limit-and-its-logarithmic-size) with degree cost $o(dH)$ and convergence of every fixed derivative on the closed disk after averaging over widths. Analyticity at one remains open.
+
+For the square-root power count below, the [full mean and growing moments](notes/2026-12-20/the-full-mean-and-degree-bound-at-a-prescribed-power.md#rounding-the-unmodified-prime-moments) now round to exact Galois orbit counts, including primes with many preimages. The upper bound for the mean is $\exp(O(\sqrt n/\ln n))$.
+
 **How rare primes affect a single power test.** At a uniform $n$-bit prime $p$, let $L_n(y)$ be the log number of distinct subset sums of $1,y,\ldots,y^{n-1}$ divided by $n$. Take $q$ to be the first prime at least $\sqrt n$, and fix $0<a<b\le(\ln2)/68$. Count the multipliers
 
 ~~~math
