@@ -4,6 +4,12 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Predicting one hidden sign.** At the first disjoint crossing $q$ below, sample an ordered list of $4q$ positions, with repetitions allowed, together with two valid signings, uniformly over all such triples. Each signing must have as many positive as negative signs and give signed sum zero modulo the prime. Hide one uniform slot of the first signing and independently flip each remaining sign with probability $t$. The observer sees the positions and the noisy first signing, with the hidden slot marked.
+
+If uniform growth fails, some sequence with $q\to\infty$ and $q/n\to0$ must have [minimum prediction error](notes/2026-12-20/the-hidden-sign-at-one-fifth-noise-and-twice-the-crossing.md#a-finite-test-with-integer-counts) tending to **zero at one sixth noise and one half at one fifth noise**. The transition is at the root of $-t\ln t-(1-t)\ln(1-t)=1/2$ below one half. A uniform advantage over guessing at one fifth would prove the gap. That advantage is open.
+
+Below the transition, [simultaneous recovery](notes/2026-12-20/recovering-signs-in-every-fiber-after-independent-errors.md#a-bound-on-the-whole-sample) gives a rule working for every input signing on a typical list. Its probability of more than any fixed positive fraction of errors is exponentially small. At shorter lengths the subset counts below identify which slots become unpredictable above the transition.
+
 **A numerical test on one list.** At the first disjoint crossing $q$ defined below, take an ordered list of $2\lfloor3q/2\rfloor$ positions, allowing repetitions. Give the list probability proportional to $B^2$, where $B$ counts signings with zero sum of $g_i=(x^i,1)$ in the product of the prime field and the integers. For any successful signing, count subsets of slots with signed sum $g_i$ and call the count $A_i$. The corresponding count for zero is $B$.
 
 If uniform exponential growth fails, there must be inputs with $q\to\infty$, $q/n\to0$ satisfying the [same-list entropy identity](notes/2026-12-20/the-zero-count-and-the-fraction-of-represented-powers-on-the-same-list.md#one-numerical-prediction)
