@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two colours for an equal sum.** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and $m=\lfloor n/2\rfloor$. Choose uniformly two ordered lists of $h$ positions from $[0,m)$ conditional on equal sums of the corresponding powers of $x$, allowing repetitions. Colour the slots red or blue and let $`T_*`$ count the colourings for which the two red sums agree. Write $A(m,h)$ for the number of equal-sum pairs. [Uniform exponential growth is equivalent](notes/2026-12-20/two-colours-for-an-equal-sum-and-doubling-the-interval.md#an-equivalent-question-without-a-crossing) to $`\mathbb E T_*\ge e^{ch}`$ for an absolute $c>0$ and every $h\ge1$ at all sufficiently large inputs. The same equivalence holds if the red lengths must also agree. The [unconditional bounds](notes/2026-12-20/two-colours-for-an-equal-sum-and-doubling-the-interval.md#counting-the-colourings) are
+
+~~~math
+     \frac{A(2m,h)}{A(m,h)}
+          \ge\mathbb E T_*
+          \ge\prod_{j=0}^{h-1}\left(1+\frac h{m+j}\right).
+~~~
+
+This leaves $h\to\infty$ with $h/m\to0$. If growth fails, some sequence has $h\sim S/4$, where $S$ is the log number of ordinary sums on the full interval, and [doubling the interval](notes/2026-12-20/two-colours-for-an-equal-sum-and-doubling-the-interval.md#a-sequence-with-almost-no-gain-from-doubling) multiplies the count by only $e^{o(h)}$. Even a fraction $e^{-o(h)}$ of returning pairs with linearly many shared indices would suffice for a proof.
+
 **One integer comparison at the last position.** Let $p$ be an $n$-bit prime and let $x$ have order at least $n$. Write $A(m,h)$ for the number of pairs of ordered $h$-tuples of positions in $[0,m)$ giving the same sum of powers of $x$. Repetitions are allowed. Choose the first $q\ge1$ with $`(2q)^{2q} A(n,q)\ge (2q)!\,n^{2q}`$. Uniform exponential growth of ordinary subset sums is [equivalent to a positive fraction](notes/2026-12-20/a-single-endpoint-count-at-the-factorial-crossing.md#a-finite-question-on-ordered-tuples) of these pairs using position $n-1$. A lower bound proportional to $q/n$ also suffices. For $Z_m(t)=\sum_{j\ge0}A(m,j)(t/2)^{2j}/(j!)^2$ the [finite bounds](notes/2026-12-20/a-finite-comparison-at-the-critical-moment-and-a-bound-for-the-last-position.md#the-estimate-on-ordered-lists) are
 
 ~~~math
