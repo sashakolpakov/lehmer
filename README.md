@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One integer comparison at the last position.** Let $p$ be an $n$-bit prime and let $x$ have order at least $n$. Write $A(m,h)$ for the number of pairs of ordered $h$-tuples of positions in $[0,m)$ giving the same sum of powers of $x$. Repetitions are allowed. Choose the first $q\ge1$ with $`(2q)^{2q} A(n,q)\ge (2q)!\,n^{2q}`$. Uniform exponential growth of ordinary subset sums is [equivalent to a positive fraction](notes/2026-12-20/a-single-endpoint-count-at-the-factorial-crossing.md#a-finite-question-on-ordered-tuples) of these pairs using position $n-1$. A lower bound proportional to $q/n$ also suffices. For $Z_m(t)=\sum_{j\ge0}A(m,j)(t/2)^{2j}/(j!)^2$ the [finite bounds](notes/2026-12-20/a-finite-comparison-at-the-critical-moment-and-a-bound-for-the-last-position.md#the-estimate-on-ordered-lists) are
+
+~~~math
+       \frac1{4e^4}\left(\frac qn\right)^2
+       \le 1-\frac{A(n-1,q)}{A(n,q)}
+       \le C\frac qn\sqrt{\frac{\ln Z_{2n}((2q-2)/n)+\ln(2q)}q}.
+~~~
+
+The proportional lower bound remains open. If growth fails, some sequence has $q/n\to0$ and the fraction is $o(q/n)$. At this time, [the unused lengths at both ends](notes/2026-12-20/a-single-endpoint-count-at-the-factorial-crossing.md#avoidance-of-both-ends) divided by $n/q$ tend to infinity in probability. At the later first crossing $r$ of $4^{-h}$ below, the two lengths scaled by $S/n$, where $S$ is the log number of ordinary sums, converge jointly to independent exponentials with rate $1/\ln2-1$.
+
+**At the exact first return crossing.** On that sequence, write $M_r(y)$ for the probability that the walk below ends at $y$ after $r$ steps, with $M_r=M_r(0)$. The [endpoint law](notes/2026-12-20/the-endpoint-law-at-the-first-cayley-return-crossing.md#a-test-at-the-specified-integer) gives $M_r(1-x^{\lfloor n/2\rfloor})/M_r\to1-\ln2$, while $M_{r+1}/M_r\to1$. An [order comparison for separated moments](notes/2026-12-20/an-order-comparison-for-exact-cayley-return-times.md#a-finite-inequality) removes the exceptional times in the [exponential mixture argument](notes/2026-12-20/the-two-endpoints-of-a-positive-cayley-return.md#a-law-at-exact-times-in-the-prime-cycle). Related estimates control [individual translated characters](notes/2026-12-20/first-position-prediction-and-translated-characters-in-the-positive-cayley-walk.md#a-finite-bound-from-one-observation), [return probabilities across widths](notes/2026-12-20/halving-a-cayley-return-by-exchanging-two-prefixes.md#the-two-widths) and [the joint trace on overlapping intervals](notes/2026-12-20/the-trace-on-overlapping-windows-of-the-positive-cayley-walk.md#the-overlap-law).
+
 **Counting eigenvalues near one.** At an $n$-bit prime, take the walk that adds the difference of two independent uniform powers among $1,x,\ldots,x^{n-1}$, with $x$ of order at least $n$. Let $M_j$ be its return probability and $r$ the first $j\ge1$ with $4^j M_j\ge1$. Its eigenvalues $\lambda_a$ are squared absolute values of the normalized exponential sums. At $r=o(n)$ the [first crossing with all positions distinct](notes/2026-12-20/the-first-crossing-of-a-positive-cayley-walk-and-disjoint-equal-sums.md#one-ordinary-graph) occurs at $r+O(1+(r^2/n)\ln(en/r))$. If $d$ is the codimension at the [first relation threshold](notes/2026-12-20/the-full-rank-at-the-first-relation-threshold-of-one-third-of-the-word.md#a-bound-at-the-original-width), the [count near one](notes/2026-12-20/counting-eigenvalues-near-one-at-the-first-cayley-return-crossing.md#the-part-of-the-trace-close-to-one) gives
 
 ~~~math
