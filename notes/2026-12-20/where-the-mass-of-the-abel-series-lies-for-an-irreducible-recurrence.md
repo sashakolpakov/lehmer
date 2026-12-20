@@ -1,0 +1,275 @@
+# Where the mass of the Abel series lies for an irreducible recurrence
+
+We locate the mass in the [Abelian and Tauberian test](an-abelian-and-tauberian-test-on-a-positive-series-of-gaussian-drops.md#the-inequality-to-prove). Two determinant estimates control opposite ends of the distribution. In particular, for any fixed irreducible recurrence of positive log measure $H$, the normalized generating function converges uniformly on the whole real unit interval to a single power with exponent $(\ln p)/H$ as $p$ increases. We give the error when the degree and recurrence also vary.
+
+## Statement
+
+Let $P$ be monic irreducible in $\mathbb Z[X]$, of degree $d\ge1$, with constant term $\pm1$. Suppose $P(x)=0\bmod p$ at an odd prime. Write
+
+~~~math
+       b=\ln p,\qquad H=\ln M(P),\qquad n=\lceil\log_2 p\rceil.
+~~~
+
+Use the [sum over real lifts](a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#the-theta-sum-at-the-original-prime) for $P$. Write $\Theta_j$ for the sum of $e^{-\pi^2\sum_{i<j}y_i^2}$ over the recurrence sequences with initial vector in $\mathbb Z^d+\mathbb Z(1,x,\ldots,x^{d-1})/p$, and $h_j=b-\ln\Theta_j$. Put
+
+~~~math
+      c_k=\ln\frac{\Theta_{d+k-1}\Theta_{d+k+1}}{\Theta_{d+k}^2},
+      \qquad D(z)=\sum_{k\ge1} c_k z^k,\qquad
+      \nu(k)=\frac{k c_k}{\ln\Theta_d}.
+~~~
+
+These quantities have $c_k\ge0$, $D'(1)=\ln\Theta_d$ and $\nu$ is a probability. Assume for now $H>0$, $d\le n/4$. With absolute constants, set
+
+~~~math
+                 t=\frac bH,\qquad E=\frac{d(1+H+\ln(d+t))}{b}.
+~~~
+
+**Theorem.** For every $u>0$,
+
+~~~math
+           \nu\{k\ge(1+u)(t+d)\}\ll
+                               \frac{(1+u)d}{u b}.                    \tag{1}
+~~~
+
+For the two-sided estimate we have
+
+~~~math
+      \boxed{\displaystyle
+        \mathbb E_\nu \frac{|k-t|}{\max(k,t)}\ll E,\qquad
+        \sup_{0\le z\le1}\left|\frac{zD'(z)}{D'(1)}-z^t\right|\ll E .}  \tag{2}
+~~~
+
+Thus $D'(e^{-1/n})/D'(1)=\exp(-b/(nH))+O(E)$. For fixed $P$ the limit is $2^{-1/H}$ along any sequence of such primes tending to infinity. The estimates require no order hypothesis. The function $D$ is entire for each fixed input with $H>0$.
+
+There is a uniform positive result in (1). For every $H_0>0$ and every $\epsilon>0$, there are $B<\infty$ and $\delta>0$ such that for $H\ge H_0$, $d\le\delta n$, the mass through $Bn$ is at least $1-\epsilon$. Take $u=1$, then $B>2(\ln2/H_0+1)$ and $\delta$ small enough. The estimate does not require $d\ln n=o(n)$.
+
+## Opposite bounds from shifted lattices
+
+Let $v_i$ be the coefficient column of $X^i\bmod P$ in the power basis, $A$ the matrix of multiplication by $X$, and for $j\ge d$ set
+
+~~~math
+           G_j=\sum_{i=0}^{j-1}v_iv_i^{\mathsf T},\qquad
+           F_j=\tfrac12\ln\det G_j .
+~~~
+
+Define $L=\mathbb Z^d+\mathbb Z(1,x,\ldots,x^{d-1})^{\mathsf T}/p$ and let $`L^*`$ denote its ordinary dual. The two covolumes are $p^{-1}$ and $p$. The matrices $A^{\mathsf T},A$ preserve $`L,L^*`$ respectively, by the recurrence and the unit constant coefficient. Since $y_i=v_i^{\mathsf T}y$ for initial vector $y$, Poisson summation gives
+
+~~~math
+  \Theta_j=\sum_{y\in L} e^{-\pi^2 y^{\mathsf T}G_j y}
+     =p\,\pi^{-d/2}e^{-F_j}
+          \sum_{w\in L^*} e^{-w^{\mathsf T}G_j^{-1}w}.                \tag{3}
+~~~
+
+Use the metric of $G_j$ on $L$ and of $G_j^{-1}$ on $`L^*`$. For every positive rank $r$ the following bounds hold for the indicated sublattices, with determinants taken in these metrics,
+
+~~~math
+ \begin{aligned}
+     U\subseteq L,\ j\ge2d-1&\quad\Longrightarrow\quad
+       \frac{\ln\det U}{r}\ge\frac{F_{j-d+1}-b}{d},
+     \\ U\subseteq L^*,\ j\ge d&\quad\Longrightarrow\quad
+       \frac{\ln\det U}{r}\ge\frac{b-F_{j+d-1}}{d}.
+ \end{aligned} \tag{4}
+~~~
+
+Here is the [shift and quotient argument](../2026-12-18/ordinary-binary-growth-at-moving-roots-of-a-rational-number.md#the-evaluation-lattice) with different source and target metrics. For $L$ use the $d$ maps $(A^{\mathsf T})^a$, $0\le a<d$, from width $j$ to width $j-d+1$. They are contractions, since this retains a subinterval of the original sequence. For $`L^*`$ use $A^a$ from width $j$ to $j+d-1$. These too are contractions by
+
+~~~math
+          G_{j+d-1}\succeq A^a G_j(A^a)^{\mathsf T}
+~~~
+
+and inversion. In each case the images of any nonzero lattice vector span the target. Such a vector is rational, and either matrix has irreducible characteristic polynomial $P$, so there is no smaller nonzero invariant rational space.
+
+Choose a sublattice of minimal log determinant per rank $\sigma$ in the source. A minimum exists by discreteness of the exterior power lattices at each rank. Every orthogonal quotient of it of rank $l$ by a primitive kernel has determinant at most $e^{l\sigma}$, by the lower bound on the kernel. Adjoin the images of this sublattice one at a time, saturating inside the target lattice after each join. If the rank increases by $l$, project the new image off the old span. This is the image of such a quotient under a contraction, so has determinant at most $e^{l\sigma}$. Saturation can only lower the resulting covolume. Thus the full target has determinant at most $e^{d\sigma}$. Its log determinant is $F_{j-d+1}-b$ or $b-F_{j+d-1}$ respectively. This proves (4), including when successive images overlap.
+
+## Bounds before and after the transition
+
+If every rank-$`r`$ sublattice of a lattice of dimension $d$ has log determinant at least $r\sigma$, rescaling by $e^{-\sigma}$ makes it weakly stable. For the Gaussian sum $Z$ of this lattice with exponent $`-\pi^2\|y\|^2`$ or $`-\|y\|^2`$, the [weakly stable bound (2)](../2026-12-18/the-largest-binary-atom-and-the-size-of-the-support-in-any-abelian-group.md#a-gaussian-bound-relative-to-the-integer-lattice) gives
+
+~~~math
+          \ln Z\le
+           \begin{cases}
+              C d\exp(-c e^{2\sigma}) & \sigma\ge0,
+              \\ -d\sigma+C d & \sigma<0 .
+           \end{cases}                                               \tag{5}
+~~~
+
+For the second line, compare to the Gaussian sum on the rescaled lattice. Poisson summation bounds the ratio by $e^{-d\sigma}$, since the terms in the dual sum can only decrease. The letters $c,C$ are absolute positive constants.
+
+Apply this to (3) using (4). In particular
+
+~~~math
+ \begin{aligned}
+ 0\le\ln\Theta_j&\le C d\exp\!\left(-c e^{2(F_{j-d+1}-b)/d}\right)
+                    &&(j\ge2d-1,\ F_{j-d+1}\ge b),
+ \\ 0\le F_j+d\ln\sqrt\pi-h_j
+          &\le C d\exp\!\left(-c e^{2(b-F_{j+d-1})/d}\right)
+                    &&(j\ge d,\ F_{j+d-1}\le b).
+ \end{aligned}                                                       \tag{6}
+~~~
+
+For all $j\ge2d-1$ we have the simpler comparison
+
+~~~math
+              \min(b,F_{j-d+1})-C d
+                       \le h_j\le\min(b,F_j+d\ln\sqrt\pi).            \tag{7}
+~~~
+
+The lower bound follows from both lines of (5), and the upper bound retains the zero term on each side of (3). Equations (3)–(7) use neither $H>0$ nor a degree restriction.
+
+By the [Gram determinant bounds](../2026-12-14/one-determinant-ratio-and-one-multiplier-per-degree-cutoff.md),
+
+~~~math
+         (j-d)H\le F_j\le(j-1)H+\tfrac d2\ln j.                       \tag{8}
+~~~
+
+Indeed $F_j$ is the log volume of $j-d$ shifts of $P$. Orthogonalize and use Jensen and Parseval for the lower bound. For the upper bound, pass to the Vandermonde columns of the distinct roots, use Hadamard and the fact that the absolute discriminant is at least one.
+
+For $H>0$, the first line of (6) decays doubly exponentially as $j\to\infty$ at each fixed input. Since $0\le c_k\le\ln\Theta_{d+k-1}$, this proves that $D$ is entire.
+
+## From a bound on the sum to a location for its drops
+
+For real $m\ge0$ put $J(m)=\mathbb E_\nu\min(1,m/k)$. By the [first moment identity (4)](an-abelian-and-tauberian-test-on-a-positive-series-of-gaussian-drops.md#the-first-moment-and-the-two-directions-of-comparison),
+
+~~~math
+            1-J(m)=\frac{\ln\Theta_{d+m}}{\ln\Theta_d}
+                       \quad\text{at integer }m\ge0 .                 \tag{9}
+~~~
+
+Here $\ln\Theta_d=b+O(d)\asymp b$ for $d\le n/4$. At $m=\lfloor t+d\rfloor$, $F_{m+1}\ge (m+1-d)H\ge b$. Thus (6) gives $1-J(m)\ll d/b$. For $k\ge(1+u)(t+d)$ the integrand of $1-J(m)$ is at least $u/(1+u)$, proving (1).
+
+For all integers $0\le m\le t+1$, (7) and (8) give
+
+~~~math
+        |h_{d+m}-\min(b,mH)|\ll d(1+H+\ln(d+t)).
+~~~
+
+For $m<d-1$ use $h_{d+m}\ge h_d\ge-Cd$ for the lower bound. For larger $m$ beyond $t+1$, use monotonicity up to the cap $b$. Therefore
+
+~~~math
+                 \sup_{m\ge0}|J(m)-\min(1,m/t)|\ll E .                \tag{10}
+~~~
+
+For real $m$ this follows by linear interpolation, with at most $1/t$ additional error at the corner of the comparison function.
+
+Now the contribution from $k>t$ to the first expectation in (2) is $1-J(t)$. For $k\le t$ use the pointwise inequality
+
+~~~math
+       (1-k/t)_+\le 2\min(1,t/(2k))-\min(1,t/k).
+~~~
+
+Thus its expectation is at most $2J(t/2)-J(t)$. Both bounds are $O(E)$ by (10). For $0\le z\le1$, $|z^k-z^t|\le |k-t|/\max(k,t)$. Indeed for $0<r\le1$ and $0\le v\le1$, $v^r-v\le 1-r$ by the tangent at one. Use $v=z^{\max(k,t)}$ and $r=\min(k,t)/\max(k,t)$ and take expectations. This proves (2).
+
+## Growth of the entire series
+
+For a fixed input with $H>0$ one also has
+
+~~~math
+      \lim_{r\to+\infty}\frac{\ln D(r)}{\ln r\,\ln\ln r}=\frac d{2H}.    \tag{11}
+~~~
+
+To prove this put $R_m=\ln\Theta_{d+m}$, $m\ge0$. We first show that
+
+~~~math
+                   \lim_{m\to\infty}\frac{\ln(-\ln R_m)}{m}
+                          =\frac{2H}{d}=\alpha .
+~~~
+
+The lower limit follows from (6) and (8). Conversely the lattice of the first sum in (3) has covolume $\exp(F_{d+m}-b)$ in its metric. By Minkowski on an orthonormal cube it contains a nonzero vector of squared length at most $d\exp(2(F_{d+m}-b)/d)$. Keep this vector and zero and use $\ln(1+v)\ge v/2$ for $0\le v\le1$. The upper bound in (8) then gives the matching upper limit.
+
+By (4) of the [moment calculation](an-abelian-and-tauberian-test-on-a-positive-series-of-gaussian-drops.md#the-first-moment-and-the-two-directions-of-comparison), $R_m=\sum_{k>m}(k-m)c_k$. With $R(z)=\sum_{m\ge0} R_m z^m$, this gives the entire identity
+
+~~~math
+         zD(z)=zD(1)+(z-1)R_0+(z-1)^2 R(z).
+~~~
+
+Set $v=\ln r$ and fix $0<\epsilon<\alpha$. Eventually $R_m$ lies between $\exp(-e^{(\alpha+\epsilon)m})$ and $\exp(-e^{(\alpha-\epsilon)m})$. To bound $R(r)$ below, keep $m=\lfloor\ln v/(\alpha+\epsilon)\rfloor$. For the upper bound sum through $m=\lceil(1+\epsilon)\ln v/(\alpha-\epsilon)\rceil$ using $R_m\le R_0$. Beyond this point $e^{(\alpha-\epsilon)m}\ge 2mv$ for large $v$, and the remaining sum is bounded by a geometric tail. Dividing the logarithmic bounds by $v\ln v$ and sending $\epsilon$ to zero gives the limit $1/\alpha$. The identity transfers it to $D$. This is a fixed-input asymptotic. The bounds (1)–(2) quantify a different limit in which the prime varies.
+
+## A single irreducible factor for every input with small collision rate
+
+Let $x$ now have order at least $n$. Put $K_j(x)$ equal to the negative log probability of agreement of two independent fair binary sums on the first $j$ powers, and take $N\le n$ with $a=K_N(x)/N$ sufficiently small. Write $L_a=\ln(1/a)$.
+
+There is an irreducible $P$ as above with $H>0$, $P(x)=0\bmod p$ and $d\ll K_N(x)/L_a$ such that, simultaneously for $N/2\le j\le N$,
+
+~~~math
+       \boxed{\displaystyle
+           K_j(x)=F_j+d\ln\sqrt\pi
+                     +O\left(K_N(x)\sqrt{a/L_a}\right).}              \tag{12}
+~~~
+
+The same estimate holds for the negative log collision probability $K_j(\beta)$ at a complex root $\beta$ of $P$, using exact equality there. Only the finite Gram determinant at $j$ remains in the main term.
+
+To see this, take the [recurrence](a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#choosing-one-recurrence-from-an-early-width) $Q$ chosen at width $N$, using threshold $\lambda=\sqrt{aL_a}$. It has a nontorsion irreducible factor $P$ reducing to the indicated root $x$. Indeed $K_n(x)\le\lceil n/N\rceil K_N(x)$ by requiring agreement separately on independent consecutive blocks and using monotonicity. Hence the full-width lattice cost at $\ln\sqrt2$ is at most $96na$, by the binary atom bound used in the recurrence proof. The [exact lattice profile theorem (2)](../2026-12-18/exact-lattice-profiles-on-every-mask-of-a-long-prime-field-word.md) identifies the minimizer used to obtain $Q$ with that at a nontorsion algebraic unit reducing to $x$. Its minimal polynomial divides $Q$ since $Q$ itself belongs to this lattice. This gives $P$ and (3) of the recurrence theorem gives the degree bound.
+
+Every real sequence for $P$ also solves $Q$ with the same congruences. Thus $h_j(P)\le h_j(Q)$. Also the projection off the shifts of $P$ has diagonal entries at most those for $Q$, hence at most $2\lambda$ when $j\ge N/2$. By the one-sided comparison and (5) of the recurrence theorem,
+
+~~~math
+    K_j(x)-O(d\lambda)\le h_j(P)\le h_j(Q)
+                              \le K_j(x)+O(K_N(x)\sqrt{a/L_a}).
+~~~
+
+In particular $h_N(P)=O(K_N(x))=o(b)$ as $a\to0$. By (7) this forces $F_{N-d+1}\ll K_N(x)$. The function $F_j$ is increasing in the weak sense and concave in $j\ge d$ with $F_d=0$, by orthogonalizing shifts and translating the previous best approximation. Thus
+
+~~~math
+             F_{N+d-1}\le\frac{N-1}{N-2d+1}F_{N-d+1}\ll K_N(x).
+~~~
+
+Now the second line of (6) applies throughout the range with $b-F_{j+d-1}\ge b/2$. Its error is $O(d\lambda)$ since $b/d\gg L_a/a$. This proves (12). Finally $K_j(x)\le K_j(\beta)$ by reduction, and the [central section bound (1)](a-sharp-lattice-upper-bound-for-ordinary-binary-collision-entropy.md#any-list-in-an-abelian-group) for the shifts of $P$ gives $K_j(\beta)\le F_j+d\ln\sqrt\pi+O(d\lambda)$. This proves the second assertion.
+
+Two further bounds follow at the same input. From (8) and (12),
+
+~~~math
+        H\le a(1+O(\sqrt{a/L_a})),\qquad
+        d\ll N a^{5/4}/L_a^{3/4}.
+~~~
+
+For the degree bound, the negative log largest atom at $\beta$ is at most $K_N(\beta)=O(Na)$. Apply the [power-word bound (8)](../2026-12-18/the-largest-binary-atom-and-the-size-of-the-support-in-any-abelian-group.md#consequences-for-ordinary-powers) to get $d(N/d)^{1/5}(\ln(N/d))^{3/5}\ll Na$ and use $\ln(N/d)\ge L_a$ for small $a$.
+
+Consequently the early mass question can be restricted to irreducible recurrences of positive log measure. Indeed if uniform growth fails, use this construction with $N=n$ and $a\to0$. The same bound on $h_n(P)$ gives (9)–(10) of the [Abelian test](an-abelian-and-tauberian-test-on-a-positive-series-of-gaussian-drops.md#why-the-comparison-is-uniform-in-the-polynomial) for $P$. Also $H\le\ln M(Q)\le\lambda$, so the coefficient restriction is preserved. Conversely uniform growth already implies the test for all recurrences there. The remaining problem is uniform control as $H$ tends to zero with the degree unbounded.
+
+## A bound at the endpoint and the exact limiting extremum
+
+There is a sharper one-sided estimate that needs no logarithm of the degree. Assume $H>0$, $d\le n/4$. We have
+
+~~~math
+ \begin{aligned}
+        1+\frac{D''(1)}{D'(1)}
+             &=\mathbb E_\nu k\le t+C d(1+1/H),
+        \\ \frac{D'(e^{-1/n})}{D'(1)}
+             &\ge \exp\left(-\frac{b}{nH}
+                            -\frac{Cd}n(1+1/H)\right)
+              \ge 2^{-1/H}-C'\frac dn .
+ \end{aligned} \tag{13}
+~~~
+
+In fact, summing the residual mass $R_m$ over all integer widths yields
+
+~~~math
+      \mathbb E_\nu k=1+\frac{2}{R_0}\sum_{m\ge1}R_m,
+      \qquad R_m=\sum_{k>m}(k-m)c_k.
+~~~
+
+The first $d$ terms cost at most $dR_0$. At $m=d+q$ for $1\le q\le t$, (7) and (8) give $R_m\le (b-qH)_++Cd$. The sum of the positive parts is at most $bt/2$ by integration. For $q>t$, (6) bounds the remaining sum by
+
+~~~math
+             Cd\sum_{q>t}\exp(-c e^{2(q-t)H/d})
+                    \ll d(1+d/H)
+~~~
+
+by another integral comparison. Use $R_0=b+O(d)\asymp b$ to obtain the first line of (13). Jensen applied to $\exp(-(k-1)/n)$ gives the second line, since $(1+1/H)2^{-1/H}$ is bounded and $b/n\le\ln2$.
+
+Now let $f(n)$ be **any** integer cutoff with $f(n)\to\infty$ and $f(n)=o(n)$. At bit length $n$ take all triples $p,x,P$ in the statement with $1\le d\le f(n)$, $H>0$, order of $x$ at least $n$ and coefficients of magnitude at most $2^{d+1}$. Write $`H_*`$ for the infimum of the positive log measures of algebraic units. Then
+
+~~~math
+  \boxed{\begin{aligned}
+     \lim_{n\to\infty}\min_{p,x,P}
+                   \frac{D'(e^{-1/n})}{D'(1)} &=2^{-1/H_*},
+     \\ \lim_{n\to\infty}\max_{p,x,P}
+                   \frac{D''(1)}{nD'(1)} &=\frac{\ln2}{H_*}.
+  \end{aligned}}                                                       \tag{14}
+~~~
+
+At $`H_*=0`$ read the right sides as zero and positive infinity. The lower limit in the first line and upper limit in the second follow from (13) when $`H_*>0`$, and are automatic otherwise.
+
+For the reverse inequalities, fix a polynomial of positive log measure $H<\ln2$ arbitrarily close to $`H_*`$. Such choices exist since $X^2-X-1$ already gives $`H_*<\ln2`$. The coefficient condition follows from the elementary symmetric functions. At every sufficiently large bit length it admits a reduction to a root at some $n$-bit prime by the [prime selection argument](the-curvature-of-ordinary-subset-counts-on-a-growing-box.md#the-reductions-and-what-is-measured-on-them). At that root the order is at least $n$, since for $1\le j<n$ the nonzero norm of $\beta^j-1$ for a complex root $\beta$ has magnitude at most $2^d e^{jH}<p$. These inputs lie below the chosen cutoff eventually. By (2) the derivative ratio tends to $2^{-1/H}$. By Jensen the negative logarithm of that ratio is at most $D''(1)/(nD'(1))$. Let $H$ tend to $`H_*`$, proving (14).
+
+In particular a uniform bound $D''(1)\le CnD'(1)$ on these irreducible inputs would suffice. The endpoint bound in (13) still contains $1/H$, and neither (13) nor the fixed-input growth law (11) eliminates this dependence.

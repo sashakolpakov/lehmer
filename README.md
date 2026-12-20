@@ -4,6 +4,33 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A positive series and a Tauberian question.** For an $n$-bit prime $p$, a multiplier $x$ of order at least $n$, and a monic integer polynomial $Q$ of degree $d$ with unit constant term and $Q(x)=0\bmod p$, sum $e^{-\pi^2\sum_{l<j}y_l^2}$ over real solutions of the recurrence $Q(S)y=0$ whose initial vector belongs to $\mathbb Z^d+\mathbb Z(1,x,\ldots,x^{d-1})/p$. Denote this sum by $\Theta_j$. The [successive drops](notes/2026-12-20/a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#concavity-from-two-lattice-samples) satisfy
+
+~~~math
+       c_k=\ln\frac{\Theta_{d+k-1}\Theta_{d+k+1}}{\Theta_{d+k}^2}\ge0,
+       \qquad \sum_{k\ge1} k c_k=\ln\Theta_d .
+~~~
+
+Uniform exponential growth of ordinary subset sums is equivalent to the following [early mass bound](notes/2026-12-20/an-abelian-and-tauberian-test-on-a-positive-series-of-gaussian-drops.md#the-inequality-to-prove). For some absolute $B,\delta,\eta>0$, whenever $n$ is large and $1\le d\le\delta n$, do we have $\sum_{k\le Bn} k c_k\ge\eta\ln\Theta_d$? Equivalently, for $D(z)=\sum_{k\ge1}c_k z^k$, is $D'(e^{-1/n})/D'(1)$ uniformly bounded below by a positive constant? Both questions remain open.
+
+The proof uses a [Gaussian comparison retaining all congruences](notes/2026-12-20/retaining-all-congruences-in-the-gaussian-approximation-to-binary-collisions.md). If $K_j$ is the negative log probability of agreement of two independent uniform subsets of the first $j$ powers and $a=K_N/N$ is sufficiently small at some $N\le n$, [one recurrence](notes/2026-12-20/a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#choosing-one-recurrence-from-an-early-width) gives, simultaneously for $N/2\le j\le N$,
+
+~~~math
+          d\ll K_N/\ln(1/a),\qquad
+          \left|K_j-\ln(p/\Theta_j)\right|
+                       \ll K_N\sqrt{a/\ln(1/a)} .
+~~~
+
+**Location of the mass.** It suffices to test irreducible recurrences of positive log measure $H$. For each such recurrence $D$ is entire. Under the probability $\nu(k)=kc_k/D'(1)$ the index $k$ concentrates near $(\ln p)/H$ for fixed $Q$ as $p$ grows. Even with $d$ varying up to $n/4$, we have the [endpoint estimate](notes/2026-12-20/where-the-mass-of-the-abel-series-lies-for-an-irreducible-recurrence.md#a-bound-at-the-endpoint-and-the-exact-limiting-extremum)
+
+~~~math
+      \mathbb E_\nu k=1+\frac{D''(1)}{D'(1)}
+             \le \frac{\ln p}{H}+C d(1+1/H),\qquad
+      \frac{D'(e^{-1/n})}{D'(1)}\ge 2^{-1/H}-C'\frac dn .
+~~~
+
+The first estimate shows where uniformity is missing. It would suffice to prove $D''(1)\le C n D'(1)$ with an absolute $C$, even restricting to $d\le\lfloor\sqrt n\rfloor$. The [comparison with one irreducible determinant](notes/2026-12-20/where-the-mass-of-the-abel-series-lies-for-an-irreducible-recurrence.md#a-single-irreducible-factor-for-every-input-with-small-collision-rate) also estimates the ordinary binary collision probabilities at the original prime.
+
 **A return test in one prime cycle.** Let $C_j$ be the probability that two independent uniform subsets of the first $j$ powers have the same sum, and $b$ the largest integer with $C_n^b\ge2^{-n}$. From any prefix $i$ with all subset sums distinct, look for a longer prefix satisfying
 
 ~~~math
@@ -11,6 +38,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 ~~~
 
 The comparison always holds at $j=n$. The [open question](notes/2026-12-20/the-first-return-of-the-normalized-binary-collision-count.md#the-finite-question) is whether it holds within the stated range whenever $b$ is sufficiently large. This is equivalent to uniform exponential growth. An [Abel average over the number of additional positions](notes/2026-12-20/the-first-return-of-the-normalized-binary-collision-count.md#a-weighted-version) gives the same equivalence.
+
+A [determinant bound for binary collisions](notes/2026-12-20/a-sharp-lattice-upper-bound-for-ordinary-binary-collision-entropy.md#a-sufficient-condition-for-a-return) gives sufficient conditions for this return. A delay imposes [an upper bound on the growth rate difference for primitive returns](notes/2026-12-20/the-pressure-of-primitive-returns-during-a-delay.md#a-finite-pressure-test). For the two subsets conditioned to agree, [prediction across a cut](notes/2026-12-20/the-information-across-a-cut-of-two-agreeing-subsets.md#conditioning-at-every-join) gives an exact identity for the excess over the full-word rate.
 
 **One test on three ordinary subsets.** Choose $j$ available positions uniformly without replacement from $[0,n)$ and keep each with probability $1/2$. Make three independent choices and condition on the three sums of powers being equal. Mark one uniformly random available position in each choice. The [integer inequality for triples](notes/2026-12-20/a-pointwise-ratio-for-random-subsets-of-available-positions.md#a-test-with-integer-counts) asks whether, for some fixed $\delta>0$ at $j=\lceil\delta n\rceil$, the chance that **all three marks are unused exceeds $8/27$** at every sufficiently large eligible input. This is equivalent to uniform exponential growth and remains open.
 
