@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian estimate at the factorial crossing.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. Put $m=\lfloor n/2\rfloor$ and let $M_j$ be the probability that two independent lists of $j$ uniform indices from $[0,m)$ give equal sums of the corresponding powers, with repetitions allowed. Let $q$ be the first positive integer with $(2q)^{2q}M_q\ge(2q)!$ and $r=q/m$. For sufficiently large inputs passing the large-time test below and sufficiently small $r$, the [drop at this one integer](notes/2026-12-20/the-bessel-contribution-to-the-drop-at-the-factorial-crossing.md#the-explicit-part-of-the-drop) satisfies
+
+~~~math
+          1-M_q/M_{q-1}\ge r+r^2/2+5r^3/12-O(r^4).
+~~~
+
+This contribution comes from pairs of lists with identical multiplicities. The [remaining term](notes/2026-12-20/the-bessel-contribution-to-the-drop-at-the-factorial-crossing.md#the-return-ratio-and-its-correction) is the logarithm of a positive weighted sum over disjoint pairs, divided by $q$, in the formula for $\ln(M_{q-1}/M_q)$. An absolute positive lower bound for that term would give uniform exponential growth. The cubic estimate still vanishes as $r\to0$.
+
+**How often equal lists share an index.** Let $H$ and $d$ be the log measure and degree of the unit recovered by the large-time test. Put $J=\ln(e\ln(e/H))$ and $h=\lceil q^2 M_{q-1}/(m M_q)\rceil$. Along retained inputs with $r\to0$, either the [conditional probability of disjointness at this length](notes/2026-12-20/from-additive-returns-to-few-conjugates-or-overlap.md#at-the-length-in-the-integer-test) is at most $\exp(-ch/J^2)$, or on each side of the unit circle $O(dH^\kappa)$ conjugates carry at least half of that side's log mass, for an absolute $\kappa>0$. The proof uses addition of return times and an integral Vandermonde product. A separate [angular grid estimate](notes/2026-12-20/overlap-or-a-grid-at-the-scale-of-the-total-contraction.md#a-dichotomy-without-assumptions-on-the-conjugates) measures the distance of conjugates from roots of unity.
+
+**Adding one binary position.** Write $Y_N$ for the number of distinct sums using the first $N$ powers. At every sufficiently large eligible prime the [individual gains](notes/2026-12-20/one-more-binary-position-from-a-quadratic-drift-in-contracting-coordinates.md#a-one-step-bound-without-the-degree) satisfy
+
+~~~math
+          \ln(Y_{N+1}/Y_N)\gg
+          N^{-1/3}\left(\frac{\ln\ln(16N)}{\ln(16N)}\right)^2
+                        \qquad(1\le N\le c n/\ln n).
+~~~
+
+They satisfy the same bound for all $1\le N<n$ on the retained inputs. There are also a [bound without order assumptions](notes/2026-12-20/one-more-power-from-the-displacement-of-weighted-bases-and-uniform-points.md#a-finite-group-bound-without-a-return-test), a [refinement for structured angles](notes/2026-12-20/a-truncated-quadratic-drift-for-one-more-binary-position.md#a-bound-in-terms-of-the-errors-in-the-conjugates) and a [thin-shell estimate for volumes and large digit alphabets](notes/2026-12-20/a-thin-shell-estimate-for-the-volume-gained-by-one-power.md#a-bound-at-every-width). Finally, [rank losses modulo a prime](notes/2026-12-20/ranks-modulo-every-prime-for-translates-of-a-minimum-volume-lattice.md#a-finite-sufficient-condition-for-a-positive-endpoint-sum) give a separate sufficient condition for the endpoint bound.
+
 **An integer from two long lists.** Let $p$ be an $n$-bit prime, $x$ of order at least $n$, $m=\lfloor n/2\rfloor$, $k=\lfloor\sqrt m\rfloor$ and $j=m4^k$. Write $M_h$ for the probability that two independent lists of $h$ uniform indices in $[0,m)$, with repetitions, have equal sums of the corresponding powers of $x$ modulo $p$. At every sufficiently large input with $M_j\ge2^{-m/2}$, the number
 
 ~~~math
