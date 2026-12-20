@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two values and a circle of zeros.** At an $n$-bit prime take a multiplier of order at least $n$. Call a set successful if it splits into halves with equal sums of powers. Let $E_l$ count ordered quadruples of successful $l$-sets with the same sum of indicator vectors on the two sides, and put $Z(z)=\sum_{l\ {\rm even}}E_l z^{2l}$, including $E_0=1$. For positive integers $j$ set $r=j/n$. We have
+
+~~~math
+    \frac1j\log_2\frac{Z(2r)}{Z(r)}\le4e,\qquad
+    \frac1j\#\{\zeta:Z(\zeta)=0,\ |\zeta|\le r\}\le4e .
+~~~
+
+As $j\to\infty$ and $j/n\to0$, [both upper limits](notes/2026-12-20/a-circle-of-zeros-from-two-values-of-the-energy-polynomial.md#two-tests-in-the-prime-cycle) are zero under uniform growth and exactly $4e$ under failure. A uniform improvement to $10$ in either inequality would prove growth. For the first test the remaining bound is just $Z(2r)\le1024^j Z(r)$. It remains open. The [finite converse](notes/2026-12-20/a-circle-of-zeros-from-two-values-of-the-energy-polynomial.md#a-finite-converse-from-two-positive-values) shows that near equality in the first bound forces the zeros to concentrate uniformly around an entire circle.
+
+One [integer radius per input](notes/2026-12-20/one-integer-radius-and-bounds-on-both-sides-of-the-doubling-test.md#one-radius-per-input) suffices. Take the least $b$ such that the number of ordinary subset sums is at most $2^b$ and put $j=\lceil3b/16\rceil$. Failure forces both quantities to approach $32/3$ there on one sequence. The [bounds on either side](notes/2026-12-20/one-integer-radius-and-bounds-on-both-sides-of-the-doubling-test.md#a-bound-at-every-prime-above-a-threshold) prove the doubling test in two outer ranges and give a [finite correction](notes/2026-12-20/one-integer-radius-and-bounds-on-both-sides-of-the-doubling-test.md#the-finite-saving-inside-the-range) for every sparse radius.
+
+The [Abelian calculation](notes/2026-12-20/a-circle-of-zeros-from-two-values-of-the-energy-polynomial.md#summing-the-individual-layers) uses a [sharp energy bound for every sparse size](notes/2026-12-20/a-sharp-upper-bound-for-layer-energy-on-every-set-of-powers.md#an-estimate-at-every-prime) obtained from [the entropy of adding one more power](notes/2026-12-20/the-energy-of-any-sparse-layer-and-the-entropy-of-one-more-power.md#a-finite-experiment). On the sequence forced by failure, at the rarest size defined below a family of relative size $(e\ln2/2)^{l+o(l)}$ carries [almost all the energy](notes/2026-12-20/how-far-the-four-supports-of-an-energy-identity-spread-under-shifts.md#a-family-carrying-almost-all-the-energy). A short sample from any one member [locates all four sets up to a vanishing fraction of sites](notes/2026-12-20/one-common-set-for-an-energy-quadruple.md#statement). A second counting test concerns [indecomposable colourings](notes/2026-12-20/indecomposable-colourings-in-the-energy-of-the-rarest-layer.md#the-finite-test).
+
 **An additive energy test.** For an $n$-bit prime take a multiplier of order at least $n$. A set of positions is successful if it splits into halves with equal sums of powers modulo the prime. Let $g_j$ count the successful $j$-sets, and let $l$ be the first even size from $2$ through $n$ minimizing $(1+g_j)/(1+\binom nj)$. Let $E$ count ordered quadruples of successful $l$-sets whose indicator vectors satisfy $a+b=c+d$ in $\mathbb Z^n$. If uniform growth fails, [the exact energy calculation](notes/2026-12-20/the-additive-energy-of-the-rarest-successful-layer.md#an-integer-inequality) gives a sequence with $l\to\infty$, $l=o(n)$ and
 
 ~~~math
