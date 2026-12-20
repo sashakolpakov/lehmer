@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A strict saving for every prime.** For an $n$-bit prime and a multiplier of order at least $n$, let $A$ be the subset sums of its first $n$ powers starting with one. For an absolute $\gamma>0$ and all sufficiently large $n$, there is [a step with growth below two](notes/2026-12-20/a-strict-saving-before-the-matching-threshold.md) before
+
+~~~math
+      \left(1-\gamma\left(\frac{\ln\ln n}{\ln n}\right)^{3/4}\right)
+                                                         \frac n{\ln n}.
+~~~
+
+At that step $|(j+1)A|<2|jA|$. The same saving holds for the normalized Abel average at scale $n$. A [random deletion of polynomial factors](notes/2026-12-20/randomly-removing-factors-from-an-optimal-relation.md) shows that any matching approaching the endpoint forces one irreducible factor of degree asymptotic to $n\ln2/\ln n$. The saving tends to zero. A fixed positive saving would settle the problem.
+
+**Counting multipliers that admit the assignment.** On [one list of powers](notes/2026-12-20/the-polynomial-for-a-matching-and-its-powers.md#the-exact-maximum-after-deleting-a-vanishing-fraction-of-primes) we obtain an exact limiting maximum after removing a vanishing fraction of primes. Across the full group, a [construction with many multipliers](notes/2026-12-20/more-than-linearly-many-multipliers-with-a-matching.md#statement) shows how many exceptions the graph criterion can tolerate on a sufficiently large set of primes.
+
 **Two neighbors for each sum.** Let $A$ be the subset sums of the first $n$ powers of an element of order at least $n$ modulo an $n$-bit prime. From each $y\in mA$ choose two neighbors in $y+A$, with no neighbor used twice. Let $T$ be the first $m$ for which this becomes impossible. The [sharp threshold](notes/2026-12-20/two-disjoint-choices-after-adding-one-copy.md#sharp-thresholds) is $\max T=(1-h/\ln2+o(1))n/\ln n$, where $h$ is the infimum of log measures of nontorsion units. The same threshold holds for the first $m$ with $|(m+1)A|<2|mA|$. By Hall's theorem it suffices to find **one** nonempty $Y\subseteq mA$ with $|Y+A|<2|Y|$ at $m=\lfloor c n/\ln n\rfloor$ for some absolute $0<c<1$ on every sufficiently large input. The [simultaneous construction](notes/2026-12-20/many-multipliers-attaining-the-doubling-bound.md#statement) allows $O(n/\ln n)$ exceptional multipliers per prime. Finding such a $c$ remains open.
 
 **An Abel average of ordinary counts.** Put $g_m=\ln(|(m+1)A|/|mA|)$. The [normalized Abel average](notes/2026-12-20/a-sharp-abel-average-for-repeated-ordinary-sums.md#one-value-and-a-converse-at-the-same-prime) of $m g_m$ at scale $b$ and the [normalized log doubling](notes/2026-12-20/the-largest-doubling-of-repeated-ordinary-subset-sums.md#a-sharp-upper-bound-to-prove-in-the-cyclic-group) of $bA$ both have limiting maximum $\ln2-h$ whenever $b\to\infty$ and $\ln b=o(n)$. The Tauberian estimate transfers a large average to expansion of every subset at a smaller scale. Near the maximum it recovers the growth on each fixed relative interval at the original scale.
