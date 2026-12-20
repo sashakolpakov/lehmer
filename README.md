@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An integer from two long lists.** Let $p$ be an $n$-bit prime, $x$ of order at least $n$, $m=\lfloor n/2\rfloor$, $k=\lfloor\sqrt m\rfloor$ and $j=m4^k$. Write $M_h$ for the probability that two independent lists of $h$ uniform indices in $[0,m)$, with repetitions, have equal sums of the corresponding powers of $x$ modulo $p$. At every sufficiently large input with $M_j\ge2^{-m/2}$, the number
+
+~~~math
+                       2j(1-M_{j+1}/M_j)
+~~~
+
+is within $e^{-ck}$ of [an integer](notes/2026-12-20/an-integer-in-two-consecutive-return-counts-at-square-root-log-time.md#numerical-rigidity-at-every-prime) for an absolute $c>0$. The nearest integer $D$ is the exact degree of a nontorsion algebraic unit reducing to $x$. Its log Mahler measure $H$ satisfies
+
+~~~math
+   H\le\frac{-\ln M_j-Dk\ln2+\tfrac12\ln m}{m}
+           \le H+O(D\ln m/m).
+~~~
+
+The [lower limit of the middle expression](notes/2026-12-20/an-integer-in-two-consecutive-return-counts-at-square-root-log-time.md#the-exact-limiting-target) is exactly the infimum of log Mahler measures of nontorsion units. Its positivity remains open.
+
+There are two ways to state the remaining inequality. [Fixing the first position in the next list](notes/2026-12-20/an-integer-in-two-consecutive-return-counts-at-square-root-log-time.md#fixing-just-one-entry-in-the-next-list) gives a rational estimate of $1-e^{-2H}$. Alternatively let $A$ be the [largest integer](notes/2026-12-20/an-integer-in-two-consecutive-return-counts-at-square-root-log-time.md#a-product-of-two-integers-at-the-last-crossing) with $A\ge k$ and $M_{m4^A}\ge 2^{-m/2}$. It suffices to prove $2DA\le(1-\delta)m$ for some absolute $\delta>0$. We obtain a [degree-dependent saving](notes/2026-12-20/an-integer-in-two-consecutive-return-counts-at-square-root-log-time.md#a-positive-saving-with-degree-dependence).
+
 **Two ordinary return counts.** At an $n$-bit prime $p$ take $x$ of order at least $n$, put $m=\lfloor n/2\rfloor$, and let $A_j$ count pairs of ordered lists of $j$ positions from $[0,m)$ with equal sums of powers of $x$ modulo $p$. Repetitions are allowed. Compute $K$ from $A_m$ alone.
 
 ~~~math
