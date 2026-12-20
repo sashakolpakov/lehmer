@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A strict drop in the fraction of equal sums.** With the notation below, whenever $1\le h=o(n)$ and $4^hD_h\ge1$, we have [a quantitative upper bound on the next size](notes/2026-12-20/a-strict-drop-at-every-sparse-crossing-of-disjoint-equal-sums.md#the-upper-bound-on-the-next-size) for an absolute $c>0$,
+
+~~~math
+        1-\frac{D_{h+1}}{D_h}
+           \ge \frac1h\exp\left(c(n/h)^{1/3}\ln(n/h)\right).
+~~~
+
+A polynomial of degree $r$ chosen at the same prime gives a deficit of order at least $r/h$. The proof [adds and subtracts two independent torus characters](notes/2026-12-20/a-strict-drop-at-every-sparse-crossing-of-disjoint-equal-sums.md#saving-dimension-by-adding-and-subtracting-two-characters) and [passes the saving to one step](notes/2026-12-20/a-strict-drop-at-every-sparse-crossing-of-disjoint-equal-sums.md#passing-the-saving-to-one-step). [Summing over doublings](notes/2026-12-20/the-extra-binary-collision-entropy-after-the-first-disjoint-crossing.md#accumulating-the-decrease) shows that at a sparse first crossing $l$, the log number of ordinary subset sums is at least $l\ln4+(1/2-o(1))r\ln(n/l)$. Failure of uniform growth would require a sequence with $r=o(l/\ln(n/l))$. A fixed positive deficit in this regime remains open.
+
 **Two consecutive sizes of disjoint subsets.** Take the first $n$ powers of a multiplier of order at least $n$ at an $n$-bit prime. Write $D_h$ for the fraction of disjoint pairs of $h$-element subsets with equal sums. Let $l$ be the first $h$ with $4^hD_h\ge1$, or infinity if absent. We have [a lower bound at every prime](notes/2026-12-20/the-first-size-at-which-disjoint-equal-sums-beat-four-to-the-minus-size.md#a-test-using-two-consecutive-integers) of $l\gg n(\ln\ln n/\ln n)^3$. It suffices to prove $2D_{l+1}\le D_l$ whenever $l\le\delta n$, for one absolute $\delta>0$ and all sufficiently large eligible inputs. This implication remains open.
 
 If uniform exponential growth fails, some sequence with log subset count $S=o(n)$ must have $l\sim S/\ln4$ and $D_{l+1}/D_l\to1$. More generally, [a Tauberian argument with Krawtchouk polynomials](notes/2026-12-20/a-tauberian-ratio-for-consecutive-sizes-of-disjoint-equal-sums.md#the-statement-in-the-prime-cycle) gives $D_{h+1}/D_h\to\min(\lambda,1)^2$ whenever $2h/S\to\lambda>0$ on that sequence. The result survives deleting any $o(n)$ positions. At $\lambda\ge1$, [almost every difference of two powers](notes/2026-12-20/a-tauberian-ratio-for-consecutive-sizes-of-disjoint-equal-sums.md#exact-coefficients-after-further-deletions) has asymptotically as many representations at this exact size as zero.
