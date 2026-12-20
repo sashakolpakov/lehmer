@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Where balanced returns are rarest.** At an $n$-bit prime take a multiplier of order at least $n$. Let $g_k$ count the $k$-subsets of its first $n$ powers that admit a signing with sum zero and equally many signs of each kind. Let $l$ be the first even size from $2$ through $n$ minimizing $U_k=(1+g_k)/(1+\binom nk)$. If ordinary exponential growth fails, there is a sequence with log binary count $S\to\infty$, $S=o(n)$ and
+
+~~~math
+            l\sim S/2,\qquad -\ln U_l\sim S/2,\qquad
+                                  g_{2l}=g_l^2 e^{o(l)}.
+~~~
+
+The [proof locates every near minimizer](notes/2026-12-20/the-rarest-even-size-and-the-value-of-the-return-polynomial.md#two-polynomials) by recovering coefficients from a generating function. A [complex disk estimate](notes/2026-12-20/a-complex-disk-for-balanced-signings-near-the-full-size.md) handles sizes close to the full list. To prove growth it would suffice to separate $`g_{2l}`$ from $`g_l^2`$ by [an exponential factor](notes/2026-12-20/the-rarest-even-size-and-the-value-of-the-return-polynomial.md#a-test-using-only-existence-of-signings) whenever $l/n$ is sufficiently small. That separation remains open.
+
+**From a generating function to one exact size.** For even $k$ choose a uniform $k$-subset of its first $n$ powers. Let $U$ be the probability that it admits a zero sum using every chosen site with equally many plus and minus signs. Let $V$ be the probability that independent fair signs do this on the same random set. Put $b=-(\ln V)/n$ and $\delta=\min(k/n,1-k/n)$. Uniform exponential growth is [equivalent to a comparison of these two counts](notes/2026-12-20/signing-an-exact-number-of-positions-with-an-exponential-error.md#a-test-using-only-two-counts-at-one-size) at one size bounded away from both ends,
+
+~~~math
+           -\frac{\ln U}{n}\ge c\,e^{-\gamma(\delta)/b},
+           \qquad \gamma(u)=\frac{-3\ln(1-u)-4\ln(1-u/2)}8.
+~~~
+
+The [Tauberian step](notes/2026-12-20/signing-an-exact-number-of-positions-with-an-exponential-error.md#recovering-the-coefficient-by-correcting-the-size) corrects the size on successively shorter blocks. On the prime inputs forced by failure of growth, it gives the reverse bound with $c$ replaced by $O(\sqrt{\delta b})$, uniformly down to fractions of order $b\ln(1/b)$. At half the sites this preserves the exponent for [independent sampling](notes/2026-12-20/an-exponential-upper-bound-on-the-cost-of-finding-a-common-signing.md#two-sufficient-lower-bounds-in-the-prime-cycle). Proving the displayed inequality for some absolute $c>0$ remains open.
+
+In the [weighted test over all even sizes](notes/2026-12-20/a-single-test-over-all-even-sizes-in-the-prime-cycle.md#a-uniform-comparison), add one success and one trial to each count defining $U,V$ and recompute $b$. For the same sequence the maximum of $(-\ln U/n)\exp(\gamma(\delta)/b)$ divided by $S/n$ tends to a constant near $0.742797$, with the maximizing size near $0.625983$ times $S$.
+
+For simultaneous random equations the [second moment gives the probability exponent](notes/2026-12-20/a-second-moment-for-one-common-signing-below-the-separation-threshold.md) for every number of rows, even for prescribed large binary fibers. For individual minimal supports we give [a lower count in a shorter size window](notes/2026-12-20/minimal-supports-at-the-critical-density-by-sampling-in-two-stages.md#ordinary-minimal-supports-in-every-degree-range) without a restriction relating the degree and the log measure.
+
 **Using every position.** Let $R_h$ be the probability that one assignment of signs makes all $h$ independently masked sums zero, with no zero signs allowed. On any list in an odd prime cycle, write $H_{h+1}$ for the Rényi entropy of the ordinary binary sum and $J_h$ for the mean Shannon entropy of the joint masked readings of one random binary word given the masks. For $h\to\infty$ and $hH_{h+1}=O(n)$ we obtain
 
 ~~~math
