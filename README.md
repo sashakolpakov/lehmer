@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One majority test.** Take an $m$-bit prime $p$ and $x$ of order at least $m$ modulo $p$. On the cycle of $m$ positions choose $\lceil m/(9n^2)\rceil$ independent uniform windows of length $9n^2$. In each window draw two independent uniform positions, one on each side. Condition on the two sums of powers of $x$ agreeing modulo $p$. Now draw $n$ independent uniform points. The [majority assertion](notes/2026-12-20/poisson-deviations-for-the-covered-fraction-of-a-return.md#a-tauberian-converse-and-one-majority-test) asks whether at least half the outcomes have a point in the union. Uniform exponential growth of the number of binary subset sums is equivalent to this assertion for arbitrarily large $n$, for every sufficiently large $m$ depending on $n$ and all eligible inputs. If growth fails, the limiting worst miss probability is $e^{-2/3}>1/2$.
+
+**A sharp constant for the covered fraction.** Use the same return equation with $\lceil m/b\rceil$ windows of any integer length $b\ge4$. Let $c_b$ be the lower limit as the bit length grows of the least expected covered fraction over eligible primes and multipliers. The [first-hit estimate](notes/2026-12-20/the-first-hit-and-the-cost-of-cancelled-pairs-in-windows.md#the-leading-lower-bound) proves $`\sqrt b\,c_b\ge2-o(1)`$. The [converse](notes/2026-12-20/the-sharp-covering-threshold-for-one-pair-per-window.md#the-two-alternatives) proves that failure of uniform growth would force $`\sqrt b\,c_b\to2`$. A fixed improvement on **any unbounded sequence of lengths** would therefore suffice.
+
+The [Abel sum](notes/2026-12-20/an-abel-sum-and-a-tauberian-bound-for-cancellations-in-windows.md#one-series-of-finite-counts) uses one prime and one multiplier for all lengths. Write $C_b$ for the conditional probability that the two positions in the first window agree. For $0<t<1$ put
+
+~~~math
+   A(t)=\liminf_{m\to\infty}\inf_{p,x}
+            t\sum_{b=4}^m (1-t)^{b-4}
+                \left(\frac{\sqrt t}{C_b}+\frac{C_b}{\sqrt t}\right).
+~~~
+
+As $t$ decreases to zero this tends to infinity under uniform growth and to $2$ under failure. The [finite Tauberian estimate](notes/2026-12-20/an-abel-sum-and-a-tauberian-bound-for-cancellations-in-windows.md#a-finite-tauberian-estimate) bounds the mean error in $C_b/\sqrt t$ on whole intervals of lengths in terms of the excess above the geometric sum of the minima. Excluding that near equality remains open.
+
+The [generating function for repeated misses](notes/2026-12-20/poisson-deviations-for-the-covered-fraction-of-a-return.md#two-sharp-tests-for-binary-growth) gives a second test. At $z=1$ the function is the expected waiting time for a uniform point to hit the union. Divided by $\sqrt b$, its limiting worst value is either zero under growth or $1/2$ under failure. A [comparison across dyadic sizes](notes/2026-12-20/sorting-a-returning-list-of-windows-at-its-middle-start.md#the-two-bounds) also improves the variance bound below by a logarithmic factor on at least one size in each sufficiently long run.
+
 **A single interval of consecutive positions.** On the cycle of $m$ positions, take $j=\lceil m/b\rceil$ independent uniform windows of length $b=2^s\ge4$. In each window draw two independent uniform positions, one on each side. Condition on the two sums of powers of $x$ agreeing modulo the $m$-bit prime $p$, where $x$ has order at least $m$. Write $\Psi$ for the expected fraction of the cycle covered by the windows.
 
 The [one-interval theorem](notes/2026-12-20/one-pair-per-window-and-the-distribution-of-covered-positions.md#a-test-using-one-interval) proves $\Psi\gg 1/\sqrt b$. A positive lower bound independent of $b$ is equivalent to uniform exponential growth of ordinary binary sums. The [three-count version](notes/2026-12-20/one-pair-per-window-and-the-distribution-of-covered-positions.md#a-variance-involving-three-counts) asks for a strict upper bound below one on a variance. The [mixed version](notes/2026-12-20/one-pair-per-window-and-the-distribution-of-covered-positions.md#with-most-of-the-slots-left-free) allows an arbitrarily small fixed fraction of positions to be paired in windows.
