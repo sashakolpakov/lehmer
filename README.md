@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An additive energy test.** For an $n$-bit prime take a multiplier of order at least $n$. A set of positions is successful if it splits into halves with equal sums of powers modulo the prime. Let $g_j$ count the successful $j$-sets, and let $l$ be the first even size from $2$ through $n$ minimizing $(1+g_j)/(1+\binom nj)$. Let $E$ count ordered quadruples of successful $l$-sets whose indicator vectors satisfy $a+b=c+d$ in $\mathbb Z^n$. If uniform growth fails, [the exact energy calculation](notes/2026-12-20/the-additive-energy-of-the-rarest-successful-layer.md#an-integer-inequality) gives a sequence with $l\to\infty$, $l=o(n)$ and
+
+~~~math
+           (E/g_l^2)^{1/l}\longrightarrow (e\ln2)^2=3.550094\ldots .
+~~~
+
+It would suffice to prove $2^l E\le 7^l g_l^2$ whenever $l/n$ is sufficiently small at every sufficiently large eligible input. The elementary bound gives base four in place of $7/2$. Improving it to $7/2$ remains open.
+
+**How many pairs can have the same union?** Choose two independent uniform successful $l$-sets. Require them to be disjoint, and require their union to have at least $e^{2lu}$ ordered splits into two successful $l$-sets. On the sequence forced by failure of uniform growth, the [exact exponential rate](notes/2026-12-20/the-exact-cost-of-many-pairs-with-the-same-union.md#the-threshold-and-the-rate) for this event is
+
+~~~math
+   -\frac1{2l}\ln\Pr(\text{event})\longrightarrow
+      \begin{cases}
+      0,&0\le u\le 2\ln2-1,
+      \\ z-1-\ln z,&2\ln2-1\lt u\lt\ln2,
+      \end{cases}
+            \qquad z=2\ln2-u .
+~~~
+
+The [construction below the threshold](notes/2026-12-20/the-number-of-splits-of-a-union-at-the-rarest-even-size.md#two-kinds-of-blocks) and the [matching bound above it](notes/2026-12-20/the-exact-cost-of-many-pairs-with-the-same-union.md#lower-bound-from-the-moments-just-above-one) use [all positive real moments of the number of signings](notes/2026-12-20/the-real-moments-between-one-and-three-signings.md#the-rates). The key step is an [entropy estimate after revealing a list of possible positions](notes/2026-12-20/sparse-entropy-after-revealing-the-available-positions.md#the-entropy-bound). It gives the [probability that a set admits any signing](notes/2026-12-20/counting-signable-sets-between-the-first-two-moment-thresholds.md#statement) by [adding independent coins to a short sample](notes/2026-12-20/transferring-independent-probes-to-two-coloured-signings.md#adding-the-independent-probes). Related estimates cover [prescribed overlaps](notes/2026-12-20/a-rank-formula-for-prescribed-overlaps-of-signed-returns.md), [disjointness on the smaller scale](notes/2026-12-20/how-two-balanced-returns-intersect-at-the-rarest-size-and-its-double.md#the-smaller-intersection-scale) and [minimal supports](notes/2026-12-20/minimal-balanced-supports-by-doubling-the-prescribed-positions.md).
+
+At the upper endpoint, take a random $2l$-set among the first $\lfloor n(\ln2)/2\rfloor$ positions and split it uniformly into halves. The probability both halves are successful is $e^{-o(l)}$ on that sequence. A [uniform exponential upper bound for this one prefix](notes/2026-12-20/the-exact-cost-of-many-pairs-with-the-same-union.md#a-test-using-only-one-prefix) whenever $l/n$ is sufficiently small would prove growth. This bound remains open.
+
 **Where balanced returns are rarest.** At an $n$-bit prime take a multiplier of order at least $n$. Let $g_k$ count the $k$-subsets of its first $n$ powers that admit a signing with sum zero and equally many signs of each kind. Let $l$ be the first even size from $2$ through $n$ minimizing $U_k=(1+g_k)/(1+\binom nk)$. If ordinary exponential growth fails, there is a sequence with log binary count $S\to\infty$, $S=o(n)$ and
 
 ~~~math
