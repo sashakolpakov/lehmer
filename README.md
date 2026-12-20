@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Equal sums in nearly equally spaced samples.** At an $n$-bit prime take a multiplier of order at least $n$. Let $b$ be the least integer such that the first $n$ powers have at most $2^b$ different binary sums. Take a uniform $k=2b$ element set $K$ of positions with every circular gap greater than $\lfloor0.99 n/k\rfloor$. A subset is successful if it splits into halves of equal sum. If uniform growth fails, [there is a sequence](notes/2026-12-20/how-many-subsets-of-a-nearly-equally-spaced-sample-admit-equal-sums.md#a-finite-test-at-a-prime) with $b\to\infty$ and $b=o(n)$ on which for every fixed $\epsilon>0$,
+
+~~~math
+   \#\{D\subseteq K:\ D\text{ successful},\ \big||D|-b\big|\le\epsilon b\}
+           \ge 2^{(1-\epsilon)k}
+~~~
+
+except with probability exponentially small in $k$. Each set counts once. The [generating function and coefficient bounds](notes/2026-12-20/how-many-subsets-of-a-nearly-equally-spaced-sample-admit-equal-sums.md#the-two-generating-functions) give the exact exponential rate for other sampling sizes as well. Using [conditional Shannon entropy](notes/2026-12-20/shannon-entropy-in-the-comparison-of-opposite-binary-words.md#a-larger-fraction-of-the-sample), the minimum gap can approach $0.69564665\ldots$ times $n/b$ while retaining the full exponential count in a window around $b$. A fixed loss in the exponent on half the samples in the first test at all sufficiently sparse inputs would prove growth. That loss remains open.
+
+The proof uses a [rank bound for independent probes](notes/2026-12-20/the-largest-fiber-after-choosing-the-digits-on-a-random-set.md#changing-directions-of-independent-probes). It also gives a sharp law for the largest class of equal sums after choosing the digits on a random sample. [Doubling the digits at prescribed sites](notes/2026-12-20/a-balanced-relation-with-uniform-bounds-on-prescribed-sites.md#doubling-inside-a-single-reading) then controls the probability that a successful set contains all those sites. A [separate spacing result](notes/2026-12-20/forbidding-opposite-signs-at-short-shifts-of-an-equal-sum.md#spacing-all-selected-positions) tests signings on an entire sample with a smaller exclusion distance.
+
+**A frequency test.** Consider the nonzero frequencies at which the sum of the $n$ phases has modulus at least $n-1$. For each length $k$, ask whether every nonzero ratio occurs in some geometric progression of that length among the frequencies. Uniform growth is [equivalent to even one missing ratio at an absolute length](notes/2026-12-20/the-ratios-of-geometric-progressions-of-near-maximal-frequencies.md#the-transition-at-the-field-size) on every sufficiently large input. Under failure, on a sequence with $S=o(n)$ where $S$ is the log binary count, the first length with a missing ratio is asymptotic to $(\ln p)/S$. The bound at an absolute length remains open.
+
 **Two values and a circle of zeros.** At an $n$-bit prime take a multiplier of order at least $n$. Call a set successful if it splits into halves with equal sums of powers. Let $E_l$ count ordered quadruples of successful $l$-sets with the same sum of indicator vectors on the two sides, and put $Z(z)=\sum_{l\ {\rm even}}E_l z^{2l}$, including $E_0=1$. For positive integers $j$ set $r=j/n$. We have
 
 ~~~math
