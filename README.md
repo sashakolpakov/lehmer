@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An exact Abel threshold.** For a nontorsion unit $\alpha$ of degree $d$, take the first $Td$ powers in power-basis coordinates. Let $Z_\alpha(Td)$ be the sum of absolute determinants over all choices of $d$ columns. A [rounded test on a prime cycle](notes/2026-12-20/the-exact-abel-threshold-at-a-fixed-number-of-positions-per-dimension.md#the-formula) has critical parameter
+
+~~~math
+        \Theta(T)=\inf_\alpha\frac{\ln Z_\alpha(Td)}{d},
+         \qquad \lim_{T\to\infty}\frac{\Theta(T)}T=h,
+~~~
+
+where $h$ is the infimum of log Mahler measures of nontorsion algebraic units. We have $\Theta(T)\gg T^{1/4}(\ln T)^{3/4}$. The open step is to prove $\Theta(T)\ge cT$ for some $c>0$ along an unbounded sequence of integers $T$. The proof [controls collisions on average over primes](notes/2026-12-20/the-exact-abel-threshold-at-a-fixed-number-of-positions-per-dimension.md#keeping-almost-all-readings-is-enough) and [bounds the absolute number of lattice points at the Abel scale](notes/2026-12-20/charging-the-original-binary-support-to-an-abel-average-without-logarithmic-loss.md#multiplicity-down-to-the-stability-scale).
+
+**Short prefixes and broken transitions.** For an $n$-bit prime let $D=n\ln2/\ln n$ and use the first $s$ powers with $s/D\to\infty$ arbitrarily slowly. A [normalized Abel deficit](notes/2026-12-20/the-abel-deficit-on-arbitrarily-short-prefixes-above-the-rank.md#the-sharp-limit-and-a-positive-estimate) still has limiting minimum $h$. For a list of length $n$ split into at most $b$ geometric progressions with the same ratio, the [minimum cost per position](notes/2026-12-20/the-abel-deficit-on-arbitrarily-short-prefixes-above-the-rank.md#an-exact-cost-for-breaking-the-recurrence) tends to $h/b$ at fixed $b$. A [construction with distinct entries](notes/2026-12-20/a-return-obstruction-with-few-broken-transitions.md#statement) shows why allowing a growing number of breaks defeats a fixed saving in the return probability.
+
+Under a near-maximal Abel average the [optimal weighted count of small Fourier phases](notes/2026-12-20/optimizing-the-weighted-gaussian-on-the-prime-cycle.md#counts-and-optimal-weights) is determined up to a factor $\exp(o(D))$. The weights are unique up to a vanishing relative error in their total absolute difference.
+
 **Two counts at one fixed cap.** At an $n$-bit prime $p$ take $x$ of order at least $n$, let $A$ be the binary subset sums of the first $n$ powers, and let $A_I$ use a uniformly random $\lfloor n/2\rfloor$ of the positions. Put $R_I=|nA+nA_I|/|nA|$. The [sharp mean and a lower-tail criterion](notes/2026-12-20/the-mean-of-one-randomly-enlarged-digit-box.md#a-sharp-mean-and-a-lower-tail-criterion) give
 
 ~~~math
