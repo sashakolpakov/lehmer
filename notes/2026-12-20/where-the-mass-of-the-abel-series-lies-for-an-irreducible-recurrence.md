@@ -186,45 +186,51 @@ Set $v=\ln r$ and fix $0<\epsilon<\alpha$. Eventually $R_m$ lies between $\exp(-
 
 ## A single irreducible factor for every input with small collision rate
 
-Let $x$ now have order at least $n$. Put $K_j(x)$ equal to the negative log probability of agreement of two independent fair binary sums on the first $j$ powers, and take $N\le n$ with $a=K_N(x)/N$ sufficiently small. Write $L_a=\ln(1/a)$.
+**Correction to (12) in the first version.** A sequence satisfying the recurrence $P$ also satisfies a multiple $Q$. This gives $\Theta_j(P)\le\Theta_j(Q)$ and hence $h_j(P)\ge h_j(Q)$. The original proof reversed this last inequality. One can transfer the actual binary probabilities to a single irreducible factor with high accuracy. Its determinant formula must retain a theta term unless that term is separately bounded.
 
-There is an irreducible $P$ as above with $H>0$, $P(x)=0\bmod p$ and $d\ll K_N(x)/L_a$ such that, simultaneously for $N/2\le j\le N$,
+Let $x$ now have order at least $n$. Put $K_j(x)$ equal to the negative log probability of agreement of two independent fair binary sums on the first $j$ powers, and take $N\le n$ with $a=K_N(x)/N$ sufficiently small. Write $L_a=\ln(1/a)$ and $E_N=K_N(x)\sqrt{a/L_a}$.
 
-~~~math
-       \boxed{\displaystyle
-           K_j(x)=F_j+d\ln\sqrt\pi
-                     +O\left(K_N(x)\sqrt{a/L_a}\right).}              \tag{12}
-~~~
+Take the [recurrence](a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#choosing-one-recurrence-from-an-early-width) $Q$ chosen at width $N$, using threshold $\lambda=\sqrt{aL_a}$. Take $\beta$ from the [uniform comparison for all masks](ordinary-collision-probabilities-on-both-sides-of-a-prime-reduction.md#a-uniform-comparison-for-all-masks), and let $P$ be its minimal polynomial. Then $P(x)=0\bmod p$, $H>0$, and $P$ divides $Q$. Indeed the minimizing lattice used to obtain $Q$ is identical at $\beta$ and $x$ by the [exact lattice profile theorem (2)](../2026-12-18/exact-lattice-profiles-on-every-mask-of-a-long-prime-field-word.md), and $Q$ itself belongs to that lattice.
 
-The same estimate holds for the negative log collision probability $K_j(\beta)$ at a complex root $\beta$ of $P$, using exact equality there. Only the finite Gram determinant at $j$ remains in the main term.
-
-To see this, take the [recurrence](a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#choosing-one-recurrence-from-an-early-width) $Q$ chosen at width $N$, using threshold $\lambda=\sqrt{aL_a}$. It has a nontorsion irreducible factor $P$ reducing to the indicated root $x$. Indeed $K_n(x)\le\lceil n/N\rceil K_N(x)$ by requiring agreement separately on independent consecutive blocks and using monotonicity. Hence the full-width lattice cost at $\ln\sqrt2$ is at most $96na$, by the binary atom bound used in the recurrence proof. The [exact lattice profile theorem (2)](../2026-12-18/exact-lattice-profiles-on-every-mask-of-a-long-prime-field-word.md) identifies the minimizer used to obtain $Q$ with that at a nontorsion algebraic unit reducing to $x$. Its minimal polynomial divides $Q$ since $Q$ itself belongs to this lattice. This gives $P$ and (3) of the recurrence theorem gives the degree bound.
-
-Every real sequence for $P$ also solves $Q$ with the same congruences. Thus $h_j(P)\le h_j(Q)$. Also the projection off the shifts of $P$ has diagonal entries at most those for $Q$, hence at most $2\lambda$ when $j\ge N/2$. By the one-sided comparison and (5) of the recurrence theorem,
+Write $T_j(R)$ for the lattice of fitting shifts of $R$, and project $T_j(P)$ orthogonally off the span of $T_j(Q)$, giving a lattice $A_j$ of rank $\deg Q-d$. Use the dual in its span. Simultaneously for $N/2\le j\le N$ we have
 
 ~~~math
-    K_j(x)-O(d\lambda)\le h_j(P)\le h_j(Q)
-                              \le K_j(x)+O(K_N(x)\sqrt{a/L_a}).
+ \boxed{\begin{aligned}
+     0&\le K_j(\beta)-K_j(x)\ll j\exp(-c e^{c L_a/a}),
+     \\ K_j(x)&=F_j+d\ln\sqrt\pi
+            -\ln\sum_{v\in A_j^*}e^{-\pi^2\|v\|^2}
+            +O(E_N).
+ \end{aligned}}                                                       \tag{12}
 ~~~
 
-In particular $h_N(P)=O(K_N(x))=o(b)$ as $a\to0$. By (7) this forces $F_{N-d+1}\ll K_N(x)$. The function $F_j$ is increasing in the weak sense and concave in $j\ge d$ with $F_d=0$, by orthogonalizing shifts and translating the previous best approximation. Thus
+In particular the correction vanishes when $Q=P$. The first line is the mask comparison with one copy. For the second, the same early shifts $T_m(Q),T_{m+1}(Q)$ also minimize at $\beta$. Thus the [Gaussian comparison (2) and (5)](retaining-all-congruences-in-the-gaussian-approximation-to-binary-collisions.md) applies to the native relation lattice $T_j(P)$ with the projection taken off $T_j(Q)$. With the same parameters as in the single recurrence theorem its log error is $O(E_N)$, since it uses the same degree and the same starting width. The first line of (12) has smaller error. Monic division gives primitivity and hence $\det A_j=e^{F_j}/\det T_j(Q)$. Poisson summation now gives
 
 ~~~math
-             F_{N+d-1}\le\frac{N-1}{N-2d+1}F_{N-d+1}\ll K_N(x).
+       \frac{\sum_{w\in A_j}e^{-\|w\|^2}}
+            {\pi^{(\deg Q)/2}\det T_j(Q)}
+       =\frac{\sum_{v\in A_j^*}e^{-\pi^2\|v\|^2}}
+            {\pi^{d/2}e^{F_j}} .
 ~~~
 
-Now the second line of (6) applies throughout the range with $b-F_{j+d-1}\ge b/2$. Its error is $O(d\lambda)$ since $b/d\gg L_a/a$. This proves (12). Finally $K_j(x)\le K_j(\beta)$ by reduction, and the [central section bound (1)](a-sharp-lattice-upper-bound-for-ordinary-binary-collision-entropy.md#any-list-in-an-abelian-group) for the shifts of $P$ gives $K_j(\beta)\le F_j+d\ln\sqrt\pi+O(d\lambda)$. This proves the second assertion.
-
-Two further bounds follow at the same input. From (8) and (12),
+This proves (12). Two further bounds follow,
 
 ~~~math
-        H\le a(1+O(\sqrt{a/L_a})),\qquad
-        d\ll N a^{5/4}/L_a^{3/4}.
+       H\le a+O\left(\sqrt a\,e^{-\pi^2/(8a)}\right),\qquad
+       d\ll N a^{5/4}/L_a^{3/4}.
 ~~~
+
+Indeed $H\le\ln M(Q)\le\lambda$ tends to zero. By the [truncated Gaussian estimate](a-truncated-gaussian-bound-for-each-new-phase-and-ordinary-binary-atoms.md#ordinary-powers-and-their-largest-fiber) at $\beta$,
+
+~~~math
+     H-O\left(\sqrt H e^{-\pi^2/(8H)}\right)
+             \le K_N(\beta)/N\le a+O(\exp(-c e^{c L_a/a})).
+~~~
+
+If $H>a$, this first gives $H\le2a$, then $H-a=o(a^2)$, so the exponential at $H$ is comparable to that at $a$. This proves the first assertion. Also $K_j(\beta)\ge jH-O(E_N)$ throughout the range by the same estimate. By (8) the log theta term in (12) is therefore $O(d\ln(2N)+E_N)$. In particular one may omit it at the stated precision when $d\ln(2N)\le E_N$.
 
 For the degree bound, the negative log largest atom at $\beta$ is at most $K_N(\beta)=O(Na)$. Apply the [power-word bound (8)](../2026-12-18/the-largest-binary-atom-and-the-size-of-the-support-in-any-abelian-group.md#consequences-for-ordinary-powers) to get $d(N/d)^{1/5}(\ln(N/d))^{3/5}\ll Na$ and use $\ln(N/d)\ge L_a$ for small $a$.
 
-Consequently the early mass question can be restricted to irreducible recurrences of positive log measure. Indeed if uniform growth fails, use this construction with $N=n$ and $a\to0$. The same bound on $h_n(P)$ gives (9)–(10) of the [Abelian test](an-abelian-and-tauberian-test-on-a-positive-series-of-gaussian-drops.md#why-the-comparison-is-uniform-in-the-polynomial) for $P$. Also $H\le\ln M(Q)\le\lambda$, so the coefficient restriction is preserved. Conversely uniform growth already implies the test for all recurrences there. The remaining problem is uniform control as $H$ tends to zero with the degree unbounded.
+The restriction of the early mass question to irreducible polynomials of positive log measure follows independently from (14) below and the [comparison of the two minima](one-fixed-density-and-the-square-of-the-endpoint-distance.md#comparing-two-finite-cyclic-minima). It does not require an estimate for $h_j(P)$ based on $h_j(Q)$.
 
 ## A bound at the endpoint and the exact limiting extremum
 

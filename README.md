@@ -29,7 +29,7 @@ The proof uses a [Gaussian comparison retaining all congruences](notes/2026-12-2
       \frac{D'(e^{-1/n})}{D'(1)}\ge 2^{-1/H}-C'\frac dn .
 ~~~
 
-The first estimate shows where uniformity is missing. It would suffice to prove $D''(1)\le C n D'(1)$ with an absolute $C$, even restricting to $d\le\lfloor\sqrt n\rfloor$. The [comparison with one irreducible determinant](notes/2026-12-20/where-the-mass-of-the-abel-series-lies-for-an-irreducible-recurrence.md#a-single-irreducible-factor-for-every-input-with-small-collision-rate) also estimates the ordinary binary collision probabilities at the original prime.
+The first estimate shows where uniformity is missing. It would suffice to prove $D''(1)\le C n D'(1)$ with an absolute $C$, even restricting to $d\le\lfloor\sqrt n\rfloor$. The [corrected comparison with an irreducible factor](notes/2026-12-20/where-the-mass-of-the-abel-series-lies-for-an-irreducible-recurrence.md#a-single-irreducible-factor-for-every-input-with-small-collision-rate) retains an additional theta term in (12). For small $a$ as above, the [actual collision probabilities](notes/2026-12-20/ordinary-collision-probabilities-on-both-sides-of-a-prime-reduction.md#a-uniform-comparison-for-all-masks) at the prime and at one algebraic unit agree to doubly exponentially small error per digit in their logarithms, simultaneously on every mask of the original powers.
 
 **A return test in one prime cycle.** Let $C_j$ be the probability that two independent uniform subsets of the first $j$ powers have the same sum, and $b$ the largest integer with $C_n^b\ge2^{-n}$. From any prefix $i$ with all subset sums distinct, look for a longer prefix satisfying
 
