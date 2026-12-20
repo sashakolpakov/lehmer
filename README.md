@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abelian limit and a converse at growing derivative orders.** Let $S$ be the distinct subset sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$, $s=|S|$ and $K=|S+S|/s$. Use every $x$ of order at least $n$ with $s^{68}\le2^n$. For $0\le m\le n/4$, put
+
+~~~math
+ b_{n,m}=2^{-m/68}+\mathbb E_p\sum_x
+     \frac{|S\cap x^m S|}{sK^5},
+   \qquad D_{n,k}=\sum_{m=0}^{\lfloor n/4\rfloor}\binom mk b_{n,m}.
+~~~
+
+The average is uniform over the primes of that bit length. Write $h$ for the infimum of positive log Mahler measures of algebraic units and $h_0=\min(h,(\ln2)/68)$. For **every** $k\to\infty$ with $k=o(n)$, the [adjacent derivative ratio](notes/2026-12-20/iteration-of-one-binary-overlap-at-every-prime.md#one-count-for-the-tauberian-test) satisfies
+
+~~~math
+         \frac{D_{n,k+1}}{D_{n,k}}\longrightarrow\frac1{e^{h_0}-1}.
+~~~
+
+The limit is infinite when $h=0$. A finite lower limit even at $k=\lfloor\sqrt n\rfloor$ would prove the gap. The [covering argument at every prime](notes/2026-12-20/iteration-of-one-binary-overlap-at-every-prime.md#the-covering-step) controls every translated overlap using a fixed power of $K$. The [unconditional growing bound](notes/2026-12-20/the-resolvent-of-two-repeated-subset-sums.md#what-the-finite-bound-supplies) still allows escape to infinity.
+
+For a second series built from the repeated sumset $nS$, the [exact limit](notes/2026-12-20/the-resolvent-of-two-repeated-subset-sums.md#the-finite-counts) contains the term $4^{-\deg P}/(1-z/M(P))$ once for each eligible irreducible polynomial. It is smooth on the closed unit disk. Its [finite derivative ratio at square root order](notes/2026-12-20/the-resolvent-of-two-repeated-subset-sums.md#a-sharper-estimate-at-the-square-root-order) is at most $(4/9+o(1))(\ln\ln n/\ln\ln\ln n)^3$. Analyticity at one remains open. For the original binary counts, the [logarithmic asymptotic](notes/2026-12-20/the-degree-cost-of-an-ordinary-binary-overlap.md#a-formula-for-the-log-count) determines the leading degree penalty after taking the width limit first. Its proof includes [full asymptotic density in the two endpoint sets](notes/2026-12-20/thickness-and-full-density-for-hyperbolic-units.md#statements) for units with no neutral conjugates and log measure at most $1/400$.
+
+**A separate count with no degree weight.** Fix $0<a<b\le\ln2$ and take the first prime $q\ge\sqrt n$. If $h<a$, then for every fixed $C$ a positive proportion of the primes of each sufficiently large bit length have at least $C\sqrt n$ different $y$ for which $a<(\ln |S_n(y)|)/n<b$, $(\ln |S_n(y^q)|)/n<a$ and the order of $y^q$ exceeds $p^{1/3}$. The proportion can depend on $C$. The [proof for a single prescribed power](notes/2026-12-20/a-harmonic-sum-over-multipliers-in-one-rate-interval.md#two-lower-bounds) also gives a harmonic sum in which every fixed polynomial below $a$ contributes at least $\ln(b/a)$ in the limiting lower bound.
+
 **A uniform bound on the contribution from large degrees.** At an odd $n$-bit prime $p$ take $x$ of order at least $n$. Let $S$ consist of the distinct subset sums of $1,x,\ldots,x^{n-1}$ and write $s=|S|$. Write $T$ for the number of solutions of $a-b=c-d$ in $S^4$ divided by $s^3$. Let $R_m$ count solutions in $S^8$ of
 
 ~~~math
