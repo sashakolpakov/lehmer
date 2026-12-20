@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much of a cycle do the shifts of one list cover?** Take an $m$-bit prime $p$ and $x$ of order at least $m$. Choose a uniform pair of ordered lists $L,R$ of $j$ positions in $[0,m)$, allowing repetitions, conditioned on $\sum_s x^{L_s}=\sum_s x^{R_s}\pmod p$. Let $I(L)$ be the set of positions used on the left. Fix any set $B$ of $b=2^s\ge4$ nonnegative integers, put $j=\lceil m/b\rceil$ and add modulo $m$. The [covering criterion (9)](notes/2026-12-20/the-sum-of-a-returning-list-and-a-set-of-positions.md#testing-only-a-sparse-set-of-lengths) is
+
+~~~math
+         \liminf_{m\to\infty}\ \inf_{p,x}
+              \frac{\mathbb E|I(L)+B|}{m}\ge c .
+~~~
+
+An absolute $c>0$ working for every fixed $B$ is equivalent to uniform exponential growth of ordinary binary sums. The threshold for $m$ may depend on $B$. The [unconditional bound](notes/2026-12-20/the-sum-of-a-returning-list-and-a-set-of-positions.md#a-covering-problem-on-the-cycle-of-positions) gives a constant times $b^{-1/3}$ and also a bound depending on the order. The [generating function of successive misses](notes/2026-12-20/the-sum-of-a-returning-list-and-a-set-of-positions.md#the-generating-function-for-successive-misses) measures the waiting time until a random translate of $-B$ meets the list. Its normalized Abel limit after maximizing and taking the upper limit in the bit length is either zero or one. The [finite Tauberian comparison](notes/2026-12-20/the-sum-of-a-returning-list-and-a-set-of-positions.md#a-finite-tauberian-comparison-at-a-moving-index) bounds the deficit of the coefficient at $k$ by three times the deficit of the normalized series at $1-1/k$. Proving any strict saving from one remains open.
+
+If growth fails, [a short sample of one list](notes/2026-12-20/locating-both-lists-of-an-equal-sum-from-a-short-sample.md#localization-and-the-common-sum) predicts a set containing almost all entries on both sides on certain inputs. The [bound for missing translates](notes/2026-12-20/the-shifts-of-the-aligned-phases-at-the-factorial-crossing.md#an-explicit-cost-for-missing-translates) gives enough shifts preserving this set to compute the [limiting minimum coverage](notes/2026-12-20/the-sum-of-a-returning-list-and-a-set-of-positions.md#the-minimum-over-all-sets-of-shifts). Two further estimates give [a logarithmic gain for Salem lifts](notes/2026-12-20/a-logarithmic-gain-from-the-doubled-phase-at-a-salem-unit.md) and [a bound for multiple prescribed repetitions](notes/2026-12-20/merging-same-side-slots-and-testing-the-multiplicities-modulo-an-integer.md#the-sharper-rate-at-a-fraction-of-the-crossing) in the coefficient test below.
+
 **One coefficient from repeated indices in equal sums.** Let $p$ be an $n$-bit prime, let $x$ have order at least $n$, and put $m=\lfloor n/2\rfloor$. Count pairs of ordered lists of $j$ indices in $[0,m)$ with equal sums of the corresponding powers modulo $p$, allowing repetitions. Write $A_j$ for this count and $B_j$ for the count with the first two indices on the left equal. Put
 
 ~~~math
