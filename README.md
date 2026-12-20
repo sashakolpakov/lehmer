@@ -6,6 +6,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 **One majority test.** Take an $m$-bit prime $p$ and $x$ of order at least $m$ modulo $p$. On the cycle of $m$ positions choose $\lceil m/(9n^2)\rceil$ independent uniform windows of length $9n^2$. In each window draw two independent uniform positions, one on each side. Condition on the two sums of powers of $x$ agreeing modulo $p$. Now draw $n$ independent uniform points. The [majority assertion](notes/2026-12-20/poisson-deviations-for-the-covered-fraction-of-a-return.md#a-tauberian-converse-and-one-majority-test) asks whether at least half the outcomes have a point in the union. Uniform exponential growth of the number of binary subset sums is equivalent to this assertion for arbitrarily large $n$, for every sufficiently large $m$ depending on $n$ and all eligible inputs. If growth fails, the limiting worst miss probability is $e^{-2/3}>1/2$.
 
+The [bound at every bit length](notes/2026-12-20/the-polynomial-for-a-large-probability-of-missing-the-windows.md#a-polynomial-at-the-same-prime) proves the majority assertion for all sufficiently large $n$ and $m\ge9n^2$ whenever either
+
+~~~math
+       \mathop{\mathrm{ord}}_p x\le c mn
+                  \qquad\text{or}\qquad
+       \ln m\le c n^{1/3}\ln n
+~~~
+
+for an absolute $c>0$. Any failure requires a nontorsion algebraic unit reducing to $x$, of degree $d$ and log Mahler measure $H$ with $H+d/m\ll1/n$. The proof uses [translations on one side of a cut](notes/2026-12-20/translating-a-character-on-one-side-of-an-interval.md#a-translation-estimate-at-one-cut). Approaching the worst limit also forces [a rank bound](notes/2026-12-20/the-rank-of-the-aligned-powers-at-the-sharp-miss-probability.md#a-necessary-condition-at-the-original-prime) on the powers at almost all aligned positions.
+
+A [random choice of translations](notes/2026-12-20/a-quadratic-bound-for-translations-from-a-random-mask.md#the-bound-on-consecutive-returns) gives a [bound for every prime and every number of pairs](notes/2026-12-20/a-logarithm-free-bound-for-consecutive-returns-at-every-prime.md#a-bound-at-all-radii). In particular the first pair coincides with conditional probability at least a constant times $(\ln\ln m/\ln m)^3$. Two related results give [a test by counting colourings of returns](notes/2026-12-20/colouring-returns-of-noncancelling-pairs-in-windows.md#a-prescribed-growing-number-of-colours) and [a common real recurrence in the interior of character words](notes/2026-12-20/decoding-binary-rank-at-the-cancellation-transition.md#an-interior-recurrence-at-every-bounded-multiple-of-reciprocal-log-measure).
+
 **A sharp constant for the covered fraction.** Use the same return equation with $\lceil m/b\rceil$ windows of any integer length $b\ge4$. Let $c_b$ be the lower limit as the bit length grows of the least expected covered fraction over eligible primes and multipliers. The [first-hit estimate](notes/2026-12-20/the-first-hit-and-the-cost-of-cancelled-pairs-in-windows.md#the-leading-lower-bound) proves $`\sqrt b\,c_b\ge2-o(1)`$. The [converse](notes/2026-12-20/the-sharp-covering-threshold-for-one-pair-per-window.md#the-two-alternatives) proves that failure of uniform growth would force $`\sqrt b\,c_b\to2`$. A fixed improvement on **any unbounded sequence of lengths** would therefore suffice.
 
 The [Abel sum](notes/2026-12-20/an-abel-sum-and-a-tauberian-bound-for-cancellations-in-windows.md#one-series-of-finite-counts) uses one prime and one multiplier for all lengths. Write $C_b$ for the conditional probability that the two positions in the first window agree. For $0<t<1$ put
@@ -17,6 +29,8 @@ The [Abel sum](notes/2026-12-20/an-abel-sum-and-a-tauberian-bound-for-cancellati
 ~~~
 
 As $t$ decreases to zero this tends to infinity under uniform growth and to $2$ under failure. The [finite Tauberian estimate](notes/2026-12-20/an-abel-sum-and-a-tauberian-bound-for-cancellations-in-windows.md#a-finite-tauberian-estimate) bounds the mean error in $C_b/\sqrt t$ on whole intervals of lengths in terms of the excess above the geometric sum of the minima. Excluding that near equality remains open.
+
+The [inverse estimate at a single prime](notes/2026-12-20/recovering-the-measure-from-the-abel-sum-at-the-original-prime.md#the-two-directions) recovers $H$ at the scale $\sqrt t$ from two values of the sum inside the infimum. For a lift with $H\le1/2$ and $d\ln(3m)=o(mt)$, that sum tends to two exactly when $H/\sqrt t\to1$. In this case one recovers all cancellation probabilities up to any fixed multiple of $1/t$.
 
 The [generating function for repeated misses](notes/2026-12-20/poisson-deviations-for-the-covered-fraction-of-a-return.md#two-sharp-tests-for-binary-growth) gives a second test. At $z=1$ the function is the expected waiting time for a uniform point to hit the union. Divided by $\sqrt b$, its limiting worst value is either zero under growth or $1/2$ under failure. A [comparison across dyadic sizes](notes/2026-12-20/sorting-a-returning-list-of-windows-at-its-middle-start.md#the-two-bounds) also improves the variance bound below by a logarithmic factor on at least one size in each sufficiently long run.
 
