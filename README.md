@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Disjoint equal sums at the first factorial crossing.** Let $D_h$ be the probability that two uniformly chosen disjoint $h$-sets of positions give the same sum of powers in the prime cycle. Let $q$ be the first positive $h$ with $(2h)^{2h}D_h\ge(2h)!$. If uniform exponential growth fails, there is a sequence with $q\to\infty$ and $q/n\to0$ on which, for every fixed $C>0$,
+
+~~~math
+ \Pr\!\left(\text{at least one of the first or last }
+       \lfloor Cn/(2q)\rfloor\text{ positions is used}
+             \mid\text{equal sums at size }q\right)\longrightarrow0 .
+~~~
+
+Without conditioning, this probability tends to $1-e^{-2C}$. The [proof for the exact integer](notes/2026-12-20/the-escape-of-disjoint-equal-sums-at-the-first-and-last-positions.md#one-finite-test) compares a coefficient of a product of linear factors to an exponential weight. The conclusion [survives arbitrary deletion](notes/2026-12-20/the-escape-of-disjoint-equal-sums-at-the-first-and-last-positions.md#uniform-control-after-arbitrary-deletions) of $o(n)$ sites, measuring from the first and last retained positions. Proving a uniform positive lower bound on this conditional probability for some fixed $C$ at sufficiently early crossings would establish the gap.
+
 **A one-step test in the prime field.** At an $n$-bit prime let $S$ be the distinct subset sums of the first $n$ powers of $x$, starting with one. Assume the order is at least $n$, $|S|^{68}\le2^n$ and $|S+S|\le B|S|$. From each $a\in S$ keep whichever of $xa,xa+1$ belong to $S$. If $D_i$ denotes the fraction of vertices with $i$ outgoing edges, then for every fixed $B$ and some $\gamma_B>0$,
 
 ~~~math
@@ -14,6 +24,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 The [exact gap criterion](notes/2026-12-20/the-last-binary-step-that-can-return.md#a-criterion-using-just-the-vertices-of-outdegree-zero) asks for a positive lower bound on $D_0$ independent of $B$. For each fixed $B$ it suffices to have the bound for all eligible inputs at an unbounded sequence of bit lengths. That uniform bound is open.
 
 The [pointwise overlap theorem](notes/2026-12-20/pointwise-binary-overlaps-by-replacing-the-last-block.md#the-relative-estimate) uses replacements of the final block at many scales. For a fixed unit in its range, the probability that some binary continuation of length $m$ returns to the set is $e^{-mH}(1+O_\beta(((m+1)/n)^\delta))$, where $H$ is the log Mahler measure. The [triangular rounding proof](notes/2026-12-20/a-larger-determinant-range-for-triangular-rounding.md) includes an integer certificate. The [weighted generating function](notes/2026-12-20/the-last-binary-step-that-can-return.md#a-pointwise-abelian-limit-on-the-prime-graphs) and all fixed derivatives now converge without averaging over bit lengths.
+
+Further restrictions on graphs with few vertices of outdegree zero concern [the singular values of the adjacency powers](notes/2026-12-20/the-singular-values-of-several-binary-steps.md), [the relative entropy of the uniform law on distinct sums](notes/2026-12-20/the-entropy-cost-of-giving-every-binary-sum-equal-mass.md) and [the same binary word at roots of unity times the multiplier](notes/2026-12-20/simultaneous-steps-at-all-roots-of-unity-of-one-order.md).
 
 Related arguments give a [Poisson kernel from multiplicative characters](notes/2026-12-20/which-characters-detect-ordinary-binary-orbits-at-one-index.md#isolating-ordinary-powers-at-a-fixed-unit), a [count of components with many distinct powers](notes/2026-12-20/how-often-a-large-component-has-many-distinct-rational-powers.md#the-finite-test) and [bounds for integral Euler exponents after any cutoff](notes/2026-12-20/integral-euler-exponents-at-every-divisibility-level.md#a-uniform-saving-at-small-log-measure).
 
