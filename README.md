@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A single integer comparison for disjoint lists.** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and $m=\lfloor n/2\rfloor$. Let $A_j$ count pairs of ordered lists of $j$ positions in $[0,m)$ whose sums of powers of $x$ agree modulo $p$. Repetitions are allowed. Let $D_j$ count pairs with no position in common and set $A_0=1$. Compute
+
+~~~math
+    q=\min\{j\ge1:(2j)^{2j}A_j\ge(2j)!\,m^{2j}\},
+       \qquad h=\left\lceil m q^2 A_{q-1}/A_q\right\rceil .
+~~~
+
+Uniform exponential growth is [equivalent to the following inequality](notes/2026-12-20/the-second-order-cost-of-disjoint-lists-at-one-integer.md#a-test-using-integer-counts) whenever $q\le\delta m$, for some absolute $\delta>0$ and every sufficiently large eligible input.
+
+~~~math
+             (m+2h)^m D_h^2\le m^m A_h^2 .
+~~~
+
+**This inequality remains open.** It asks for $-\ln(D_h/A_h)\ge h-h^2/m+O(h^3/m^2)$. If growth fails, some sequence has $q=o(m)$, $h\sim q^2/m$ and $-\ln(D_h/A_h)\le h-(5/4-o(1))h^2/m$. The [Tauberian step](notes/2026-12-20/the-second-order-cost-of-disjoint-lists-at-one-integer.md#a-coefficient-formula-with-an-error-below-the-correction) retains the factorial weights when restoring common entries and recovers one exact length by concatenating shorter intervals. There are [lower bounds at the same length](notes/2026-12-20/the-second-order-cost-of-disjoint-lists-at-one-integer.md#bounds-in-the-direction-of-the-proposed-inequality).
+
+The [first removal formula](notes/2026-12-20/removing-common-pairs-at-the-square-of-the-factorial-crossing.md#a-formula-using-only-unrestricted-counts) describes the cost over a longer interval of lengths. On the selected sequence, [one overlap mean determines the entire subcritical Gaussian law](notes/2026-12-20/one-overlap-mean-and-the-subcritical-gaussian-law.md#statement-at-a-prime). That law holds when one real conjugate carries asymptotically all the log measure. Separately, [a finite translation of the character torus](notes/2026-12-20/finite-translations-and-log-free-overlap-on-a-nearly-complete-grid.md#a-grid-with-no-bound-on-its-denominator) removes a logarithmic loss in the overlap bound for nearly complete rotating grids of conjugates of unbounded size.
+
 **Equal sums with no shared index.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. Set $m=\lfloor n/2\rfloor$. Take two independent uniform lists of $h$ indices in $[0,m)$, allowing repetitions, and condition on equality of their sums of powers of $x$. Let $L$ be the number of distinct indices in both lists. Uniform exponential growth of ordinary subset sums is [equivalent to the bound](notes/2026-12-20/how-rare-are-disjoint-lists-in-an-equal-sum.md#a-test-on-the-entire-sparse-range)
 
 ~~~math
