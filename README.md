@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A finite walk on the positions.** Use independent fair signs to read the binary subset sum on powers from $1$ through $x^{\lfloor n/2048\rfloor}$ at an $n$-bit prime. Let $U$ be the conditional mean of the first sign given this sum and $R=\mathbb E U^2$. The squared correlations $(\mathbb E U X_i)^2$ specify the [step probabilities](notes/2026-12-20/an-abel-walk-on-the-positions-of-two-lists-with-the-same-sum.md#a-finite-question) on the cycle of $n$ positions.
+
+Choose a uniform pair of ordered lists of $j=\lceil nR/8\rceil$ positions whose sums of powers are equal. Starting from a random slot of the first list, walk for a geometric number of steps of mean $1/(1-t)$. Let $B(t)$ be the expected mass of the least likely half of the positions, ranked separately for each list. With $u=j/n$ the [matched-pair estimate](notes/2026-12-20/an-abel-walk-on-the-positions-of-two-lists-with-the-same-sum.md#inserting-one-matching-pair) gives
+
+~~~math
+         B(t)\ge\frac1{4u}
+             \left(\frac{u^2}{128}-(1-t)-t^{\lfloor\sqrt n\rfloor}\right)_+ .
+~~~
+
+Writing $g$ for the larger of $n/\mathop{\mathrm{ord}}_p(x)$ and $(\ln\ln n/\ln n)^3$, the [bound in terms of order and bit length](notes/2026-12-20/an-abel-walk-on-the-positions-of-two-lists-with-the-same-sum.md#a-bound-in-terms-of-the-order-and-bit-length-alone) gives $B(1-c_1g^2)\ge c_2g$ with absolute positive constants.
+
+Uniform exponential growth is equivalent to $B(t)\ge c>0$ for **one fixed** $0\le t<1$ at all sufficiently large eligible inputs. Equivalently the [stopping time can be uniform on one fixed finite interval](notes/2026-12-20/an-abel-walk-on-the-positions-of-two-lists-with-the-same-sum.md#abel-and-finite-time) starting at one. The uniform bound remains open. At prime bit lengths the limit for each input as $t\uparrow1$ tends to one half with the bit length. Under failure of growth, taking the bit length to infinity first gives zero for the minimum at every fixed parameter.
+
+**A single Abel average of the binary predictions.** Write $R_i$ for the mean square prediction of sign $i$ from the full $n$-position sum. On long reductions with vanishing log measure the [endpoint theorem](notes/2026-12-20/one-abel-average-of-the-information-at-each-binary-position.md#a-statistic-of-ordinary-subsets) gives two converses. The rational sum $\sum_{i=0}^{\lfloor n/2\rfloor}(1-R_0)^iR_i$ tends to one half exactly when a single contracting root carries asymptotically all the log measure. It tends to one exactly when every moving arc of length equal to the log measure carries vanishing relative weight. The respective limits of $R_{\lfloor t/R_0\rfloor}/R_0$ are $e^{-t}$ and one, uniformly on bounded time intervals.
+
+The proof uses [polynomial translation for biased signs](notes/2026-12-20/polynomial-translation-with-weakly-biased-signs.md) and [predictions at arbitrary positions](notes/2026-12-20/predicting-signs-at-arbitrary-positions-in-a-long-binary-sum.md). These also give [mixed curvature of ordinary counts](notes/2026-12-20/ordinary-counts-along-powers-at-arbitrary-depth.md#smooth-differences-and-mixed-curvature) and the [cubic variation of an entire row of conditional correlations](notes/2026-12-20/the-variation-of-all-conditional-correlations-in-one-binary-word.md#a-sharp-averaged-value). With independent erasures, the [three-count comparison](notes/2026-12-20/three-subset-counts-after-independent-erasures.md#the-two-estimates) recovers the retention probability in the leading term.
+
+Two other restrictions concern [mass on the unit circle with several growing roots](notes/2026-12-20/weighted-mass-on-the-unit-circle-with-several-growing-roots.md#the-estimate) and [the Shannon entropy cost of a bilateral character](notes/2026-12-20/a-shannon-entropy-bound-for-bilateral-characters.md#the-bounds) when every root is off the circle.
+
 **Three neighbouring subset counts.** For an odd $n$-bit prime and $x$ of order at least $n$, take $m=\lfloor n/2048\rfloor$. Sample a uniform subset of $x,x^2,\ldots,x^m$. Write $Y$ for its sum and $B(v)$ for the number of subsets giving residue $v$. The [three-count theorem](notes/2026-12-20/three-neighbouring-counts-of-ordinary-subsets.md#the-inequality-on-a-prime-cycle) reduces the problem to proving, for some fixed $\epsilon>0$,
 
 ~~~math
