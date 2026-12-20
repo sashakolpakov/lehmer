@@ -4,9 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
-**Counting subsets on one fixed list.** Put $g_i=(x^i,1)$ in the product of the prime field and the integers. At the first disjoint crossing $q$ defined below, take a list of $2\lfloor3q/2\rfloor$ positions, allowing repetitions, with two signings that both sum to zero. Sample the list and signings jointly and uniformly. Using the first signing, let $B$ count subsets of slots summing to zero and $A_i$ count those summing to $g_i$.
+**A numerical test on one list.** At the first disjoint crossing $q$ defined below, take an ordered list of $2\lfloor3q/2\rfloor$ positions, allowing repetitions. Give the list probability proportional to $B^2$, where $B$ counts signings with zero sum of $g_i=(x^i,1)$ in the product of the prime field and the integers. For any successful signing, count subsets of slots with signed sum $g_i$ and call the count $A_i$. The corresponding count for zero is $B$.
 
-If uniform exponential growth fails, the [fixed-length theorem](notes/2026-12-20/a-fixed-list-and-the-subsets-that-represent-a-single-power.md#integer-counts-on-a-single-list) forces a sequence on which a typical list has $A_i/B$ close to one on **between half and three quarters** of the positions, up to vanishing errors. On almost all remaining positions the ratio is close to zero. For a sum or difference of two random powers the predicted ratio is the product of the two indicators $2A_i>B$. A uniform upper bound of $0.49$ on the expected fraction satisfying $100|A_i-B|\le B$ in the stated range would prove the gap. This bound is open.
+If uniform exponential growth fails, there must be inputs with $q\to\infty$, $q/n\to0$ satisfying the [same-list entropy identity](notes/2026-12-20/the-zero-count-and-the-fraction-of-represented-powers-on-the-same-list.md#one-numerical-prediction)
+
+~~~math
+     \mathbb E\left|\frac{\ln B}{2q}
+       -(2\ln2-1)\frac{\#\{i:2A_i>B\}}{n}\right|\longrightarrow0 .
+~~~
+
+On these inputs the [fixed-length theorem](notes/2026-12-20/a-fixed-list-and-the-subsets-that-represent-a-single-power.md#integer-counts-on-a-single-list) puts the fraction between **one half and three quarters** up to vanishing errors with probability tending to one. Almost every ratio $A_i/B$ is close to zero or one. For a sum or difference of two random powers the corresponding ratio approaches the product of the two indicators $2A_i>B$. A uniform positive lower bound on the displayed expectation when $q$ is large and $q/n$ is small would prove the gap. This bound is open.
 
 **Two signing counts on the same list.** Put $g_i=(x^i,1)$ in the product of the prime field and the integers. Count the ways to assign signs on an ordered list of these vectors to reach $g_i+g_j$ and $g_i-g_j$. Square each count and normalize over lists with the [same finite weights](notes/2026-12-20/equal-mean-returns-and-two-local-visit-counts.md#a-finite-experiment-with-equal-marginals) at parameter one half. For the resulting distributions $P,Q$, let $\rho=\sum_w\sqrt{P_wQ_w}$ and let $V$ be their total variation distance. Always $V+\rho\ge1$.
 
