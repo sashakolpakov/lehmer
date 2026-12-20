@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian bound at every prime.** Let $T(W)$ count balanced zero signings of the powers on a set $W$ of positions, and let $q$ be the first factorial crossing defined below. For a uniform $k$-set put $a=k/n$ and $G_j(z)=\mathbb E[T^j z^{\min W}]/\mathbb E[T^j]$. There are absolute constants $\delta,C>0$ such that for every sufficiently large eligible prime, $j=1,2$, every even $2q\le k\le\delta n$ and $1\le A\le1/a$,
+
+~~~math
+       0\le G_j(0)/a-A G_j(1-Aa)\le C/A .
+~~~
+
+The [finite proof](notes/2026-12-20/one-abel-value-and-the-first-position-at-every-prime.md#a-single-evaluation) bounds the probability that two specified positions occur together. In particular $G_j(1-a)$ stays bounded away from zero exactly when $G_j(0)/a$ does.
+
+If uniform exponential growth fails, at **exactly $k=4q$** there are inputs with $a\to0$ on which $G_1(1-a)\to1/3$ and $G_2(1-a)\to0$. The [moving-width proof](notes/2026-12-20/recovering-the-end-gaps-at-a-moving-integer-crossing.md#one-signing-and-two-signings) gives a [test with four integer counts](notes/2026-12-20/recovering-the-end-gaps-at-a-moving-integer-crossing.md#a-test-with-four-integer-counts). Sample a successful signing uniformly. It suffices to prove that requiring position zero to be used preserves a fixed positive fraction of the mean number of valid signings on the sampled set, in the range specified there. This lower bound remains open. The [second moment proof](notes/2026-12-20/two-signings-at-twice-the-first-factorial-crossing.md#one-finite-statistic) shows that $\mathbb E T^2/(\mathbb E T)^2$ must diverge along these inputs even though its log is $o(q)$.
+
+At size $q$ the [multiplicative spectrum of sums of fixed size](notes/2026-12-20/concentration-of-the-multiplicative-spectrum-of-a-fixed-size-sum.md#the-finite-statistic) concentrates at angles $o(q/n)$ in probability on a sequence forced by failure. The second moment of the chord length on the scale $2q/n$ still approaches $1/2$ in mean over nearby widths.
+
 **Disjoint equal sums at the first factorial crossing.** Let $D_h$ be the probability that two uniformly chosen disjoint $h$-sets of positions give the same sum of powers in the prime cycle. Let $q$ be the first positive $h$ with $(2h)^{2h}D_h\ge(2h)!$. If uniform exponential growth fails, there is a sequence with $q\to\infty$ and $q/n\to0$ on which, for every fixed $C>0$,
 
 ~~~math
