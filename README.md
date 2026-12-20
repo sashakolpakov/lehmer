@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One variance at a prescribed mean.** At an $n$-bit prime let $q$ be the first positive $h$ where the probability of equal sums for disjoint $h$-sets of positions is at least $(2h)!/(2h)^{2h}$. In a second experiment let $A_h$ count pairs of ordered lists of $h$ positions with equal sums of the powers, allowing repetitions. Put
+
+~~~math
+      P(t)=\sum_{0\le 2h\le n}\frac{A_h}{(h!)^2}(t/2)^{2h},
+                \qquad tP'(t)=qP(t),\qquad t>0.
+~~~
+
+Give $L=2h$ probability proportional to the corresponding summand, so $\mathbb E L=q$. If uniform growth fails, there are inputs with $q/n\to0$ and $t\sim 2q/n$ on which $\mathrm{Var}(L)/q\to\infty$. Thus a universal $O(q)$ variance bound at this one argument for sufficiently sparse crossings would prove the gap. That upper bound is open. The [proof at the prescribed mean](notes/2026-12-20/the-length-variance-at-a-prescribed-mean-on-the-prime-cycle.md#the-finite-test) uses correlations at many offsets and controls the rounding of the target and the cutoff of the generating function.
+
+The [Tauberian estimate at an even mean](notes/2026-12-20/conditioning-a-balanced-return-at-its-mean-length.md#the-statement) gives explicit coefficient and fixed-length variance bounds for the full series. A [three-coefficient inequality](notes/2026-12-20/three-coefficients-control-every-imbalance-of-a-return.md#return-coefficients) controls all bounded sums of visit labels, with [exact limiting rates for the quarter weights](notes/2026-12-20/three-coefficients-control-every-imbalance-of-a-return.md#what-the-three-coefficients-would-have-to-equal). For distinct positions the [number of possible sign changes inside each quarter](notes/2026-12-20/how-many-sign-changes-fit-inside-one-quarter.md#the-law-and-the-conclusion) gives a further constraint on the imbalance event below.
+
 **A sharp threshold for the two end quarters.** At an $n$-bit prime, use the first $n$ powers of a multiplier of order at least $n$. Let $T(W)$ count balanced zero signings of the positions in $W$, and take $k=4q$ with $q$ the first factorial crossing below. Write $X,Y$ for the numbers of selected sites in the first and last $\lfloor n/4\rfloor$ positions. Give each $k$-set weight
 
 ~~~math
