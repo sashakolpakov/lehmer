@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One test on three ordinary subsets.** Choose $j$ available positions uniformly without replacement from $[0,n)$ and keep each with probability $1/2$. Make three independent choices and condition on the three sums of powers being equal. Mark one uniformly random available position in each choice. The [integer inequality for triples](notes/2026-12-20/a-pointwise-ratio-for-random-subsets-of-available-positions.md#a-test-with-integer-counts) asks whether, for some fixed $\delta>0$ at $j=\lceil\delta n\rceil$, the chance that **all three marks are unused exceeds $8/27$** at every sufficiently large eligible input. This is equivalent to uniform exponential growth and remains open.
+
+For $T_j$ the probability of the three sums agreeing, the conditional chance is $T_{j-1}/(8T_j)$. On the long reductions that would arise under failure, let $S$ be the natural log of the number of distinct sums of all subsets. At **every** $j/S\to\lambda>0$ the [pointwise limit](notes/2026-12-20/a-pointwise-ratio-for-random-subsets-of-available-positions.md#pointwise-recovery-at-all-real-orders) is
+
+~~~math
+          \frac{T_j}{T_{j-1}}\longrightarrow
+                   \min(1,\max(1/2,3\lambda/4))^3 .
+~~~
+
+The first failure of the test would occur at $j\sim S$. The proof recovers an individual ratio at every real moment order above one from binomial averages. For lists with a fixed number of summands and no thinning, [local log convexity](notes/2026-12-20/local-log-convexity-for-every-real-moment-of-the-list-sum.md) rules out isolated exceptional lengths.
+
 **A first crossing for ordinary subsets.** At an $n$-bit prime with $\mathop{\mathrm{ord}}_p(x)\ge n$, let $k$ be the first size for which at most $8^k$ targets contain the sums of at least $2^{-k}\binom nk$ of the $k$-subsets of the first $n$ powers. Uniform exponential growth is equivalent to a uniform positive lower bound on $k/n$. The [all-prime estimate and crossing formula](notes/2026-12-20/the-largest-mass-of-a-set-of-targets-for-a-sum-of-powers.md#a-first-crossing-using-only-ordinary-subsets) give
 
 ~~~math
