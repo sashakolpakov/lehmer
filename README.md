@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A one-step test in the prime field.** At an $n$-bit prime let $S$ be the distinct subset sums of the first $n$ powers of $x$, starting with one. Assume the order is at least $n$, $|S|^{68}\le2^n$ and $|S+S|\le B|S|$. From each $a\in S$ keep whichever of $xa,xa+1$ belong to $S$. If $D_i$ denotes the fraction of vertices with $i$ outgoing edges, then for every fixed $B$ and some $\gamma_B>0$,
+
+~~~math
+       D_0=1-|S|^{-1/n}+O_B(n^{-\gamma_B}),
+       \qquad D_1=O_B(n^{-\gamma_B}).
+~~~
+
+The [exact gap criterion](notes/2026-12-20/the-last-binary-step-that-can-return.md#a-criterion-using-just-the-vertices-of-outdegree-zero) asks for a positive lower bound on $D_0$ independent of $B$. For each fixed $B$ it suffices to have the bound for all eligible inputs at an unbounded sequence of bit lengths. That uniform bound is open.
+
+The [pointwise overlap theorem](notes/2026-12-20/pointwise-binary-overlaps-by-replacing-the-last-block.md#the-relative-estimate) uses replacements of the final block at many scales. For a fixed unit in its range, the probability that some binary continuation of length $m$ returns to the set is $e^{-mH}(1+O_\beta(((m+1)/n)^\delta))$, where $H$ is the log Mahler measure. The [triangular rounding proof](notes/2026-12-20/a-larger-determinant-range-for-triangular-rounding.md) includes an integer certificate. The [weighted generating function](notes/2026-12-20/the-last-binary-step-that-can-return.md#a-pointwise-abelian-limit-on-the-prime-graphs) and all fixed derivatives now converge without averaging over bit lengths.
+
+Related arguments give a [Poisson kernel from multiplicative characters](notes/2026-12-20/which-characters-detect-ordinary-binary-orbits-at-one-index.md#isolating-ordinary-powers-at-a-fixed-unit), a [count of components with many distinct powers](notes/2026-12-20/how-often-a-large-component-has-many-distinct-rational-powers.md#the-finite-test) and [bounds for integral Euler exponents after any cutoff](notes/2026-12-20/integral-euler-exponents-at-every-divisibility-level.md#a-uniform-saving-at-small-log-measure).
+
 **A Tauberian comparison at the same bit length.** Let $b_k$ be the least normalized log number of ordinary subset sums, over all $k$-bit primes and all multipliers of order at least $k$, capped at a sufficiently small fixed $u>0$. For the [Abelian overlap limit](notes/2026-12-20/an-abelian-limit-with-a-smaller-power-of-the-doubling-constant.md#the-limit-and-its-logarithmic-size) put $D_k=F^{(k)}(1)/k!$ and $\widehat h_k=\ln(1+D_k/D_{k+1})$. Then
 
 ~~~math
