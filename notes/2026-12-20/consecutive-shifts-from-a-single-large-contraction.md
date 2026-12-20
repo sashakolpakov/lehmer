@@ -1,0 +1,213 @@
+# Consecutive shifts from a single large contraction
+
+A single contracting conjugate carrying a fixed share of the log Mahler measure gives a full interval of shifts on a bounded stride. The stride can be removed by taking a bounded power of the unit. The number and sizes of the remaining conjugates are unrestricted.
+
+## Consequence for ordered equal sums
+
+Write $e(u)=\exp(2\pi\mathrm i u)$ and use turns on the circle $\mathbb T$. Let $\beta$ run through nontorsion algebraic units of degree $d$, with log Mahler measure $H\to0$. For the set $S$ of contracting conjugates put
+
+~~~math
+       h_z=-\ln|z|,\qquad H=\sum_{z\in S}h_z,\qquad
+       h_*=\max_{z\in S}h_z\ge cH,\qquad R=\lfloor 1/c\rfloor
+~~~
+
+for a fixed $0<c\le1$. The sum formula uses the unit norm. Take widths $N$, primes $p$ and roots $x$ of the minimal polynomial modulo $p$ with
+
+~~~math
+         M=NH\to\infty,\qquad d\ln(3N)=o(M),\qquad
+                       (M-\ln p)_+=o(M).
+~~~
+
+Take $2j$ independent uniform indices in $[0,N)$, $j$ on each side. Let $\mathcal R_j$ be equality of the two sums of powers of $x$ modulo $p$. Define $M_j=\Pr(\mathcal R_j)$ and the first crossing for these lists **with repetitions** by
+
+~~~math
+                  q=\min\{j\ge1:(2j)^{2j}M_j\ge(2j)!\}.
+~~~
+
+Use $j/q\to\theta$ for fixed $0<\theta<1$. Choose any fixed $k\ge2$ distinct slots $I_1,\ldots,I_k$ on the two lists, with either side allowed for each.
+
+**Theorem.** There is a deterministic stride $1\le s\le R$, possibly varying with the input, such that for every fixed $C>0$,
+
+~~~math
+  \boxed{\displaystyle
+      \sup_{\substack{1\le h\le C N/q\\s\mid h}}
+       \left|N^{k-1}\Pr\left(I_a=I_1+(a-1)h\ (2\le a\le k)
+                              \mid\mathcal R_j\right)
+                     -\theta^{1-k}\right|\longrightarrow0 .}       \tag{1}
+~~~
+
+The indices in (1) are ordinary integers. The same stride works for every fixed $k$ and every allocation of the slots. In particular if $c>1/2$ all shifts in this interval work.
+
+Moreover one can select an exponent $1\le r\le R$ from the contracting conjugates alone so that (1) holds at **every** shift in the interval for the input with unit $\beta^r$ and multiplier $x^r$. Use its own crossing and assume the displayed width and prime conditions for that unit. For example all the powers are available at the same prime if $\ln p\ge RNH$, as holds eventually at an $N$-bit prime. The exponent is independent of $\theta$.
+
+The [general shifted phase theorem](the-shifts-of-the-aligned-phases-at-the-factorial-crossing.md#the-modular-window-and-the-joint-law) produces many offsets without the hypothesis on $`h_*`$. Its [argument for a single real contracting conjugate](the-shifts-of-the-aligned-phases-at-the-factorial-crossing.md#producing-many-offsets) gives a full interval in that special case. Here we locate the possible periods by evaluating a Blaschke product inside the disk.
+
+## Small rotations of the Blaschke product
+
+Let $B$ be the finite Blaschke product with simple zeros $S$ and $B(0)=\gamma=e^{-H}$. Use the boundary $L^2$ norm with Haar probability. For any $\epsilon\to0$ put
+
+~~~math
+       G=\left\{\omega\in\mathbb T:
+          \|B(e(\omega)\,\cdot)-B\|_2\le\epsilon\sqrt H\right\}.
+~~~
+
+We claim there is a stride $1\le s\le R$ such that
+
+~~~math
+             \sup_{\omega\in G}\|s\omega\|_{\mathbb T}=o(H).       \tag{2}
+~~~
+
+Here the norm on turns is distance to the nearest integer.
+
+First suppose $\omega$ satisfies the defining bound with any fixed multiple of $\epsilon$. For every $z\in S$ with $`h_z\ge h_*/2`$, evaluation at $z$ by Cauchy–Schwarz on Taylor coefficients gives
+
+~~~math
+       |B(e(\omega)z)|\le
+            \frac{o(\sqrt H)}{\sqrt{1-|z|^2}}=o(1).
+~~~
+
+Consequently some $w\in S$ satisfies $|w-e(\omega)z|=o(H)$, uniformly in the allowed rotations and zeros. To see this, let $u=e(\omega)z$ and $\rho_w=|u-w|/|1-\bar w u|$. Then
+
+~~~math
+       \prod_{w\in S}\rho_w=|B(u)|,\qquad
+       \sum_{w\in S}(1-\rho_w^2)
+       =\sum_{w\in S}\frac{(1-|u|^2)(1-|w|^2)}{|1-\bar w u|^2}
+       \ll \frac{H}{h_z}\ll_c1 .
+~~~
+
+If all $\rho_w$ were bounded away from zero then $-\ln\rho_w\ll 1-\rho_w^2$, contradicting the product estimate. Thus $\min_w\rho_w=o(1)$. For a minimizing $w$ use $|1-\bar w u|\le1-|u|^2+|u-w|$ to obtain the asserted distance.
+
+Choose now $z$ with $`h_z=h_*`$. For any $\omega\in G$ the same conclusion applies to $j\omega$ for $0\le j\le R$, by the triangle inequality and rotation invariance. All $R+1$ points $e(j\omega)z$ are within $o(H)$ of roots of depth $`h_*+o(H)`$. There are at most $R$ such roots since $(R+1)c>1$. Some two must use the same root. Hence every $\omega\in G$ is within $o(H)$ of
+
+~~~math
+             F_R=\{a/b\bmod1:1\le b\le R,\ a\in\mathbb Z\}.
+~~~
+
+This conclusion also holds for any fixed multiple of the tolerance.
+
+To obtain a common stride, take the subset $E\subseteq F_R$ of nearest points for all $\omega\in G$. The subgroup generated by $E$ is contained in $F_R$ for all sufficiently late inputs. Indeed along any contrary subsequence we can fix $E$ and a fixed integer combination of its members outside $F_R$. The corresponding combination of rotations differs from that point by $o(H)$ and still satisfies the norm bound with a fixed multiple of the tolerance. This contradicts finiteness of $F_R$. A finite subgroup of the circle is cyclic, so its order $s$ is at most $R$ by considering a generator. This proves (2).
+
+## Choosing a power with stride one
+
+For a finite contracting set $S$ as above and $R\ge2$, put
+
+~~~math
+        D(S)=
+           \min_{\rho\in F_R\setminus\{0\}}
+             \max_{\substack{z\in S\\ h_z\ge h_*/2}}
+                     \min_{w\in S}\frac{|e(\rho)z-w|}{H}.
+~~~
+
+If $D(S)$ is bounded below by a positive constant, (2) holds with $s=1$. Indeed any rotation in $G$ within $o(H)$ of a nonzero $\rho\in F_R$ would give $D(S)=o(1)$ by the evaluation estimate for all the indicated zeros.
+
+Let $S_r$ consist of the distinct $`r`$th powers of the elements of $S$. These are the contracting conjugates of $\beta^r$. With $e_r=[\mathbb Q(\beta):\mathbb Q(\beta^r)]$, each has $e_r$ preimages, so
+
+~~~math
+          H_r=\sum_{z\in S_r}h_z=rH/e_r,\qquad
+          H\le H_r\le rH,\qquad h_{*,r}=r h_*\ge c H_r ,
+~~~
+
+where $H_r$ is the log Mahler measure of $\beta^r$. Here $e_r\le r$ by the power equation. For $R=1$ take $r=1$. For $R\ge2$ choose an $r$ maximizing $D(S_r)$ over $1\le r\le R$, with each $D$ calculated using its own total depth. We prove
+
+~~~math
+                  \liminf\ \max_{1\le r\le R}D(S_r)>0 .             \tag{3}
+~~~
+
+Otherwise pass to a subsequence on which each of these numbers tends to zero. Order the roots with $`h_z\ge h_*/2`$ by decreasing depth. There are at most $2/c$ of them. Pass to a further subsequence fixing their number and the limits of their depth ratios $`h_z/h_*`$. Let $J$ be the nonempty set of labels with limiting ratio one. Then $|J|\le R$.
+
+For each $1\le r\le R$, group the labels $j\in J$ into classes by $|z_j^r-z_l^r|=o(H)$. We may assume all these distances divided by $H$ have limits in $[0,\infty]$. Let $n_r$ be the number of classes. For each $r$ fix along the subsequence a minimizing rotation $\rho_r$ for $D(S_r)$, of order $q_r\ge2$. It acts as a permutation of the classes. Indeed each $e(\rho_r)z_j^r$ is within $o(H)$ of another $`r`$th power, whose original label must again have depth ratio tending to one. After a further subsequence the matching labels can all be fixed. The induced map is well defined and injective because a rotation preserves distances.
+
+Every orbit of this permutation has length $q_r$. Iteration rotates a representative up to $o(H)$, and no nonidentity power of this rotation moves a point of modulus tending to one by $o(H)$. Raising to the $`q_r`$th power merges each such orbit. Consequently
+
+~~~math
+            q_r\le n_r,\qquad n_{r q_r}\le n_r/q_r
+                                   \quad\text{if }r q_r\le R .
+~~~
+
+Start at $r=1$, with $r n_r\le R$. The rule $r\mapsto r q_r$ preserves this inequality and strictly increases $r$. This contradicts $r\le R$ and proves (3). The argument includes exact coincidences of conjugate powers.
+
+## From missing translates to all the shifts
+
+Let $z_i(\xi)=e(\xi x^i/p)$, $V=N^{-1}\sum_{i<N}z_i$ and $\omega_0=V/|V|$ when $V\ne0$, with value one otherwise. We use either of the following laws of $\xi$.
+
+* the uniform law conditioned on $|V|\ge\theta$,
+* the law $\nu_j$ with density $|V|^{2j}/M_j$ relative to uniform.
+
+We have $2q\sim M$ and $|V|\to\theta$ in probability by the [tail and return estimates (2), (10)–(11)](the-phases-at-a-fraction-of-the-factorial-crossing.md#the-return-probabilities-and-the-crossing). We prove the joint law
+
+~~~math
+   \frac1N\sum_{i\lt N}
+        \delta_{(\bar\omega_0 z_i,\ldots,\bar\omega_0 z_{i+(k-1)h})}
+       \ \longrightarrow\quad
+       \theta\delta_{(1,\ldots,1)}
+                   +(1-\theta)\,\mathrm{Haar}_{(\mathbb S^1)^k}        \tag{4}
+~~~
+
+where the entries use the progression $i,i+h,\ldots,i+(k-1)h$. For each fixed continuous test function the maximum absolute error over the shifts in (1) tends to zero in probability. The shifts past the endpoint use the same powers. One may omit the last $(k-1)h=o(N)$ indices.
+
+Here are the details. On a further subsequence of every subsequence the [common set construction (6)–(7)](the-shifts-of-the-aligned-phases-at-the-factorial-crossing.md#a-common-set-of-aligned-sites) gives a random $A\subseteq[0,N)$ with
+
+~~~math
+        |A|=\theta N+o_{\Pr}(N),\qquad
+        \sum_{i\in A}|z_i-\omega_0|^2=o_{\Pr}(N),\qquad
+        \sum_{\ell\ge1} b_\ell^2|A\mathbin{\triangle}(A+\ell)|
+                                      =o_{\Pr}(NH).
+~~~
+
+Here $b=\Pi e_0$ is the projection onto the span of the contracting modes as in that proof, using just stride one. The [projection identity](../2026-12-19/a-grid-piece-from-a-large-fourth-moment.md#from-the-projection-to-additive-energy) gives its generating function $1-\gamma B$. Define a measure of total mass $|A|/N$ on turns by
+
+~~~math
+             d\mu_A(\omega)=\frac1N
+                    \left|\sum_{i\in A}e(i\omega)\right|^2d\omega .
+~~~
+
+Applying Parseval twice yields
+
+~~~math
+ \int_{\mathbb T}\|B(e(\omega)\,\cdot)-B\|_2^2\,d\mu_A(\omega)
+      =\frac{1}{\gamma^2 N}\sum_{\ell\ge1}
+                      b_\ell^2 |A\mathbin{\triangle}(A+\ell)|
+      =o_{\Pr}(H).
+~~~
+
+Choose a deterministic $\epsilon\to0$ sufficiently slowly that $\mu_A(\mathbb T\setminus G)=o_{\Pr}(1)$. The same choice works for both laws. By (2), $|e(h\omega)-1|=o(1)$ uniformly on $G$ for $s\mid h$ and $0\le h\le C'/H$ with any fixed $C'$. Thus
+
+~~~math
+       \max_{\substack{0\le h\le C'/H\\s\mid h}}
+            \frac{|A\mathbin{\triangle}(A+h)|}{N}
+       =\max_{\substack{0\le h\le C'/H\\s\mid h}}
+             \int |e(h\omega)-1|^2\,d\mu_A(\omega)
+       =o_{\Pr}(1).                                                  \tag{5}
+~~~
+
+For any fixed nonzero integer polynomial $F$ we have $F(x^h)\ne0\bmod p$ eventually throughout $1\le h\le C'/H$. To verify this, the degrees of $\beta^h$ tend uniformly to infinity over all $h\ge1$. Indeed the relative norm $u$ of $\beta$ down to $\mathbb Q(\beta^h)$ satisfies $u^h=(\beta^h)^{e_h}$, so is a nontorsion unit. Its log Mahler measure is at most $H$ by applying subadditivity to the positive parts of the embedding logs in each norm product, then removing any repeated embeddings. Bounded degrees of $\beta^h$ would give bounded degrees of $u$, impossible since only finitely many monic polynomials of bounded degree have Mahler measure at most two by the coefficient bounds. A unit with measure one is torsion by the same finiteness argument applied to all its powers. Thus $F(\beta^h)\ne0$, and its absolute norm is at most
+
+~~~math
+                 \|F\|_1^d e^{h(\deg F)H}=\exp(o(M))\lt p
+~~~
+
+for the indicated $h$, where $`\|F\|_1`$ is the sum of the absolute coefficients. This proves the assertion.
+
+Now test (4) by any nontrivial character with exponents $f_0,\ldots,f_{k-1}$. Take $F(X)=\sum_a f_a X^a$. The part on $A$ contributes $\theta+o_{\Pr}(1)$ uniformly by (5) at the finitely many multiples of the shift and the alignment estimate. The part outside $A$ contributes $o_{\Pr}(1)$ uniformly by the [filter bound (8)](the-shifts-of-the-aligned-phases-at-the-factorial-crossing.md#filters-supported-on-shifts-preserving-the-set) with multiplier $F(x^h)$. Indeed (5) allows a deterministic tolerance tending to zero sufficiently slowly for every one of these shifts simultaneously. Trigonometric approximation proves (4). The argument also works for any frequency law with $|V|\to\theta$ in probability and density at most $\exp(\theta M+o(M))$ after restriction to events of probability tending to one, since these are the inputs to the common set and filter bounds.
+
+## Passing to the finite counts
+
+Let $\sigma_a=1$ for a slot on the first side and $-1$ for a slot on the second, with counts $k_+$ and $k_-$. Write
+
+~~~math
+      W_h=\frac1N\sum_{0\le i\lt N-(k-1)h}
+                         \prod_{a=1}^k z_{i+(a-1)h}^{\sigma_a}.
+~~~
+
+Orthogonality as in the [prescribed position calculation](the-shifts-of-the-aligned-phases-at-the-factorial-crossing.md#from-joint-phases-to-prescribed-positions) gives
+
+~~~math
+       N^{k-1}\Pr\left(I_a=I_1+(a-1)h\ (2\le a\le k)
+                              \mid\mathcal R_j\right)
+               =\mathbb E_{\nu_j}
+                        \frac{W_h}{V^{k_+}\bar V^{k_-}} .
+~~~
+
+The integrand converges to $\theta^{1-k}$ in probability by (4), uniformly over the indicated shifts. Its second absolute moment is at most $M_{j-k}/M_j=O_{k,\theta}(1)$ by the [adjacent ratio (11)](the-phases-at-a-fraction-of-the-factorial-crossing.md#the-return-probabilities-and-the-crossing). This proves (1) on the chosen subsequence. To pass back to the whole sequence, use the finitely many possible strides. For each fixed finite group of tests and accuracy, failure of every stride on a subsequence would contradict the further subsequence just proved. Increase the finite group of tests and the accuracy slowly, using integer cutoffs for $C,k$ and a countable dense family of continuous functions for (4). For the selected power the stride is always one by (3).
+
+This gives a test for a fixed positive share $c$. For instance, at $k=2$ and any fixed $\theta<1$, it would suffice to force even one offset with normalized conditional probability bounded strictly below $1/\theta$ in a fixed range $1\le h\le C N/q$ on all sufficiently sparse inputs, to exclude such a sequence of units at long prime reductions. No such upper estimate is proved here. The case $`h_*/H\to0`$ is also outside this argument.
