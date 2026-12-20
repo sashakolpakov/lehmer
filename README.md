@@ -4,6 +4,14 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Using every position.** Let $R_h$ be the probability that one assignment of signs makes all $h$ independently masked sums zero, with no zero signs allowed. On any list in an odd prime cycle, write $H_{h+1}$ for the Rényi entropy of the ordinary binary sum and $J_h$ for the mean Shannon entropy of the joint masked readings of one random binary word given the masks. For $h\to\infty$ and $hH_{h+1}=O(n)$ we obtain
+
+~~~math
+                  -\ln R_h=hH_{h+1}-J_h+o(n).
+~~~
+
+The [proof and finite error bounds](notes/2026-12-20/the-cost-of-a-common-signing-at-every-prime.md#a-probability-from-two-entropies) use an extra random row to turn zero readings into equal readings. For ordinary powers at every odd prime, [two lattice costs on the full interval](notes/2026-12-20/the-cost-of-a-common-signing-at-every-prime.md#the-prime-cycle-without-selecting-a-special-input) give the exponent also when the positions needing signs are specified by a typical subset of fixed positive density.
+
 **One signed word in many equations.** At an $n$-bit prime take the first $n$ powers of a multiplier of order at least $n$. In each of $h$ rows independently keep each position with probability one half. Uniform exponential growth is [equivalent to finding a fixed number of rows](notes/2026-12-20/the-number-of-random-equations-needed-to-separate-the-powers.md#a-criterion-at-every-prime) for which some choice of masks excludes every simultaneous signed return using at least half the positions. At every sufficiently large prime $O((\ln n/\ln\ln n)^3)$ rows suffice to make all binary sums distinct after deleting $o(n)$ positions with high probability. The fixed bound remains open.
 
 Let $N_k$ count the simultaneous returns with exactly $k$ nonzero signs. On the long inputs forced by failure of growth, let $S$ be the log ordinary binary count and take $h\to\infty$ with $hS/n\to c$. For $k/n\to\rho>0$ the [individual coefficient and its probability of being positive](notes/2026-12-20/the-number-of-random-equations-needed-to-separate-the-powers.md#exact-rates-when-the-single-sum-has-small-growth) satisfy
