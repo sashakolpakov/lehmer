@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Can the sum tell us that one term was fixed?** At an $n$-bit prime take $x$ of order at least $n$. Choose $k$ independent uniform exponents from $1-n,\ldots,n-1$ and sum the powers of $x$ modulo the prime. Compare with the same experiment with one exponent forced to be zero. Let $K$ be the first $k$ at which the best success probability in distinguishing the two experiments from the sum, with equal prior probabilities, is at most $3/4$. Cap $K$ at $n$.
+
+For the number $Y$ of distinct ordinary binary sums on the first $n$ powers, the [fixed-length comparison](notes/2026-12-20/the-first-drop-when-one-random-power-is-replaced-by-one.md#a-comparison-of-integer-counts) gives, at every eligible input,
+
+~~~math
+                  K\ll\ln Y\ll K\ln^2(en/K).
+~~~
+
+Thus the remaining theorem is $K\ge c n$ for some absolute $c>0$. This is a comparison of two integer counts on one cycle. The [independent-bit comparison](notes/2026-12-20/one-unit-translation-of-a-biased-binary-sum-around-the-middle.md#a-test-at-every-prime) gives another equivalent test with one distribution and its translate by one. Both uniform bounds are open.
+
 **Predicting one hidden sign.** At the first disjoint crossing $q$ below, sample an ordered list of $4q$ positions, with repetitions allowed, together with two valid signings, uniformly over all such triples. Each signing must have as many positive as negative signs and give signed sum zero modulo the prime. Hide one uniform slot of the first signing and independently flip each remaining sign with probability $t$. The observer sees the positions and the noisy first signing, with the hidden slot marked.
 
 If uniform growth fails, some sequence with $q\to\infty$ and $q/n\to0$ must have [minimum prediction error](notes/2026-12-20/the-hidden-sign-at-one-fifth-noise-and-twice-the-crossing.md#a-finite-test-with-integer-counts) tending to **zero at one sixth noise and one half at one fifth noise**. The transition is at the root of $-t\ln t-(1-t)\ln(1-t)=1/2$ below one half. A uniform advantage over guessing at one fifth would prove the gap. That advantage is open.
