@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One more phase at every prime.** Let $p$ be an $n$-bit prime, let $x$ have order at least $n$, and let $4096\le j\le\sqrt n$. Write $`S_j(a)=\sum_{i\lt j}\|ax^i/p\|`$ using distance to the nearest integer. Put
+
+~~~math
+    g_j(b)=\ln\frac{\sum_{a\bmod p}\exp(-bS_j(a))}
+                        {\sum_{a\bmod p}\exp(-bS_{j+1}(a))}.
+~~~
+
+At $b=2^{j/64}$, a [single measurement](notes/2026-12-20/a-degree-j-certificate-from-one-phase-ratio-with-exponentially-small-error.md#finite-certificate-and-exact-infimum) with $g_j(b)+2^{-j/128}<(\ln 2)/3$ forces a nontorsion unit of degree at most $j$ reducing to $x$, with log measure at most that corrected value. The infimum of the corrected measurements is exactly $h$. At $b=1$ the remaining question is whether [the next phase has positive mean distance from zero](notes/2026-12-20/the-optimal-rate-from-one-new-power-on-an-arbitrarily-short-prefix.md#a-fixed-weight-and-an-exact-limit) uniformly under weights $\exp(-S_j(a))$. The proved lower bound is of order $(\ln\ln j/\ln j)^3$.
+
+**One more power at a specified count.** For $k^7$-bit primes and $x$ of order at least $k^7$, let $B_j$ count sums of the first $j$ powers using digits from zero through $b=2^{k^5}$. Require injectivity on the first $k$ powers through cap $b^3$. Take the first $2k\le w\le k^2$ with $B_w\le(b+1)^k2^{(w-k)/2}$ and put $T=w/k$. At this [first crossing](notes/2026-12-20/one-block-at-the-first-crossing-of-an-ordinary-digit-count.md#the-finite-question), let $Q_j$ be the probability that two independent totals of $b$ fair binary words of length $j$ agree. For all sufficiently large $T$,
+
+~~~math
+     \frac1k\ln\frac{B_{w+k}}{B_w}\gg T^{-2},\qquad
+                    \ln\frac{Q_w}{Q_{w+1}}\gg T^{-1}.
+~~~
+
+A uniform positive lower bound for either expression is equivalent to the conjecture. The [single-power calculation](notes/2026-12-20/the-cost-of-a-single-new-power-in-a-prime-cycle.md#the-estimates) also works for exponential weights on the absolute values of the phases. It recovers the log measure of a unit at the same prime with error $O(1/\ln T)$.
+
+**Increments of the Abel threshold.** [Lower bounds from two overlapping windows](notes/2026-12-20/two-lower-bounds-for-each-increment-of-the-abel-threshold.md#consequences-for-the-prime-cycle-threshold) and [an upper bound by expanding minors](notes/2026-12-20/the-volume-gained-by-appending-a-short-block-of-powers.md#a-bound-for-every-block) show that $(\Theta(T+l)-\Theta(T))/l\to h$ whenever $T,l\to\infty$, even for arbitrarily slow growth of $l$. Every single increment is positive. If a subsequence of single increments tends to zero, all of them tend to zero. A [compressed shift](notes/2026-12-20/reading-folded-root-moments-from-a-compressed-shift.md#the-estimate-for-powers-of-the-compression) recovers the necessary large angular moments when the normalized log volume is small.
+
 **An exact Abel threshold.** For a nontorsion unit $\alpha$ of degree $d$, take the first $Td$ powers in power-basis coordinates. Let $Z_\alpha(Td)$ be the sum of absolute determinants over all choices of $d$ columns. A [rounded test on a prime cycle](notes/2026-12-20/the-exact-abel-threshold-at-a-fixed-number-of-positions-per-dimension.md#the-formula) has critical parameter
 
 ~~~math
