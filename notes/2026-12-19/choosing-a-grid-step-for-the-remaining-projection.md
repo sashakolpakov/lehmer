@@ -25,8 +25,8 @@ Let $H\to0$ be the total log mass. Take disjoint conjugation-invariant groups $Y
 
 ~~~math
  \boxed{\begin{aligned}
-        m'&=Dm\le H^{-1+c/2}, & \beta_{m'}(Y)&\le H^{c/2},\\
-        b_{jm'}&=o(H) &&\text{for every fixed integer }j\ge1 .
+        m'&=Dm\le H^{-1+c/2}, & \beta_{m'}(Y)&\le H^{c/2},
+        \\ b_{jm'}&=o(H) &&\text{for every fixed integer }j\ge1 .
  \end{aligned}}                                                       \tag{1}
 ~~~
 
@@ -114,7 +114,7 @@ Write $b^W=\Pi_W e_0$ for the projection from any conjugation-invariant $W\subse
 
 In particular if the rightmost fourth sum is $o(H^3)$ and $h(W)\asymp H$, then the normalized fourth moment of $W$ tends to zero, with no restriction on how $W$ was chosen.
 
-To see this, work on the complexified sequence space in Hardy coordinates. Write $U$ for multiplication by $B$. This is an isometry, and $\Pi=I-UU^*$ by the [projection identity](../2026-12-18/the-full-sparse-pressure-from-a-fourth-moment-of-the-contracting-modes.md#a-uniform-fourth-moment-for-weighted-projections). Let $T$ be the Toeplitz matrix with entries $b_{|i-j|}$, whose symbol is the density of $\nu$. We have
+To see this, work on the complexified sequence space in Hardy coordinates. Write $U$ for multiplication by $B$. This is an isometry, and $`\Pi=I-UU^*`$ by the [projection identity](../2026-12-18/the-full-sparse-pressure-from-a-fourth-moment-of-the-contracting-modes.md#a-uniform-fourth-moment-for-weighted-projections). Let $T$ be the Toeplitz matrix with entries $b_{|i-j|}$, whose symbol is the density of $\nu$. We have
 
 ~~~math
        T=(1+\gamma^2)I-\gamma(U+U^*),\qquad
@@ -130,7 +130,7 @@ Since $\Pi_W\preceq\Pi$, every finitely supported $f$ satisfies
        \le a_W\left(2\sum_{k\ge0}|b_k|^4\right)^{1/4}\|f\|_{8/7}^2 .
 ~~~
 
-For the last inequality extend $f$ by zero to the integer line and apply Young's convolution inequality from $\ell^4*\ell^{8/7}$ to $\ell^8$, followed by Hölder. By duality this bounds $\|b^W\|_8^2$ by the same coefficient of $\|f\|_{8/7}^2$. Now $\|b^W\|_4\le\|b^W\|_2^{1/3}\|b^W\|_8^{2/3}$ and $\|b^W\|_2^2=a_W$, proving (4).
+For the last inequality extend $f$ by zero to the integer line and apply Young's convolution inequality from $`\ell^4*\ell^{8/7}`$ to $\ell^8$, followed by Hölder. By duality this bounds $`\|b^W\|_8^2`$ by the same coefficient of $`\|f\|_{8/7}^2`$. Now $`\|b^W\|_4\le\|b^W\|_2^{1/3}\|b^W\|_8^{2/3}`$ and $`\|b^W\|_2^2=a_W`$, proving (4).
 
 ### Initial square sums are also inherited
 
@@ -152,8 +152,8 @@ Integrate at radius $r$ and use Parseval. Writing $\gamma_W=e^{-h(W)}$ gives
  \begin{aligned}
       \gamma_W^{-2}\sum_{k\ge1}r^{2k}|b_k^W|^2
            &\le a_W+a_{Z\setminus W}-a
-                     +\gamma^{-2}\sum_{k\ge1}r^{2k}|b_k|^2\\
-           &\le a_W a_{Z\setminus W}
+                     +\gamma^{-2}\sum_{k\ge1}r^{2k}|b_k|^2
+           \\ &\le a_W a_{Z\setminus W}
                  +\gamma^{-2}\left(o(H)+a r^{2R}\right)=o(H).
  \end{aligned}
 ~~~
@@ -207,7 +207,7 @@ At denominator $qm_0$ the angular error for the added roots is at most $2\pi/Q+q
 
 ### Removing the remaining concentrations
 
-Choose integers $K\to\infty$ slowly enough that the preceding bound still holds. From $Z_0$ remove a subset attaining $A_{m_0}(s_0)$ and its reflection, recompute the maximum on the remaining roots, and continue for $K$ steps. This costs at most $2\delta H$ in all. Call the residual set $Z'$. Its maximum is at most $H/K$, since each step removed at least that much. In particular $A_{m_0}(s_0)=o(H)$ for $Z'$.
+Choose integers $K\to\infty$ slowly enough that the preceding bound still holds. From $Z_0$ remove a subset attaining $A_{m_0}(s_0)$ and its reflection, recompute the maximum on the remaining roots, and continue for $K$ steps. This costs at most $2\delta H$ in all. Call the residual set $Z'$. Each step removed at least the final maximum, so $A_{m_0}(s_0)\le H/K=o(H)$ for $Z'$.
 
 We have $h(Z')\asymp H$ by the choice of $\delta$. Inequality (4) applies since $Z'\subseteq Z$. Now use (2) with $m_0$, $\sigma=H^{c_0/5}$ and $N=\lfloor H^{-c_0/2}\rfloor$. For each fixed $j$ the second term in the minimum is $o(H)$. Choosing $D$ as before gives $m'=Dm_0\le m H^{-c+c_0/2}$, $\beta_{m'}(Y')\le H^{c_0/2}$ and $b^{Z'}_{jm'}=o(H)$ for every fixed $j\ge1$. Apply (5) with $R=mH^{-c}$ and $R'=C m'$ for each fixed positive integer $C$. This proves the second alternative.
 
