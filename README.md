@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two counts at one fixed cap.** At an $n$-bit prime $p$ take $x$ of order at least $n$, let $A$ be the binary subset sums of the first $n$ powers, and let $A_I$ use a uniformly random $\lfloor n/2\rfloor$ of the positions. Put $R_I=|nA+nA_I|/|nA|$. The [sharp mean and a lower-tail criterion](notes/2026-12-20/the-mean-of-one-randomly-enlarged-digit-box.md#a-sharp-mean-and-a-lower-tail-criterion) give
+
+~~~math
+        \lim_{n\to\infty}\max_{p,x}
+                  \frac{\ln n}{n}\ln\mathbb E R_I=(\ln2-h)\ln(3/2),
+~~~
+
+where $h$ is the infimum of log Mahler measures of nontorsion algebraic units. To prove the gap it suffices to find $\delta,C>0$ such that at every eligible input for infinitely many bit lengths, at least a fraction $\exp(-C n/\ln n)$ of the masks satisfy $R_I\le(3/2)^{(\ln2-\delta)n/\ln n}$. This lower bound on the fraction is open.
+
+**One return probability.** After choosing $I$, pick a uniform distinct residue from $nA+nA_I$. Its probability of belonging to $nA$ is $\mathbb E(1/R_I)$. The [return probability criterion](notes/2026-12-20/the-mean-of-one-randomly-enlarged-digit-box.md#one-return-probability) asks for a lower bound of $(2/3)^{(\ln2-\delta)n/\ln n}$ with fixed $\delta>0$. The [proved saving](notes/2026-12-20/the-mean-of-one-randomly-enlarged-digit-box.md#a-positive-bound-at-every-sufficiently-large-input) is $c(\ln\ln n/\ln n)^{3/4}$.
+
+**A matching test on half the powers.** Use $b=\lfloor cn/\ln n\rfloor$ with $0<c<1/2$. Call a choice bad if some nonempty $Y\subseteq bA$ has $|Y+A_I|<2|Y|$. Uniform exponential growth is [equivalent to a lower bound on the fraction of bad choices](notes/2026-12-20/a-matching-test-on-a-balanced-half-of-the-powers.md#a-sufficient-inequality-with-an-exact-converse) of $\exp(-C n/\ln n)$ for some $c,C$, at every eligible input for infinitely many bit lengths. The lower bound remains open.
+
+**The Tauberian step.** Put $D=\ln p/\ln m$ at a near-maximal Abel average with $m\to\infty$ and $\ln m=o(n)$. For [a random split into two halves](notes/2026-12-20/sharp-expansion-on-random-blocks-down-to-ordinary-subset-sums.md#the-expansion-theorem), adding the second half to **every** nonempty subset of the first half's sums gives at least $2^{(1-o(1))D}$ times as many sums with probability tending to one. The proof uses [resampling the groups hit by a basis](notes/2026-12-20/resampling-one-basis-to-control-volumes-on-random-masks.md#a-coupling-by-changing-only-the-groups-hit-by-a-basis), [rounding the fractional digits](notes/2026-12-20/rounding-in-the-projected-torus-for-binary-expansion.md#rounding-a-point-using-at-most-d-fractional-digits) and [lattice counts at smaller radii](notes/2026-12-20/lattice-counts-for-weighted-projections-at-every-smaller-scale.md#shrinking-both-radii). It also gives [sharp single-step growth on the retained list](notes/2026-12-20/sharp-expansion-on-random-blocks-down-to-ordinary-subset-sums.md#sharp-individual-growth-and-the-abel-average-on-the-retained-list) above a subpower cutoff.
+
+Two related bounds give a [quantitative lower tail for the Fourier spectrum](notes/2026-12-20/entropy-from-a-subgaussian-bound-in-one-normal-direction.md#entropy-and-a-lower-tail-in-the-same-prime-cycle) and [exponential binary growth for shifts with a sufficiently low-degree rational representation](notes/2026-12-20/recovering-binary-blocks-from-a-rational-representation-of-a-shift.md#a-bound-for-consecutive-powers).
+
 **From one Abel average down to ordinary digits.** Let $A$ be the binary sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$, with $x$ of order at least $n$. Put $m\to\infty$, $\ln m=o(n)$ and $D=\ln p/\ln m$. If the Abel average of the log increments at $m$ is $(1+o(1))D$, then after omitting any $O(D)$ positions from the added list to form $A_I$, [every nonempty subset of every earlier sumset](notes/2026-12-20/from-one-abel-average-to-the-binary-level-by-integer-dilation.md#all-starting-sets-and-all-earlier-caps) satisfies
 
 ~~~math
