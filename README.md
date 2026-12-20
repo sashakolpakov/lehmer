@@ -4,6 +4,32 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How rare primes affect a single power test.** At a uniform $n$-bit prime $p$, let $L_n(y)$ be the log number of distinct subset sums of $1,y,\ldots,y^{n-1}$ divided by $n$. Take $q$ to be the first prime at least $\sqrt n$, and fix $0<a<b\le(\ln2)/68$. Count the multipliers
+
+~~~math
+       N_p=\#\{y:a\lt L_n(y)\lt b,\quad L_n(y^q)\lt a,\quad
+                              \mathop{\rm ord}_p(y^q)>p^{1/3}\}.
+~~~
+
+If even one nontorsion unit has log measure below $a$, then for **every fixed $C>0$**,
+
+~~~math
+                    \Pr(N_p>Cn)\gg_{a,b,C}1/n .
+~~~
+
+The [proof at finite bit lengths](notes/2026-12-20/a-transition-in-the-tail-at-the-square-root-exponent.md#the-finite-tail-and-the-second-moment) gives matching upper and lower bounds for the contribution $B_p$ of one fixed family of radicals. At $D=n/q$ and any fixed $c>0$,
+
+~~~math
+         \Pr\!\left(B_p>D\exp(c\ln2\,\ln n/\ln\ln n)\right)
+                      =n^{-\min(2c,1)+o(1)}.
+~~~
+
+The [distribution at fixed thresholds](notes/2026-12-20/the-mean-number-of-roots-along-a-radical-family.md#distribution-of-the-contribution-to-one-prescribed-power) captures the mean of $B_p/D$ but misses a positive contribution to its second moment. Proving $\Pr(N_p>Cn)=o(1/n)$ for one fixed $C$ along any unbounded sequence would prove the gap. The [full list of contributing polynomials](notes/2026-12-20/the-algebraic-list-at-one-prescribed-prime-power.md#the-list-and-the-bound) is known outside exponentially few primes. Its current upper bound is exponential in $D$.
+
+For larger prescribed $q$, [rounding the prime moments](notes/2026-12-20/the-integer-mean-at-one-prescribed-power.md#rounding-simultaneous-moments) recovers exact counts of Galois orbits. A [direct estimate at shorter widths](notes/2026-12-20/the-integer-mean-at-one-prescribed-power.md#the-same-exponent-directly-at-shorter-prime-widths) gives the sharp exponent $3/2$ for the norm of order $\lceil\ln(n/q)\rceil$ of one family's count when $q$ is the first prime at least $n\exp(-\sqrt{\ln n})$ and primes with $q\mid p-1$ are given zero count.
+
+**Ordinary overlaps in intervals of widths.** At every fixed nontorsion unit of log measure $H<\tfrac12\ln(49/48)$, the [relative overlap with the shift by m](notes/2026-12-20/ordinary-overlaps-averaged-over-width.md#the-overlap-law) converges in mean absolute error to $e^{-mH}$ over arbitrary intervals whose lengths tend to infinity. The [uniform degree bound at the original prime](notes/2026-12-20/ordinary-overlaps-averaged-over-width.md#letting-the-original-support-choose-the-power) now allows the weight $K^{-\lambda L_n(x)}$ for any fixed $\lambda>8$, where $K$ is the doubling constant of the binary sumset.
+
 **An Abelian limit and a converse at growing derivative orders.** Let $S$ be the distinct subset sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime $p$, $s=|S|$ and $K=|S+S|/s$. Use every $x$ of order at least $n$ with $s^{68}\le2^n$. For $0\le m\le n/4$, put
 
 ~~~math
