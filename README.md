@@ -4,6 +4,14 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A return test in one prime cycle.** Let $C_j$ be the probability that two independent uniform subsets of the first $j$ powers have the same sum, and $b$ the largest integer with $C_n^b\ge2^{-n}$. From any prefix $i$ with all subset sums distinct, look for a longer prefix satisfying
+
+~~~math
+       i\lt j\le\min(n,4^b i),\qquad C_j^n\ge C_i^n C_n^{j-i}.
+~~~
+
+The comparison always holds at $j=n$. The [open question](notes/2026-12-20/the-first-return-of-the-normalized-binary-collision-count.md#the-finite-question) is whether it holds within the stated range whenever $b$ is sufficiently large. This is equivalent to uniform exponential growth. An [Abel average over the number of additional positions](notes/2026-12-20/the-first-return-of-the-normalized-binary-collision-count.md#a-weighted-version) gives the same equivalence.
+
 **One test on three ordinary subsets.** Choose $j$ available positions uniformly without replacement from $[0,n)$ and keep each with probability $1/2$. Make three independent choices and condition on the three sums of powers being equal. Mark one uniformly random available position in each choice. The [integer inequality for triples](notes/2026-12-20/a-pointwise-ratio-for-random-subsets-of-available-positions.md#a-test-with-integer-counts) asks whether, for some fixed $\delta>0$ at $j=\lceil\delta n\rceil$, the chance that **all three marks are unused exceeds $8/27$** at every sufficiently large eligible input. This is equivalent to uniform exponential growth and remains open.
 
 For $T_j$ the probability of the three sums agreeing, the conditional chance is $T_{j-1}/(8T_j)$. There is now a [strict lower bound at every prime](notes/2026-12-20/a-lower-bound-for-the-marked-triple-from-the-individual-positions.md#a-strict-improvement-on-the-unconditioned-probability). Write $B_j$ for the conditional chance and $\delta=j/n$. For all sufficiently large $n$ and every $1\le j\le\delta_0 n$, with absolute $c,\delta_0>0$,
