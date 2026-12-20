@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An inequality using ordinary subsets alone.** Let $p$ be an odd $n$-bit prime and $x$ have order at least $n^2$. Write $C_j$ for the probability that two independent uniform subsets of the first $j$ powers of $x$ have the same sum modulo $p$. Uniform exponential growth for **all orders at least the bit length** is equivalent to finding an absolute $A$ such that
+
+~~~math
+           \sum_{j=1}^{\lfloor n\ln\ln n\rfloor}\ln(pC_j)\le A n^2
+~~~
+
+at every sufficiently large such input. For any sufficiently small positive lower bound $h$ on the log measures of nontorsion algebraic units through degree $\lfloor\ln p\rfloor$, the [infinite sum estimate](notes/2026-12-20/the-total-log-excess-of-ordinary-binary-collisions-in-a-prime-cycle.md#the-estimate) gives
+
+~~~math
+      \sum_{j\ge1}\ln(pC_j)
+                 \le\frac{(\ln p)^2}{2h}(1+C e^{-c/h}).
+~~~
+
+The [individual collision rates](notes/2026-12-20/the-binary-collision-rate-up-to-the-last-fraction-of-the-prime.md#a-finite-lower-bound-without-the-chosen-polynomial) are at least $h-O(\sqrt h e^{-\pi^2/(8h)})$ up to length $(1-\epsilon)(\ln p)/h$ for fixed $\epsilon>0$ and sufficiently small $h$. The factor $1/h$ in the sum estimate is still unbounded by this argument.
+
+Two other tests use only the prime cycle. One asks for a [positive bias in the number of matching bits](notes/2026-12-20/the-hamming-distance-of-two-agreeing-ordinary-subsets.md#a-purely-combinatorial-test) after conditioning on equal sums. The other asks for the [exclusion of one inverse pair of short orbits](notes/2026-12-20/multiplicative-energy-of-gaussian-lifts-at-one-prime.md#one-missing-inverse-pair-would-suffice). Both remain open.
+
 **A positive series and a Tauberian question.** For an $n$-bit prime $p$, a multiplier $x$ of order at least $n$, and a monic integer polynomial $Q$ of degree $d$ with unit constant term and $Q(x)=0\bmod p$, sum $e^{-\pi^2\sum_{l<j}y_l^2}$ over real solutions of the recurrence $Q(S)y=0$ whose initial vector belongs to $\mathbb Z^d+\mathbb Z(1,x,\ldots,x^{d-1})/p$. Denote this sum by $\Theta_j$. The [successive drops](notes/2026-12-20/a-single-real-recurrence-for-the-binary-collision-probability-at-a-prime.md#concavity-from-two-lattice-samples) satisfy
 
 ~~~math
@@ -30,6 +47,17 @@ The proof uses a [Gaussian comparison retaining all congruences](notes/2026-12-2
 ~~~
 
 The first estimate shows where uniformity is missing. It would suffice to prove $D''(1)\le C n D'(1)$ with an absolute $C$, even restricting to $d\le\lfloor\sqrt n\rfloor$. The [corrected comparison with an irreducible factor](notes/2026-12-20/where-the-mass-of-the-abel-series-lies-for-an-irreducible-recurrence.md#a-single-irreducible-factor-for-every-input-with-small-collision-rate) retains an additional theta term in (12). For small $a$ as above, the [actual collision probabilities](notes/2026-12-20/ordinary-collision-probabilities-on-both-sides-of-a-prime-reduction.md#a-uniform-comparison-for-all-masks) at the prime and at one algebraic unit agree to doubly exponentially small error per digit in their logarithms, simultaneously on every mask of the original powers.
+
+The [Abel transform of the actual subset counts](notes/2026-12-20/the-abel-transform-of-ordinary-binary-collisions-at-the-same-prime.md#two-series) can be compared directly with the Gaussian series at the same prime. Write $b=\ln p$ and $\zeta=\sum_{k\le n}k c_k/D'(1)$. For an irreducible recurrence with $H>0$ and $H,d/n,\zeta$ sufficiently small,
+
+~~~math
+       \sum_{j\ge1}\left|\ln(p C_j)-\ln\Theta_{d+j}\right|
+                       \ll \frac{b^2}{H}\big(\zeta+e^{-c/H}\big).
+~~~
+
+This estimate needs no lower bound for any other polynomial. In particular the sum of $\ln(pC_j)$ equals $D''(1)/2$ up to the displayed error.
+
+The [stride comparison](notes/2026-12-20/positive-density-of-strides-retaining-angular-energy.md#the-transfer-at-one-prime) shows that a positive proportion of strides in each sufficiently long interval retain a fixed fraction of the early mass, under the stated degree and conjugate assumptions. The [multiplicative energy bound](notes/2026-12-20/multiplicative-energy-of-gaussian-lifts-at-one-prime.md#weights-and-the-estimate) controls exceptional dilations of the individual Gaussian weights at each length.
 
 **A return test in one prime cycle.** Let $C_j$ be the probability that two independent uniform subsets of the first $j$ powers have the same sum, and $b$ the largest integer with $C_n^b\ge2^{-n}$. From any prefix $i$ with all subset sums distinct, look for a longer prefix satisfying
 
