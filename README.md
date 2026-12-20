@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two ordinary return counts.** At an $n$-bit prime $p$ take $x$ of order at least $n$, put $m=\lfloor n/2\rfloor$, and let $A_j$ count pairs of ordered lists of $j$ positions from $[0,m)$ with equal sums of powers of $x$ modulo $p$. Repetitions are allowed. Compute $K$ from $A_m$ alone.
+
+~~~math
+  K=\min\{k\ge1:16^m A_m^k\le m^{2mk}\}.
+~~~
+
+Uniform exponential growth of ordinary subset sums is [equivalent to the following comparison](notes/2026-12-20/a-dimension-bound-for-the-drop-between-consecutive-ordinary-returns.md#only-two-integers-are-needed) for all sufficiently large $K$ at sufficiently large inputs.
+
+~~~math
+           2^K A_{m+1}\le (2^K-1)m^2 A_m.
+~~~
+
+We prove this for $m\le2^K\exp(cK^{1/3}\ln K)$ with an absolute $c>0$. **Larger widths remain open.** The [Laplacian estimate](notes/2026-12-20/a-dimension-bound-for-the-drop-between-consecutive-ordinary-returns.md#a-laplacian-in-the-directions-of-the-power-columns) gives a relative drop of at least $(1-o(1))r/(2m)$, where $r$ is the degree of a polynomial obtained from the modular relations. If the comparison fails at arbitrarily large $K$, the corresponding degrees must lie between $\exp(cK^{1/3}\ln K)$ and $3m/2^K$.
+
+The [generating function for disjoint lists](notes/2026-12-20/calibrating-disjoint-returns-by-ordinary-walks-at-every-harmonic.md#two-finite-experiments) gives a second comparison at the same prime. A [counting argument using random shifts](notes/2026-12-20/recovering-a-frequency-from-translates-of-a-large-exponential-sum.md#weighted-estimates-and-the-size-of-a-dissociated-subset) identifies the first factorial crossing up to absolute factors with the largest number of positions having all binary sums distinct. The [pressure estimate for a real conjugate](notes/2026-12-20/the-quadratic-shift-of-the-pressure-transition-at-a-real-conjugate.md#the-estimates) resolves the quadratic shift of the two comparison functions. If Salem numbers approach one, [selected powers](notes/2026-12-20/the-quadratic-shift-of-the-pressure-transition-at-a-real-conjugate.md#a-selected-sequence-and-the-cost-to-every-fixed-order) force the coefficient $5/4$ in the disjoint-list test below. A [separate projection estimate](notes/2026-12-20/translating-only-some-sites-in-the-sparse-pressure.md#grids-missing-a-fixed-fraction-of-their-cells) also allows certain grids of conjugates missing half their cells.
+
 **A single integer comparison for disjoint lists.** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and $m=\lfloor n/2\rfloor$. Let $A_j$ count pairs of ordered lists of $j$ positions in $[0,m)$ whose sums of powers of $x$ agree modulo $p$. Repetitions are allowed. Let $D_j$ count pairs with no position in common and set $A_0=1$. Compute
 
 ~~~math
