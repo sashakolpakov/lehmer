@@ -4,6 +4,35 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One prescribed length.** At an odd $n$-bit prime take $x$ of order at least $n$ and set $c=10^{-5}$ and $k=\lfloor cn\rfloor$. Sample $k$ powers independently and uniformly from $1,x,\ldots,x^{n-1}$ and read their sum modulo the prime. Let $E$ be its total variation distance from the law with one slot forced to contribute $1$. With equal prior probabilities the best success probability for telling these laws apart is $(1+E)/2$.
+
+The [fixed-density inverse theorem](notes/2026-12-20/one-fixed-density-and-the-square-of-the-endpoint-distance.md#a-single-comparison-of-integer-counts) shows that along any sequence with $E\to0$ there is a nontorsion unit reducing to $x$, of degree $o(n)$, with log Mahler measure
+
+~~~math
+                         H\le(\pi+o(1))c E^2 .
+~~~
+
+Conversely, for units of degree $d$ with $H\to0$ and $d\ln(6n)=o(nH)$, [the full fixed-length experiment](notes/2026-12-20/the-forced-power-distance-at-any-fixed-positive-density.md#the-finite-experiment) satisfies $\pi c E^2\sim H$ at every such reduction. At lengths comparable to $nH$ the [two limiting profiles](notes/2026-12-20/two-limiting-profiles-for-the-forced-first-power.md#the-finite-count-and-the-limits) give different formulas under two hypotheses on the contracting conjugates.
+
+The remaining problem is a **uniform positive lower bound on $E$ at this one prescribed density**. By the [comparison of minima](notes/2026-12-20/one-fixed-density-and-the-square-of-the-endpoint-distance.md#what-the-minimum-measures) it would suffice to prove it at an unbounded sequence of bit lengths.
+
+Write $e_n$ for the minimum distance and $s_n$ for the minimum of $(\ln Y)/n$ over these inputs, where $Y$ counts distinct binary sums on the first $n$ powers. If uniform exponential growth fails, the [Abel estimate](notes/2026-12-20/one-fixed-density-and-the-square-of-the-endpoint-distance.md#an-abel-mean-and-the-individual-coefficients) and the bounds on individual coefficients give
+
+~~~math
+                    s_{2^j}\sim\pi c e_{2^j}^2
+       \qquad\text{outside a set of indices of finite harmonic sum}.
+~~~
+
+The same prime and multiplier can then approach both minima simultaneously. The [inverse bound at smaller lengths](notes/2026-12-20/one-fixed-density-and-the-square-of-the-endpoint-distance.md#uniform-extension-to-smaller-sample-sizes) also applies when the sampling fraction tends to zero.
+
+When the number of samples varies, let $R$ be the first length at which the distance drops to at most $1/2$, capped at $n$. For the ordinary binary support size $Y$ at these powers, [the endpoint bound](notes/2026-12-20/one-forced-endpoint-and-the-entropy-of-all-the-powers.md#a-test-using-only-the-original-list) and [the all-prime estimate](notes/2026-12-20/an-early-endpoint-drop-forces-a-small-unit-of-controlled-degree.md#a-lower-bound-at-every-prime) give
+
+~~~math
+       R\ll\ln Y\ll R\ln(en/R),\qquad
+       \frac Rn\gg\max\left\{\frac{\ln p}{\mathop{\rm ord}_p x},
+                           \left(\frac{\ln\ln n}{\ln n}\right)^3\right\}.
+~~~
+
 **Can the sum tell us that one term was fixed?** At an $n$-bit prime take $x$ of order at least $n$. Choose $k$ independent uniform exponents from $1-n,\ldots,n-1$ and sum the powers of $x$ modulo the prime. Compare with the same experiment with one exponent forced to be zero. Let $K$ be the first $k$ at which the best success probability in distinguishing the two experiments from the sum, with equal prior probabilities, is at most $3/4$. Cap $K$ at $n$.
 
 For the number $Y$ of distinct ordinary binary sums on the first $n$ powers, the [fixed-length comparison](notes/2026-12-20/the-first-drop-when-one-random-power-is-replaced-by-one.md#a-comparison-of-integer-counts) gives, at every eligible input,
