@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One exact size with every gap protected.** At an $n$-bit prime take a multiplier of order at least $n$. Let $b$ be the least integer such that the first $n$ powers have at most $2^b$ distinct binary sums. Round $b$ up to an even integer $l$. Choose an $l$-set of positions uniformly subject to every gap, including the wraparound gap, exceeding $\lfloor(1-\delta)n/l\rfloor$. Call it successful if it splits into halves of equal sum.
+
+If uniform growth fails, there is [one sequence of inputs](notes/2026-12-20/balanced-equal-sums-with-all-gaps-near-the-packing-limit.md#a-single-coefficient-in-the-prime-cycle) with $l\to\infty$ and $l=o(n)$ on which, for every fixed $0<\delta<1$,
+
+~~~math
+      \Pr(\text{successful})=e^{-o(l)},\qquad
+      \#\{\text{successful spaced sets}\}
+                         =\left((e\delta+o(1))\,n/l\right)^l .
+~~~
+
+All $l$ positions carry signs. Each set counts once. For example, an upper bound of $e^{-cl}$ for some absolute $c>0$ at every sufficiently sparse eligible input with $\delta=1/100$ would prove growth. This upper bound remains open.
+
+There is also a [distance test for a random signed set](notes/2026-12-20/correcting-a-random-signed-set-with-all-gaps-protected.md#a-distance-test). Fix just one balanced zero signing per successful set. At the same inputs, a random spaced set with independent fair signs comes within $o(l)$ coordinate changes of this family with probability tending to one. The corrected word still has exactly $l$ occupied sites and the full gap requirement.
+
+The proof [changes one colour of positions at a time](notes/2026-12-20/balanced-equal-sums-with-all-gaps-near-the-packing-limit.md#changing-one-colour-at-a-time) in a complex generating function, then [joins translated blocks](notes/2026-12-20/balanced-equal-sums-with-all-gaps-near-the-packing-limit.md#recovering-a-specified-even-size-by-translations) to recover exactly $l$ positions. It builds on [continuation for one power at each site](notes/2026-12-20/continuing-the-return-probability-through-a-complex-neighborhood.md#a-cosine-bound-on-a-complex-disk) and a [parity argument for neighbouring powers](notes/2026-12-20/choosing-one-of-two-neighbours-at-almost-every-position-of-a-spaced-sample.md#a-test-using-pairs-of-powers). For Salem numbers, a related [trace calculation](notes/2026-12-20/a-singular-law-for-neutral-traces-of-spaced-salem-relations.md#a-pair-of-traces-in-a-salem-field) gives a singular distribution at a different spacing.
+
 **Equal sums in nearly equally spaced samples.** At an $n$-bit prime take a multiplier of order at least $n$. Let $b$ be the least integer such that the first $n$ powers have at most $2^b$ different binary sums. Take a uniform $k=2b$ element set $K$ of positions with every circular gap greater than $\lfloor0.99 n/k\rfloor$. A subset is successful if it splits into halves of equal sum. If uniform growth fails, [there is a sequence](notes/2026-12-20/how-many-subsets-of-a-nearly-equally-spaced-sample-admit-equal-sums.md#a-finite-test-at-a-prime) with $b\to\infty$ and $b=o(n)$ on which for every fixed $\epsilon>0$,
 
 ~~~math
