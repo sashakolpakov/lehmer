@@ -15,6 +15,16 @@ For $T_j$ the probability of the three sums agreeing, the conditional chance is 
 
 Thus $T_j$ strictly decreases throughout this range. If $d$ is the dimension left by the minimizing relation lattice at threshold nine, the [bound without a logarithmic loss](notes/2026-12-20/the-dimension-cost-in-the-marked-triple-without-a-logarithmic-loss.md) gives $B_j\ge\min(1/3,1/8+c d/j)$. The estimate still allows the gain over $1/8$ to vanish when $d/j$ tends to zero.
 
+The threshold can be lowered. If $A$ is the set of all ordinary subset sums, the [finite entropy inequality](notes/2026-12-20/how-any-fixed-excess-of-unused-marks-forces-exponential-growth.md#the-finite-inequality) gives, for every size $j$,
+
+~~~math
+          B_j\ge1/8+\epsilon
+           \quad\Longrightarrow\quad |A|\ge\exp(2j\epsilon^2/9)
+                           \qquad(\epsilon>0).
+~~~
+
+Thus **any fixed positive excess over $1/8$ at one positive sampling density suffices**. The [converse](notes/2026-12-20/how-any-fixed-excess-of-unused-marks-forces-exponential-growth.md#a-converse-for-arbitrary-families-of-lists) also holds for arbitrary lists in abelian groups. For the powers, the remaining inputs have $d/n\to0$.
+
 On the long reductions that would arise under failure, let $S$ be the natural log of the number of distinct sums of all subsets. At **every** $j/S\to\lambda>0$ the [pointwise limit](notes/2026-12-20/a-pointwise-ratio-for-random-subsets-of-available-positions.md#pointwise-recovery-at-all-real-orders) is
 
 ~~~math
