@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian converse at the same scale.** Let $A$ be the ordinary subset sums of the first $n$ powers of a multiplier of order at least $n$ modulo an $n$-bit prime. Put $D=n/\ln b$ with $b\to\infty$ and $\ln b=o(n)$. If
+
+~~~math
+     \frac1D\sum_{j\ge1}\frac jb e^{-j/b}
+              \ln\frac{|(j+1)A|}{|jA|}\longrightarrow\ln2-h ,
+~~~
+
+then at $m=\lfloor ab\rfloor$ for each fixed $a>0$ the [minimum over all nonempty subsets](notes/2026-12-20/from-one-abel-average-of-whole-sets-to-every-subset-at-the-same-scale.md#a-converse-at-the-original-scale) satisfies
+
+~~~math
+          \frac{m}{D}\min_{\varnothing\ne Y\subseteq mA}
+                         \ln\frac{|Y+A|}{|Y|}\longrightarrow\ln2-h.
+~~~
+
+Here $h$ is the infimum of log Mahler measures of nontorsion units. The average uses only the sizes of whole sumsets. A [finite estimate](notes/2026-12-20/from-one-abel-average-of-whole-sets-to-every-subset-at-the-same-scale.md#a-quantitative-estimate-for-any-generating-list) compares the numbers of integer representatives at two radii and needs no monotonicity of the whole-set increments.
+
+**A fixed saving at one of four powers.** For an $n$-bit prime put $L=\ln n$ and $a=\lfloor L/4\rfloor$. At one of $x,x^a,x^{a^2},x^{a^3}$ the [normalized Abel average](notes/2026-12-20/four-powers-with-a-fixed-saving-and-the-threshold-for-fixed-exponents.md#four-evaluations-at-one-prime) is at most $3/4+o(1)$ simultaneously at every integer scale from $n/(2L)$ to $n$. We assign zero to multipliers of order below $n$. The same choice works for doubling and for finding a single step of slow growth. For any **fixed** list of exponents containing $1$ and ending at $k$, the [exact simultaneous maximum above the cutoff](notes/2026-12-20/four-powers-with-a-fixed-saving-and-the-threshold-for-fixed-exponents.md#the-exact-threshold-with-fixed-exponents) is governed by $1-kh/\ln2$, where $h$ is the infimum of log Mahler measures of nontorsion units. The growing exponents in the four evaluations leave the original gap open.
+
+**How many powers can come close.** Write $u(y)$ for one minus the largest normalized value across the three counts and scales at $y$. A [weighted bound over primes](notes/2026-12-20/a-weighted-bound-for-the-abel-averages-at-prime-powers.md#a-bound-at-the-same-prime) gives
+
+~~~math
+     \left(\frac{\ln L}{L}\right)^2
+      \sum_{\substack{L\ln L\le q\le 2L\ln L\\q\ {\rm prime}}}
+                       \frac1{u(x^q)}\ll u(x).
+~~~
+
+A [height bound at one multiplier](notes/2026-12-20/the-cost-of-a-matching-when-the-marked-height-is-small.md) gives stronger savings for two and three evaluations. A [positive semidefinite matrix](notes/2026-12-20/resultants-of-arbitrarily-many-matched-polynomials.md#the-simultaneous-bound) controls pairwise resultants on lists of arbitrary size. For roots of a fixed unit, the [transition from expansion to filling the group](notes/2026-12-20/the-matching-transition-for-roots-of-a-fixed-unit.md#two-regimes-at-every-reducing-prime) holds at every reducing prime away from the boundary. If $h=0$, any prescribed subset of a finite list of primes can be exactly the prime exponents where matching fails.
+
 **A strict saving for every prime.** For an $n$-bit prime and a multiplier of order at least $n$, let $A$ be the subset sums of its first $n$ powers starting with one. For an absolute $\gamma>0$ and all sufficiently large $n$, there is [a step with growth below two](notes/2026-12-20/a-strict-saving-before-the-matching-threshold.md) before
 
 ~~~math
