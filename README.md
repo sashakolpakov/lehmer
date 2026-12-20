@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**When independent sums start covering the field.** Let $S$ be the set of binary sums of the first $n$ powers of $x$ at an odd $n$-bit prime $p$, with $x$ of order at least $n$. Write $T=\ln p/\ln |S|$. For a nonzero scalar $y$ consider
+
+~~~math
+                 S^t\longrightarrow\mathbb F_p,\qquad
+                 (s_0,\ldots,s_{t-1})\longmapsto\sum_{j\lt t}y^j s_j .
+~~~
+
+As $T\to\infty$, for almost every $y$ this map is [injective below the threshold](notes/2026-12-20/independent-geometric-dilates-near-the-counting-limit.md#simultaneous-injectivity-with-varying-digit-ranges) and [onto above it](notes/2026-12-20/exact-coverage-just-above-the-counting-limit-for-geometric-dilates.md#the-transition), outside a window of width $o(T)$. Above the window every residue has between $p^{-o(1)}|S|^t/p$ and $p^{o(1)}|S|^t/p$ representations. The [collision calculation](notes/2026-12-20/mixing-ordinary-words-on-a-geometric-list-of-dilates.md#a-window-for-growing-or-bounded-thresholds) gives a narrower window for covering almost all residues.
+
+If growth fails, for **each fixed integer** $D\ge204$ there must be examples at every sufficiently large bit length where [the transition takes just one step](notes/2026-12-20/the-last-independent-dilate-at-a-small-unit.md#a-jump-of-one-slot-with-prescribed-cardinalities). For almost every $y$, any $D$ slots from a growing list of powers of $y$ give an injection. Any $D+1$ give every residue even with a prescribed number of ones near $n/2$ in each slot. The theorem also allows different powers of $x$ in the same test. Excluding this pattern for one such $D$ at infinitely many bit lengths would give $|S|>p^{1/(3(D+1)^2)}$ at every eligible input. That exclusion remains open.
+
 **One Tauberian test in prime cycles.** At an $n$-bit odd prime $p$ take $x$ of order at least $n$. Let $S$ be the set of ordinary binary sums on the first $n$ powers of $x$. Count choices of $p,x,y,t$ with $y\in\mathbb F_p$ and $1\le t\le n$ for which $S+yS+\cdots+y^{t-1}S$ has $|S|^t$ elements. At cutoff $K$ give each choice with $n\le K$ weight $2^{-4n^2}$, and let $w_t$ be the total at size $t$. Write $L_i=\sum_t w_t(t!)^i$. Each $2^{4K^2} L_i$ is an integer counting $i$ independent orderings of the slots with extra free bits.
 
 Let $j$ be the last index from $2$ through $K-1$ at which the maximizer of $w_t(t!)^j$ changes when $j$ increases by one, breaking ties toward larger sizes. Use $H_K=1$ if there is no change. The [single ratio test](notes/2026-12-20/a-bounded-ratio-of-three-counts-of-ordered-dilates.md#a-single-ratio-with-step-two) gives
