@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Equal sums with no shared index.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. Set $m=\lfloor n/2\rfloor$. Take two independent uniform lists of $h$ indices in $[0,m)$, allowing repetitions, and condition on equality of their sums of powers of $x$. Let $L$ be the number of distinct indices in both lists. Uniform exponential growth of ordinary subset sums is [equivalent to the bound](notes/2026-12-20/how-rare-are-disjoint-lists-in-an-equal-sum.md#a-test-on-the-entire-sparse-range)
+
+~~~math
+          \Pr(L=0)\le e^{-ch}\qquad(1\le h\le\delta m)
+~~~
+
+for absolute $c,\delta>0$ at every sufficiently large eligible input. A [graph version](notes/2026-12-20/forbidding-pairs-of-positions-at-a-return.md#a-graph-that-can-depend-on-the-multiplier) allows a different set of forbidden pairs for each input. Both tests remain open.
+
+If growth fails, some sequence has $S=o(n)$, where $S$ is the log number of ordinary sums, and the [least mean overlap fraction](notes/2026-12-20/the-least-overlap-and-the-upper-tail-for-two-lists-with-equal-sums.md#the-extremum-and-the-distribution-forced-by-failure) occurs at $h\sim S/4$. With $\mu=h^2/m$, the [lower tail including zero](notes/2026-12-20/how-rare-are-disjoint-lists-in-an-equal-sum.md#recovering-the-mass-at-zero) and the upper tail there have the Poisson rates on scale $\mu$. The [colouring moments](notes/2026-12-20/moments-of-the-number-of-colourings-of-an-equal-sum.md#typical-counts-and-rare-counts) explain why the second moment can grow exponentially even when the mean grows subexponentially. For sequences with a real reciprocal pair accounting for asymptotically all the log measure, a [two-dimensional integral](notes/2026-12-20/the-two-end-profiles-when-one-real-conjugate-carries-the-measure.md#all-bounded-balanced-sums-at-an-exact-time) determines the limiting relative counts at every bounded balanced shift above the crossing.
+
 **Two colours for an equal sum.** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and $m=\lfloor n/2\rfloor$. Choose uniformly two ordered lists of $h$ positions from $[0,m)$ conditional on equal sums of the corresponding powers of $x$, allowing repetitions. Colour the slots red or blue and let $`T_*`$ count the colourings for which the two red sums agree. Write $A(m,h)$ for the number of equal-sum pairs. [Uniform exponential growth is equivalent](notes/2026-12-20/two-colours-for-an-equal-sum-and-doubling-the-interval.md#an-equivalent-question-without-a-crossing) to $`\mathbb E T_*\ge e^{ch}`$ for an absolute $c>0$ and every $h\ge1$ at all sufficiently large inputs. The same equivalence holds if the red lengths must also agree. The [unconditional bounds](notes/2026-12-20/two-colours-for-an-equal-sum-and-doubling-the-interval.md#counting-the-colourings) are
 
 ~~~math
