@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian comparison at the same bit length.** Let $b_k$ be the least normalized log number of ordinary subset sums, over all $k$-bit primes and all multipliers of order at least $k$, capped at a sufficiently small fixed $u>0$. For the [Abelian overlap limit](notes/2026-12-20/an-abelian-limit-with-a-smaller-power-of-the-doubling-constant.md#the-limit-and-its-logarithmic-size) put $D_k=F^{(k)}(1)/k!$ and $\widehat h_k=\ln(1+D_k/D_{k+1})$. Then
+
+~~~math
+             \sum_{k=3}^N\frac1k
+                \left|\ln\frac{\widehat h_k}{b_k}\right|
+                  \ll_u (1+\ln\ln N)^2 .
+~~~
+
+The [same estimate](notes/2026-12-20/the-boundary-derivatives-and-the-worst-ordinary-prime-at-the-same-width.md#the-comparison) holds after discarding the lowest fraction $1/k$ of primes at each width, or replacing $b_k$ by the minimum positive log Mahler measure through degree $k$ capped at $u$. It controls relative error even if these rates tend to zero. A positive uniform lower bound remains open.
+
 **Sampling the slow multiplicative classes with one prime divisor.** Take $p$ uniform among the $n$-bit primes, $q$ the first prime at least $2^{n/1024}$, and $0<a\le1/1000$. Call $x$ slow when its order is at least $n$ and the first $n$ powers have fewer than $e^{an}$ distinct subset sums. Join two slow multipliers when some nonzero signed powers with absolute exponents at most $n^8$ agree. Write $C_p$ for the number of components. Then
 
 ~~~math
