@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One translation in one prime field.** At an $n$-bit prime take $x$ of order at least $n$. Let $\mu$ be the law of the sum of $n^8$ independent ordinary binary sums on $1,x,\ldots,x^{n-1}$. Put $w=\sum_y\mu(y)^2$ and
+
+~~~math
+        E=\frac{n^8}{2w}\sum_{y\bmod p}
+                               (\mu(y)-\mu(y-x^n))^2 .
+~~~
+
+Keep just $w\ge e^{-n/5}$. The [minimum of the translation cost](notes/2026-12-20/one-edge-at-every-multiplier-with-a-frequent-return.md#the-limiting-minimum-at-a-single-bit-length) over these inputs tends to $e^{2h}-1$, where $h$ is the infimum of log Mahler measures of nontorsion units. A fixed positive lower bound at arbitrarily large bit lengths would prove the gap. This remains open. The [finite comparison](notes/2026-12-20/one-edge-at-every-multiplier-with-a-frequent-return.md#a-test-in-one-prime-field) holds at every qualifying multiplier.
+
+The [weighted average of the same cost](notes/2026-12-20/one-copy-of-the-next-power-and-the-variance-of-the-last-phase.md#one-translation) with weights $w^2$ has the same limit when the order exceeds $n^3$, without the cutoff on $w$. Its proof gives a [Gaussian limit for the phase of the next power](notes/2026-12-20/a-gaussian-law-for-the-next-power-in-a-prime-cycle.md#which-spectrum-is-being-sampled). There is also a [finite bound on the rank of short frequency rows](notes/2026-12-20/the-rank-of-short-frequency-rows-on-any-list-of-residues.md#a-finite-inequality) in terms of binary entropy on any list.
+
+**Two consecutive probabilities.** Draw two independent polynomials with $n$ coefficients each. Draw each coefficient independently as the number of heads in $2n^8$ fair tosses minus $n^8$. Let $q_n$ be the probability that both polynomials are nonzero and share a root outside the closed unit disk. Then [the ordinary ratio](notes/2026-12-20/the-mahler-infimum-from-two-consecutive-common-root-probabilities.md#the-random-polynomial) $q_{n+1}/q_n$ tends to $e^{-2h}$. For the fixed three-value coefficient law below, [the binomial ratio limit](notes/2026-12-20/the-full-exponent-for-opposite-roots-of-a-random-polynomial.md#paying-for-all-possible-roots) now holds even without marking the degree.
+
 **One random polynomial and a consecutive ratio.** Draw $2n$ independent coefficients, each zero with probability $1/2$ and each of $1,-1$ with probability $1/4$. Write $P(T)=F(T^2)+T G(T^2)$. Let $u_n$ be the probability that both parts are nonzero and $P$ has roots $z,-z$ with $|z|>1$. [Uniform exponential growth is equivalent](notes/2026-12-20/opposite-roots-of-one-random-polynomial-and-a-consecutive-ratio.md#a-limit-from-finite-rational-numbers) to $u_n\le e^{-cn}$ for some $c>0$ at infinitely many $n$. The [version with a prescribed number of nonzero terms](notes/2026-12-20/opposite-roots-at-an-exact-number-of-random-positions.md#the-experiment) also works if the signs are chosen after seeing the exponents. Its proof uses a [count of balanced signings at an exact size](notes/2026-12-20/balanced-signs-at-exact-size-in-simultaneous-small-quotients.md#a-statement-for-arbitrary-labels).
 
 Require in addition that some such $z^2$ has degree at most $\lfloor n^{1/3}\rfloor$, giving probabilities $a_n$. Set $a_0=1$ and $B_m=2^{-m}\sum_{j=0}^m\binom mj a_j$. The [limit of the consecutive ratios](notes/2026-12-20/opposite-roots-of-one-random-polynomial-and-a-consecutive-ratio.md#recovering-an-adjacent-ratio) exists. The remaining question is whether $\lim_m B_{m+1}/B_m<1$. Each $B_m$ is a finite rational number.
