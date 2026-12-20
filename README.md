@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two consecutive sizes of disjoint subsets.** Take the first $n$ powers of a multiplier of order at least $n$ at an $n$-bit prime. Write $D_h$ for the fraction of disjoint pairs of $h$-element subsets with equal sums. Let $l$ be the first $h$ with $4^hD_h\ge1$, or infinity if absent. We have [a lower bound at every prime](notes/2026-12-20/the-first-size-at-which-disjoint-equal-sums-beat-four-to-the-minus-size.md#a-test-using-two-consecutive-integers) of $l\gg n(\ln\ln n/\ln n)^3$. It suffices to prove $2D_{l+1}\le D_l$ whenever $l\le\delta n$, for one absolute $\delta>0$ and all sufficiently large eligible inputs. This implication remains open.
+
+If uniform exponential growth fails, some sequence with log subset count $S=o(n)$ must have $l\sim S/\ln4$ and $D_{l+1}/D_l\to1$. More generally, [a Tauberian argument with Krawtchouk polynomials](notes/2026-12-20/a-tauberian-ratio-for-consecutive-sizes-of-disjoint-equal-sums.md#the-statement-in-the-prime-cycle) gives $D_{h+1}/D_h\to\min(\lambda,1)^2$ whenever $2h/S\to\lambda>0$ on that sequence. The result survives deleting any $o(n)$ positions. At $\lambda\ge1$, [almost every difference of two powers](notes/2026-12-20/a-tauberian-ratio-for-consecutive-sizes-of-disjoint-equal-sums.md#exact-coefficients-after-further-deletions) has asymptotically as many representations at this exact size as zero.
+
+**One integer comparison on ordinary subsets.** For an $n$-bit prime $p$ and $x$ of order at least $n$, count ordered pairs of subsets by the difference of their sums in the prime cycle,
+
+~~~math
+    B_k(y)=\sum_{\substack{A,B\subseteq[0,n)
+                 \\ \sum_{i\in A}x^i-\sum_{i\in B}x^i=y}}
+                                   k^{n-|A\triangle B|}.
+~~~
+
+It suffices to find [one positive integer](notes/2026-12-20/the-first-large-coefficient-among-all-masked-binary-differences.md#a-single-integer-weight) $k$ for which $2\sum_{i\lt n}B_k(x^i)\le n B_k(0)$ at every sufficiently large eligible input. This yields at least $\exp(n/(2(k+1)))$ distinct sums. If growth fails, there must be a [sharp transition in the pair counts](notes/2026-12-20/the-first-large-coefficient-among-all-masked-binary-differences.md#a-test-with-ordinary-subsets) even with arbitrary deletions on the lower side. The [corresponding Fourier transition](notes/2026-12-20/a-sharp-transition-for-the-largest-fourier-coefficient-on-the-prime-cycle.md#two-possible-behaviors) forces [large covariance between distant positions](notes/2026-12-20/a-sharp-transition-for-the-largest-fourier-coefficient-on-the-prime-cycle.md#a-variance-condition-involving-distant-pairs-only). The [full-width bound](notes/2026-12-20/the-sharp-lower-side-for-all-masked-differences-at-full-prime-width.md#the-inverse-bound-at-full-width) proves the inequality for every $k\ge C(\ln n/\ln\ln n)^3$. Finding one fixed $k$ remains open.
+
+**The next phase and the middle of the word.** A [truncated Gaussian comparison](notes/2026-12-20/a-truncated-gaussian-bound-for-each-new-phase-and-ordinary-binary-atoms.md#a-bound-for-every-ordering-of-an-integer-list) bounds the largest binary fiber for any ordering of integer columns. If the fixed-weight cost $u=g_j(1)$ below tends to zero, [the full binary equality partition at the prime](notes/2026-12-20/the-fixed-weight-phase-cost-with-an-exponential-error-in-the-reciprocal.md#a-consequence-at-the-same-prime-and-multiplier) agrees with that of a unit of log measure at most $`u+O(\sqrt u\,e^{-1/(4u)})`$. [Doubling the character](notes/2026-12-20/doubling-a-tilted-character-to-bound-the-degree.md#the-degree-and-the-log-measure-at-weight-one) bounds its degree by $(1+o(1))ju/\ln2$. A [periodic and Euclidean integral comparison](notes/2026-12-20/periodic-and-euclidean-laplace-increments-on-the-powers.md#a-comparison-independent-of-dimension) also applies to arbitrary spanning lists. A [disjoint matching theorem](notes/2026-12-20/matching-a-random-binary-sum-to-its-translate-by-the-next-power.md#disjoint-masks) determines how many disjoint masks can translate most of their words by the next power in the small-error regime.
+
 **One more phase at every prime.** Let $p$ be an $n$-bit prime, let $x$ have order at least $n$, and let $4096\le j\le\sqrt n$. Write $`S_j(a)=\sum_{i\lt j}\|ax^i/p\|`$ using distance to the nearest integer. Put
 
 ~~~math
