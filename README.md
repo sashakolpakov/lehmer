@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A first crossing for ordinary subsets.** At an $n$-bit prime with $\mathop{\mathrm{ord}}_p(x)\ge n$, let $k$ be the first size for which at most $8^k$ targets contain the sums of at least $2^{-k}\binom nk$ of the $k$-subsets of the first $n$ powers. Uniform exponential growth is equivalent to a uniform positive lower bound on $k/n$. The [all-prime estimate and crossing formula](notes/2026-12-20/the-largest-mass-of-a-set-of-targets-for-a-sum-of-powers.md#a-first-crossing-using-only-ordinary-subsets) give
+
+~~~math
+       \frac kn\gg\max\left(
+           \frac n{\mathop{\mathrm{ord}}_p(x)},
+                  \left(\frac{\ln\ln n}{\ln n}\right)^3\right).
+~~~
+
+If uniform growth fails, at every sufficiently large bit length there are inputs where $2k\ln 8$ is asymptotic to the log number of distinct sums of all subsets and $k=o(n)$. For **every** family witnessing this first crossing the [sum predicts a half of the positions](notes/2026-12-20/from-real-moments-to-the-positions-in-a-list.md#one-list-at-the-first-crossing). Any fixed number of slots of a random member in random order are asymptotically independent uniform draws on this predicted half in mean total variation. At each fixed parameter of the walk below, only an exponentially small fraction of members can have bottom mass above any fixed positive threshold. The missing step is to rule out such concentration.
+
+The [sharp target count](notes/2026-12-20/the-largest-mass-of-a-set-of-targets-for-a-sum-of-powers.md#the-bound-at-every-prime) also gives the [moment rates at every real order above one](notes/2026-12-20/from-real-moments-to-the-positions-in-a-list.md#all-real-orders-above-one). With replacement there is a [one-sided estimate at every length and a matching estimate in mean absolute error](notes/2026-12-20/adjacent-real-moments-and-the-rare-large-conditional-probabilities.md#individual-ratios-and-their-averages) for consecutive log moments. At order two the ratio converges at every length in the scaling limit. Rare large conditional probabilities supply a [precise fraction of the second moment](notes/2026-12-20/the-conditional-law-of-a-fixed-number-of-slots-at-a-return.md#the-posterior-at-the-common-sum). The [dominant conjugate estimate](notes/2026-12-20/adjacent-real-moments-and-the-rare-large-conditional-probabilities.md#the-size-of-the-exceptional-values-at-a-dominant-conjugate) bounds their size in terms of the log measure.
+
+**The order of the Abel limits.** For a fixed hyperbolic unit, taking the word length to infinity and then the Abel parameter to one gives [bottom mass one half](notes/2026-12-20/a-pressure-bound-for-spread-at-a-fixed-unit.md#the-fixed-unit-test). For varying units of log measure $H\to0$ the [pressure derivative would have to change](notes/2026-12-20/a-pressure-bound-for-spread-at-a-fixed-unit.md#how-narrow-the-pressure-transition-must-be) from $o(H)$ to at least $(1-o(1))H$ on a logarithmic interval of width $`o(\|\nu\|_2^2/H)`$, where $\nu$ is the limiting step law at each unit. A uniform bound excluding this transition remains open.
+
 **A finite walk on the positions.** Use independent fair signs to read the binary subset sum on powers from $1$ through $x^{\lfloor n/2048\rfloor}$ at an $n$-bit prime. Let $U$ be the conditional mean of the first sign given this sum and $R=\mathbb E U^2$. The squared correlations $(\mathbb E U X_i)^2$ specify the [step probabilities](notes/2026-12-20/an-abel-walk-on-the-positions-of-two-lists-with-the-same-sum.md#a-finite-question) on the cycle of $n$ positions.
 
 Choose a uniform pair of ordered lists of $j=\lceil nR/8\rceil$ positions whose sums of powers are equal. Starting from a random slot of the first list, walk for a geometric number of steps of mean $1/(1-t)$. Let $B(t)$ be the expected mass of the least likely half of the positions, ranked separately for each list. With $u=j/n$ the [matched-pair estimate](notes/2026-12-20/an-abel-walk-on-the-positions-of-two-lists-with-the-same-sum.md#inserting-one-matching-pair) gives
