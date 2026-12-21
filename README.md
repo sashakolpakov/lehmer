@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**From pairwise intersections to a whole progression.** At an $m$-bit prime let $y$ have order at least $m$, let $`B_j`$ consist of the subset sums of $1,y,\ldots,y^{j-1}$ and put $`D=B_m-B_m`$. Suppose $`\ln|B_t|\le10^{-6}t`$ at $t=\lfloor\sqrt m\rfloor$. For any $z$ of order greater than $m$, set $L=m-\lfloor m^{3/4}\rfloor$. At all sufficiently large $m$ we have
+
+~~~math
+  \#\{1\le j\le m:D\cap z^j D\ne\{0\}\}\ge L
+     \quad\Longleftrightarrow\quad
+   \exists u\ne0\quad u,zu,\ldots,z^L u\in D .
+~~~
+
+The [proof from the exponents with a collision](notes/2026-12-21/one-abel-average-of-pairwise-intersections-determines-the-longest-progression.md#counting-only-the-exponents-with-a-collision) allows the pairs on the left to start at unrelated points. If $M$ is the longest length of a geometric progression of distinct nonzero elements of $D$, a [normalized Abel average](notes/2026-12-21/one-abel-average-of-pairwise-intersections-determines-the-longest-progression.md#two-sums-at-a-time) of the log growth from $`B_m`$ to $`B_m+z^j B_m`$, minimized over $z$ of order greater than $m$, equals $1/k+O((\ln m)^7/\sqrt m)$ where $`k=\mathop{\mathrm{round}}(M/m)`$. The proof also gives [four powers to test at every prime](notes/2026-12-21/long-geometric-progressions-at-the-full-prime-width.md) and [the number of starts at each slope and length](notes/2026-12-21/two-ratios-and-all-the-long-geometric-progressions-in-a-binary-difference-set.md). We have $k\ll(\ln m/\ln\ln m)^3$. **An absolute upper bound on $k$ would settle the gap.** If the gap fails, then for each positive integer $b$ the value $k=b$ occurs at every sufficiently large bit length depending on $b$.
+
+The next test uses a prime stride. In its unresolved case $e=1$, three further bounds concern [the initial growth of two rows](notes/2026-12-21/the-first-extra-bit-in-two-mixed-binary-rows.md), [the information shared by the sum and the remaining Fourier readings](notes/2026-12-21/the-information-common-to-the-total-and-the-other-twists.md) and [how much of the index of the powered order a pair of rows detects](notes/2026-12-21/the-average-cost-of-two-rows-in-a-powered-order.md).
+
 **How many rows of binary sums are independent?** Take a prime stride $2\le Q\le e^{\sqrt m}$, a $2Qm$-bit prime $p$ and $x$ of order greater than $\sqrt p$. Let $`B_j`$ be the subset sums of $1,x^Q,\ldots,x^{(j-1)Q}$ and let $`A_j`$ use all the first $Qj$ powers. Suppose $`|B_t|\le2^{t/150}`$ at $t=\lfloor\sqrt m\rfloor$. For all sufficiently large $m$, the integer
 
 ~~~math
