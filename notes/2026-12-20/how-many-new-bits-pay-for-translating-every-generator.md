@@ -189,3 +189,69 @@ Finally $\ln s=nH+O(d\ln n)$ by (4), which is $(1+o(1))nH$. This proves (2). Mor
 The upper bound in (3) follows from (9) and $H\ge h$. For a lower bound beyond the baseline take any fixed nontorsion unit of log measure $H<(\ln2)/68$. For every sufficiently large $n$ the [prime ideal theorem in its fixed field](a-bounded-number-of-decompositions-across-every-cut.md#counting-and-reducing-to-a-prime) supplies an $n$-bit prime with a reduction $x$ of order at least $n$. The norm argument again transfers the binary counts. By (4), $\ln s=nH+O_\beta(\ln n)$, so the first condition in (1) holds. Its doubling is bounded independently of $n$ by the [same volume estimates for one and two copies](an-integer-decay-exponent-for-repeated-subset-sums-before-coverage.md#uniform-binary-counts-at-the-measure-cutoff). Thus it passes the second condition as well. Equation (9) gives $t(p,x)/\ln n\to1/H$. Take the supremum over these fixed units to prove (3).
 
 If the gap holds, the [all-prime inverse theorem](../2026-12-19/the-original-binary-count-at-the-one-in-sixty-eight-cutoff.md#a-bound-at-every-prime) gives $\ln s\ge n\min(h,(\ln2)/68)$ for **all** eligible inputs, including those omitted from (1). If the gap fails, the same fixed-unit construction gives arbitrarily small positive rates at every sufficiently large bit length. This is why the one comparison at infinitely many bit lengths suffices.
+
+## Removing both filters by allowing a choice of prefix
+
+There is a version of (3) with **no restrictions on the support size or its doubling**. For all $n$-bit primes and all multipliers of order at least $n$, let
+
+~~~math
+      q=\lceil n/(\ln n)^4\rceil,\qquad
+      t_j=\min\{t\ge0: |A_{j+t}|\ge |T_j|\}\qquad(q\le j\le n).
+~~~
+
+Choose any $1\le u_n\le q$. Take the $u_n$-th smallest $t_j$, counting repetitions, and let $Q_n$ be its maximum over the primes and multipliers. Then
+
+~~~math
+          \boxed{\displaystyle
+          \lim_{n\to\infty}\max\left(\frac{68}{\ln2},\frac{Q_n}{\ln n}\right)
+                     =\max\left(\frac{68}{\ln2},\frac1h\right).}         \tag{10}
+~~~
+
+In particular it suffices to find **one** $j\in[q,n]$ per multiplier passing $|A_{j+\lceil C\ln n\rceil}|\ge|T_j|$, with the same $C$ for all inputs at infinitely many bit lengths. Conversely the gap gives at least $q$ successful choices at every sufficiently large bit length.
+
+There is an unconditional estimate on each input. Write $a_j=\ln|A_j|$, $v=a_n/n$. At least $q$ indices $j\in[q,n]$ simultaneously satisfy
+
+~~~math
+        a_{j+t}-a_j\ge \left(v-\frac{4q\ln2}{n}\right)t
+                             \qquad(0\le t\le n-j),                  \tag{11}
+~~~
+
+and have $t_j\le(1+o(1))\ln n/v$. In particular
+
+~~~math
+          Q_n\le \left(\frac49+o(1)\right)
+                        \frac{(\ln n)^4}{(\ln\ln n)^3}.              \tag{12}
+~~~
+
+To see this, the all-prime inverse theorem and [Dobrowolski's theorem with Louboutin's asymptotic constant](https://arxiv.org/pdf/1211.3110#page=2) imply
+
+~~~math
+             v\ge \left(\frac94-o(1)\right)
+                      \left(\frac{\ln\ln n}{\ln n}\right)^3.
+~~~
+
+Indeed below the fixed cutoff the degree is at most $n$, the asymptotic estimate is eventually decreasing in the degree, and bounded degrees have a positive minimum. Put $c=v-4q(\ln2)/n=(1-o(1))v>0$ and $a_0=0$. Consider the successive suffix minima
+
+~~~math
+                     M_j=\min_{j\le l\le n}(a_l-cl).
+~~~
+
+We have $M_n=4q\ln2$, $M_0\le0$ and $0\le M_{j+1}-M_j\le\ln2$. The last bound holds because a strict increase requires $M_j=a_j-cj$, and $a_{j+1}-a_j\le\ln2$. Thus at least $4q$ indices have a strict increase, and each satisfies (11). Deleting indices below $q$ and above $n-q$ leaves at least $q$ such indices.
+
+Now $t=\lceil\ln(n+1)/c\rceil$ is less than $q$ for large $n$, proving (12) since
+
+~~~math
+             |A_{j+t}|\ge(n+1)|A_j|\ge |T_j|.
+~~~
+
+This upper bound works simultaneously for all translations of the generators by a common scalar. If $h>0$, use $v\ge\min(h,(\ln2)/68)$ to get the upper bound in (10).
+
+For the other direction take the same fixed units as in the proof of (3). For **every** $q\le j\le n$ the transfer by norms is valid and the proof of (9) gives
+
+~~~math
+                          H t_j=\ln j+O_\beta(1).
+~~~
+
+Indeed (4) and (5) apply at $j$ and up to $2j$, and $jH$ eventually exceeds $\ln j$ by an arbitrarily large constant, uniformly on this interval. Since $\ln q\sim\ln n$, even the smallest $t_j$ is at least $(1-o(1))(\ln n)/H$. Taking the supremum over fixed units proves (10).
+
+This argument proves no unfiltered upper bound of order $\ln n$ at the prescribed single width $j=n$. It uses the option of choosing where to append the bits.
