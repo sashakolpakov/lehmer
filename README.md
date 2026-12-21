@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel average and a single shifted difference.** At an $n$-bit prime let $x$ have order at least $n$. Write $\mathcal C$ for the set of starts passing the mean distance test defining $C$ below. Take $B=\ln(p/C)$, $t=\lceil n^{2/3}\rceil$, $\rho=1-1/t$ and
+
+~~~math
+   F(h)=\ln\frac{C}{\#\{u\in\mathcal C:(1-x^h)u\in\mathcal C\}} .
+~~~
+
+When $\ln(p/V)=o(n)$ and $\ln(V/V_2)\le\tfrac12\ln(p/V)$ for the prefix counts below, the [comparison of two rectangular arrangements of the word](notes/2026-12-21/the-cost-of-each-shifted-difference-and-its-abel-average.md#the-abelian-and-tauberian-comparison) gives
+
+~~~math
+ \left|(1-\rho)\sum_{h=1}^n \rho^{h-1}F(h)-F(t)\right|
+    +\left|\frac1t\sum_{h=1}^t F(h)-F(t)\right|=o(B^2/n).
+~~~
+
+All three quantities lie between $cB^2/n$ and $\ln(C/V)$ for an absolute $c>0$. The [remaining bound](notes/2026-12-21/the-cost-of-each-shifted-difference-and-its-abel-average.md#a-finite-abel-and-ordinary-average) asks for a fixed multiple of $B$ for any one of them. At the [half-length shift](notes/2026-12-21/a-joint-mean-distance-test-at-a-shifted-difference.md#a-finite-inequality) the proved bound is $F(\lceil n/2\rceil)\ge B/2+cB^2/n$, and the needed improvement there is a fixed multiple of $B$ above $B/2$.
+
+Three related results describe [the phases at arbitrary offsets](notes/2026-12-21/revealing-translates-of-a-set-of-aligned-positions.md#all-offsets-at-once), [how long a small prefix persists](notes/2026-12-21/the-distance-after-a-small-prefix-at-one-prime.md#the-extra-length-seen-in-one-draw) and [the common aligned positions in an additive quadruple](notes/2026-12-21/a-common-set-of-positions-for-additive-quadruples-in-the-mean-distance-count.md#the-joint-law-under-a-small-gain).
+
 **Two integer counts in a prime cycle.** Let $p$ be an $n$-bit prime, $x$ have order at least $n$, and $|y|_p$ denote least absolute residue. Put $Q=2^{\lceil n^{2/3}\rceil}$ and count starting points $u$ modulo $p$.
 
 ~~~math
