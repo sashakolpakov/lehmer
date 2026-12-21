@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A stronger gap at the Abel point.** Write $\Delta$ for $302$ minus the sum at $z=1/2$ in the scalar experiment below. Let $a=(\ln2)^2$. Uniformly in the prime and multiplier, even allowing arbitrary polynomial weights of degree less than $j$ at each order, the [degree estimate](notes/2026-12-21/the-degree-forced-by-a-small-gap-at-one-half.md) gives
+
+~~~math
+         N\Delta\ \ge
+            \ \exp\left[\left(\frac13\sqrt[3]{\frac{9}{4a}}-o(1)\right)
+                     (\ln N)^{1/3}\ln\ln N\right].
+~~~
+
+For weights $(A+i)^{j-1}$ the gap is uniformly positive whenever $\ln(A+N^3)/N^2$ stays bounded. The original shift exceeds that range. The bound displayed above still permits $\Delta\to0$.
+
+**Counting conjugates from subset sums.** For a nontorsion algebraic unit of degree $d$, log Mahler measure $H\le1/100$ and $\nu$ conjugates on the unit circle, let $`S_N`$ be the natural log of the number of distinct binary sums of its first $N$ powers starting at one. The [uniform count](notes/2026-12-21/a-uniform-count-at-all-degrees-for-binary-sums-with-neutral-conjugates.md) and an [estimate for any selected number of near-neutral conjugates](notes/2026-12-21/the-neutral-contribution-to-the-scalar-length-series.md) distinguish the linear and logarithmic contributions. In particular
+
+~~~math
+                S_N=NH+\nu\ln N+O(d\ln(2d)),\qquad
+                2S_N-S_{2N}=\nu\ln N+O(d\ln(2d)).
+~~~
+
+For each fixed $r\ge0$, finiteness of the $r$-th radial derivative at one for some order of the length series below is equivalent to a gap for units with at most $r+1$ conjugates on the circle. The full problem requires all derivatives at the same order. A [modified finite count](notes/2026-12-21/two-exact-limits-for-counting-conjugates-on-the-unit-circle.md) recovers the infimum of $\nu/d$ below a prescribed measure threshold. Its limit is either strictly below one or infinite. Showing that its limsup reaches one for a single fixed order would suffice.
+
+There is an [exact limit for the largest weighted count at each shift size](notes/2026-12-21/an-exact-limit-for-the-best-single-shift-at-each-size.md) and a [joint formula for several shifts of one word](notes/2026-12-21/the-joint-support-of-several-scalar-shifts.md). A separate [fourth-root estimate](notes/2026-12-21/an-explicit-fourth-root-constant-at-every-degree.md) gives the lower bound $(24^{-1/4}-o(1))d(N/d)^{1/4}(\ln(N/d))^{3/4}$ on the negative log of the largest binary atom as $N/d\to\infty$, uniformly in degree.
+
 **An exact Abel bound using only distinct subset sums.** Take $n=N^3$, an $n$-bit prime $p$ and $`\sqrt p<\mathrm{ord}_p(x)\le(p-1)/2`$. Let $S$ count the binary sums of $x^i$ for $`0\le i<N`$. Let $`M_j`$ count the binary sums of $(A+i)^{j-1}x^i$ for $`0\le i<n`$, with $A=2^{\lfloor n/4\rfloor}$. Put $`R_j=\ln M_j/(N^2\ln S)`$. For every finite input the [scalar bound and converse](notes/2026-12-21/an-exact-abel-bound-for-scalar-weighted-subset-sums.md) give
 
 ~~~math
