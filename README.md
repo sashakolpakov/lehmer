@@ -4,6 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel average and a sharp cutoff for translated sets.** Let $\alpha$ be a nontorsion unit of degree $d$ retaining degree under every power, with $H=\ln M(\alpha)\to0$, $d\ln(6n)=o(nH)$ and $\limsup H(\ln d/\ln\ln d)^3<18$. Use the first $n$ powers at the unit or at its reduction at an $n$-bit prime. Let $C_U$ be the collision probability for sums of two independent uniform subsets of positions in $U$. Put $B=dH^{-4/3}\ln(1/H)$, $z=\exp(-1/B)$ and $T^j f(x)=f(x+j)$ on the cycle of positions.
+
+When $-\ln C_U=H|U|+o(nH)$, the [translation estimates](notes/2026-12-21/local-fourier-bounds-and-translation-invariance-in-gowers-norms.md#an-abel-average-of-translations) give, for $f=\mathbf1_U$ and each fixed Gowers norm of order $r\ge2$,
+
+~~~math
+      \left\|f-(1-z)\sum_{j\ge0} z^j T^j f\right\|_{U^r}=o(1)
+       \quad\Longleftrightarrow\quad
+      \max_{|j|\le CB}\|f-T^jf\|_{U^r}=o(1)
+                         \quad\text{for every fixed }C>0 .
+~~~
+
+Both estimates hold. For $bH\to\ln 2$ and $k/n\to\xi\in(0,1/2)$, sets with a fixed positive discrepancy contribute at most $e^{-\gamma n}$ to the coefficient $\sum_{|U|=k} C_U^b=e^{o(n)}$. The proof uses a [two-variable polynomial of small measure](notes/2026-12-21/a-two-variable-polynomial-from-a-large-fourier-coefficient.md#an-exponential-range-of-denominators) and a [degree bound in just one variable](notes/2026-12-21/a-two-variable-polynomial-from-a-large-fourier-coefficient.md#a-degree-bound-in-just-one-variable). Even without the upper bound of $18$, the [frequency estimate near rationals](notes/2026-12-21/local-fourier-bounds-and-translation-invariance-in-gowers-norms.md#frequencies-near-rationals) applies in an exponential range. The unrestricted coefficient can still attain the full exponent.
+
+**How many residue classes retain the full log count.** Write $s=qH$ and suppose $\alpha^q$ has degree $d$. Over $N$ periods, take any $m$ of the $q$ classes, with $m\to\infty$. The [reciprocal factor count](notes/2026-12-21/how-reciprocal-factors-limit-the-number-of-residue-classes.md#a-bound-for-every-choice-of-classes) gives at least
+
+~~~math
+       \exp\left((1-o(1))N\min\{s,c_0\ln(m/100)\}\right),
+       \qquad c_0=0.90568523\ldots
+~~~
+
+distinct ordinary sums. Through $s\le\ln(m/100)$, failure of the corresponding lattice bound $s/m$ requires a subset of at least $m/12$ residues with additive energy between $m^{2.151}$ and $m^{2.721}$ for large $m$. The [entropy argument for restricted sums](notes/2026-12-21/entropy-growth-of-the-valuation-vectors-of-a-sparse-pattern.md#when-the-sumset-of-the-chosen-residues-is-small) also applies to dense collections of pairs.
+
+**Comparing the support and collision counts.** At any $n$-bit prime with multiplier of order at least $n$, put $a=-(\ln C_F)/n$ on the full set of $n$ positions. Let $h_n$ be the minimum positive log measure through degree $n$. If $a\to0$ and $\ln(1/h_n)=o(\ln^2(1/a))$, then the log number of distinct ordinary sums is $(1+o(1))na$. The proof combines [successive restrictions to large fibers](notes/2026-12-21/iterating-dense-fiber-removal.md#the-nontorsion-degree-at-the-first-slope) with [a bound including the cyclotomic factors](notes/2026-12-21/controlling-the-cyclotomic-degree-by-sorted-layers.md#the-entire-first-slope-gcd). The estimate allows $a$ to tend to zero.
+
 **An exponential saving for sets with a residue bias.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. Let $C_U$ be the collision probability for sums of two independent random subsets of positions in $U$, using the powers of $x$. Put $`F=\{0,\ldots,n-1\}`$ and $a=-(\ln C_F)/n$. Suppose the log number of distinct subset sums per position on the first $\lfloor\sqrt n\rfloor$ powers tends to zero. If $ba\to\ln2$ and $k/n\to\xi\in(0,1/2)$, then
 
 ~~~math
