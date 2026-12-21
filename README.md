@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Three visits at every multiplier.** For each $n$ take all primes of $n^4$ bits and all multipliers $x$ of order at least $n^2$. Let $D$ consist of sums on $1,x,\ldots,x^{n-1}$ with integer coefficients of magnitude below $2^n$. The [three-visit criterion](notes/2026-12-21/three-visits-and-a-short-list-of-doubling-times.md#a-question-about-one-nonzero-residue) makes the positive gap equivalent to finding one positive integer $c$ such that at arbitrarily large widths every indicated input satisfies
+
+~~~math
+                    D\cap x^{-n}D\cap x^{-cn^2}D=\{0\}.
+~~~
+
+There is no condition on uniqueness or on prior collisions. For $c=1$ the maximal log count divided by $n^2$ tends to $`\ln2-H_*`$, where $`H_*`$ is the infimum of log Mahler measure over nontorsion units. A [nearly full intersection](notes/2026-12-21/three-visits-and-a-short-list-of-doubling-times.md#ordinary-binary-sums-at-these-same-three-visits) forces subexponential growth of the ordinary binary subset sums at that same multiplier. A [three-time estimate at a finite degree cutoff](notes/2026-12-21/three-visits-and-a-short-list-of-doubling-times.md#isolating-the-finite-degree-by-the-size-of-the-digit-range) has error $O(n\ln(2n)/N)$ using $N$ bits per digit for $N\ge n^2$. The [bound with arbitrary digit collisions](notes/2026-12-21/two-intervals-of-ordinary-visits-without-properness.md#a-loss-in-the-exponent-with-arbitrary-digit-collisions) also allows the digit size to grow arbitrarily slowly.
+
+In the unique reading experiment below, [counting scalar sequences and their dual lattice](notes/2026-12-21/trading-long-runs-for-ordinary-binary-subset-sums.md#the-two-counts-on-the-same-input) compares long runs directly with ordinary binary subset sums at the **same** prime and multiplier. Every maximizing input for the coefficient $a_1(k)$ [recovers the degree minimum](notes/2026-12-21/the-finite-degree-gap-inside-the-abel-coefficients.md#at-one-digit-size) within $O((\ln k)/\sqrt k)$ in log measure. The [entropy of the leading digits](notes/2026-12-21/entropy-of-the-leading-digits-in-a-bounded-recurrence.md#two-losses-from-the-digit-count) and the [Fourier transforms of consecutive coefficient blocks](notes/2026-12-21/consecutive-coefficient-blocks-and-long-runs-of-digit-differences.md#a-saving-from-the-fourier-transforms-of-the-blocks) give additional losses for the count of long runs.
+
 **Counting whole trajectories with arbitrarily slow digit growth.** In the prime cycle take $A_b$ to consist of all readings of $m$ powers $1,x,\ldots,x^{m-1}$ with digits $0,\ldots,b-1$. Put $B=2^k$ and assume the order of $x$ is at least $\max(3,m^3)$ and the enlarged box $A_{4B^2}$ has unique readings. For $D=A_B-A_B$ the [uniform bound](notes/2026-12-21/an-exact-counting-exponent-for-arbitrarily-slow-digit-growth.md#a-finite-problem-about-a-box-with-unique-readings) is
 
 ~~~math
