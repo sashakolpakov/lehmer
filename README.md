@@ -4,6 +4,32 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An exponential error at the exact square.** Let $U$ be the probability that two independent fair binary polynomials of length $N$ agree at a multiplier $x$ modulo a prime $p$. Let $W$ be the probability of agreement modulo $(T-x)^k$ at length $kN$. If both the bit length of $p$ and the order of $x$ are at least $N$, the [exact-length estimate](notes/2026-12-21/an-exponential-error-at-the-exact-quadratic-exponent.md) gives for every sufficiently large $k$
+
+~~~math
+                  \boxed{\displaystyle \frac{\ln W}{\ln U}\le k^2+C e^{-ck}.}
+~~~
+
+A [fixed point for the Gaussian weights](notes/2026-12-21/a-fixed-point-for-the-weights-at-the-square.md) controls the error at every insertion. For fixed $k\ge3$ let $`s_{k,r}`$ be the [exponential rate](notes/2026-12-21/an-abel-test-one-collision-below-the-square.md#the-rate-at-a-real-exponent) in $N$ of one plus the prime average of $`\sum_x U^{k^2-r}/W`$, using $kN$-bit primes and $`\sqrt p<\mathrm{ord}_p(x)\le(p-1)/2`$. The series $`\sum_{k\ge3}s_{k,0}z^k`$ has radius strictly greater than one. For every fixed $`1<\rho<e^c`$ the [perturbed series](notes/2026-12-21/an-exponential-error-at-the-exact-quadratic-exponent.md#an-exact-radius-under-failure) $`\sum_{k\ge3}s_{k,\rho^{-k}}z^k`$ is either a polynomial or has radius exactly $\rho$. The second alternative forces the radial derivative to diverge faster than logarithmically. Ruling it out remains open.
+
+**A Tauberian result for one multiplier.** Choose an $N^2$-bit prime $p$ and a multiplier $x$ with $`\sqrt p<\mathrm{ord}_p(x)\le(p-1)/2`$. Let $`u_k`$ be minus the log probability that two independent fair binary polynomials of length $kN$ agree modulo $(T-x)^k$. Put $`t=u_1/N`$. For any fixed $`0<a<1`$, mark an order $k\le N$ when
+
+~~~math
+                         |u_k/u_1-k^2|\le 2^{-\lceil k^a\rceil}.
+~~~
+
+The [finite Abel test and its converse](notes/2026-12-21/an-abel-sum-at-one-multiplier-and-a-tauberian-bound-on-missing-orders.md) use the very same $p,x$ at every order. The sum $`t\sum_{k\ \mathrm{marked}}k e^{-k\sqrt t}`$ is strictly below one. Along any sequence it tends to one **if and only if** $t\to0$ and, for every fixed $R>0$, eventually every order through $R/\sqrt t$ is marked. One sufficiently large marked $k\le R/\sqrt t$ already forces every order through $`c_a k`$ to be marked. A uniform gap below one would prove exponential growth and remains open.
+
+**An exponential error near the square.** At short length $kj$ and long length $(k^2+1)j$, let $U$ be the ordinary collision probability and $W$ the order-$`k`$ collision probability. For sufficiently large $k$ the [two-length theorem](notes/2026-12-21/a-collision-error-exponential-in-the-order-at-nearby-lengths.md) gives
+
+~~~math
+                    \frac{\ln W}{\ln U}\le k^2+1+C e^{-ck}.
+~~~
+
+This makes the [series of rates in the order](notes/2026-12-21/a-collision-error-exponential-in-the-order-at-nearby-lengths.md#a-series-with-a-gap-in-its-radius) analytic past the unit circle at exponent $k^2+1$. Decreasing the exponent by $2^{-\lceil k/q\rceil}$ for a sufficiently large fixed $q$ gives an open boundary test. At lengths $N,kN$ the earlier [varying Gaussian weight](notes/2026-12-21/a-varying-gaussian-weight-for-the-error-at-the-square.md) gives error $C\exp(-c k\ln\ln k/\ln k)$ above $k^2$. An intermediate [deterministic choice of two weights](notes/2026-12-21/a-deterministic-choice-of-the-sites-with-larger-gaussian-weights.md) gives a stronger integral bound on a selected sublattice.
+
+There are also [entropy bounds on predicting intermediate states in two ordinary collisions](notes/2026-12-21/the-information-at-a-cut-of-two-ordinary-collisions.md) and a [pressure estimate for repeated roots](notes/2026-12-21/the-pressure-above-criticality-and-neutral-carry-blocks.md). With a neutral root the pressure defect decays faster than every exponential in the tilt for each fixed polynomial.
+
 **An Abel bound that would suffice.** In the series $G(z)=\sum_{k\ge3}s_{k,1}z^k$ defined below, a [uniform estimate for the error in the collision rate](notes/2026-12-21/a-uniform-collision-error-at-small-total-log-measure.md#consequence-for-the-abel-test) strengthens the earlier fixed constant. If uniform exponential growth fails, then
 
 ~~~math
