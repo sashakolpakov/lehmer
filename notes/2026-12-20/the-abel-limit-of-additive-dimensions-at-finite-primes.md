@@ -112,3 +112,46 @@ This proves (2). The same argument with geometric weights gives an ordinary Abel
 ~~~
 
 Here convergence of the actual coefficients has been proved separately. The final Abel passage alone supplies no positive lower bound.
+
+## What changes at the scale of the prime
+
+For $t>0$ define $\Psi_\delta(t)=\delta(1-e^{-t/\delta})$ when $\delta>0$, and $\Psi_0(t)=0$. If $s_n n\to t$, then
+
+~~~math
+    c_0\Psi_\delta(t)\le\liminf_n A_n^*(s_n)
+                \le\limsup_n A_n^*(s_n)\le\Psi_\delta(t),               \tag{7}
+~~~
+
+where $c_0>0$ is an absolute lower comparison constant in the ordinary window theorem. Thus when $\delta>0$ the upper limit at any fixed $t$ is strictly below $\delta$. The cutoff at $n$ matters even though the sum in (1) runs over all widths.
+
+Indeed $m_x(w)\ge c_0\min(n,\delta w)$ for every eligible pair. For an upper bound fix $\alpha$ and $\nu>0$. At the reductions constructed above we have $m_x(w)\le\min(n,(\delta_\alpha+\nu)w+C_{\alpha,\nu})$ for all widths by subadditivity and convergence of $m_\alpha(w)/w$. For any constant $a>0$,
+
+~~~math
+   \lim_n s_n^2\sum_{w\ge1}\min(n,aw)(1-s_n)^{w-1}
+               =\int_0^\infty\min(t,ay)e^{-y}\,dy
+               =a(1-e^{-t/a}).
+~~~
+
+This is a Riemann sum at $y=s_n w$ with uniformly exponentially small tails. The bounded additive term costs at most $s_n C_{\alpha,\nu}$. Take the infimum over $\alpha$ and let $\nu$ tend to zero.
+
+## A zero or one test for the order of the limits
+
+Fix $0<\kappa<c_0$ and put $k=\lfloor\kappa n\rfloor$. At every eligible input there are at least $k$ increases of the dimension by the [full orbit bound](linear-additive-dimension-on-every-multiplicative-subgroup.md), taking $c_0$ smaller if necessary. Let $T_j(x)$ be the first width with $m_x(w)=j$. For $n$ large compared with $t$ define
+
+~~~math
+            J_n(t)=\min_{p,x}\frac1k
+                         \sum_{j=1}^k (1-t/n)^{T_j(x)-1}.
+~~~
+
+This is the normalized Abel sum of just the first $k$ increases. At every fixed $n$ with $k\ge1$, its limit as $t\downarrow0$ is one. In the opposite order,
+
+~~~math
+ \boxed{\displaystyle
+ \lim_{t\downarrow0}\liminf_{n\to\infty}J_n(t)
+  =\lim_{t\downarrow0}\limsup_{n\to\infty}J_n(t)
+  =\begin{cases}1&\delta>0,\\0&\delta=0.\end{cases}}                    \tag{8}
+~~~
+
+If $\delta>0$, at width $\lceil n/\delta\rceil$ the lower bound used in (7) gives dimension at least $c_0 n$. Thus the inner lower limit is at least $e^{-t/\delta}$. If $\delta=0$, then $`J_n(t)\le n A_n^*(t/n)/(kt)\to0`$ by (7) for every fixed $t>0$. In this case at each bit length one can choose a single multiplier with $m_x(\lfloor Cn\rfloor)=o(n)$ simultaneously for every fixed $C>0$. Take a minimizer at $s=1/n$ in (1) and use the tail from $\lfloor Cn\rfloor$ onward as in (5).
+
+Unconditionally the [ordinary selection theorem](linear-additive-dimension-in-an-ordinary-power-window.md) puts $T_k(x)$ within $O(n(\ln n/\ln\ln n)^3)$ if $\kappa$ is sufficiently small. Hence $J_n(t_n)\to1$ whenever $t_n(\ln n/\ln\ln n)^3\to0$. The open point is retaining any positive upper limit at **one fixed** $t>0$.
