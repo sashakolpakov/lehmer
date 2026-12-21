@@ -4,9 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel test in the order.** At exponent $k^2$ let $s_{k,0}$ be the exponential rate in the short length of one plus the prime average below. Use $s_{k,1}$ for the rate after removing one ordinary collision. The [Abel test](notes/2026-12-21/an-abel-test-one-collision-below-the-square.md) gives $\sum_{k\ge3} k^j s_{k,0}<\infty$ for every fixed $j\ge0$. At one fewer collision, uniform growth would make the series a polynomial. Failure would force
+
+~~~math
+ \liminf_{z\uparrow1}
+    \frac{\sum_{k\ge3} s_{k,1}z^k}{\ln\ln(1/(1-z))}
+                                \ge\frac{\pi^2}{16}.
+~~~
+
+**The quadratic exponent to within one integer.** For a multiplier of order at least $N$ at a prime with at least $N$ bits, write $U$ for the probability that two independent fair binary words of length $N$ agree when read at this multiplier. Write $W$ for agreement modulo $(T-x)^k$ at length $kN$. For all sufficiently large $k$ the [signed collision estimate](notes/2026-12-21/the-quadratic-collision-exponent-to-within-one-integer.md#a-signed-bound-for-all-short-lengths) gives
+
+~~~math
+               \boxed{\displaystyle
+                    \frac{\ln W}{\ln U}\le k^2+C e^{-c\sqrt k}.}
+~~~
+
+The same bound holds for divisibility by a nontorsion unit polynomial and its $`k`$th power over the integers. A violation at the exact square there requires [length at least exponential in the square root of the order times the degree](notes/2026-12-21/the-quadratic-collision-exponent-to-within-one-integer.md#what-the-series-still-requires) and [many distinct integer vectors of ordinary phases](notes/2026-12-21/many-lifts-of-frequencies-for-a-violation-of-the-quadratic-bound.md).
+
+The proof starts with [projected congruences](notes/2026-12-21/the-collision-bound-with-a-single-logarithm.md), compares [each slice of the Fourier integral](notes/2026-12-21/a-gaussian-upper-bound-on-each-slice-of-the-collision-integral.md) and uses [two recurrences in one product](notes/2026-12-21/a-saving-for-products-of-two-different-recurrences.md). For the series below this gives **$`r_k\le k^2+1`$**. Under failure only $k^2$ and $k^2+1$ remain possible for all sufficiently large $k$. The sufficient bound $k^2-1$ for one fixed $k$ remains open.
+
 **How many ordinary collisions force convergence?** Fix $k\ge2$. For each $j$ take primes $p$ of bit length $n=kj$ and multipliers with $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Let $U$ be the probability that two independent fair binary polynomials of length $j$ agree at $x$. Let $W$ be the probability that two of length $kj$ agree modulo $(T-x)^k$. Average the sum of $U^r/W$ over the primes, summing over all the indicated multipliers at each prime. Use this average as the coefficient of $z^j$.
 
-The [series theorem](notes/2026-12-21/the-number-of-ordinary-collisions-needed-for-convergence.md#a-series-of-rational-coefficients) shows that **one fixed $k$ with radius at least one at $r=k^2-1$ would prove the gap**. Write $r_k$ for the least positive integer giving radius at least one. Unconditionally,
+The [series theorem](notes/2026-12-21/the-number-of-ordinary-collisions-needed-for-convergence.md#a-series-of-rational-coefficients) shows that **one fixed $k$ with radius at least one at $r=k^2-1$ would prove the gap**. Write $r_k$ for the least positive integer giving radius at least one. The earlier estimate was
 
 ~~~math
              r_k\le k^2\left(1+O\left(
