@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A fixed number of colors.** For any $n$-bit prime and multiplier $x$ of order at least $n$, color the first $2r\le n$ powers with $q$ colors. Let $Y$ count their distinct binary subset sums. Let $I_q$ count the residues that have a signed representation with digits $-1,0,1$ **in each color separately in each half**. The [fixed-color theorem](notes/2026-12-21/a-fixed-number-of-colors-on-two-adjacent-binary-blocks.md#a-finite-group-inequality-with-no-minimizing-input) makes the positive gap equivalent to a single assertion. For some fixed $q$ and all sufficiently large $r$, at every such input at least half the colorings satisfy
+
+~~~math
+                             I_q^4\le Y .
+~~~
+
+If the gap fails, one sequence of inputs gives $I_q=Y^{1/3+o(1)}$ with probability tending to one for every fixed $q$. The proof combines a [count of common representations](notes/2026-12-21/a-fixed-number-of-colors-on-two-adjacent-binary-blocks.md#the-easy-direction-and-a-finite-estimate) with the prefix law below. The same question has an [Abel limit formulation](notes/2026-12-21/a-fixed-number-of-colors-on-two-adjacent-binary-blocks.md#a-single-abel-limit-for-each-palette). Proving the inequality for a fixed number of colors remains open.
+
+**A first prefix and one Abel value.** At $n=2^j$ choose an $n$-bit prime and a multiplier of order at least $n$ minimizing the number of ordinary binary subset sums $|S_n|$ over all such pairs. Use the same pair throughout. Let $w$ be the first prefix at which the log count per position is at most $3/2$ times the final rate. If the gap fails, the [prefix law](notes/2026-12-21/the-first-binary-prefix-at-three-halves-of-the-final-rate.md#a-prediction-from-two-ordinary-counts) forces, outside a set of indices $j$ of density zero,
+
+~~~math
+    \frac{\ln |S_{\lfloor aw\rfloor}|}{\ln |S_w|}
+           \longrightarrow\frac{2a+1}{3}\quad (a\ge1/2),\qquad
+    \max_z |S_w\cap(z-x^w S_w)|=|S_w|^{1/3+o(1)}.
+~~~
+
+In particular doubling the length gives exponent $5/3$. A fixed discrepancy on a set of positive upper density would prove the gap. For the entropy version, [a single Abel evaluation with a derivative](notes/2026-12-21/the-first-binary-prefix-at-three-halves-of-the-final-rate.md#one-abel-value-and-a-tauberian-converse) gives the profile back under the endpoint conditions. A [sharper formula in the original prime cycle](notes/2026-12-21/the-first-binary-prefix-at-three-halves-of-the-final-rate.md#the-correction-in-the-original-count-at-the-degree-bound) identifies the second term if the lower degree bound is approached. None of these results forces a discrepancy yet.
+
+**Two derivative counts.** With $h_j$ the least positive log Mahler measure through degree $j$, the [new comparison](notes/2026-12-21/the-two-derivative-counts-on-the-critical-degree-scale.md#a-two-sided-result-for-the-same-finite-comparison) gives the following bounds on the number $l_j$ of extra derivatives in the scalar test below if $h_j\to0$.
+
+~~~math
+     \left(\frac1{2\cdot12^{1/3}}-o(1)\right)h_j^{-1/3}
+        \le l_j\le
+        \left(\frac12+o(1)\right)\frac{\ln j}{\ln(1/h_j)}.
+~~~
+
+The two bounds coincide to leading order if $h_j(\ln j/\ln\ln j)^3\to9/4$, when $l_j\sim\ln j/(6\ln\ln j)$. This uses [ordinary binary sums without a condition at larger degrees](notes/2026-12-21/ordinary-binary-sums-at-the-scalar-maximum-without-a-next-degree-hypothesis.md), [a short determinant](notes/2026-12-21/the-largest-minor-in-the-scalar-derivative-test.md) and [the discriminant of the second maximizer](notes/2026-12-21/the-discriminant-in-the-scalar-trajectory-count.md). Counting [common values of two signed sums](notes/2026-12-21/opposite-convex-hulls-at-the-derivative-test.md) changes the number of extra derivatives by a bounded amount.
+
 **A logarithmic bound on the number of extra derivatives.** In the [scalar observation test](notes/2026-12-21/a-logarithmic-number-of-extra-derivatives-from-scalar-observations.md#the-prime-cycle-and-the-change-of-coordinates) a state records $m$ successive values of one coordinate. Count how many states in a prime cycle survive $mk$ and $2mk$ steps in the digit box. These two counts give two polynomials of degree $j^2$. Let $l_j$ be the least nonnegative integer such that the normalized derivative of the first at order $j+l_j$ reaches that of the second at order $j$, both evaluated at one. Normalization divides each derivative by its own factorial. With $h_j$ the least positive log Mahler measure of algebraic units through degree $j$, the [two bounds](notes/2026-12-21/a-logarithmic-number-of-extra-derivatives-from-scalar-observations.md#proving-the-two-bounds-on-the-number-of-differentiations) are
 
 ~~~math
