@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One almost invariant set.** For every sufficiently large integer $m$, take any sufficiently large prime $p$ depending on $m$, any $x$ of multiplicative order greater than $\sqrt p$ and any set $`W\subset\mathbb F_p`$ of size $\lfloor\sqrt p\rfloor$. Does one absolute $c>0$ give
+
+~~~math
+         |W\cap xW|\ge(1-1/m)|W|
+                    \quad\Longrightarrow\quad |W+W|\ge e^{cm}|W| \ ?
+~~~
+
+This [finite group inequality](notes/2026-12-21/additive-doubling-and-one-almost-invariant-set.md#the-finite-question) is equivalent to a uniform positive gap. Write $`k_m`$ for the lower limit over primes of the least $`\ln(|W+W|/|W|)`$ under the overlap hypothesis. We proved
+
+~~~math
+      \lim_{m\to\infty}\frac{k_m}{m}=\inf_\alpha\ln M(\alpha),\qquad
+      k_m\ge\left(\frac94-o(1)\right)m
+                \left(\frac{\ln\ln m}{\ln m}\right)^3
+~~~
+
+over nontorsion algebraic units $\alpha$. The [matching bounds (10)–(13)](notes/2026-12-21/additive-doubling-and-one-almost-invariant-set.md#matching-the-cost-up-to-an-absolute-constant) determine $`k_m`$ with error at most $\ln 10$ for all sufficiently large $m$ using the conjugate moduli. A [cyclic carry argument](notes/2026-12-21/cyclic-carry-for-a-dilate-in-a-proper-subfield.md) keeps all the embeddings in the lower bound when a power generates a smaller field. The linear lower bound for $`k_m`$ remains open.
+
+At the Abel minima below, the [largest overlaps at successive powers](notes/2026-12-21/sharp-affine-overlaps-and-the-poisson-kernel-at-the-abel-minimum.md#the-sharp-spectral-bound) are exactly geometric, giving the Poisson kernel as the sharp limiting spectral density. One can instead [count the slopes that return half of a set](notes/2026-12-21/counting-all-affine-slopes-with-large-overlap.md). The proofs use [restrictions on additional multipliers](notes/2026-12-21/the-multipliers-of-small-cost-at-a-four-dilate-minimum.md). Further bounds concern [the difference between the Abel average and a single coefficient](notes/2026-12-21/the-abel-defect-of-four-dilates-at-one-scale.md) and [the fields and conjugates at the critical degree threshold](notes/2026-12-21/norms-and-radial-concentration-at-the-four-dilate-minimum.md).
+
 **An Abel average and a single coefficient in prime cycles.** Take any nonempty $`W\subset\mathbb F_p`$ and nonzero $x$. Put $S=W+xW$ and
 
 ~~~math
