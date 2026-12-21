@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How far does concatenation go?** At an odd prime $p$ put $n=\lceil\log_2p\rceil$. Write $A_m$ for the number of distinct sums of subsets of $1,x,\ldots,x^{m-1}$ in the field. For any fixed integer $L\ge68$, the bound $M(\beta)\ge 2^{1/L}$ on all nontorsion algebraic units is equivalent to the following [two-count inequality](notes/2026-12-20/how-many-extra-positions-fit-under-the-concatenation-bound.md#a-sharp-threshold-for-two-counts) at all sufficiently large primes and every $x$ of order at least $n$.
+
+~~~math
+               A_{Ln+\lceil(\ln n)^2\rceil}\le A_n^L .
+~~~
+
+Concatenation proves it through $Ln$. It remains open to cover the extra positions for even one fixed $L\ge68$. For all sufficiently large fixed $L$ the [exceptional set](notes/2026-12-20/how-many-extra-positions-fit-under-the-concatenation-bound.md#how-often-can-the-inequality-fail) has size at most $\exp(Cn/(L^2\ln L\ln n))$ at each prime. A [four-count comparison](notes/2026-12-20/a-factor-of-two-in-four-ordinary-subset-counts.md#a-version-with-no-numerical-margin) cancels the logarithmic term and uses a single deleted position.
+
+**An Abel value and a count of zeros.** Record the first lengths $\tau_j$ for which $A_m\ge 2^j$. A [prefix selected by the counts](notes/2026-12-20/zeros-in-one-annulus-from-the-first-times-the-support-doubles.md#the-finite-calculation) gives $P(z)=\sum_{j=0}^M z^{\tau_j}$. Put $B=P(e^{-1/n})/P(1)$ and let $Z$ count its zeros in $1/n<|z-1|<2/n$. As $Z\to\infty$ we have $\pi Z B\ge1-o(1)$. If growth fails this bound is attained in the limit. The [Tauberian conclusion](notes/2026-12-20/zeros-in-one-annulus-from-the-first-times-the-support-doubles.md#an-abel-value-and-a-tauberian-conclusion) then recovers the log support at every fixed positive multiple of $n$. A uniform bound on $Z$ would prove growth.
+
+**Two further restrictions.** The [primitive-root test](notes/2026-12-20/primitive-root-readings-from-independent-units.md) and [the first covering time](notes/2026-12-20/from-a-direct-sum-to-full-coverage-in-bounded-time.md) reduce the question to a collision between residue classes of positions shortly before every field element is represented. For first collisions, [tuning by roots of unity](notes/2026-12-20/tuning-the-collision-rate-by-roots-of-unity.md) shows that failure forces $U_L(1+m!)\to\infty$ for every fixed $L\ge2$. A [weighted series](notes/2026-12-20/a-natural-boundary-from-the-first-collision-counts.md) then has the unit circle as a natural boundary, with a sharp estimate on shrinking arcs.
+
 **An Abel series for first collisions.** Fix an integer $L\ge2$. For each $r\ge2$ put $N=2^{r^2}$. Count multipliers whose first collision between distinct ordinary subsets occurs at length $r$ and whose probability of agreement $C_{LN}$ at the single length $LN$ satisfies $N^3\le p C_{LN}<2N^3$. The [finite prime sum](notes/2026-12-20/counting-one-band-of-ordinary-collisions-at-one-prescribed-width.md#a-finite-inequality-in-prime-cycles) with this first-collision requirement gives a nonnegative rational coefficient $U_L(r)$.
 
 The [Abel transform](notes/2026-12-20/counting-one-band-of-ordinary-collisions-at-one-prescribed-width.md#first-collisions-and-the-abel-transform) $\mathcal U_L(z)=\sum_{r\ge2}U_L(r)z^{r-1}$ has a dichotomy. Under uniform exponential growth it is entire for all sufficiently large fixed $L$. If growth fails, for each fixed $L\ge2$ there are positive integers $a,D$ with $U_L(1+a+iaD)\ge1-o(1)$ as $i\to\infty$. In particular $\liminf_{z\uparrow1}(1-z)\mathcal U_L(z)\ge 1/(aD)$. **It would suffice to find arbitrarily long runs of $U_L(r)<1/2$ for one $L\ge2$.** This remains open.
