@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel average and a single coefficient in prime cycles.** Take any nonempty $`W\subset\mathbb F_p`$ and nonzero $x$. Put $S=W+xW$ and
+
+~~~math
+   a_j=\ln\frac{|S-x^jS|}{|W|},\qquad
+   A(t)=t^2\sum_{j\ge1}(1-t)^{j-1}a_j .
+~~~
+
+Let $g(j)$ and $G(t)$ be the lower limits of $`a_j/j`$ and $A(t)$ as $`|W|`$, $`p/|W|`$ and the order of $x$ tend to infinity together. The [exact formulas and Tauberian comparison](notes/2026-12-21/abel-averages-of-four-dilates-in-prime-cycles.md#exact-formulas-and-a-tauberian-comparison) give
+
+~~~math
+       g(j)\le G(1/j)\le 2g(j)\qquad (j\ge24).
+~~~
+
+Both limits as $j\to\infty$ equal the infimum of the positive log measures of algebraic units. At fixed $p$ the coefficients are periodic and $A(t)$ tends to zero. Taking the group limit first is essential. The [first-order error](notes/2026-12-21/abel-averages-of-four-dilates-in-prime-cycles.md#what-the-radial-error-measures) detects attainment of the infimum.
+
+At sequences minimizing $`a_j/j`$, let $`D_j`$ be the smallest possible lower limit of $`\ln(|W+xW|/|W|)`$. If the gap fails, the [two-term bound (7)](notes/2026-12-21/abel-averages-of-four-dilates-in-prime-cycles.md#a-bound-on-two-of-the-four-terms-that-would-suffice) forces
+
+~~~math
+           \limsup_{j\to\infty}\frac{D_j(\ln j)^4}{j(\ln\ln j)^3}
+                           \ge \frac{27}{8}.
+~~~
+
+A smaller upper limit would prove the gap. This step remains open.
+
+**One dilate of ordinary binary sums.** At a $2Qm$-bit prime take $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Let $B$ be the subset sums on $1,x^Q,\ldots,x^{(m-1)Q}$ and $A$ the sums on all positions through $Qm-1$. It suffices that for **one fixed** $Q\ge2$ the minimum of $`|B+xB|/|B|`$ be unbounded as $m$ grows. The [binary proof and lower bound](notes/2026-12-21/one-dilate-of-the-binary-sums-on-a-single-row.md) give growth doubly exponential in a constant times $Q^{1/3}\ln Q$ once $m$ is sufficiently large for $Q$. This still allows a bounded ratio at every fixed stride. The [exact limiting minimum for arbitrary sets containing the powers](notes/2026-12-21/the-exact-cost-of-one-dilate-along-a-geometric-progression.md) uses a size cap of $3^m$.
+
+For sums of $b$ copies, the [equal digit bound](notes/2026-12-21/a-lower-bound-for-the-ratio-at-equal-digit-sizes.md) applies to $`|b\cdot A|/|b\cdot B|`$ for $1\le b\le26Q$. The [fixed-unit lattice estimate](notes/2026-12-21/covering-the-whole-relation-lattice-at-every-fixed-algebraic-unit.md#a-bounded-ratio-for-two-sumsets-in-a-prime-cycle) gives two tests in which any divergent ratio suffices. For unequal digit sizes, [exact lifting at one prime](notes/2026-12-21/rigidity-for-the-two-sumsets-at-one-prime.md) gives the full digit partition and a degree bound on potential exceptions.
+
 **A sharp comparison with the number of available bits.** Take $2N$-bit primes $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Write $`S_v(y)`$ for the log number of binary sums on the first $v$ powers of $y$, starting with one. Put $`S=S_N(x)`$, $s=S/N$, $R=\ln(1/s)$ and $`m_j=\lceil N/q^j\rceil`$. Compare two maxima over $1\le j\le\lceil\ln N/\ln q\rceil$,
 
 ~~~math
