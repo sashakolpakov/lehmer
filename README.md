@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel criterion with finite coefficients.** For two independent uniform binary polynomials $f,g$ of length $m$, let $C_a$ be the probability that $(T-x)^a$ divides $f-g$ modulo $p$. At each $m$ take $D_k(m)$ to be the minimum of $C_k/C_1^k$ over primes of bit length $n>4m^2$ and multipliers of order at least $n$. A [finite list of factors of ternary polynomials](notes/2026-12-21/the-radius-of-the-series-of-minimum-collision-ratios.md#computing-the-minimum-with-finitely-many-polynomials) computes this rational number exactly.
+
+The [radius theorem](notes/2026-12-21/the-radius-of-the-series-of-minimum-collision-ratios.md#a-series-with-finite-rational-coefficients) makes the positive gap equivalent to finding a fixed $k\ge2$ for which
+
+~~~math
+               \lim_{z\uparrow1}\sum_{m\ge1}
+                    \frac{D_k(m)}{1+D_k(m)}z^m=+\infty .
+~~~
+
+If the gap fails, each such series extends analytically past the closed unit disk. If the gap holds, for every sufficiently large fixed $k$ it equals $z/(1-z)$ plus an analytic remainder there. The key is [repetition in residue classes](notes/2026-12-21/the-radius-of-the-series-of-minimum-collision-ratios.md#repeating-a-finite-table-at-every-long-length). A single $D_k(m)<1$ forces exponential decay at every sufficiently large length for that order. A subexponential lower bound along any unbounded sequence of lengths for one fixed $k$ would therefore suffice. It remains unproved.
+
+**One collision versus independent collisions.** For an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and two independent fair binary polynomials $f,g$ of length $m\le n$, let $C_a$ be the probability that $(T-x)^a$ divides $f-g$ modulo $p$. The [collision theorem](notes/2026-12-21/zeros-of-the-generating-polynomial-for-binary-collisions.md#a-dichotomy-in-one-prime-cycle) makes the positive gap equivalent to proving, for some fixed $k\ge2$ and every sufficiently large $m$ at all these inputs,
+
+~~~math
+                              C_k\ge C_1^k .
+~~~
+
+For the generating polynomial $\sum_{a=0}^k C_a z^a$, it would also suffice to show that one fixed degree always gives a nonreal zero. Under growth the smallest absolute root argument is of order $1/k$. Under failure, each fixed degree has arbitrarily long examples with [all zeros simple, negative and widely separated](notes/2026-12-21/zeros-of-the-generating-polynomial-for-binary-collisions.md#locating-all-the-zeros-under-failure). On the selected dyadic inputs even [divergence of one Abel sum](notes/2026-12-21/zeros-of-the-generating-polynomial-for-binary-collisions.md#an-abel-test-that-only-requires-divergence) would prove growth. These fixed-degree tests remain open.
+
+**An ordinary sum and a weighted sum.** Another [equivalent inequality](notes/2026-12-21/the-binary-sum-with-a-polynomial-weight-on-each-position.md#comparing-one-color-with-the-entire-word) asks for a fixed number of equal or nearly equal color classes such that in every such coloring some class gives at most as many subset sums of $i x^i$ as all positions together give of $x^i$. Under failure, on one sequence almost every balanced coloring gives at least the ordinary count to the power $7/5-o(1)$ in **every** color. The same lower bound holds simultaneously for all weights $i-\tau$ in place of $i$.
+
+Related results bound [common signed derivatives in each ideal class](notes/2026-12-21/common-signed-derivatives-in-every-color-and-every-ideal.md#a-restriction-on-the-same-sequence-of-inputs) and quantify [the effect of every gap between blocks](notes/2026-12-21/the-cost-of-each-gap-in-colored-binary-sums-and-their-derivatives.md#the-finite-prediction). Common first derivatives with the ordinary value prescribed to be zero persist across gaps three times as long on the logarithmic scale. There is also a [determinant bound for disjoint representations](notes/2026-12-21/a-determinant-bound-for-disjoint-signed-representations-across-a-cut.md#the-cost-of-requiring-many-representations) and a [periodic coloring result at the degree bound](notes/2026-12-21/periodic-colors-at-the-nine-fourths-threshold.md).
+
 **A fixed number of colors.** For any $n$-bit prime and multiplier $x$ of order at least $n$, color the first $2r\le n$ powers with $q$ colors. Let $Y$ count their distinct binary subset sums. Let $I_q$ count the residues that have a signed representation with digits $-1,0,1$ **in each color separately in each half**. The [fixed-color theorem](notes/2026-12-21/a-fixed-number-of-colors-on-two-adjacent-binary-blocks.md#a-finite-group-inequality-with-no-minimizing-input) makes the positive gap equivalent to a single assertion. For some fixed $q$ and all sufficiently large $r$, at every such input at least half the colorings satisfy
 
 ~~~math
