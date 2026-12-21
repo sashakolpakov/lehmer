@@ -4,6 +4,35 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A sharp cutoff and an Abel average on prime strides.** Let $`S_N(x)`$ be the natural log of the number of sums of subsets of $1,x,\ldots,x^{N-1}$ in a prime field. Take $2N$-bit primes $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. For each prime $q$ measure the fraction of the log count lost on keeping only positions divisible by $q$,
+
+~~~math
+                 L_q(N,x)=1-\frac{S_{\lceil N/q\rceil}(x^q)}{S_N(x)} .
+~~~
+
+The [prime stride theorem](notes/2026-12-21/a-summable-loss-for-prime-strides-inside-one-word.md#a-sharp-interval-and-its-abel-average) gives exactly two possibilities for
+
+~~~math
+      \lim_{Q\to\infty}\liminf_{N\to\infty}
+           \min_{p,x}\sum_{\substack{Q\lt q\le Q^2\\q\ {\rm prime}}}
+                                    \frac{L_q(N,x)}q .
+~~~
+
+The limit is $\ln2$ under uniform growth and zero under failure. The same answer holds with the weights replaced by $(q^{-t}-q^{-2t})/q$ on all primes as $t\downarrow0$. Under failure even the successive interval minima, after taking the inner upper limit, have finite sum over $Q=2^{2^k}$. Thus any divergent lower bound on their partial sums would settle the problem. This lower bound remains open. One can require $`S_{2N}(x)/S_N(x)`$ arbitrarily close to $3/2$ with any fixed positive tolerance.
+
+Unconditionally the [moving interval estimate](notes/2026-12-21/a-summable-loss-for-prime-strides-inside-one-word.md#a-positive-lower-bound-when-the-scale-moves-with-the-length) gives a positive lower limit for $Q=(\ln N)^a$ with $a>3/2$, reaching $\ln2$ for $a\ge3$. The criterion above needs $Q$ fixed while $N$ tends to infinity.
+
+The proof [controls the growth of the full word by one stride](notes/2026-12-21/controlling-the-growth-of-a-whole-word-by-one-of-its-strides.md), [bounds the combined loss at coprime strides](notes/2026-12-21/a-single-square-root-for-all-coprime-strides.md) and [removes cyclotomic factors when several other factors are present](notes/2026-12-21/removing-the-cyclotomic-part-in-the-presence-of-several-small-factors.md). For a stride with $N$ selected positions in a word of length $qN$, it suffices to prove for one fixed finite list of pairwise coprime strides that
+
+~~~math
+          \prod_{q\in J}\frac{\exp S_{qN}(x)}{\exp S_N(x^q)}
+                        \ge \exp(S_N(x)/2)
+~~~
+
+at arbitrarily large $N$ on the same order interval, with $(1+\max J)N$-bit primes.
+
+Three related estimates give [growth from close root directions](notes/2026-12-21/superadditivity-of-the-toeplitz-obstacle-and-binary-growth.md), [a bound on the indices of all the tested orders](notes/2026-12-21/the-cost-of-every-powered-order-in-the-ordinary-product-test.md) and [a lower bound retaining the entire count on any selected positions](notes/2026-12-21/keeping-every-selected-position-in-the-ordinary-product-test-at-one-prime.md).
+
 **A product inequality using only ordinary subset sums.** Write $`Y_m(x)`$ for the number of distinct sums of subsets of $1,x,\ldots,x^{m-1}$ in the additive group of a prime field. Here is one [equivalent question](notes/2026-12-21/one-product-inequality-for-ordinary-subset-sums-at-every-fixed-stride.md#choosing-the-cut-and-the-stride-after-seeing-the-progression). Is there an absolute $\epsilon>0$ such that for arbitrarily large $n$, at every $n$-bit prime $p$ and every $x$ with $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$, one can find integers $u,v\ge\epsilon n$ and $j\ge2$ satisfying
 
 ~~~math
