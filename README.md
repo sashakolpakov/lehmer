@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One prescribed shift.** At each large width use the finite test below and put $W=W_n$, $r=\lceil\log_2|W|\rceil$. The [single sumset criterion](notes/2026-12-21/one-shift-determined-by-the-size-of-the-set.md#a-single-sum-of-two-sets) makes the positive gap equivalent to the existence of an absolute $\delta>0$ such that
+
+~~~math
+                 |W+x^r W|\ge |W|^{1+\delta}
+~~~
+
+at all sufficiently large widths, for every tie choice. With $S=\ln|W|$, the [proved exponent](notes/2026-12-21/one-shift-determined-by-the-size-of-the-set.md#a-lower-bound-in-terms-of-the-size-alone) is at least an absolute constant times $(\ln\ln(16+S)/\ln(16+S))^3$. The fixed positive exponent remains open.
+
+For the [subset with compatible representatives](notes/2026-12-21/a-convex-body-for-every-shift-at-every-width.md#a-subset-in-the-same-prime-cycle), use the shift chosen from its own size. The [Abel estimate](notes/2026-12-21/one-shift-determined-by-the-size-of-the-set.md#what-the-abel-estimate-saves) shows that even an exponent $c v_n^{1/3}$ with fixed $c>0$ at arbitrarily large widths would suffice for this subset. The proof combines [rounding a single relation](notes/2026-12-21/covering-the-orbit-body-by-rounding-one-relation.md#one-lattice-cell-for-all-times), [counting classes at two times](notes/2026-12-21/a-lower-bound-for-sums-of-shifted-full-orbits.md#the-lattice-of-pairs-at-two-times) and a [bound on the conjugates of each difference](notes/2026-12-21/expansion-of-consecutive-trajectories-by-a-dilation-and-a-shift.md#a-bound-on-the-multiplication-matrix).
+
 **Counting all consecutive shifts.** At each large integer width $n$, a [finite matrix test](notes/2026-12-21/every-shift-of-a-residue-in-one-set-of-bounded-digit-sums.md#a-finite-count-in-one-prime-cycle) selects a prime, a multiplier $x$ and a set $T_n$ of bounded-digit sums. Put
 
 ~~~math
