@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many rows of binary sums are independent?** Take a prime stride $2\le Q\le e^{\sqrt m}$, a $2Qm$-bit prime $p$ and $x$ of order greater than $\sqrt p$. Let $`B_j`$ be the subset sums of $1,x^Q,\ldots,x^{(j-1)Q}$ and let $`A_j`$ use all the first $Qj$ powers. Suppose $`|B_t|\le2^{t/150}`$ at $t=\lfloor\sqrt m\rfloor$. For all sufficiently large $m$, the integer
+
+~~~math
+          e=\mathop{\mathrm{round}}\left(\frac{\ln|A_m|}{\ln|B_m|}\right)
+~~~
+
+equals $Q$ or divides $Q-1$. Any choice of $s$ rows among $`B_m,xB_m,\ldots,x^{Q-1}B_m`$ gives exactly $`|B_m|^s`$ sums if and only if $s\le e$. The [proof and bound on the exceptional strides](notes/2026-12-21/rounding-the-number-of-independent-binary-rows.md#an-integer-from-two-ordinary-counts) show that $`e<Q`$ requires
+
+~~~math
+              Q\le\left(\frac{2\ln2}{675}+o(1)\right)
+                                \left(\frac{\ln t}{\ln\ln t}\right)^3 .
+~~~
+
+One [Abel average](notes/2026-12-21/rounding-the-number-of-independent-binary-rows.md#a-single-abel-evaluation-also-gives-the-integer) also recovers $e$. For arbitrary strides the [rows colliding with row zero form a subgroup](notes/2026-12-21/the-subgroup-of-colliding-binary-rows-and-an-abel-test.md#a-finite-question-about-one-missing-ratio). A [separate dichotomy](notes/2026-12-21/one-collision-between-two-binary-rows.md) uses small additive doubling in place of the prefix count. **The open step** is to exclude $e=1$ for one fixed prime stride at every sufficiently large length. That alone would prove uniform exponential growth.
+
+**One prescribed scale per prime.** Take $m=\lfloor\ln\ln p\rfloor$. The [finite prime theorem](notes/2026-12-21/an-abel-average-and-doubling-at-a-specified-prime.md#three-tests-at-a-single-scale) shows that a bound $`|W+W|\ge(\ln p)^c|W|`$ at this single scale in the overlap problem below is equivalent to the gap. It gives an unconditional exponent of order $(\ln\ln m/\ln m)^3$ and a [comparison between an Abel average and the largest earlier coefficient](notes/2026-12-21/an-abel-average-and-doubling-at-a-specified-prime.md#the-two-directions-of-averaging). The proof [controls a whole interval of dilates by one algebraic number](notes/2026-12-21/a-finite-bound-for-all-the-initial-dilates-of-a-set.md) at the given prime.
+
+At fixed $m$ followed by the prime limit, the [distribution of representation counts](notes/2026-12-21/the-entropy-of-two-sums-on-an-almost-invariant-set.md) gives a second test involving a positive fraction of all pairs. The [second term in minimum doubling](notes/2026-12-21/the-second-term-of-minimum-doubling-at-most-scales.md) has a vanishing error outside logarithmic density zero, and [two independent nearly preserving multipliers](notes/2026-12-21/the-nearly-preserving-multipliers-at-minimum-additive-doubling.md) already force the desired linear lower bound on log doubling.
+
 **One almost invariant set.** For every sufficiently large integer $m$, take any sufficiently large prime $p$ depending on $m$, any $x$ of multiplicative order greater than $\sqrt p$ and any set $`W\subset\mathbb F_p`$ of size $\lfloor\sqrt p\rfloor$. Does one absolute $c>0$ give
 
 ~~~math
