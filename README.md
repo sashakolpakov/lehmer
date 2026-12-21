@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A product inequality using only ordinary subset sums.** Write $`Y_m(x)`$ for the number of distinct sums of subsets of $1,x,\ldots,x^{m-1}$ in the additive group of a prime field. Here is one [equivalent question](notes/2026-12-21/one-product-inequality-for-ordinary-subset-sums-at-every-fixed-stride.md#choosing-the-cut-and-the-stride-after-seeing-the-progression). Is there an absolute $\epsilon>0$ such that for arbitrarily large $n$, at every $n$-bit prime $p$ and every $x$ with $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$, one can find integers $u,v\ge\epsilon n$ and $j\ge2$ satisfying
+
+~~~math
+              u+jv=n,\qquad Y_n(x)\ge Y_u(x)Y_v(x^j)\,?
+~~~
+
+The two lists use the prefix and every $j$-th position of the remaining word. The cut and stride may depend on $p,x$. Even a loss factor $e^{o(n)}$ and a vanishing exceptional fraction of primes are allowed. If uniform growth fails, for each fixed $`0<\epsilon\le1/3`$ and every sufficiently large $n$, a positive fraction of the primes have a single $x$ where **all** the products exceed $`Y_n(x)`$ by an exponential factor. Proving the inequality for some $\epsilon$ remains open.
+
+For a fixed stride $K\ge300$ let $`R_m(y)=Y_m(y)Y_m(y^K)/Y_{(K+1)m}(y)`$. Average the maximum of $`(R_m(x)-1)_+`$ over $(K+1)m$-bit primes, using the same order interval. The [generating function of these averages](notes/2026-12-21/the-exact-radius-test-for-a-product-of-ordinary-counts.md) has radius either at least $2^{(K+1)/2}$ or strictly below one. One strict violation at a prime larger than $2^{((K+1)m)^2}$ forces the second alternative. Showing convergence at one for a single fixed $K$ would settle the problem.
+
+**A single Abel limit.** For a nontorsion algebraic unit of degree $d$ with minimal polynomial $P$, log measure $H$ and $\nu$ conjugates on the unit circle, write $`S_j(N)`$ for the log number of distinct binary remainders modulo $P^j$ at length $N$. The [repeated reading estimate](notes/2026-12-21/the-triangular-exponent-for-repeated-binary-readings.md) gives, uniformly for $jH\le1/200$,
+
+~~~math
+               S_j(N)=jNH+\binom{j+1}{2}\nu\ln N+O(j^2d\ln(2jd)).
+~~~
+
+Matching lengths cancels both growing terms. In a prime cycle this yields a [test at a single radial limit](notes/2026-12-21/one-radial-limit-for-two-counts-at-matched-lengths.md) with no derivatives. At two successive scales, even bounded geometric means on arbitrarily long intervals at a single fixed order would suffice.
+
+**Excess over the linear growth rate.** For ordinary binary sums, a [comparison with the volume of the continuous image of the cube](notes/2026-12-21/the-radial-contribution-and-the-largest-folded-minor.md) retains the radial contributions of all conjugates. A [comparison of two lengths](notes/2026-12-21/two-endpoint-volumes-and-the-binary-count-at-every-later-width.md) preserves the earlier log count after subtracting the linear and radial terms up to $O(d)$, uniformly in both lengths for sufficiently small $H$. The [second term in the fourth root estimate](notes/2026-12-21/the-second-term-in-the-fourth-root-bound.md) strengthens the lower bound for the negative log collision probability to $24^{-1/4}dR^{1/4}(\ln R+\ln\ln R-O(1))^{3/4}$ as $R=N/d\to\infty$.
+
 **A stronger gap at the Abel point.** Write $\Delta$ for $302$ minus the sum at $z=1/2$ in the scalar experiment below. Let $a=(\ln2)^2$. Uniformly in the prime and multiplier, even allowing arbitrary polynomial weights of degree less than $j$ at each order, the [degree estimate](notes/2026-12-21/the-degree-forced-by-a-small-gap-at-one-half.md) gives
 
 ~~~math
