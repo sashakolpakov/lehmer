@@ -4,6 +4,31 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting whole trajectories with arbitrarily slow digit growth.** In the prime cycle take $A_b$ to consist of all readings of $m$ powers $1,x,\ldots,x^{m-1}$ with digits $0,\ldots,b-1$. Put $B=2^k$ and assume the order of $x$ is at least $\max(3,m^3)$ and the enlarged box $A_{4B^2}$ has unique readings. For $D=A_B-A_B$ the [uniform bound](notes/2026-12-21/an-exact-counting-exponent-for-arbitrarily-slow-digit-growth.md#a-finite-problem-about-a-box-with-unique-readings) is
+
+~~~math
+    \left|\bigcap_{j=0}^r x^{-j}D\right|
+          \le 512^m\max\{1,2^{mk}e^{-rH_*}\},
+~~~
+
+where $`H_*`$ is the infimum of log Mahler measure over nontorsion algebraic units. For each positive integer $c$, a bound of $512^m$ at $r=cmk$ for all these inputs is equivalent to $`cH_*\ge\ln2`$. If this fails, one fixed dimension $m$ already gives exponential growth in $k$. The [generating function and Abel limit](notes/2026-12-21/an-exact-counting-exponent-for-arbitrarily-slow-digit-growth.md#a-generating-function-with-a-bounded-boundary-case) have a sharp threshold. It remains open whether the radius reaches one for any integer $c$.
+
+In the [experiment with a digit collision](notes/2026-12-21/the-same-residues-at-every-time-through-a-quadratic-length.md#counting-whole-trajectories), the maximal count of residues staying in the difference set at **every** time through $\lfloor cn^2\rfloor$ has base-two logarithm $`(1-cH_*/\ln2)_+ n^2+o(n^2)`$. On [each input separately](notes/2026-12-21/the-same-residues-at-every-time-through-a-quadratic-length.md#comparing-the-counts-on-the-very-same-input) testing only the two endpoints changes the logarithm by $O(n^{3/2}\ln n)$ when $n^2\le r\le n^3/2$.
+
+**A zero intersection test.** At width $n$ use every prime of bit length $n^4$ and every multiplier $x$ of order at least $n^3$. Take the set $A$ of sums on $1,x,\ldots,x^{n-1}$ with digits from $0$ to $2^n-1$. Keep inputs with $|A|<2^{n^2}$ and put $D=A-A$. For fixed $c\ge1$ set
+
+~~~math
+         r_c=n+\left\lceil c n(n+\lceil\log_2 n\rceil)\right\rceil .
+~~~
+
+The [sharp threshold theorem](notes/2026-12-21/a-sharp-threshold-for-two-nonzero-differences-in-one-prime-cycle.md#a-zero-intersection-test) gives $`D\cap x^{r_c}D=\{0\}`$ at every retained input for all sufficiently large widths exactly when $`H_*\ge(\ln2)/c`$, where $`H_*`$ is the infimum of log Mahler measure over nontorsion units. The [last possible nonzero intersection](notes/2026-12-21/a-sharp-threshold-for-two-nonzero-differences-in-one-prime-cycle.md#two-finite-endpoints-have-the-same-limit) is bounded by $O(n^2(\ln n/\ln\ln n)^3)$. Proving $O(n^2)$ would settle the conjecture.
+
+With the [smaller digit range](notes/2026-12-21/a-sharp-threshold-for-two-nonzero-differences-in-one-prime-cycle.md#linear-digit-range-and-many-simultaneous-meetings) from zero to $n-1$, take $A$ to be the sum of $n-1$ copies of the ordinary binary subset sums. Keep inputs with $|A|<n^n$. If the gap fails, then for every fixed $C>0$ at every sufficiently large width one retained input has $|D\cap x^r D|\ge n^{n/5}$ simultaneously for all $0\le r\le Cn\ln n$. A positive gap forces only zero in the intersection at $r=\lceil Cn\ln n\rceil$ for a sufficiently large constant $C$.
+
+**Fixed digit boxes.** A separate [three-copy test](notes/2026-12-21/three-copies-of-a-digit-box-at-every-multiplier.md#the-test) has no preliminary collision condition. Its minimum expansion exponent converges to $`H_*/\ln2`$ over all widths. The [two-copy version](notes/2026-12-21/two-copies-of-a-proper-digit-box-at-a-fixed-shift.md#the-finite-problem) uses a proper box and one relation. In the small-measure range its [count of matrix minors](notes/2026-12-21/two-copies-of-a-proper-digit-box-at-a-fixed-shift.md#the-finite-sumset-and-the-minors-of-a-matrix) has exponentially small error in the logarithm.
+
+For the consecutive visits below there are new estimates from [choosing the digit scale](notes/2026-12-21/a-single-scale-for-all-shifted-sums-in-a-prime-cycle.md#a-finite-inequality-independent-of-the-choice-of-digit-set), [reversing the two words](notes/2026-12-21/reciprocal-symmetry-for-two-lifts-at-any-separation.md#the-logarithmic-shift), [several dilations](notes/2026-12-21/the-height-of-several-dilations-in-the-prescribed-shift-test.md#the-gain-for-the-actual-visits) and [subtracting the unshifted growth](notes/2026-12-21/removing-the-unshifted-growth-from-one-sum-of-two-sets.md#two-estimates-in-the-same-prime-cycle).
+
 **One prescribed shift.** At each large width use the finite test below and put $W=W_n$, $r=\lceil\log_2|W|\rceil$. The [single sumset criterion](notes/2026-12-21/one-shift-determined-by-the-size-of-the-set.md#a-single-sum-of-two-sets) makes the positive gap equivalent to the existence of an absolute $\delta>0$ such that
 
 ~~~math
