@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An exact Abel bound using only distinct subset sums.** Take $n=N^3$, an $n$-bit prime $p$ and $`\sqrt p<\mathrm{ord}_p(x)\le(p-1)/2`$. Let $S$ count the binary sums of $x^i$ for $`0\le i<N`$. Let $`M_j`$ count the binary sums of $(A+i)^{j-1}x^i$ for $`0\le i<n`$, with $A=2^{\lfloor n/4\rfloor}$. Put $`R_j=\ln M_j/(N^2\ln S)`$. For every finite input the [scalar bound and converse](notes/2026-12-21/an-exact-abel-bound-for-scalar-weighted-subset-sums.md) give
+
+~~~math
+          R_j\lt j\quad(j\ge150),\qquad
+          \sum_{j\ge150} R_j z^{j-150}
+                    \lt\frac{150-149z}{(1-z)^2}
+                    \qquad(0\le z\lt1).
+~~~
+
+Each individual series is rational with at most a simple pole at one. If uniform growth fails, the supremum over inputs is exactly the right side for every such $z$. At $z=1/2$ the [finite gap below 302](notes/2026-12-21/an-exact-abel-bound-for-scalar-weighted-subset-sums.md#a-quantitative-gap-at-one-half) is at least $c(\ln N)(\ln\ln N)/N$ for large $N$. A uniform positive gap would suffice. Equivalently, for the [series in word length](notes/2026-12-21/an-exact-abel-bound-for-scalar-weighted-subset-sums.md#two-abel-tests), finiteness of all radial derivatives at one for a single fixed order would suffice. The uniform gap and the smoothness assertion remain open.
+
+For other shifts the [uniform estimate](notes/2026-12-21/the-shift-size-needed-to-approach-the-abel-bound.md) is $`R_j\ll((1+U)j/\ln j)^{3/4}`$ with $U=\ln(A+n)/N^2$. Bounded $U$ gives a normalized Abel sum tending uniformly to zero. Under failure any prescribed diverging $U$ within the stated range permits every fixed list of coefficients to approach its upper bounds simultaneously.
+
+**Recovering a cutoff from collisions.** With one extra ordinary measurement at twice the short length, the [two-count comparison](notes/2026-12-21/propagating-a-collision-deficit-to-every-lower-order-and-shorter-length.md) propagates a passing order to every smaller order in the stated range. The normalized Abel sum determines the scaled cutoff even at interior limits. Related estimates control [all linear observations after one accurate count](notes/2026-12-21/all-linear-observations-after-one-accurate-collision-count.md), [the central frequency in a violation](notes/2026-12-21/a-finite-character-at-the-center-of-a-violation-of-the-square.md) and [the conditional Fourier bias contributed by one word](notes/2026-12-21/conditional-one-word-bias-at-the-next-collision-order.md).
+
 **An exponential error at the exact square.** Let $U$ be the probability that two independent fair binary polynomials of length $N$ agree at a multiplier $x$ modulo a prime $p$. Let $W$ be the probability of agreement modulo $(T-x)^k$ at length $kN$. If both the bit length of $p$ and the order of $x$ are at least $N$, the [exact-length estimate](notes/2026-12-21/an-exponential-error-at-the-exact-quadratic-exponent.md) gives for every sufficiently large $k$
 
 ~~~math
