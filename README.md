@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Recovering band energy from equal sums.** For an $n$-bit prime and a multiplier $x$, let $R_j$ be the probability that two independent ordered lists of $j$ draws from the first $n$ powers have equal sums, with replacement. Take the first $k\ge1$ with $R_{4k}\ge e^{-4k}$. The [remaining finite inequality](notes/2026-12-21/one-return-probability-determines-the-scale-of-every-band-energy.md#a-finite-statement) asks for an absolute $\eta>0$ giving
+
+~~~math
+                       (2e)^{2k}R_k\ge e^{\eta k}
+~~~
+
+when $k/n$ is sufficiently small and the order exceeds $p^{1/3}$. This is equivalent to uniform exponential growth. For reductions of any fixed unit of sufficiently small positive log measure $H$, the [limiting log gain per position](notes/2026-12-21/one-return-probability-determines-the-scale-of-every-band-energy.md#recovering-a-coefficient-and-locating-the-first-crossing) is comparable to the additive-energy exponent of every fixed band below. A [finite inequality for weighted character sums](notes/2026-12-21/a-finite-energy-inequality-for-weighted-character-sums.md#one-scalar-test) supplies one direction. We also compare the gain with the [critical pressure](notes/2026-12-21/the-critical-pressure-from-the-return-at-one-quarter-of-the-crossing.md#the-loss-in-changing-the-parameter) and recover the scalar transition error from [one coefficient at a prescribed integer](notes/2026-12-21/one-disjoint-coefficient-at-the-bessel-transition.md#a-two-way-estimate-with-repetitions-at-the-same-integer).
+
+**A direct finite lower bound.** The [block balancing argument](notes/2026-12-21/a-finite-lower-bound-for-the-shorter-return-by-balancing-many-blocks.md#a-bound-at-the-original-prime) gives, whenever $R_{4k}\ge e^{-4k}$ and $k/n$ is small,
+
+~~~math
+      \ln((2e)^{2k}R_k)\ge
+             2k^2/n+5k^3/n^2-C\big(k^4/n^3+\ln(2nK)\big).
+~~~
+
+Here $K$ is the largest number of possible signed prefix sums at a cut among the returning pairs of lists of length $4k$. For [lifts preserving these returns](notes/2026-12-21/a-finite-lower-bound-for-the-shorter-return-by-balancing-many-blocks.md#size-of-the-error) the logarithmic cost is $O(d\ln(2k)+\ln(2n))$ in degree $d$. The estimate also allows counting prefixes only on a selected family, with a cost for the fraction discarded.
+
+**The leading term at Salem units.** For the band $[1/4,1/3]$ the [energy exponent](notes/2026-12-21/the-leading-term-of-band-energy-at-a-salem-unit.md#the-quadratic-term) is $9H^2/64+O_\epsilon(H^{3-\epsilon})$. The proof covers [arithmetic progressions and affine cubes](notes/2026-12-21/the-leading-term-of-band-energy-at-a-salem-unit.md#linear-patterns-in-the-band) of each fixed size. The [log gain in the shorter return](notes/2026-12-21/the-critical-pressure-from-the-return-at-one-quarter-of-the-crossing.md#a-real-conjugate-carrying-all-the-expansion) is asymptotic to $2k^2/n$ in successive limits, first over reductions and then as $H\to0$. Thus a uniform linear gain would have to exclude any such sequence of Salem units. Its existence remains open. A [real-variable estimate above the transition](notes/2026-12-21/a-cubic-error-for-returns-at-an-expanding-real-conjugate.md#a-bound-to-every-fixed-order) gives arbitrarily high fixed orders of accuracy at larger fixed multiples of $H$.
+
 **The energy exponent in the fixed band.** For a fixed nontorsion unit of log Mahler measure $0<H<\ln2$, reduce it to $x$ at an $n$-bit prime $p$. Write $T(u)=\sum_{i<n}\exp(2\pi\mathrm i ux^i/p)$ and $`A=\{u:n/4\le|T(u)|\le n/3\}`$. The [limiting energy exponent](notes/2026-12-21/the-exact-energy-exponent-of-a-fixed-band-from-two-pressures.md#the-finite-sets-and-their-limiting-rates) $n^{-1}\ln(|A|^3/\mathcal E(A))$ converges as the reducing primes tend to infinity. It is at least $cH^2$ with an absolute $c>0$. [Two scalar transforms](notes/2026-12-21/the-exact-energy-exponent-of-a-fixed-band-from-two-pressures.md#two-scalar-transforms) give the exact limit. In a second limit along any units with $H\to0$ it would be $o(H)$. A lower bound proportional to $H$ would therefore suffice and remains open.
 
 **An additive-energy saving at a selected threshold.** For $`A_s=\{u:|T(u)|\ge sn\}`$ in the prime cycle write $f(s)=n^{-1}\ln(p/|A_s|)$ and $g=f(1/4)$. If $g$ is sufficiently small and $f(1/2)\ge3g/2$, the [tail probabilities select a threshold](notes/2026-12-21/an-energy-saving-linear-in-the-bit-length-at-a-selected-band.md#a-finite-bound-from-two-tail-probabilities) $1/8<s<1/2$ with
