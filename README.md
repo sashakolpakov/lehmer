@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian bound at one fixed stride.** For $2N$-bit primes $p$ take $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Write $`S_v(y)`$ for the natural log of the number of distinct sums of subsets of $1,y,\ldots,y^{v-1}$. Put
+
+~~~math
+        s=S_N(x)/N,\qquad R=\ln(1/s),\qquad
+                L_a=1-\frac{S_{\lceil N/a\rceil}(x^a)}{S_N(x)}.
+~~~
+
+Fix $`0<\eta<1/4`$ and require $`|S_{2N}(x)/S_N(x)-3/2|<\eta`$. If uniform growth fails, then for **all but $O(1/\eta)$ primes $q$**, at arbitrarily small rates $s$ there are inputs with
+
+~~~math
+             L_{q^j}\le C\frac{j\ln q}{R}
+                  \qquad(1\le j\le c_0\eta R/\ln q).
+~~~
+
+The [fixed stride theorem](notes/2026-12-21/from-a-prime-average-to-one-fixed-stride-and-all-its-powers.md#a-fixed-stride-with-an-inverse-logarithmic-bound) holds for the same multiplier at every displayed power and on a positive fraction of primes at all sufficiently large lengths for each fixed rate cutoff. It uses the [growing cutoff estimate](notes/2026-12-21/a-growing-prime-stride-cutoff-at-a-degree-record.md) and a choice of starting multiplier along a chain of powers. The [bound for arbitrary families](notes/2026-12-21/the-loss-on-arbitrary-families-of-rough-strides.md) gives one summable set of prime weights controlling every limiting loss.
+
+The [finite polynomial comparison (9)–(11)](notes/2026-12-21/from-a-prime-average-to-one-fixed-stride-and-all-its-powers.md#one-polynomial-and-a-two-sided-tauberian-estimate) recovers $`\max_{j\ge1}L_{q^j}/j`$ from an Abel average within a factor $e$. It suffices to force $`R\max_{j\ge1}L_{q^j}/(j\ln q)`$ to grow without bound as $s\to0$ at arbitrarily large lengths for infinitely many fixed primes $q$. This remains open. The [all-stride lower bound](notes/2026-12-21/a-lower-bound-for-the-loss-at-every-stride-in-a-prime-cycle.md) gives $`L_q\ge(1-2\eta-o(1))\ln q/\ln N`$ at each fixed stride.
+
+There is a second test using [two readings of the same binary word](notes/2026-12-21/joint-binary-readings-at-neighboring-rough-strides.md). For independent fair binary polynomials $f,g$ of length $\lceil N/q\rceil$, consider the [conditional probability](notes/2026-12-21/what-an-ordinary-collision-implies-at-a-prime-power-reading.md) that $f(x^q)=g(x^q)$ given $f(x)=g(x)$. A [common residue](notes/2026-12-21/the-extra-congruence-in-a-conditional-binary-collision.md) modulo $q$ gives a second saving in its exponent. With $`S_{2N}/S_N\to3/2`$, $s\to0$ and $q^3s=O(1)$ the probability is at least $`\exp(-S_N[1-(2-o(1))\ln q/\ln N])`$. A fixed positive saving at arbitrarily large fixed primes $q$ would suffice.
+
 **A sharp cutoff and an Abel average on prime strides.** Let $`S_N(x)`$ be the natural log of the number of sums of subsets of $1,x,\ldots,x^{N-1}$ in a prime field. Take $2N$-bit primes $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. For each prime $q$ measure the fraction of the log count lost on keeping only positions divisible by $q$,
 
 ~~~math
