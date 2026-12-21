@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel series that counts even very small decreases.** Let $s_j$ be the minimum log number of ordinary subset sums per position at width $2^j$ over nontorsion units. The [delay calculation](notes/2026-12-21/the-abel-series-of-the-delay-at-an-intrinsic-width.md#two-minima-and-a-positive-series) compares when $-\ln s_j$ crosses a level with when a polynomial of small shift volume first reaches it. For the normalized contribution $B_r$ of level $[r,r+1]$, set $\mathcal A(z)=\sum_{r\ge1}B_r z^r/r$. If there is a uniform gap this is a polynomial. If there is no gap, then
+
+~~~math
+      B_r=1+O((\ln r)/r),\qquad
+      \mathcal A(z)=-\ln(1-z)+G(z),\qquad
+      \sum_{r\ge0}|[z^r]G(z)|<\infty .
+~~~
+
+No regularity assumption on the speed of decrease is needed. The [bounded difference and Tauberian converse](notes/2026-12-21/the-abel-series-of-the-delay-at-an-intrinsic-width.md#a-bounded-difference-and-its-tauberian-converse) give a single target. Proving $\liminf_{x\uparrow1}(\mathcal A(x)-\mathcal A(x^2))<\ln 2$ would prove the gap. The strict inequality remains open.
+
+**Counting at the original prime width.** For the first $n$ powers of a multiplier of order at least $n$ at an $n$-bit prime, let $S$ be the log number of ordinary subset sums and $s=S/n$. Suppose $s=o((\ln\ln n/\ln n)^{3/2})$. For fixed $z>0$ give each entry of a word $V$ independent masses proportional to $1,z,z$ at $0,1,-1$. Let $P(V)$ be the chance its sum on one random subset vanishes. The [two signs of the moment parameter](notes/2026-12-21/the-lattice-cost-of-ordinary-sums-below-the-square-root-of-the-degree-bound.md#a-transform-of-random-subset-tests) satisfy
+
+~~~math
+      -\ln\mathbb E P(V)^q=(1+o(1))qS
+      \qquad(-1\le q\le c_z/s,\ q\ne0)
+~~~
+
+uniformly with $c_z=\ln(1+2z)/2$. The proof [retains a marked root at many primes](notes/2026-12-21/keeping-a-single-root-through-many-prime-strides.md#a-determinant-comparison) while controlling the cost of the other factors. The [summable discrepancy at dyadic minima](notes/2026-12-21/the-lattice-cost-of-ordinary-sums-below-the-square-root-of-the-degree-bound.md#a-summable-error-for-the-ordinary-dyadic-minimum) extends to the [first slope](notes/2026-12-21/the-first-slope-and-the-extra-factors-at-shorter-widths.md#a-power-saving-or-an-additional-nontorsion-factor) outside a specified cancellation involving an extra nontorsion factor. Separately, the [short angular sum](notes/2026-12-21/removing-large-terms-from-the-short-angular-sum.md#a-bound-independent-of-the-degree) retains at least half its mass after removing all unusually large terms and a prescribed number of arbitrary frequencies.
+
 **A generating function in the prime cycle.** For an $n$-bit prime and a multiplier of order at least $n$, let $Y_m$ count ordinary subset sums of the first $m$ powers. Put $g=(\ln Y_n)/n$ and $f(n)=(\ln\ln n/\ln n)^3$. Choose $q$ independent uniform subsets of the $m$ positions. Let $N_k$ count words of $k$ nonzero signs and $m-k$ zeros whose sums vanish on every chosen subset.
 
 Suppose $g\le Bf(n)$ for fixed $B$ and $C_Bn\le m\le n/\sqrt g$ for a sufficiently large constant $C_B$. If $q\ln Y_m/m\to c\in(0,\infty)$, the [prime-cycle theorem](notes/2026-12-21/the-mask-series-at-primes-with-small-ordinary-growth.md#the-finite-group-statement) gives for every fixed $z>0$
