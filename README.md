@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two ordinary sumsets at the full bit length.** Let $p$ be an $m$-bit prime, $`y,z\in\mathbb F_p^\times`$ of orders at least $m$ and greater than $m$ respectively, and $B$ the subset sums of $1,y,\ldots,y^{m-1}$. Assume $`S=\ln|B|\le\rho m`$ for a sufficiently small absolute $\rho>0$. No shorter prefix is tested. The [remaining two-count question](notes/2026-12-21/two-ordinary-sumsets-at-exponents-one-and-a-multiple-of-the-bit-length.md) asks whether **one fixed positive integer $b$** gives
+
+~~~math
+                  \max\{|B+zB|,\ |B+z^{bm}B|\}>|B|^{3/2}
+~~~
+
+at every sufficiently large bit length, for all but a vanishing fraction of the primes and all such inputs there. This would settle uniform exponential growth. We prove the inequality for $b$ of order $(\ln m/\ln\ln m)^3$, with a sufficiently large constant, outside at most $\exp((100\rho+o(1))m)$ primes of each length. At every prime we can test an addition chain instead.
+
+For $q=1-1/m$ let $F(z)$ be the sum of $`q^{j-1}\ln(|B+z^jB|/|B|)`$ over $1\le j\le m$, divided by the sum of $q^{j-1}j$. The [Abel bound and coefficient estimates](notes/2026-12-21/the-abel-bound-for-two-rows-without-a-prefix-condition.md) give $`F(z)\ge(1-O(\eta))h_m`$ where $`h_m`$ is the least positive log measure of an algebraic unit through degree $m$, $L=\ln(m/S)$ and $\eta=(\ln L)/L$. If $F(z)\le1.05 S/m$, each individual log increase is at least $`(1-O(\eta))j h_m`$. The proof uses a [comparison for ordinary digit counts](notes/2026-12-21/ordinary-sumset-growth-and-a-strict-saving-for-two-rows.md), a [determinant that measures the cost of adding a second row](notes/2026-12-21/the-determinant-of-a-pair-of-cyclic-modules.md) and [one field for all multipliers with a saving](notes/2026-12-21/one-field-for-all-the-multipliers-that-lower-the-cost-of-two-rows.md).
+
 **From pairwise intersections to a whole progression.** At an $m$-bit prime let $y$ have order at least $m$, let $`B_j`$ consist of the subset sums of $1,y,\ldots,y^{j-1}$ and put $`D=B_m-B_m`$. Suppose $`\ln|B_t|\le10^{-6}t`$ at $t=\lfloor\sqrt m\rfloor$. For any $z$ of order greater than $m$, set $L=m-\lfloor m^{3/4}\rfloor$. At all sufficiently large $m$ we have
 
 ~~~math
