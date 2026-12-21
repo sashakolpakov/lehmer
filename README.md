@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An exponential saving for sets with a residue bias.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. Let $C_U$ be the collision probability for sums of two independent random subsets of positions in $U$, using the powers of $x$. Put $`F=\{0,\ldots,n-1\}`$ and $a=-(\ln C_F)/n$. Suppose the log number of distinct subset sums per position on the first $\lfloor\sqrt n\rfloor$ powers tends to zero. If $ba\to\ln2$ and $k/n\to\xi\in(0,1/2)$, then
+
+~~~math
+    \sum_{|U|=k}C_U^b=e^{o(n)},\qquad
+    \sum_{\substack{|U|=k\\\text{fixed residue bias}}}C_U^b
+                                                \le e^{-\gamma n}
+~~~
+
+for some $\gamma>0$. The [test using only counts at the prime](notes/2026-12-21/residue-distribution-inside-a-large-collision-coefficient.md#a-formulation-using-only-counts-at-the-prime) includes moduli up to any fixed multiple of $\ln(1/a)/a$ passing a count of sums with integer digits. Bias means that the sum of the absolute discrepancies from equal counts across residue classes is at least $\epsilon n$ for fixed $\epsilon>0$. The test works simultaneously on every subinterval and for every translated pattern of a fixed number of positions. Balanced sets can still attain the full exponent.
+
+The proof uses [a small subset determining a larger set of nearly equal cost](notes/2026-12-21/covering-small-collision-costs-by-a-few-sets-of-positions.md#a-small-subset-determines-a-larger-set) and [a lower bound for arbitrary residue classes](notes/2026-12-21/a-logarithmic-threshold-for-arbitrary-residue-classes.md#keeping-the-entropy-of-the-whole-word). Combining several translates gives [a strict gain when a fraction of the classes is missing](notes/2026-12-21/the-cost-of-missing-residue-classes-at-a-large-stride.md#a-strict-gain-from-an-omitted-fraction). Separately, a [bound on root multiplicities after raising roots to a power](notes/2026-12-21/removing-dense-fibers-at-one-prime-without-a-degree-cutoff.md#the-scale-of-a-fiber-at-the-marked-root) controls both tails of the distribution of fiber sizes at the first slope.
+
 **An Abel test in a fixed sector.** At an $n$-bit prime take $x$ of order at least $n$. Let $C_A$ be the fraction of pairs of subsets of $`A\subseteq F=\{0,\ldots,n-1\}`$ giving the same sum of powers of $x$. Put $a=-(\ln C_F)/n$. Let $d_q$ count the zeros of
 
 ~~~math
