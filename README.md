@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Deleting a short interval.** Take a generating orbit of prime length $r$ in a finite abelian group $G$, with sum zero and $r$ coprime to $|G|$. Set $t=\lceil(\ln r)^2\rceil$, $m=r-t$ and require $\ln|G|\le m(\ln2)/L$ with $L\ge68$. Five copies of the full subset sums always cover $G$. If $C_m$ uses only the first $m$ positions, still with five copies, then $\ln(|G|/|C_m|)\le(t/r)\ln|G|$. The [short interval theorem](notes/2026-12-20/deleting-one-short-interval-from-a-prime-cycle.md#a-question-on-a-finite-abelian-group) shows that any fixed proportional improvement in this last bound for one fixed $L$ would give the positive gap. If the gap vanishes, the worst loss per removed position approaches $(\ln2)/L$ over every large dyadic interval of prime periods.
+
+A failure of five-copy coverage after deletion forces a unit below the threshold of degree less than $9t/L$. For eleven copies the [exact worst loss per removed position](notes/2026-12-20/deleting-one-short-interval-from-a-prime-cycle.md#the-exact-worst-loss-with-eleven-copies) is the supremum of finite sums of log measures of algebraic units strictly below $(\ln 2)/L$, with the cutoff applied to the whole sum.
+
+**Five copies and one prescribed residue.** For a fixed integer $L\ge68$, set $m=L\lceil\log_2p\rceil$ at each odd prime and take every multiplier $x$ of order at least $m$. The [fixed alphabet theorem](notes/2026-12-20/five-copies-and-one-residue-in-every-prime-cycle.md#the-fixed-alphabet-theorem) shows that the following are equivalent.
+
+* All nontorsion algebraic units have measure at least $2^{1/L}$.
+* Five copies of the binary subset sums of the first $m$ powers cover the prime cycle at every eligible input.
+* At every eligible input, one can write $1/2$ as a sum of the first $m$ powers with integer coefficients from $-3$ to $3$.
+
+One failure at a single prime would force failures at a positive proportion of primes of every sufficiently large bit length. In the notation below, analytic continuation of the all-prime series through one is equivalent to $b_L(5)=0$. The open step is proving this for one fixed $L$.
+
+For the different series of finite maxima, the [bound on every finite moment](notes/2026-12-20/bounding-every-finite-moment-of-the-series-of-finite-maxima.md#a-common-bound-up-to-the-first-divergent-moment) gives $c_L(q)\le(C/q)^{d_L}$ for large $L$ with $d_L$ finite. For every positive integer $k$, the full moment $\sum_q q^k c_L(q)$ is either infinite or at most $C_1^k$, with an absolute constant.
+
+**A rank test for the first divergent moment.** Form a matrix from the relations with coefficients in $[-6,6]$ among the first $m$ powers. Include the $m$ zero-padded shifts of each row. At each bit length minimize the common nullity over inputs where the ranks over $\mathbb Q$ and $\mathbb F_p$ agree, using infinity for the empty minimum. This [minimum is at least the least degree below the threshold and eventually equals it](notes/2026-12-20/reading-the-first-divergent-moment-by-comparing-two-ranks.md#the-matrix-and-the-result). Thus it suffices to force a strict rank drop modulo $p$ for one fixed $L$ at every prime.
+
 **One doubling count.** Take $A=S_{Ln}$, the set of ordinary subset sums of the first $Ln$ powers of $x$ at an odd $n$-bit prime $p$. Assume $L\ge68$ is an integer and the order of $x$ is at least $Ln$. Put $g=\log_2(|A+A|/|A|)$ and $B=\log_2(p/|A|)$. The [finite inverse from doubling](notes/2026-12-20/one-doubling-ratio-and-the-density-of-the-binary-set.md#the-finite-inverse-from-doubling) shows that if $B>C(1+g)\log_2(2+g)$ then $x$ comes from a nontorsion unit of measure below $2^{1/L}$ and degree at most $7g$. The degree is at most $g+o(1)$ uniformly for $g\le n^{1/3}$.
 
 The outstanding question is whether one fixed $L$ forces $g\to\infty$ whenever $B\to\infty$. This qualitative assertion would imply [Gaussian expansion](notes/2026-12-20/gaussian-expansion-from-one-binary-set-in-every-prime-cycle.md#the-finite-alternative) for every starting subset of the prime cycle and every number of binary words. It would also give $b_L(q)\le\exp(-0.069(q-2)^2)$ for all $q\ge2$ in the notation below.
