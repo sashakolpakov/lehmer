@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel test in a fixed sector.** At an $n$-bit prime take $x$ of order at least $n$. Let $C_A$ be the fraction of pairs of subsets of $`A\subseteq F=\{0,\ldots,n-1\}`$ giving the same sum of powers of $x$. Put $a=-(\ln C_F)/n$. Let $d_q$ count the zeros of
+
+~~~math
+              Z_q(w)=\sum_{A\subseteq F} C_A^q(w-1)^{|A|}
+~~~
+
+in the open first quadrant with $2<|w|<4$, divided by $n$. When $q\to\infty$ and $qa\to c<\infty$, the [zeros become uniform on the circle](notes/2026-12-21/the-zeros-of-a-generating-function-of-collision-counts.md#the-limiting-circle-and-one-sector-test) of radius $e^c$. The [Abel average and the sharp cutoff](notes/2026-12-21/an-abel-test-in-one-fixed-annular-sector.md#one-polynomial-for-each-number-of-coincidences) satisfy
+
+~~~math
+    \lim_{y\downarrow0}\liminf_{n\to\infty}
+        \max_{p,x} y\sum_{q=1}^n e^{-qy}d_q
+       =\begin{cases}
+           0 &\text{under uniform exponential growth},
+           \\ 1/16 &\text{if uniform growth fails}.
+         \end{cases}
+~~~
+
+The same formula holds for the inner upper limit. For the mean over $Q\le q<2Q$, as $Q\to\infty$ after the bit length tends to infinity, the alternatives are $0$ and $1/4$. Any fixed saving below $1/4$ at arbitrarily large $Q$ and arbitrarily large bit lengths for each such $Q$ would prove uniform growth. That saving remains open.
+
+**One collision count determines the random mask threshold.** Take $q$ independent uniform subsets of $F$ and read the same binary word on each, recording its $q$ subset sums. The [negative log of the largest probability per bit](notes/2026-12-21/the-full-mask-transition-at-the-original-width.md#a-finite-statement-using-one-count-of-equalities) is $\min(\ln 2,qa)+o(1)$ with probability at least $1-e^{-n}$, uniformly as $q\to\infty$. For fixed $0<\theta<\ln2$ the least number $m_\theta$ of deterministic masks needed to reach $\theta$ satisfies $a m_\theta\to\theta$ whenever $a\to0$.
+
+The proof extends the [calculation for one large gap](notes/2026-12-21/filling-one-gap-in-the-active-set-at-the-first-slope.md#the-second-largest-gap) to [arbitrary sets of active positions](notes/2026-12-21/the-first-slope-on-an-arbitrary-set-of-active-positions.md#the-interval-theorem). At a small first slope $t$, let $G$ be the gcd of the minimizing relations and $h=\ln M(G)$. The log covolume of all fitting multiples of $G$ is $nt+o(n(t-h))$. This resolves the earlier issue with auxiliary factors for the full transition, even if $t-h$ is much smaller than $t$.
+
 **An Abel series that counts even very small decreases.** Let $s_j$ be the minimum log number of ordinary subset sums per position at width $2^j$ over nontorsion units. The [delay calculation](notes/2026-12-21/the-abel-series-of-the-delay-at-an-intrinsic-width.md#two-minima-and-a-positive-series) compares when $-\ln s_j$ crosses a level with when a polynomial of small shift volume first reaches it. For the normalized contribution $B_r$ of level $[r,r+1]$, set $\mathcal A(z)=\sum_{r\ge1}B_r z^r/r$. If there is a uniform gap this is a polynomial. If there is no gap, then
 
 ~~~math
