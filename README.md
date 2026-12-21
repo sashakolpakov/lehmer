@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A bound using ordinary binary subset sums at every prime.** For an $n$-bit prime $p$ and $x$ of order at least $n$ put $r=\lceil n^{2/3}\rceil$, let $\epsilon_j$ be independent fair bits, and put
+
+~~~math
+ S(u)=\sum_{i\lt n}(1-4\|ux^i/p\|),\qquad
+ Y=\sum_{j\lt r}\epsilon_jx^j .
+~~~
+
+Here $`\|\,\cdot\,\|`$ is distance to the nearest integer. Write $C$ for the number of starts with $S(u)\ge n/4$ and $W$ for the number with $\mathbb E S(uY)\ge n/4$. Set $B=\ln(p/C)$. For all sufficiently large primes and sufficiently small $B/n$, the [proved inequality](notes/2026-12-21/a-quadratic-gain-for-a-binary-subset-sum-average-at-every-prime.md#two-counts-with-ordinary-binary-digits) is
+
+~~~math
+                  W\le C(C/p)^{cB/n}
+~~~
+
+with absolute $c>0$. There is no prefix hypothesis. Replacing $cB/n$ by an absolute $\eta>0$ would give uniform exponential growth. The same open question results from [requiring every word to pass](notes/2026-12-21/a-quadratic-gain-for-a-binary-subset-sum-average-at-every-prime.md#passing-every-binary-test-simultaneously). A [two-sided lattice estimate](notes/2026-12-21/the-lattice-cost-of-a-binary-subset-sum-average.md#a-two-sided-variational-estimate) handles arbitrary growing word lengths.
+
+**Graph and additive formulations.** On the $C$ passing starts put an edge between $u,v$ when $S(u-v)\ge n/4$, including loops. The [largest eigenvalue](notes/2026-12-21/the-abel-average-as-the-largest-eigenvalue-of-an-induced-cayley-graph.md#the-finite-graph) of this matrix recovers the Abel cost below through $\ln(C/\lambda)$ to error $o(B^2/n)$ when the first prefix has log cost $o(n)$. In this regime the [energy, graph and pressure bounds](notes/2026-12-21/a-pressure-lower-bound-for-the-cost-of-a-shifted-difference.md#one-scale-for-the-gain) give the same order of gain. A [comparison using two word lengths and additive quadruples](notes/2026-12-21/a-quadratic-gain-for-a-binary-subset-sum-average-at-every-prime.md#a-comparison-involving-only-two-word-lengths-and-additive-quadruples) avoids the prefix condition. Related results treat [simultaneous differences](notes/2026-12-21/simultaneous-shifted-differences-through-a-growing-interval.md#two-pressures-and-a-common-set-of-positions) and [relations among clusters of sampled positions](notes/2026-12-21/low-weight-relations-in-clusters-of-random-positions.md#consequences-for-relations).
+
 **An Abel average and a single shifted difference.** At an $n$-bit prime let $x$ have order at least $n$. Write $\mathcal C$ for the set of starts passing the mean distance test defining $C$ below. Take $B=\ln(p/C)$, $t=\lceil n^{2/3}\rceil$, $\rho=1-1/t$ and
 
 ~~~math
