@@ -124,7 +124,7 @@ There is a version in which all $r$ positions are available, the block locations
                          h_r=2\lceil\log_2(r+1)\rceil .
 ~~~
 
-Ask for a word $W$ with $2^{h_r}W(x)=1$ and **any two equal contiguous blocks of length** $t$. They can overlap. Let $R_L(t)$ be the worst minimum digit bound. Then
+Ask for a word $W$ with $2^{h_r}W(x)=1$ and **any two equal contiguous blocks of length** $t$. They can overlap. Let $R_L(t)$ be the worst minimum digit bound, again taking empty maxima to be one. Then
 
 ~~~math
                 \lim_{t\to\infty}t^{-1}\ln R_L(t)=\sigma_L.           \tag{5}
