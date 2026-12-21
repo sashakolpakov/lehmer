@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel series for first collisions.** Fix an integer $L\ge2$. For each $r\ge2$ put $N=2^{r^2}$. Count multipliers whose first collision between distinct ordinary subsets occurs at length $r$ and whose probability of agreement $C_{LN}$ at the single length $LN$ satisfies $N^3\le p C_{LN}<2N^3$. The [finite prime sum](notes/2026-12-20/counting-one-band-of-ordinary-collisions-at-one-prescribed-width.md#a-finite-inequality-in-prime-cycles) with this first-collision requirement gives a nonnegative rational coefficient $U_L(r)$.
+
+The [Abel transform](notes/2026-12-20/counting-one-band-of-ordinary-collisions-at-one-prescribed-width.md#first-collisions-and-the-abel-transform) $\mathcal U_L(z)=\sum_{r\ge2}U_L(r)z^{r-1}$ has a dichotomy. Under uniform exponential growth it is entire for all sufficiently large fixed $L$. If growth fails, for each fixed $L\ge2$ there are positive integers $a,D$ with $U_L(1+a+iaD)\ge1-o(1)$ as $i\to\infty$. In particular $\liminf_{z\uparrow1}(1-z)\mathcal U_L(z)\ge 1/(aD)$. **It would suffice to find arbitrarily long runs of $U_L(r)<1/2$ for one $L\ge2$.** This remains open.
+
+**Three consecutive collision counts.** Write $n=\lceil\log_2p\rceil$ and $r=\lceil(\log_2 n)/4\rceil$. Let $C_j$ be the probability that two independent uniform subsets of the first $j$ powers of $x$ agree in sum modulo $p$. Test only multipliers of order at least $n$ with a collision between distinct subsets of the first $r$ positions. Uniform exponential growth at the original width for all orders at least $n$ is equivalent to this [upper bound on the correlation of the two end matches](notes/2026-12-20/a-logarithmic-window-for-the-curvature-of-ordinary-collisions.md#a-finite-test-on-a-prescribed-interval). For some sufficiently large fixed integer $L$, on a density-one set of primes and all sufficiently large primes in it, every tested multiplier should satisfy
+
+~~~math
+       \frac{C_{j-1}C_{j+1}}{C_j^2}\le1+\frac{1}{40 L^2 r}
+            \qquad(Ln\le j\le2Ln,\ pC_j\le n^2).
+~~~
+
+This upper bound is open. The [finite Tauberian estimate](notes/2026-12-20/a-logarithmic-window-for-the-curvature-of-ordinary-collisions.md#a-finite-tauberian-estimate) proves that a fixed nontorsion unit $\beta$ of collision entropy rate $J$ produces a ratio of at least $1+(1-o(1))J^2/(2\ln\ln p)$ within $O_\beta(\ln\ln p)$ positions of $(\ln p)/J$ at all its reductions outside a density-zero set of primes.
+
+**Simultaneous readings.** For the same two subsets at strides $1,\ldots,M$, the [joint collision estimate](notes/2026-12-20/joint-binary-collisions-at-many-strides.md#the-harmonic-case) gives the harmonic sum $\sum_{m\le M}1/m$ as the leading term of the normalized total log excess under the stated degree, conjugate and smallness conditions. There are also [bounds on all shorter progressions from one Hamming bias](notes/2026-12-20/the-hamming-bias-controls-every-shorter-collision-rate.md#a-lower-bound-from-all-strides-at-the-original-prime) and [counts of simultaneous rational prescriptions forced by one short orbit](notes/2026-12-20/from-one-short-orbit-to-simultaneous-prescriptions.md#statement-for-one-input).
+
 **An inequality using ordinary subsets alone.** Let $p$ be an odd $n$-bit prime and $x$ have order at least $n^2$. Write $C_j$ for the probability that two independent uniform subsets of the first $j$ powers of $x$ have the same sum modulo $p$. Uniform exponential growth for **all orders at least the bit length** is equivalent to finding an absolute $A$ such that
 
 ~~~math
