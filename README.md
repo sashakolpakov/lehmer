@@ -4,6 +4,39 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two integer counts in a prime cycle.** Let $p$ be an $n$-bit prime, $x$ have order at least $n$, and $|y|_p$ denote least absolute residue. Put $Q=2^{\lceil n^{2/3}\rceil}$ and count starting points $u$ modulo $p$.
+
+~~~math
+ \begin{aligned}
+ V&=\#\{u: Q|ux^i|_p\le p\quad(0\le i<\lceil n/4\rceil)\},
+ \\ C&=\#\left\{u:16\sum_{i=0}^{n-1}|ux^i|_p\le3np\right\}.
+ \end{aligned}
+~~~
+
+For sufficiently large primes and sufficiently small $a=n^{-1}\ln(p/V)$, the [proved bound](notes/2026-12-21/a-short-prefix-and-the-mean-distance-in-a-prime-cycle.md#two-integer-counts) is $C\ge V(p/V)^{ca}$ with an absolute $c>0$. Replacing $ca$ by a fixed $\eta>0$ would give uniform exponential growth. If $V_2$ uses $Q^2$ in place of $Q$, [rounding one log ratio](notes/2026-12-21/a-short-prefix-and-the-mean-distance-in-a-prime-cycle.md#reading-the-degree-from-a-second-precision) recovers the degree of the unit supplied by the proof. A fixed gain already holds when $\ln(V/V_2)$ is at least a fixed positive fraction of $\ln(p/V)$. The [Abel average over dilations](notes/2026-12-21/the-abel-average-over-dilations-of-a-single-frequency.md#two-counts-with-the-same-exponent) recovers the same limiting exponent as $V$ at each fixed unit of log measure $0<H<\ln 2$, even for an arbitrarily slow approach to the Abel limit.
+
+**A restriction to sets of bounded doubling.** In the band $A$ below, the [remaining estimate](notes/2026-12-21/the-largest-subset-of-a-band-with-slowly-growing-doubling.md#a-restricted-test-involving-only-addition) can be tested just on sets $D$ satisfying $|D+D|\le K|D|$ for each fixed integer $K\ge2$. The required exponent must be independent of $K$. One can simultaneously require all the points to [stay in a shrinking band](notes/2026-12-21/the-largest-subset-of-a-band-with-slowly-growing-doubling.md#a-single-set-surviving-every-shift-and-many-dilations) through $\lfloor3n/4\rfloor$ shifts at every dilation from one to $\lfloor n^{1/8}\rfloor$.
+
+**One Abel value for the first exit from a band.** At an $n$-bit prime $p$, put $T(u)=\sum_{i<n}\exp(2\pi\mathrm i ux^i/p)$, $`A=\{u:n/4\le|T(u)|\le n/3\}`$ and $\alpha=|A|/p>0$. Start uniformly in $A$ and multiply by $x$ until the first exit. Let $J$ count successful steps, capped at $n$. The [remaining inequality](notes/2026-12-21/one-abel-value-for-the-lengths-of-runs-in-a-band.md#a-test-on-the-first-exit-time) asks for absolute $\eta,\delta>0$ such that for sufficiently large $p$ and order greater than $p^{1/3}$,
+
+~~~math
+      \alpha\ge e^{-\delta n}
+          \quad\Longrightarrow\quad
+      B=\mathbb E_{u\in A}\alpha^{(3/4-J(u)/n)/16}\le\alpha^\eta .
+~~~
+
+This is an Abel average at $q=\alpha^{1/(16n)}$ with an explicit normalization. For reductions of a unit of degree $d$ and small positive log Mahler measure $H$, the [inverse formula](notes/2026-12-21/one-abel-value-for-the-lengths-of-runs-in-a-band.md#the-abel-transform-and-its-inverse) recovers all the log tail counts from the transform with error $O(d\ln(2n))$ when $d\ln(2n)\le c nH$. At this single value of $q$, the [saving](notes/2026-12-21/one-abel-value-for-the-lengths-of-runs-in-a-band.md#comparison-with-the-equal-sum-count) $-\ln B$ is comparable to the cost of [staying for three quarters of the word](notes/2026-12-21/how-long-a-frequency-stays-in-the-band.md#a-test-with-one-orbit-and-one-starting-point) and to the [gain for equal sums](notes/2026-12-21/a-single-prime-error-for-band-persistence-and-the-return-index.md#bounds-before-the-prime-limit) when $d\ln(2n)\le c' nH^2$. The proved lower bound is of order $nH^2$. The test needs order $nH$.
+
+**Energy at a prescribed band at every prime.** Let $g=-n^{-1}\ln\alpha$. At all sufficiently large primes for every multiplier of order at least $n$ and sufficiently small $g$, the [fixed band satisfies](notes/2026-12-21/energy-at-a-prescribed-band-at-every-prime.md#the-saving-at-the-original-multiplier)
+
+~~~math
+          \ln\frac{|A|^3}{\mathcal E(A)}\gg \frac{ng^2}{\ln(2n)} .
+~~~
+
+The [subset estimate](notes/2026-12-21/energy-at-a-prescribed-band-at-every-prime.md#retaining-a-smaller-part-of-the-band) allows retaining just an $\exp(-c ng^2)$ fraction of the band. This proves the spectral inequality below with $a=c'g/\ln(2n)$ for an absolute $c'>0$. A fixed positive $a$ remains open.
+
+**Shifted windows and additive structure.** For fixed units the [mixed Fourier moments](notes/2026-12-21/the-overlap-law-for-shifted-band-moments.md#a-formula-depending-only-on-the-two-extreme-shifts) depend in exponential rate only on the two extreme shifts. We count [linear patterns in narrow spectral intervals](notes/2026-12-21/linear-patterns-in-the-spectrum-of-a-band.md#a-different-power-shift-for-each-form) and give a [criterion using all neutral conjugates](notes/2026-12-21/neutral-returns-and-the-terminal-slope.md#a-criterion-using-all-the-neutral-conjugates) for the terminal slope at a Salem number. For typical supports of signed relations at units whose square preserves the degree, [four-digit sums at the square](notes/2026-12-21/higher-powers-inside-a-returning-support-at-general-units.md#a-relation-on-every-site-and-separation-at-the-square) become distinct after deleting a vanishing fraction of the support in the small-measure regime specified there.
+
 **An Abel limit for the spectrum of the band.** For an $n$-bit prime $p$, put $T(u)=\sum_{i<n}\exp(2\pi\mathrm i ux^i/p)$, $`A=\{u:n/4\le|T(u)|\le n/3\}`$ and $M=p/|A|$ when $A$ is nonempty. Let $w_v$ be the squared modulus of the mean of $\exp(2\pi\mathrm i uv/p)$ over $u\in A$. A [finite test equivalent to uniform exponential growth](notes/2026-12-21/an-abel-limit-and-a-square-root-law-for-the-spectrum-of-a-band.md#a-finite-test-on-the-second-fourier-transform) asks for absolute $a,\delta>0$ with
 
 ~~~math
