@@ -4,6 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A generating function in the prime cycle.** For an $n$-bit prime and a multiplier of order at least $n$, let $Y_m$ count ordinary subset sums of the first $m$ powers. Put $g=(\ln Y_n)/n$ and $f(n)=(\ln\ln n/\ln n)^3$. Choose $q$ independent uniform subsets of the $m$ positions. Let $N_k$ count words of $k$ nonzero signs and $m-k$ zeros whose sums vanish on every chosen subset.
+
+Suppose $g\le Bf(n)$ for fixed $B$ and $C_Bn\le m\le n/\sqrt g$ for a sufficiently large constant $C_B$. If $q\ln Y_m/m\to c\in(0,\infty)$, the [prime-cycle theorem](notes/2026-12-21/the-mask-series-at-primes-with-small-ordinary-growth.md#the-finite-group-statement) gives for every fixed $z>0$
+
+~~~math
+     \frac1m\ln\mathbb E\sum_k N_k z^k\longrightarrow
+                               \max\{0,\ln(1+2z)-c\}.
+~~~
+
+If $g/f(n)\to9/4$, the formula holds at the original width $m=n$ and the rate of each coefficient is determined for every $k/n\to u\in[0,1]$. The two formulas meet at $u=1-e^{-c}$. Neither the existence of this regime nor an absolute lower bound for $g$ is established.
+
+The proof uses [a lower bound at short widths](notes/2026-12-21/the-mask-threshold-at-bounded-normalized-log-measure.md#removing-both-record-conditions) and [averaging over translated intervals](notes/2026-12-21/averaging-the-active-positions-over-translated-intervals.md#averaging-in-a-set-made-of-long-intervals). A [degree-record comparison](notes/2026-12-21/linear-binary-averages-at-a-degree-record.md#a-finite-width-at-which-the-degree-term-survives) separates the degree and measure terms. At the lower degree bound there are sharper results for [finite-width binary sums](notes/2026-12-21/the-binary-generating-function-at-the-lower-degree-bound.md#dropping-the-degree-record-hypothesis), [a shorter interval](notes/2026-12-21/exponential-growth-on-a-shorter-interval-at-the-lower-degree-bound.md) and [the average index of a powered order](notes/2026-12-21/the-average-index-of-a-powered-order.md#a-growing-range-of-powers).
+
+**An Abel sum and a finite cutoff.** Let $H=\ln M(P)$ for the minimal polynomial of a nontorsion unit of degree $d$. Reflect each root outside the unit circle to its inverse conjugate and denote the resulting power sums by $s_j$. Put $F(u)=\sum_{j\ge1}|s_j|^2u^j/j$. The [unconditional lower estimate](notes/2026-12-21/an-abel-sum-and-a-cutoff-below-the-degree.md#a-shorter-range-without-the-discriminant-hypothesis) at $K=\lceil dH^{1/3-\epsilon}\rceil$, for fixed $0<\epsilon<1/3$ and small $H>0$, is
+
+~~~math
+           F(e^{-1/K})\ge e^{-1}\sum_{j=1}^K\frac{|s_j|^2}j
+                            \gg_\epsilon dH^{-1/3}\ln(1/H).
+~~~
+
+If $H(\ln d/\ln\ln d)^3\to9/4$, then [both cutoffs](notes/2026-12-21/an-abel-sum-and-a-cutoff-below-the-degree.md#two-limits-with-the-same-leading-term) give $d\ln d+o(d\ln d)$ at $K=\lfloor d/\sqrt{\ln\ln d}\rfloor$. The existence of such a sequence is open.
+
+**Repeated readings and additive energy.** The [entropy bound for independent masks](notes/2026-12-21/independent-masks-on-the-same-binary-word.md#how-many-observations-suffice) allows arbitrary dependence between input bits. [Prescribed permutations](notes/2026-12-21/reusing-a-random-mask-under-prescribed-permutations.md#a-bound-with-dependent-readings) reduce the number of independent masks to order $1/\sqrt H$ at long widths while still using order $1/H$ readings. Separately, the [tilted frequency count](notes/2026-12-21/a-sharp-transition-for-the-tilted-frequency-count.md#an-alternative-at-the-prescribed-threshold) gives an all-prime lower bound for the sum of the additive energy cost and the error of exponential Markov. A small energy cost would force a sharp change in the tilted probability and a nearby complex zero.
+
 **A bound using ordinary binary subset sums at every prime.** For an $n$-bit prime $p$ and $x$ of order at least $n$ put $r=\lceil n^{2/3}\rceil$, let $\epsilon_j$ be independent fair bits, and put
 
 ~~~math
