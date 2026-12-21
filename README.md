@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel limit for pairs at a single prime.** Fix sufficiently large integers $A,b$, write $\rho=(\ln2)/b$ and let $h$ be the infimum of positive log Mahler measures of algebraic units. At index $j$ put $D=j!$, $v=D^{A\lceil\sqrt D\rceil}$ and $m=v^2$. At a common $m$-bit prime, take two multipliers $x,y$ of order at least $m$. Each must have at most $2^{v/b}$ distinct subset sums on its first $v$ powers, with differences of equal-sum binary words spanning dimension $v-D$ over the rationals. Count the integers $u\ge2$ with $2^u\le D$ for which some such pair satisfies $y^{2D}=x^{2D\cdot2^u}$. Call the count $`t_j`$.
+
+The [two-multiplier theorem](notes/2026-12-21/detecting-the-gap-by-two-passing-multipliers-at-one-prime.md) and [generating function argument](notes/2026-12-21/a-single-arc-for-the-generating-function-of-passing-pairs.md) give
+
+```math
+  \lim_{j\to\infty}t_j=\lim_{r\uparrow1}(1-r)\sum_{j\ge2}t_jr^j
+       =\#\{u\in\mathbb Z:u\ge2,\ 2^u h<\rho\}.
+```
+
+If $h>0$, the coefficients are eventually constant. If $h=0$, they tend to infinity, are at most $`3\log_2 j+O(1)`$, and the unit circle is a natural boundary. Let $`s_j`$ indicate that some exponent occurs for the first time at $j$. **It would suffice to bound the integral of the absolute value of $`\sum_{j=2}^N s_j e^{ij\theta}`$ on any one fixed open arc along any subsequence $N\to\infty$.** The proved bound is $O(\sqrt{\ln(2N)})$. The required boundedness is open.
+
+The [first and second prime moments](notes/2026-12-21/two-prime-moments-of-all-passing-binary-multipliers.md) count all passing multipliers with multiplicity across primes. At $D=j!$ the first moment converges to an exact count of irreducible polynomials, possibly infinite. Each of these polynomials remains irreducible under every power substitution. A bound on this moment along a subsequence for one sufficiently small threshold would also suffice.
+
+**Prime fractions over short intervals.** For the degree test below, [one radical family](notes/2026-12-21/the-prime-fraction-of-one-radical-family.md) gives a prime fraction comparable to $\varphi(n)/n$ at substitution exponent $n$. If some power of the lifted unit has bounded degree, [removing the totient](notes/2026-12-21/removing-the-totient-from-the-prime-fractions-of-binary-partitions.md) gives a divisor expansion with bounded error in interval sums. The [contribution from growing degree bounds](notes/2026-12-21/the-contribution-of-small-degree-powers-on-short-intervals.md) and [sharp interval minima](notes/2026-12-21/the-sharp-interval-minimum-for-the-prime-fractions.md) quantify the loss on intervals shorter than $\ln\ln\ln X$. A separate [estimate for the number of binary sums](notes/2026-12-21/the-binary-support-at-the-width-of-the-determinant-excess.md) compares that count with volume at the first determinant crossing for a sequence of near-minimizers if the gap fails.
+
 **A Tauberian limit over the degrees.** Fix sufficiently large integers $A,b$. For degree $D\ge2$ put $v=D^{A\lceil\sqrt D\rceil}$ and $m=v^2$. At an $m$-bit prime, use the first $v$ powers of a multiplier of order at least $m$. Partition binary words by equality of their sums on these powers. The test requires at most $2^{v/b}$ classes and rational rank $v-D$ for the differences of words in the same class.
 
 Let $`q_D`$ be the fraction of these primes admitting a passing multiplier and let $`c_D`$ indicate $`q_D>0`$. The [propagation theorem and the three limits](notes/2026-12-21/abel-and-tauberian-limits-for-the-degrees-of-small-binary-partitions.md) give
