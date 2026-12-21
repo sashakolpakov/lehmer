@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two counts in one prime cycle.** At each width $n=2^j$ an [integer matrix test](notes/2026-12-21/the-common-residues-of-two-consecutive-halves.md#two-counts-in-the-same-cyclic-group) selects a prime, a multiplier $x$ and a symmetric set $T$ of digit sums. Write $U_j=T+x^nT$ and $I_j=|T\cap x^nT|$. The two sets in the intersection come from successive halves of one word. We prove
+
+~~~math
+        \sum_j \frac{\ln(|U_j+U_j|/|U_j|)}{\ln |U_j|}<\infty .
+~~~
+
+Uniform exponential growth for ordinary binary subset sums is equivalent to $\sum_j(\ln I_j)/\ln|U_j|<\infty$. The [comparison using three consecutive blocks](notes/2026-12-21/the-common-residues-of-two-consecutive-halves.md#what-is-lost-on-joining-the-two-halves) bounds this term from below and above by successive decreases in the fitting minimum, up to constants and summable errors. Convergence for the intersection remains open.
+
+**Transferring the Abel average.** A [count of distinct residues with a bound on the matrix of representatives](notes/2026-12-21/a-finite-count-of-distinct-sums-with-a-bound-in-every-direction.md#a-finite-statistic-and-its-change-on-doubling-the-length) has log count $nt_n+O(D_n)$ at its minimum. The resulting error in the series of dyadic log decreases is absolutely summable. If $t_n\to0$, the relative error for the Abel averages starting at $n$ is $O(t_n^{1/3}/\ln(1/t_n))$, uniformly in the Abel parameter from $1/2$ to $1$. The proof uses the [full lattice estimate](notes/2026-12-21/the-full-fitting-lattice-at-twice-the-minimum.md#comparing-the-cost-of-all-relations-with-the-shift-minimum) and the [cube root estimate for a near minimizer](notes/2026-12-21/a-cube-root-bound-for-the-degree-of-a-near-minimizer.md#a-bound-with-the-actual-error-in-the-minimum). At an exact minimum this gives $D_n\ln(1/t_n)\ll n t_n^{1/3}(t_n-\ln M(G_n))$ when $t_n$ is small, even [counting root multiplicities by their squares](notes/2026-12-21/the-squared-multiplicities-at-a-minimum-shift-volume.md#a-bound-for-every-factor-at-once).
+
+At a fixed prime of the original bit length, the [marked fiber estimate](notes/2026-12-21/robust-centers-of-marked-fibers-in-the-same-prime-cycle.md#a-weaker-order-test) reduces the exception count for the binary comparison to $O((2^n/n)\exp(-c/\sqrt{\tau_n}))$ at cutoff $\tau_n\to0$. A [comparison at products of strides](notes/2026-12-21/combining-marked-fibers-at-many-small-strides.md#excluding-all-but-the-orders-one-and-two) allows every order greater than two over a shorter range.
+
 **The last coordinate and the binary minimum.** At width $n$ choose a monic integer polynomial with unit constant coefficient and a nontorsion root minimizing log volume per fitting shift $t_n$. Write $r=n-D_n$ for the number of shifts, with $D_n$ the degree, and $\Delta_i$ for the Gram determinant of its first $i$ shifts. Set
 
 ~~~math
