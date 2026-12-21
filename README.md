@@ -4,10 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One doubling count.** Take $A=S_{Ln}$, the set of ordinary subset sums of the first $Ln$ powers of $x$ at an odd $n$-bit prime $p$. Assume $L\ge68$ is an integer and the order of $x$ is at least $Ln$. Put $g=\log_2(|A+A|/|A|)$ and $B=\log_2(p/|A|)$. The [finite inverse from doubling](notes/2026-12-20/one-doubling-ratio-and-the-density-of-the-binary-set.md#the-finite-inverse-from-doubling) shows that if $B>C(1+g)\log_2(2+g)$ then $x$ comes from a nontorsion unit of measure below $2^{1/L}$ and degree at most $7g$. The degree is at most $g+o(1)$ uniformly for $g\le n^{1/3}$.
+
+The outstanding question is whether one fixed $L$ forces $g\to\infty$ whenever $B\to\infty$. This qualitative assertion would imply [Gaussian expansion](notes/2026-12-20/gaussian-expansion-from-one-binary-set-in-every-prime-cycle.md#the-finite-alternative) for every starting subset of the prime cycle and every number of binary words. It would also give $b_L(q)\le\exp(-0.069(q-2)^2)$ for all $q\ge2$ in the notation below.
+
 **A generating function with two possible behaviors.** At an odd prime $p$ of bit length $n$ write $S_m$ for the set of subset sums of $1,x,\ldots,x^{m-1}$. Fix $L\ge68$, take $m=Ln$ and require order at least $m$. For each $q\ge2$ compute $c_L(q)$ by maximizing $|S_m|/|q S_m|$ at bit length $n=q$, requiring that the sum of $q$ copies still misses a residue. Use zero for an empty maximum. Put $C_L(z)=\sum_{q\ge2}c_L(q)z^q$.
 
 * If every nontorsion unit has measure at least $2^{1/L}$, then $C_L$ is a polynomial.
 * Otherwise let $d$ be the least degree below that threshold. Then $c_L(q)\asymp_L q^{-d}$ and the first unbounded derivative at one is of order $d-1$. It grows logarithmically.
+
+The [full tail estimate](notes/2026-12-20/the-first-nonzero-coefficient-and-the-tail-at-one.md#two-scales) for the finite maxima gives $\sum_{q\ge2}q^k c_L(q)\le e^{-k^{1+\rho}}$ for some $\rho>0$ whenever $L\ge(4\ln2/9+\epsilon)(\ln k/\ln\ln k)^3$ and $k$ is sufficiently large in terms of $\epsilon>0$.
 
 The [proof and Tauberian converse](notes/2026-12-20/an-integer-decay-exponent-for-repeated-subset-sums-before-coverage.md#the-abelian-and-tauberian-statements) also treat the supremum $b_L(q)$ over all prime sizes. The [full moment bound](notes/2026-12-20/an-integer-decay-exponent-for-repeated-subset-sums-before-coverage.md#a-bound-on-the-full-moments-for-increasing-orders) gives $\sum_q q^k b_L(q)\le(Ck)^{2k}$ for $L$ of order $(\ln k/\ln\ln k)^3$ with a sufficiently large constant. It remains open to keep $L$ fixed as $k$ increases.
 
