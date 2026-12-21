@@ -4,6 +4,43 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel bound that would suffice.** In the series $G(z)=\sum_{k\ge3}s_{k,1}z^k$ defined below, a [uniform estimate for the error in the collision rate](notes/2026-12-21/a-uniform-collision-error-at-small-total-log-measure.md#consequence-for-the-abel-test) strengthens the earlier fixed constant. If uniform exponential growth fails, then
+
+~~~math
+         k\ln k\,s_{k,1}\longrightarrow\infty,\qquad
+         \frac{G(z)}{\ln\ln(1/(1-z))}\longrightarrow\infty
+                                        \quad(z\uparrow1).
+~~~
+
+Even a finite lower limit for either expression would prove uniform growth. The upper estimates so far permit divergence.
+
+**One ordinary generating function.** Let $U_n(p,x)$ be the probability that two independent fair binary subset sums of $1,x,\ldots,x^{n-1}$ agree modulo $p$. For each $n$ average over the $n$-bit primes and sum over multipliers of order at least $n$. The [ordinary series](notes/2026-12-21/one-ordinary-collision-series-and-a-local-differential-equation.md)
+
+~~~math
+                  A(z)=\sum_{n\ge2}z^n\mathbb E_p
+                                      \sum_x U_n(p,x)^2
+~~~
+
+has all derivatives at one. A single nontrivial polynomial differential equation there with analytic coefficients would suffice for uniform growth, even with an exponentially small coefficient error. The proof uses Sibuya's theorem on formal solutions. For the rational averages with a stopping rule below there are also [explicit radii](notes/2026-12-21/algebraic-independence-of-the-radii-under-failure-of-growth.md) and a [nonlinear recurrence criterion allowing subexponential errors](notes/2026-12-21/one-ordinary-collision-series-and-a-local-differential-equation.md#simultaneous-nonlinear-independence-at-different-orders). No such recurrence is proved.
+
+**A curvature test from two finite counts.** At a $kN$-bit prime use the ordinary collision probability $U$ at length $N$ and the order-$`k`$ collision probability $W$ at length $kN$. The [finite experiment](notes/2026-12-21/the-curvature-at-the-square-from-two-rational-collision-counts.md#a-finite-experiment-at-a-single-collision-order) adds a stopping rule to the wait for a long collision. Using at most $N$ copies, the normalized log of one plus the resulting prime average has a limit as a function of the number $d$ removed from the exponent $k^2$ of $U$. For every sufficiently large fixed $k$, uniform growth makes this limit zero throughout $[-1,1]$. Failure gives the [exact formula](notes/2026-12-21/the-curvature-at-the-square-from-two-rational-collision-counts.md#an-exact-formula-with-finitely-many-independent-copies)
+
+~~~math
+      \widetilde P(d)=
+       \begin{cases}
+          0 & -1\le d\le0,
+          \\ k^2(e^{-v}+v-1) & 0\lt d\le1,\qquad v=d\ln2/k^2 .
+       \end{cases}
+~~~
+
+Thus the right quadratic term would be $(\ln2)^2d^2/(2k^2)$ even though every fixed derivative at zero vanishes in the length limit. To prove growth it would suffice to bound the [peak of the finite second derivative](notes/2026-12-21/the-curvature-at-the-square-from-two-rational-collision-counts.md#how-much-curvature-must-concentrate-near-zero) on $[0,1]$ by $O_k(N(\ln\ln N/\ln N)^3)$ along any unbounded sequence of lengths. This bound is open.
+
+**Convergence at the square.** A separate [Abel average of log collision probabilities](notes/2026-12-21/convergence-at-the-exact-square-after-averaging-collision-orders.md) keeps the mean squared order exactly $k^2$ and places all but $O(k^{-6/5})$ of the mass at order $k$. At the square the series in length converges absolutely at one with all derivatives. It remains open whether it extends analytically through one. For the original comparison without averaging, the [zeros in the complex exponent](notes/2026-12-21/the-zeros-in-the-exponent-of-the-collision-average.md) would concentrate along the imaginary axis on almost every intermediate dyadic scale under failure.
+
+**Two positive target rates.** The ordinary log counts per position at small powers of one multiplier have a [common spacing](notes/2026-12-21/a-common-spacing-for-the-counts-at-powers-of-one-multiplier.md) up to a vanishing error, and that spacing is attained at the same prime. Failure of uniform growth would let [one multiplier realize any prescribed finite list](notes/2026-12-21/all-finite-lists-of-growth-rates-at-consecutive-powers.md) of rates in $(0,1/200)$ at consecutive powers, even for each individual increment between successive widths. Separating the fixed pair $1/400,\sqrt2/400$ by any uniform margin under the indicated short count conditions would suffice.
+
+**What a violation forces.** A failure of the comparison at $k^2-1$ imposes [simultaneous constraints on the intermediate orders](notes/2026-12-21/ordinary-constraints-from-all-the-intermediate-collision-orders.md) and [estimates through the entire sequence at full width](notes/2026-12-21/the-entire-collision-sequence-at-the-full-width.md). For fixed hyperbolic units the [loss in the collision rate](notes/2026-12-21/strict-increases-of-the-pressure-defect-at-hyperbolic-units.md) relative to the log measure grows strictly with each added derivative. Its size is still uncontrolled uniformly in the unit.
+
 **An Abel test in the order.** At exponent $k^2$ let $s_{k,0}$ be the exponential rate in the short length of one plus the prime average below. Use $s_{k,1}$ for the rate after removing one ordinary collision. The [Abel test](notes/2026-12-21/an-abel-test-one-collision-below-the-square.md) gives $\sum_{k\ge3} k^j s_{k,0}<\infty$ for every fixed $j\ge0$. At one fewer collision, uniform growth would make the series a polynomial. Failure would force
 
 ~~~math
