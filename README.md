@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A sharp comparison with the number of available bits.** Take $2N$-bit primes $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Write $`S_v(y)`$ for the log number of binary sums on the first $v$ powers of $y$, starting with one. Put $`S=S_N(x)`$, $s=S/N$, $R=\ln(1/s)$ and $`m_j=\lceil N/q^j\rceil`$. Compare two maxima over $1\le j\le\lceil\ln N/\ln q\rceil$,
+
+~~~math
+  D_q=\max_j\frac R{j\ln q}\left(1-\frac{S_{m_j}(x^{q^j})}S\right),
+    \qquad
+  D_q^0=\max_j\frac R{j\ln q}\left(1-\frac{m_j\ln2}S\right).
+~~~
+
+Always $`D_q\ge D_q^0=1-(\ln R+O_q(1))/R`$ as $s\to0$ for fixed $q$. The [sharp comparison (2)–(4)](notes/2026-12-21/the-largest-loss-per-power-and-the-exact-bit-count.md#sharp-threshold-with-a-fixed-doubling-deficit) shows that under failure of uniform growth, for all but finitely many primes $q$, there are inputs of arbitrarily small rate with $`D_q-D_q^0\le\exp(-\exp(c_q R))`$. Here the doubling ratio is close to two, with its deficit from two bounded above and below by positive constants fixed in advance as in the theorem. This changes the doubling range from the result below. A gap exceeding $\exp(-\exp(\sqrt R))$ in the stated test would suffice.
+
+A [related question with just two sumsets](notes/2026-12-21/two-ordinary-sumsets-at-the-same-multiplier-and-a-fixed-stride.md#a-finite-additive-inequality) uses $2Qm$-bit primes. Put $B$ equal to the binary sums on $1,x^Q,\ldots,x^{(m-1)Q}$ and $A=B+xB+\cdots+x^{Q-1}B$. Write $k\cdot B$ for a sum of $k$ copies. For arbitrarily large fixed $Q$ and then arbitrarily large $m$, does $`|Q\cdot B|\ge(0.999(Q+1))^m`$ force $`|2^{\lfloor\sqrt m\rfloor}\cdot A|>(5Q)^m`$ on every eligible input? This inequality and the strict gap above are open.
+
 **A Tauberian bound at one fixed stride.** For $2N$-bit primes $p$ take $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Write $`S_v(y)`$ for the natural log of the number of distinct sums of subsets of $1,y,\ldots,y^{v-1}$. Put
 
 ~~~math
