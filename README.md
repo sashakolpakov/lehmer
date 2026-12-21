@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many ordinary collisions force convergence?** Fix $k\ge2$. For each $j$ take primes $p$ of bit length $n=kj$ and multipliers with $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Let $U$ be the probability that two independent fair binary polynomials of length $j$ agree at $x$. Let $W$ be the probability that two of length $kj$ agree modulo $(T-x)^k$. Average the sum of $U^r/W$ over the primes, summing over all the indicated multipliers at each prime. Use this average as the coefficient of $z^j$.
+
+The [series theorem](notes/2026-12-21/the-number-of-ordinary-collisions-needed-for-convergence.md#a-series-of-rational-coefficients) shows that **one fixed $k$ with radius at least one at $r=k^2-1$ would prove the gap**. Write $r_k$ for the least positive integer giving radius at least one. Unconditionally,
+
+~~~math
+             r_k\le k^2\left(1+O\left(
+                   \frac{1+\ln\ln\ln k}{\ln k}\right)\right).
+~~~
+
+There are only two possible asymptotic regimes. Under failure $r_k/k^2\to1$. Under growth $r_k$ is [linear to within one integer](notes/2026-12-21/the-number-of-ordinary-collisions-needed-for-convergence.md#the-linear-alternative-and-the-rounding-error). Which regime occurs remains open. An [exact formula for the exponential rate of the prime average](notes/2026-12-21/recovering-the-collision-radius-at-the-full-prime-width.md#an-ordinary-average-over-all-the-primes-and-multipliers) underlies the comparison.
+
+**The last unit of the exponent.** Let $V$ be the ordinary collision probability at the full length $kj$. The [three-count inequality](notes/2026-12-21/three-binary-collision-counts-and-one-extra-ordinary-collision.md#a-comparison-at-two-lengths-in-the-same-prime-cycle) gives, uniformly as $k$ grows,
+
+~~~math
+                   U^{k^2}\ge V^{k+1}
+                       \quad\Longrightarrow\quad
+                           W\ge V^{k+1+o(1)} .
+~~~
+
+Replacing the final exponent by $k+1-\delta$ for any fixed $0<\delta<1$ would suffice, even on the [restricted prime sets](notes/2026-12-21/recovering-the-collision-radius-at-the-full-prime-width.md#three-probabilities-at-full-bit-length). The proof combines a [quadratic bound at every order](notes/2026-12-21/a-quadratic-bound-for-the-cost-of-binary-collisions-at-every-order.md), a [bound on the entropy at a cut](notes/2026-12-21/the-entropy-of-the-intermediate-sum-in-a-binary-collision.md), and [simultaneous estimates at growing orders](notes/2026-12-21/a-quantitative-test-for-binary-collisions-at-growing-orders.md#an-allowed-error-and-the-length-where-it-matters).
+
 **An Abel criterion with finite coefficients.** For two independent uniform binary polynomials $f,g$ of length $m$, let $C_a$ be the probability that $(T-x)^a$ divides $f-g$ modulo $p$. At each $m$ take $D_k(m)$ to be the minimum of $C_k/C_1^k$ over primes of bit length $n>4m^2$ and multipliers of order at least $n$. A [finite list of factors of ternary polynomials](notes/2026-12-21/the-radius-of-the-series-of-minimum-collision-ratios.md#computing-the-minimum-with-finitely-many-polynomials) computes this rational number exactly.
 
 The [radius theorem](notes/2026-12-21/the-radius-of-the-series-of-minimum-collision-ratios.md#a-series-with-finite-rational-coefficients) makes the positive gap equivalent to finding a fixed $k\ge2$ for which
