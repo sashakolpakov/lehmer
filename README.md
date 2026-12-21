@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A logarithmic bound on the number of extra derivatives.** In the [scalar observation test](notes/2026-12-21/a-logarithmic-number-of-extra-derivatives-from-scalar-observations.md#the-prime-cycle-and-the-change-of-coordinates) a state records $m$ successive values of one coordinate. Count how many states in a prime cycle survive $mk$ and $2mk$ steps in the digit box. These two counts give two polynomials of degree $j^2$. Let $l_j$ be the least nonnegative integer such that the normalized derivative of the first at order $j+l_j$ reaches that of the second at order $j$, both evaluated at one. Normalization divides each derivative by its own factorial. With $h_j$ the least positive log Mahler measure of algebraic units through degree $j$, the [two bounds](notes/2026-12-21/a-logarithmic-number-of-extra-derivatives-from-scalar-observations.md#proving-the-two-bounds-on-the-number-of-differentiations) are
+
+~~~math
+             h_j^{-1/3}\ll 1+l_j\ll\frac{\ln j}{\ln(1/h_j)}.
+~~~
+
+Thus $O(\ln j)$ extra orders suffice. If the gap fails, $l_j$ must tend to infinity while remaining $o(\ln j)$. Proving that a fixed number suffices along any unbounded sequence would establish the gap. That step remains open.
+
+**An Abelian limit and a Tauberian bound for two run counts.** At digit size $B=2^k$, use the unique readings experiment below with $m\le k$, primes of bit length $k^4$ and order at least $k^3$. Put $r=mk$. The [middle sum estimate](notes/2026-12-21/the-middle-sum-and-two-series-of-trajectory-counts.md#a-finite-inequality-in-a-prime-cycle) shows that if the gap fails then at every maximizer of $|W_r|^{1/m}$,
+
+~~~math
+                    \frac{|W_r+x^r W_r|^{1/m}}{B}\longrightarrow0 .
+~~~
+
+Thus proving a lower bound by any positive constant at one maximizer along an unbounded sequence would suffice. The proof [joins two runs at an arbitrary overlap](notes/2026-12-21/the-middle-sum-and-two-series-of-trajectory-counts.md#joining-two-runs-at-any-overlap) to retain a [loss already present at shorter times](notes/2026-12-21/short-trajectories-at-small-measure.md#longer-times-and-growing-digits).
+
+For $i=1,2$ let $a_i(k)$ maximize $\lceil|W_{ir}|^{1/m}\rceil$ on that list, with empty maximum one. Form the series with coefficients $4^{-k}a_1(k)^2$ and $2^{-k}a_2(k)$. Their derivatives at one divided by $j!$ give $U_j,V_j$. The [Tauberian estimate](notes/2026-12-21/the-middle-sum-and-two-series-of-trajectory-counts.md#a-tauberian-bound-at-one-argument) bounds $U_j^{1/(j+1)}$ in terms of $\ln(V_j/U_j)$ alone. The [finite test](notes/2026-12-21/the-middle-sum-and-two-series-of-trajectory-counts.md#how-many-extra-differentiations-suffice) truncates both series at $j^2$. For all large $j$ the first normalized derivative of order $j+l$ overtakes the second of order $j$ for some $l\ll\sqrt{j}(\ln j)^{5/2}/(\ln\ln j)^2$. A fixed extra order on any unbounded subsequence would prove the gap. This remains open.
+
+For three visits without unique readings the [loss in the log count](notes/2026-12-21/three-visit-loss-at-the-full-degree.md#an-additive-loss-in-the-logarithm) is at least $c n(r/n)^{1/4}$ from the full box for $Cn\le r\le n^2$. In the unique readings experiment a [bounded loss per digit](notes/2026-12-21/periodic-pieces-in-coefficients-with-bounded-trajectory-loss.md#a-consequence-of-a-bounded-loss-per-position) at the first block forces long periodic pieces in the transition coefficients.
+
 **Three visits at every multiplier.** For each $n$ take all primes of $n^4$ bits and all multipliers $x$ of order at least $n^2$. Let $D$ consist of sums on $1,x,\ldots,x^{n-1}$ with integer coefficients of magnitude below $2^n$. The [three-visit criterion](notes/2026-12-21/three-visits-and-a-short-list-of-doubling-times.md#a-question-about-one-nonzero-residue) makes the positive gap equivalent to finding one positive integer $c$ such that at arbitrarily large widths every indicated input satisfies
 
 ~~~math
