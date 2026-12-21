@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test on each interval of growth rates.** With $U_j,I_j$ as below, put $v_j=2^{-j-1}\ln|U_j|$ and $a_j=\ln I_j/\ln|U_j|$. If the positive gap fails, the [interval and Abel estimates](notes/2026-12-21/the-common-residues-of-two-consecutive-halves.md#a-lower-bound-on-each-interval-of-rates-if-the-gap-fails) give
+
+~~~math
+      \liminf_{y\downarrow0}\sum_{y\lt v_j\le4y} a_j\ge\ln2,
+                \qquad \liminf_{s\downarrow0}s\sum_j a_j v_j^s\ge1 .
+~~~
+
+With a positive gap both limits are zero. A strict deficit in either estimate would suffice. Proving one remains open.
+
 **Two counts in one prime cycle.** At each width $n=2^j$ an [integer matrix test](notes/2026-12-21/the-common-residues-of-two-consecutive-halves.md#two-counts-in-the-same-cyclic-group) selects a prime, a multiplier $x$ and a symmetric set $T$ of digit sums. Write $U_j=T+x^nT$ and $I_j=|T\cap x^nT|$. The two sets in the intersection come from successive halves of one word. We prove
 
 ~~~math

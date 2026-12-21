@@ -125,3 +125,66 @@ Since $t_m$ is nonincreasing, (5)–(6) imply
 ~~~
 
 for absolute $c_1,c_2>0$. This proves (2) equivalent to convergence of $\sum_j d(2^j)$, hence by telescoping to $\inf_m t_m>0$. The [binary equivalence](an-abel-series-for-the-last-coordinate-of-a-minimum-volume-word.md#passing-to-ordinary-subset-counts) finishes the proof. All coefficients of (2) are nonnegative, so boundedness of the corresponding power series as its argument tends to one from below gives the same test.
+
+## A lower bound on each interval of rates if the gap fails
+
+The following local alternative strengthens the convergence test. It uses the measured rate and the common residues alone. Put
+
+~~~math
+         v_j=\frac{\ln |U_j|}{2^{j+1}},\qquad
+         a_j=\frac{\ln I_j}{\ln |U_j|},\qquad
+         F_b(y)=\sum_{y\lt v_j\le by} a_j\quad(b>2).
+~~~
+
+If there is a positive gap, $F_b(y)$ vanishes for all sufficiently small $y$. If there is no gap, for each fixed $b>2$,
+
+~~~math
+ \boxed{\displaystyle
+       \ln(b/2)\le\liminf_{y\downarrow0} F_b(y)
+              \le\limsup_{y\downarrow0} F_b(y)\le 3\ln(2b).}          \tag{7}
+~~~
+
+Thus even $\liminf_{y\downarrow0} F_4(y)<\ln2$ would suffice for the positive conclusion. In particular the task is to obtain a strict deficit on a sequence of intervals. Each interval then uses all indices whose measured rate lies in it, with no known finite cutoff on the indices to check.
+
+To prove this write $q_j=t_{2^{j+1}}$ and $\epsilon_j=D_{2n}/(nt_{2n})$ with $n=2^j$. Then $v_j/q_j=1+O(\epsilon_j)$ by (5), and $\sum\epsilon_j<\infty$. By (6), bounding $t_{3n}$ below by $t_{4n}$ and using the bounded ratios proved above, we have
+
+~~~math
+        q_{j-1}/q_j-1-O(\epsilon_j)\le a_j
+                    \le3(1-q_{j+1}/q_j)+O(\epsilon_j).               \tag{8}
+~~~
+
+If $q_j$ has positive limit, the assertion is immediate. Suppose $q_j\to0$. Put $z_j=\ln(1/q_j)$, a nondecreasing sequence tending to infinity. Then
+
+~~~math
+                    z_j-z_{j-1}\le\ln2+o(1).
+~~~
+
+Indeed the minimizer of degree $D$ at $2n$ also fits at $n$ eventually since $D/n=o(1)$. Its log volume is nondecreasing in the number of shifts, so $t_n/t_{2n}\le (2n-D)/(n-D)$. Also $\ln(1/v_j)=z_j+o(1)$, although the observed rates need not be monotone.
+
+Put $R=\ln(1/(by))$ and $l=\ln b$. For any sufficiently small fixed $\delta>0$ all indices with $z_j\in[R+\delta,R+l-\delta]$ are included for large $R$. These form a nonempty consecutive block because $l-2\delta>\ln2$. The sum of $z_j-z_{j-1}$ on it is at least $l-2\delta-\ln2-o(1)$, since the preceding point lies below its lower endpoint and the last point is within $\ln2+o(1)$ of its upper endpoint. Conversely all contributing indices belong to the block with $z_j\in[R-\delta,R+l+\delta]$. The sum of $z_{j+1}-z_j$ on this larger block is at most $l+2\delta+\ln2+o(1)$. Apply (8) with $e^u-1\ge u\ge1-e^{-u}$ for $u\ge0$. The error on either block tends to zero by summability. Letting $\delta$ decrease to zero proves (7).
+
+## The Abel average in the logarithm of the rate
+
+For $0<s\le1$ consider
+
+~~~math
+                         B(s)=s\sum_j a_j v_j^s .
+~~~
+
+This series converges for every such $s$. It tends to zero when there is a gap, by (2). If the gap fails, it satisfies
+
+~~~math
+ \boxed{\displaystyle
+                  1\le\liminf_{s\downarrow0}B(s)
+                     \le\limsup_{s\downarrow0}B(s)\le3 .}            \tag{9}
+~~~
+
+Indeed $a_j=O(1)$ and replacing $v_j$ by $q_j$ costs $O(s^2\sum_j\epsilon_j)$ after omitting fixed initial indices. Multiply (8) by $s q_j^s$ and use concavity of $x^s$ to get
+
+~~~math
+       q_{j-1}^s-q_j^s-O(s\epsilon_j)
+          \le s a_j q_j^s
+          \le 3(q_j^s-q_{j+1}^s)+O(s\epsilon_j).
+~~~
+
+Both differences telescope. In the vanishing case each telescoping sum from a fixed starting point tends to one as $s\downarrow0$. This proves (9). The averaging kernel here is $s e^{-s\ln(1/v_j)}$. The interval bound (7) also controls concentration in the variable being averaged, even arbitrarily far along its tail. Proving a value below the lower threshold in (7) or (9) remains open.
