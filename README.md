@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A generating function with two possible behaviors.** At an odd prime $p$ of bit length $n$ write $S_m$ for the set of subset sums of $1,x,\ldots,x^{m-1}$. Fix $L\ge68$, take $m=Ln$ and require order at least $m$. For each $q\ge2$ compute $c_L(q)$ by maximizing $|S_m|/|q S_m|$ at bit length $n=q$, requiring that the sum of $q$ copies still misses a residue. Use zero for an empty maximum. Put $C_L(z)=\sum_{q\ge2}c_L(q)z^q$.
+
+* If every nontorsion unit has measure at least $2^{1/L}$, then $C_L$ is a polynomial.
+* Otherwise let $d$ be the least degree below that threshold. Then $c_L(q)\asymp_L q^{-d}$ and the first unbounded derivative at one is of order $d-1$. It grows logarithmically.
+
+The [proof and Tauberian converse](notes/2026-12-20/an-integer-decay-exponent-for-repeated-subset-sums-before-coverage.md#the-abelian-and-tauberian-statements) also treat the supremum $b_L(q)$ over all prime sizes. The [full moment bound](notes/2026-12-20/an-integer-decay-exponent-for-repeated-subset-sums-before-coverage.md#a-bound-on-the-full-moments-for-increasing-orders) gives $\sum_q q^k b_L(q)\le(Ck)^{2k}$ for $L$ of order $(\ln k/\ln\ln k)^3$ with a sufficiently large constant. It remains open to keep $L$ fixed as $k$ increases.
+
+**Adding positions or repeating the set.** Let $q=q(n)\to\infty$ with $\ln q=o(n)$ and take $t=\lceil u\log_2 q\rceil$ for fixed positive rational $u$. At every sufficiently large prime, the multipliers violating $|S_{m+t}|\le|qS_m|$ are [exactly the roots of a finite list](notes/2026-12-20/an-exact-finite-list-for-adding-positions-instead-of-repeating-the-set.md#the-exact-list-at-a-fixed-logarithmic-extension) of unit polynomials satisfying $\deg P/u<\log_2 M(P)<1/L$. This holds over all nonzero multipliers. The proof finds a single additive character small on all the relevant sums. The list remains exact for [a growing range of integer rates](notes/2026-12-20/an-exact-finite-list-for-adding-positions-instead-of-repeating-the-set.md#an-unbounded-cutoff-with-an-exact-list).
+
+For ordinary concatenation, [the degree bound](notes/2026-12-20/the-degree-cost-of-extra-positions-after-concatenation.md#consequence-for-every-multiplier) proves $|S_{Ln+t}|\le |S_n|^L$ at every prime and order at least $n$ for all sufficiently large $L$ and $1\le t\le\min(n,\exp(c L^{1/3}\ln L))$ with an absolute $c>0$. At $t=\lceil\ln n\ln\ln\ln n\rceil$ and fixed sufficiently large $L$, at most $n^{o(1)}$ multipliers at each prime can violate the comparison.
+
 **How far does concatenation go?** At an odd prime $p$ put $n=\lceil\log_2p\rceil$. Write $A_m$ for the number of distinct sums of subsets of $1,x,\ldots,x^{m-1}$ in the field. For any fixed integer $L\ge68$, the bound $M(\beta)\ge 2^{1/L}$ on all nontorsion algebraic units is equivalent to the following [two-count inequality](notes/2026-12-20/how-many-extra-positions-fit-under-the-concatenation-bound.md#a-sharp-threshold-for-two-counts) at all sufficiently large primes and every $x$ of order at least $n$.
 
 ~~~math
