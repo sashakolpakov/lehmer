@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel limit for the spectrum of the band.** For an $n$-bit prime $p$, put $T(u)=\sum_{i<n}\exp(2\pi\mathrm i ux^i/p)$, $`A=\{u:n/4\le|T(u)|\le n/3\}`$ and $M=p/|A|$ when $A$ is nonempty. Let $w_v$ be the squared modulus of the mean of $\exp(2\pi\mathrm i uv/p)$ over $u\in A$. A [finite test equivalent to uniform exponential growth](notes/2026-12-21/an-abel-limit-and-a-square-root-law-for-the-spectrum-of-a-band.md#a-finite-test-on-the-second-fourier-transform) asks for absolute $a,\delta>0$ with
+
+~~~math
+                       \#\{v:w_v\ge M^{-a}\}\le M^{1-a}
+~~~
+
+for order greater than $p^{1/3}$, $1<M\le e^{\delta n}$ and all sufficiently large primes. This remains open. For reductions of a fixed unit the [Abel sum of the successive log moment ratios](notes/2026-12-21/an-abel-limit-and-a-square-root-law-for-the-spectrum-of-a-band.md#the-abel-sum-and-the-limiting-count-at-zero) measures exactly how many eigenvalues remain above exponentially small cutoffs. Along a hypothetical sequence of Salem numbers of log measure $H\to0$, with $h=3H^2/32$, the [count above a moving cutoff](notes/2026-12-21/an-abel-limit-and-a-square-root-law-for-the-spectrum-of-a-band.md#the-square-root-term-in-the-cumulative-count) satisfies
+
+~~~math
+     \frac1n\ln\#\{v:w_v\ge e^{-nuh}\}
+               =\frac{\ln M}n-2h+2h\sqrt u+O(uh)+o_u(h)
+~~~
+
+in upper and lower limits, first over reducing primes, then for small $H$ at fixed $0<u<1/16$. The loss is quadratic in $H$. The test needs a linear loss.
+
+**Exactly when the limits commute.** For the band from $s$ to any fixed $\beta$ with $0<s<\beta<1$, the [threshold theorem for every fixed unit](notes/2026-12-21/near-maximal-mass-and-the-summand-threshold-at-every-unit.md#the-conclusion) identifies when the prime limit and Abel limit commute. This holds precisely for $s\le s_c$, where $s_c$ is the left slope when the scalar pressure first reaches $t-H$, or one if it never does. The proof [allocates entropy to every expanding embedding](notes/2026-12-21/near-maximal-mass-and-the-summand-threshold-at-every-unit.md#offsets-which-allocate-entropy-to-every-place) and [changes the tilt after taking the sum](notes/2026-12-21/how-many-sums-can-have-nearly-maximal-mass-at-a-salem-unit.md#the-endpoint-by-changing-the-tilt-after-addition) to include the endpoint. For Salem numbers there is a [degree-independent bound below the transition](notes/2026-12-21/how-many-sums-can-have-nearly-maximal-mass-at-a-salem-unit.md#a-bound-uniform-in-the-degree). For units without conjugates of modulus one a [homoclinic character gives exponential convergence](notes/2026-12-21/many-summands-and-homoclinic-characters.md#the-limit-as-the-number-of-summands-grows) with constants depending on the unit.
+
+**Structure of equal sums.** The [occupancy estimates](notes/2026-12-21/occupancy-of-every-interval-at-the-two-return-lengths.md#the-two-conditional-laws) compare counts on every interval in returning lists of lengths $k$ and $4k$ below. For two disjoint sets of the same size with equal sums, a [binary collision estimate on their union](notes/2026-12-21/binary-subsets-inside-a-returning-support.md#the-support-and-its-binary-sums) controls the number of other coincidences. At small Salem units, removing $O_\epsilon(nH^{2-\epsilon})$ positions from a typical such union makes all binary sums distinct simultaneously at all higher integer powers. The [prime-cycle version](notes/2026-12-21/binary-subsets-inside-a-returning-support.md#transfer-to-prime-cycles) reaches powers up to $p^\delta$ for any fixed $\delta<1/2$ at sufficiently small $H$ on a positive proportion of primes.
+
 **Recovering band energy from equal sums.** For an $n$-bit prime and a multiplier $x$, let $R_j$ be the probability that two independent ordered lists of $j$ draws from the first $n$ powers have equal sums, with replacement. Take the first $k\ge1$ with $R_{4k}\ge e^{-4k}$. The [remaining finite inequality](notes/2026-12-21/one-return-probability-determines-the-scale-of-every-band-energy.md#a-finite-statement) asks for an absolute $\eta>0$ giving
 
 ~~~math
