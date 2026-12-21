@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting all consecutive shifts.** At each large integer width $n$, a [finite matrix test](notes/2026-12-21/every-shift-of-a-residue-in-one-set-of-bounded-digit-sums.md#a-finite-count-in-one-prime-cycle) selects a prime, a multiplier $x$ and a set $T_n$ of bounded-digit sums. Put
+
+~~~math
+     W_n=\bigcap_{i=0}^n x^{-i}T_n,\qquad
+     v_n=\frac{\ln|T_n|}{n},\qquad
+     a_n=\frac{\ln|W_n|}{\ln|T_n|},\qquad
+     F(s)=\sum_{n\ge n_0}\frac{a_n}{n}v_n^s .
+~~~
+
+The [Abel transform](notes/2026-12-21/the-abel-transform-and-short-intervals-for-consecutive-residues.md#a-pole-with-prescribed-residue-or-an-entire-function) is entire if the positive gap holds. If the gap fails, it has a simple pole of residue one at zero and $F(s)-1/s$ is holomorphic for $\mathop{\rm Re}s>-1/6$. In the latter case $\sum_{y\lt v_n\le by} a_n/n=\ln b+O_B(y^{1/6})$ uniformly for $1\le b\le B$ as $y\downarrow0$. Determining whether the pole occurs remains open.
+
+**Expansion by powers.** If the gap fails then [at every sufficiently small rate](notes/2026-12-21/expansion-by-powers-at-every-small-rate.md#a-necessary-condition-in-a-finite-cyclic-group) $y$ there must be an input with $y<v_n\le2y$ where $A=W_n$ has more than one element. Set $R=\lfloor y^{-11/12}\ln|A|/2\rfloor$ and $B=\lceil e^{y^{-1/6}}\rceil$. The set of sums of $B$ elements of $\bigcup_{i=0}^R x^i A$ has size at most $|A|^{1+O(y^{1/12})}$. A strict improvement in the opposite direction on a sequence of rate intervals would prove uniform binary growth.
+
+For the earlier two-half test, a [determinant formula at small changes of rate](notes/2026-12-21/the-determinant-of-the-common-residues-at-a-small-change-of-rate.md#counting-the-common-values) gives a summable error and a [bound for sums of independently shifted common values](notes/2026-12-21/growth-of-the-common-residues-under-addition-and-many-shifts.md#direct-expansion-of-the-original-intersection-at-the-relevant-widths). The [cyclotomic contribution](notes/2026-12-21/the-cost-of-the-cyclotomic-part-at-an-irreducible-minimum.md#the-endpoint-for-the-cyclotomic-part-at-every-width) to the weighted degree series now converges at exponent $4/3$ without a logarithmic correction.
+
 **A test on each interval of growth rates.** With $U_j,I_j$ as below, put $v_j=2^{-j-1}\ln|U_j|$ and $a_j=\ln I_j/\ln|U_j|$. If the positive gap fails, the [interval and Abel estimates](notes/2026-12-21/the-common-residues-of-two-consecutive-halves.md#a-lower-bound-on-each-interval-of-rates-if-the-gap-fails) give
 
 ~~~math
