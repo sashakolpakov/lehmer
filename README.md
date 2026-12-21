@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A finite Tauberian inequality and one remaining divergence question.** At an $m$-bit prime take $y$ of order at least $m$. Let $B$ be the subset sums of $1,y,\ldots,y^{m-1}$, $`S=\ln|B|`$, $`f_j=\ln(|B+y^j B|/|B|)`$ and $r=1-1/m$. Then $`f_m`$ is the increase in log count on doubling the word length. We prove
+
+~~~math
+         F=\frac{\sum_{j=1}^m r^{j-1} f_j}
+                  {\sum_{j=1}^m j r^{j-1}},\qquad
+         D=mF-f_m\ge0,\qquad
+         \max_{1\le j\le m}|f_j-j F|\ll\sqrt{D\,mF}.
+~~~
+
+The [Tauberian inequality](notes/2026-12-21/an-integer-denominator-for-a-small-abel-average-at-double-length.md#a-finite-tauberian-inequality-for-subadditive-sequences) controls every later coefficient too, giving $`f_H\le HF`$ for $H\ge m$. **It would suffice to show that $D$ tends to infinity, however slowly**, uniformly when $S\le\rho m$ for some absolute $\rho>0$. Even a density-one set of primes along an unbounded sequence of bit lengths suffices. The [proof of this reduction](notes/2026-12-21/an-integer-denominator-for-a-small-abel-average-at-double-length.md#the-remaining-divergence-question) gives $`D\,mF\gg f_1^2\gg1`$ for small $\rho$. If uniform growth fails, for every such $\rho$ a positive fraction of primes at every sufficiently large bit length have an input with $`D=O_\rho(1)`$.
+
+For $z$ in place of $y$ in the shifts, keep the original $B$. A sufficiently small average forces a rational exponent, whose denominator divides the [least positive integer label](notes/2026-12-21/a-single-integer-from-the-products-of-ordinary-signed-sums.md) at $y$ in a finite multiplication table. The [least common multiple of denominators detected by a single collision](notes/2026-12-21/all-rational-powers-detected-by-one-collision.md) is $O((\ln m/\ln\ln m)^3)$ outside at most $2^{0.9m}$ primes, even when testing denominators through $2^{\lfloor m/6\rfloor}$. One must [retain the presentation of the fraction](notes/2026-12-21/an-integer-denominator-for-a-small-abel-average-at-double-length.md#a-denominator-detected-by-one-collision) to include torsion.
+
+The [determinant for several rows](notes/2026-12-21/the-volume-of-several-rows-and-their-order-indices.md) keeps the integral index for all the rows together. Two rows detect at least $27/512$ of the log index [on average over the residue classes](notes/2026-12-21/the-cost-of-two-residue-classes-at-composite-strides.md) at any stride preserving the degree. A separate [bound on the degree of the minimizing polynomial](notes/2026-12-21/a-degree-bound-from-one-cut-across-all-powered-layers.md) gives a power saving in the ratio of the least log measure of a twist of the lift to $(S/m)^2$ when that ratio grows.
+
 **Two ordinary sumsets at the full bit length.** Let $p$ be an $m$-bit prime, $`y,z\in\mathbb F_p^\times`$ of orders at least $m$ and greater than $m$ respectively, and $B$ the subset sums of $1,y,\ldots,y^{m-1}$. Assume $`S=\ln|B|\le\rho m`$ for a sufficiently small absolute $\rho>0$. No shorter prefix is tested. The [remaining two-count question](notes/2026-12-21/two-ordinary-sumsets-at-exponents-one-and-a-multiple-of-the-bit-length.md) asks whether **one fixed positive integer $b$** gives
 
 ~~~math
