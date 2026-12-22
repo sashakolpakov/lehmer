@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A quadratic weight on the binary Fourier product.** Let $p$ have $n$ bits and $x$ have order at least $n$. Use the least nonnegative representatives of $x^i/(2n)$ in the prime field for $`z_i`$. Put $`w(k)=\prod_{i=0}^{n-1}\cos^2(\pi k z_i/p)`$ and
+
+~~~math
+ R_m(p,x)=\frac1p\sum_{k=0}^{p-1}
+     \left(\frac{p^2-1}{12}-\frac{k(p-k)}2\right)w(k)^m .
+~~~
+
+This signed sum is positive. For every integer sequence $m\to\infty$ with $m=o(n)$ the [logarithm of its minimum](notes/2026-12-22/the-quadratic-fourier-weight-and-the-abel-limit-on-the-prime-cycle.md#keeping-the-binary-product-fixed) divided by $n$ tends to the infimum $h$ of positive log Mahler measures. At $m=1$ a positive upper limit is already equivalent to uniform exponential growth. The [centered and rescaled Abel average](notes/2026-12-22/the-quadratic-fourier-weight-and-the-abel-limit-on-the-prime-cycle.md#the-abel-average-before-the-limit) at scale $e^{nt}$ gives the full limiting curve $\min(t,h)$ for growing $m$. Positivity of $h$ remains open.
+
+For ordinary binary sums of log size $S=o(n)$, the [first signed sum](notes/2026-12-22/fourier-mass-on-every-interval-at-one-multiplier.md#ordinary-binary-sums-and-their-first-integer-hit) with positive representative at least $n$ occurs at $p\exp(-(1+o(1))S)$, simultaneously for every such multiplier outside $O(2^n\exp(-\ln^2 n))$ primes. There are [many signed sums in annuli](notes/2026-12-22/fourier-mass-on-every-interval-at-one-multiplier.md#a-single-set-of-free-positions-across-all-scales) even with prescribed coefficients on a common set of positions. At every prime with sufficiently small $S/n$, a [recurrence on disjoint masks](notes/2026-12-22/long-progressions-in-the-binary-sums-from-disjoint-masks.md) puts long arithmetic progressions with at least $\exp(cS)$ distinct steps inside the binary sums.
+
 **One signed sum in an interval.** Let $p$ be an $n$-bit prime and let $x$ have order at least $n$. The remaining problem is to find a fixed $\epsilon>0$ such that, for arbitrarily large $n$, at every such input **one** sum
 
 ~~~math
