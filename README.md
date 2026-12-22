@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One congruence forces exponential growth.** For an $n$-bit prime $p$ set $X=2^n$ and let $`Y_m`$ consist of all binary sums of $1,x,\ldots,x^{m-1}$. For a prime $q\mid p-1$ with $X^{1/100000}\le q\le X^{1/1000}$, consider
+
+~~~math
+          y\in Y_{Cn}\setminus\{0\},\qquad
+                     y^{(p-1)/q}=x^{\,n^2(p-1)/q}\pmod p .
+~~~
+
+Outside $O(X^{1-\eta})$ primes, [one such sum](notes/2026-12-22/one-hit-in-a-multiplicative-coset-forces-ordinary-growth.md) gives $`|Y_n|\ge e^{cn/C}`$ for absolute $c,\eta>0$ at every multiplier of order at least $n$. The [remaining problem](notes/2026-12-22/one-hit-in-a-multiplicative-coset-forces-ordinary-growth.md#one-binary-sum-and-one-fixed-target) is to obtain such a sum for some fixed $C$, allowing the divisor to depend on $x$.
+
+**One short path in a cyclic graph.** It also suffices to reach [one prescribed vertex](notes/2026-12-22/one-short-path-in-an-expanding-prime-cycle.md) in a bounded number of steps, even restricting to graphs with small nontrivial eigenvalues. The [pointwise mixing theorem](notes/2026-12-22/pointwise-mixing-of-binary-sums-in-prime-quotients.md) and [simultaneous quotient construction](notes/2026-12-22/quotients-of-the-collision-exponents-at-one-prime.md) explain why a spectral estimate alone leaves the number of steps uncontrolled. Separately, [the powered discriminant bound](notes/2026-12-22/the-prime-power-images-of-a-degree-record.md) constrains the reductions of all conjugates near the degree bound.
+
 **An Abel and Tauberian test for directions.** At an $n$-bit prime take $x$ of order at least $n$. Count the directions $`D_m`$ between distinct points $(f(x),f(x^{-1}))$ as $f$ runs over binary polynomials of degree below $m$, including zero. The [moving and Abel averages](notes/2026-12-22/abel-and-moving-averages-of-secant-directions.md) of $`\ln(D_{m+1}/D_m)`$ give the same limiting rate after maximizing over starting sites, minimizing over inputs and capping at $1/100$. There is a [test at a single argument](notes/2026-12-22/abel-and-moving-averages-of-secant-directions.md#a-positive-series-at-a-single-argument). For each fixed $`0<c\le1/100`$ the quantity
 
 ~~~math
