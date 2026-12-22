@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One count determines the last injective block.** At an $n$-bit prime let $x$ have order at least $n$ and put $`P_m=\sum_{i=1}^m\{0,x^i+x^{-i}\}`$. Keep inputs with $`\ln|P_v|\le v/4000`$ for some $`1\le v\le\lfloor\log_2\log_2 n\rfloor`$. For sufficiently large $n$ the [last integer block](notes/2026-12-21/a-tauberian-test-from-one-count-of-palindromic-sums.md#the-finite-statistic) is given exactly by
+
+~~~math
+ \max\{k\in\mathbb Z_{>0}:(a,b)\mapsto a+xb\text{ is injective on }
+                         P_{\lfloor kn/2\rfloor}^2\}
+                 =\left\lfloor\frac{\ln p}{\ln |P_n|}\right\rfloor .
+~~~
+
+Let $`a_n`$ be the maximum over these inputs, or zero if there are none. The [Tauberian argument](notes/2026-12-21/a-tauberian-test-from-one-count-of-palindromic-sums.md#the-jump-sequence-and-its-abel-average) proves that uniform exponential growth of ordinary binary sums is equivalent to a finite radial limit of $`(1-z)\sum_{n\ge1}a_nz^n`$ at **one** point on the unit circle. The required limit remains open.
+
+**What a late rank drop forces.** At an $n$-bit prime take a multiplier of order at least $n$. For $t\ge300$, if the nullity of the binary collision rows stays at its prefix value $d$ through $tn$ sites, the [block independence theorem](notes/2026-12-21/a-congruence-bound-from-repeated-sums-of-the-exponents.md#what-an-integer-jump-requires-in-the-prime-cycle) gives independent uniform labels modulo every integer on any $b$ blocks of $w$ sites within span $2d$, provided
+
+~~~math
+                 b\ln(2b)+\ln(2w)\le c\,t^{1/4}(\ln(2t))^{3/4}.
+~~~
+
+Here the prefix has $`\lfloor\log_2\log_2 n\rfloor`$ sites and must have a collision. The labels respect all integral vectors in the rational span of the length-$`n`$ collision rows. For the [equivalent binary test](notes/2026-12-21/a-congruence-bound-from-repeated-sums-of-the-exponents.md#one-obstruction-per-maximizing-length-would-suffice), it would suffice to find just one maximizing input with a missing label pattern on a bounded number of sites at arbitrarily large bit lengths unless the maximum equals its floor of 300. The required bound on the number of sites is open.
+
+The proof uses a [polynomial bound for sparse congruences](notes/2026-12-21/a-polynomial-bound-for-sparse-congruences-at-all-auxiliary-primes.md). If the reduction of the degree-$`d`$ minimal polynomial $P$ of a nontorsion algebraic unit shares at least half its degree with a nonzero polynomial of $k$ terms and span $N$ at any prime, then
+
+~~~math
+                         \ln M(P)\gg\frac{d}{N k^4\ln(2k)}.
+~~~
+
+The [sumset version](notes/2026-12-21/a-congruence-bound-from-repeated-sums-of-the-exponents.md) uses only the number of distinct repeated sums of the exponents.
+
+**Growth in two rows.** Let $B$ be the binary sums on the first $n$ powers. In each coset of the powers, the [count of small increases](notes/2026-12-21/where-small-sums-of-two-dilates-can-recur-in-a-full-period.md) is at most a fraction $O(s^2)$ for $`s=\ln|B|/n`$ small and order at least $n(\ln n)^3/(s(\ln\ln n)^2)$. For any subgroup of size at least $\exp((\ln n)^2)$, the [iterated product bound](notes/2026-12-21/an-iterated-bound-for-small-increases-in-any-multiplicative-subgroup.md) shows that a fraction $n^{-a}$ in one coset with $`|B+yB|\le |B|^{3/2}`$ already forces exponential growth for fixed $a>0$. There are separate tests using [palindromic sums](notes/2026-12-21/palindromic-sums-and-nonzero-shifts-in-a-prime-cycle.md) and [short products at a single translate](notes/2026-12-21/short-product-relations-at-one-translate-of-the-powers.md).
+
 **A Tauberian test at one angle.** For each $n$-bit prime and multiplier of order at least $n$, require a binary collision on a short prefix. Count the number of complete blocks of $n$ positions before the nullity of the binary relations first drops from its prefix value, and maximize over the qualifying inputs. Call that number $b_n$, with a floor of 300. With the prefix lengths in [the integer threshold theorem](notes/2026-12-21/the-integer-part-of-the-last-constant-nullity-length.md#the-finite-statistic), the jumps of $b_n$ eventually occur only at widely separated prescribed indices. For the choices in [the radial test](notes/2026-12-21/the-integer-part-of-the-last-constant-nullity-length.md#radial-samples-and-integer-jumps), a finite radial limit of
 
 ~~~math
