@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Abel limits away from the real axis.** Let $`W_j`$ be the minimum number of distinct subset sums on the first $n=2^j$ powers, over $n$-bit primes and multipliers of order at least $n$. Put $`u_0=u_1=0`$, $`u_j=\ln(2^j/\min(2^j,300\lceil\log_2 W_j\rceil))`$ for $j\ge2$ and $`F(z)=(1-z)\sum_{j\ge1}u_jz^j`$. Write $h$ for the infimum of positive log Mahler measures of algebraic units and $\rho=(\ln2)/300$. The [arc estimate](notes/2026-12-21/an-abel-test-on-arcs-away-from-the-real-axis.md) gives, as $r\uparrow1$ and $t\downarrow0$ at **independent rates**,
+
+```math
+    2\int_{1/\ln(e/t)}^1 (1-y)\Re F(r e^{ity})\,dy
+                          \longrightarrow\ln\frac{\rho}{\min(\rho,h)} .
+```
+
+If $h=0$ the integral tends to positive infinity. The note gives a finite polynomial version and a [test using only the imaginary part](notes/2026-12-21/an-abel-test-on-arcs-away-from-the-real-axis.md#an-imaginary-part-test-on-an-arbitrarily-short-interval). A bounded upper estimate along a single sequence would suffice. For the individual odd frequencies below, the [half-period argument](notes/2026-12-21/a-half-period-of-delay-in-the-prime-binary-minimum.md) now permits $`q\le(N+1)/(\log_2 N-C)`$ for any fixed $C$.
+
+**At one prime.** For a fixed $n$-bit prime and multiplier of order at least $n$, let $`S_m`$ be the natural log of the number of distinct subset sums on its first $m$ powers. Put $`J=\lfloor\log_2 n\rfloor`$, $`d_j=\ln(2S_{2^{j-1}}/S_{2^j})`$ and $`T=\sum_{j=1}^Jd_j`$. The [bound on adjacent drops](notes/2026-12-21/the-adjacent-drops-of-ordinary-subset-sums-at-one-prime.md) gives
+
+```math
+   \min_{a=0,1}\sum_{\substack{1\le j\le J\\j\equiv a\bmod2}}d_j
+        \ \ge\ \frac{T}{3}+\frac1{32}\sum_{j=1}^Jd_j^2-O(\ln^2(2+T)).
+```
+
+A uniform bound on the smaller parity sum, chosen after seeing all counts, is equivalent to uniform exponential growth. This bound remains open.
+
+A [direct test by deleting positions](notes/2026-12-21/the-cost-of-predicting-all-the-bits-at-the-determinant-crossing.md#translating-the-sums-on-arbitrary-deleted-positions) gives $`S_n/n\ge1/(12(k+1)2^k)`$ if deleting some $k$ positions leaves no translate of their set of sums among the remaining sums. The same note bounds conditional bit predictions at the determinant crossing. If the order $r$ has $\varphi(r)\le Kn$, the [estimate using the divisors of the order](notes/2026-12-21/a-resolvent-on-the-divisors-of-the-order-for-ordinary-binary-sums.md) gives $`S_n/n\gg_K((\ln\ln\ln n)^2/\ln\ln n)^{3/7}`$. In this range any fixed loss from $\ln 2$ in the log count per chosen bit on a subset of a progression of length $O(n/\ln\ln n)$ and stride dividing $r$ gives a positive constant lower bound.
+
 **A Tauberian test using only the original subset sums.** At $n=2^j$ let $`W_j`$ be the minimum number of distinct sums on the first $n$ powers over all $n$-bit primes and multipliers of order at least $n$. Put $`R_1=1`$ and $`R_j=2^j/\min\{2^j,300\lceil\log_2 W_j\rceil\}`$ for $j\ge2$. Write $h$ for the infimum of positive log measures of algebraic units and $\rho=(\ln2)/300$. The [signed sum and alternating product theorem](notes/2026-12-21/a-tauberian-test-at-one-odd-frequency-for-the-original-binary-counts.md) gives, uniformly for odd $1\le q\le(N+1)/\ln^2(2N)$ and $z=\exp(\pi i q/(N+1))$,
 
 ```math
