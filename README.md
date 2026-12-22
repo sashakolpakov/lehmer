@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A bound at the critical split.** Take two uniform disjoint $m$-sets $U,W$ among the first $n$ exponents. Write $N(I)$ for the largest multiplicity of a binary sum on $I$. At all sufficiently large $n$-bit primes and multipliers of order at least $n$, for $2\le m\le cn$,
+
+~~~math
+    \Gamma=m\ln2-\mathbb E\ln\frac{N(U\cup W)}{N(U)N(W)}
+        \gg \frac{\sqrt{m\ln\ln(4m)}}{\ln(2m)} .
+~~~
+
+This includes the critical size where $m\ln2$ approaches the log count of the full binary sums in a hypothetical sequence with vanishing growth rate. The proof combines [real linear constraints on a largest class](notes/2026-12-22/the-real-linear-constraints-on-a-largest-binary-fiber.md#powers-and-their-reductions) with [fluctuations of the number of sampled positions in consecutive blocks](notes/2026-12-22/block-count-fluctuations-at-the-critical-peak-split.md#a-finite-inequality-on-any-list). A bound proportional to $m$ in this range would prove uniform exponential growth and remains open.
+
+**What a failure of bit detection would require.** Write $q$ for the independent retention probability, $e$ for the conditional entropy in bits of the first bit given the mask and total, with that bit forced, and $`d_j`$ for the mean variation distance under translation by $x^j$ using noise sites $1,\ldots,n-1$. Let $J$ be the uncertainty in bits of the partial sum strictly before $j$ given an ordinary mask on $[0,n)$ and its total. If $`q+e+d_j\to0`$, then on this same word
+
+~~~math
+   q e^2\min(j,n-1-j)\ge (2-o(1))\ln(1/d_j),
+   \qquad eJ\ge(1/2-o(1))\ln(1/d_j).
+~~~
+
+The first estimate comes from an [exact binomial bound](notes/2026-12-22/the-exact-count-on-one-side-of-a-forced-bit.md#a-binomial-lower-bound). For the second a [moving block](notes/2026-12-22/a-moving-block-pays-for-the-original-cut.md#a-moving-block) removes the longer interval in the [initial cut estimate](notes/2026-12-22/the-entropy-across-a-cut-when-one-translation-is-hard-to-detect.md#a-constraint-on-the-intermediate-sum). There are also restrictions on [primitive relations through a common site](notes/2026-12-22/the-mask-seen-from-a-pivotal-site.md#many-deletions-at-one-common-left-endpoint) and on [the number of changes required on each side in any matching](notes/2026-12-22/the-cost-of-moving-a-single-bit-in-both-directions.md#a-bound-on-every-matching).
+
+**A test with no fluctuations in sample size.** Under failure of uniform growth there would be inputs with $2M=o(n)$ other sampled sites, $M\to\infty$, where a bit forced in the middle has conditional entropy [tending to half a bit at every split separated from balance](notes/2026-12-22/the-information-at-a-change-of-sampling-rate.md#an-experiment-with-one-fixed-total-number-of-sites). This holds even if all $2M$ sites are on one side.
+
 **How far can the first bit stay visible?** Sample each exponent in $1,\ldots,n-1$ independently with probability $q$. Given the sampled sites $A$, let $`X_A`$ be the sum of a fair subset of their powers of $x$. For an independent fair bit $B$, write $e$ for the conditional entropy in bits of $B$ given $`A,B+X_A`$, and $`F_j`$ for twice the least probability of error in recovering $B$ given $`A,Bx^j+X_A`$. For every $`1\le j<n`$, put $m=\min(j,2(n-1-j))$. On the original list the [geometric change of sampling rates](notes/2026-12-22/geometric-thinning-at-a-single-translation.md#one-index-on-the-original-word) gives, when $`0\le q<1`$ and $e\le1/8$,
 
 ~~~math
