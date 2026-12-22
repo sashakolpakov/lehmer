@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A circle of zeros from binary collisions.** At an $n$-bit prime take $x$ of order at least $n$. Form $q$ rows of positions $a+q[0,L)$ with $`0\le a<q`$ and $qL\le n$. For a set $A$ of rows let $c(A)$ be the probability that two independent fair binary words on those rows give the same sum of powers. Put $`Z(z)=\sum_A c(A)z^{|A|}`$. If uniform growth fails, then for **any** fixed $R>1$, at every sufficiently large bit length there are inputs with $q,L\to\infty$ and $qL\sim n$ for which [the zeros become uniformly distributed around the circle](notes/2026-12-22/the-circle-of-zeros-of-the-row-collision-polynomial.md#a-finite-experiment) $`|z+1|=R`$, and
+
+~~~math
+                 \frac{\ln Z(t)}q\longrightarrow
+                 \max\{0,\ln(1+t)-\ln R\}\qquad(t\ge0).
+~~~
+
+Under uniform growth the fraction of zeros in every bounded disk tends to zero as $L\to\infty$. At $R=2$ the [shrinking disk and conditional probability tests](notes/2026-12-22/the-circle-of-zeros-of-the-row-collision-polynomial.md#counting-in-a-shrinking-disk-and-a-real-test) isolate a specific obstruction. Select rows independently with probability $t/(1+t)$ and condition on collision. As $t$ moves from $1-1/\sqrt{\ln L}$ to $1+1/\sqrt{\ln L}$, failure would force the conditional mean fraction of selected rows to move from $o(1)$ to $1/2+o(1)$ on the chosen inputs. The [finite estimate (11) and the two binary counts in (14)](notes/2026-12-22/the-circle-of-zeros-of-the-row-collision-polynomial.md#one-explicit-test-with-ordinary-bits) compare the full word with one progression of step $\lfloor\sqrt L\rfloor$. Ruling out the jump or proving the required loss on a stride remains open.
+
+**What survives on sparse sets of rows.** If growth fails, take the divergent subseries specified in the sampling theorem below. Put $`g=(\ln W_j)/n_j`$ and take a dyadic row count $q$ with $`L=n_j/q`$ and $q$ between $`n_j^\epsilon`$ and $`n_j`$. A uniform sample of $s$ rows has [nearly maximal log count](notes/2026-12-22/completing-a-mask-by-progressions-at-a-change-of-length.md#random-rows-at-the-scale-of-the-log-count) for $s=o(qg)$. When $s/(qg)\to\infty$, it [retains the full log count](notes/2026-12-22/all-the-subsets-of-a-random-sample-of-residue-classes.md#erasures-after-the-rows-are-chosen) to relative error $o(1)$. Keeping any fraction $a$ of the sampled positions after seeing the sample retains at least $`(a-o(1))\ln W_j`$ with high probability. There are also [direct Fourier bounds for overlapping progressions](notes/2026-12-22/combining-the-fiber-bounds-on-short-progressions.md#deterministic-and-random-masks-at-the-original-prime) and a restriction on [where the angular energy of prime powers can occur](notes/2026-12-22/early-angular-energy-of-the-powered-polynomials.md#the-estimate-at-the-next-term) near equality in the degree bound.
+
 **A Tauberian test using only ordinary binary words.** At bit length $`n_j=2^{j^2}`$, $j\ge2$, let $`W_j`$ be the least number of subset sums of the first $`n_j`$ powers over primes of that bit length and multipliers of order at least $`n_j`$. Put $`t_j=\lceil\log_2 W_j\rceil/n_j`$ and choose the shortest length $`d_m=n_j`$ minimizing $`2^{n_j}t_j^m`$. The [changes of winning length](notes/2026-12-22/a-tauberian-test-from-changes-of-the-winning-word-length.md#the-cost-of-a-change) give nonnegative coefficients $`a_m=(d_{m+1}-d_m)/m`$. With $`X_j=2^{j^2+j}`$ and a finite constant $C$,
 
 ~~~math
