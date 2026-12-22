@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A one-step test on the ordinary random walk.** Take $x$ of order at least $n$ at an $n$-bit prime. Start at zero and at each step add one of $1,x,\ldots,x^{n-1}$ uniformly and independently. Let $`V_j`$ be the entropy in bits of the position after $j$ steps, with the individual draws hidden. Set
+
+~~~math
+       K=\min\{j\ge1: V_j\le j\},\qquad
+       g=V_{K+1}-V_K,\qquad A=1+Kg .
+~~~
+
+For the full set $\Sigma$ of binary sums we prove the [two-sided bound](notes/2026-12-22/from-one-increment-of-the-unlabelled-walk-to-the-full-binary-count.md#bounds)
+
+~~~math
+       cK\le\log_2|\Sigma|\le K+C A\ln(en/A).
+~~~
+
+The lower bound improves to $K-O(1)$ for small $K/n$. In the notation of the Abel polynomial below, [hiding the positions](notes/2026-12-22/hiding-the-positions-of-an-ordinary-subset-sum-at-the-abel-transition.md#a-single-increment-with-no-labels) gives $K=b\ln2+O(bW)$ and $g=O(W)$ at small $W$. There is also a [fixed-size version with or without replacement](notes/2026-12-22/hiding-the-positions-of-an-ordinary-subset-sum-at-the-abel-transition.md#a-fixed-number-of-chosen-powers).
+
+**The open inequality** is $K/n+g\ge c$ for an absolute $c>0$. This is equivalent to uniform exponential growth. The increment $g$ measures the information about one summand given the sum of $K+1$ draws. If the inequality fails, [one explicit unit vector](notes/2026-12-22/from-one-increment-of-the-unlabelled-walk-to-the-full-binary-count.md#one-vector-for-all-the-translations) is nearly invariant under every translation by the original powers and under multiplication by $x$.
+
+The progression results below now give [one center for boxes with prescribed sets of directions](notes/2026-12-22/one-center-for-progression-boxes-in-arbitrary-sets-of-positions.md#the-statement) and an [upper bound on the number of possible steps](notes/2026-12-22/the-number-of-steps-of-long-progressions-in-the-binary-sums.md#the-count-at-a-narrow-transition). On long reductions of small units the [largest common set for a list of multipliers](notes/2026-12-22/the-cost-of-simultaneous-multiples-and-shifts-on-one-orbit.md#the-formula-for-every-list-of-residues) is controlled by the projective height of the list. For powers of $x$ the cost is the log measure times the span of the exponents.
+
+There is also a [single Abel value](notes/2026-12-22/from-one-increment-of-the-unlabelled-walk-to-the-full-binary-count.md#a-single-abel-value-with-no-extra-term) using only this walk. Put
+
+~~~math
+    P(z)=\frac1{V_K}\sum_{j=1}^K(V_j-V_{j-1})z^j,\qquad
+    D=1-P(e^{-1/K}).
+~~~
+
+We prove $\liminf D\ln\ln n\ge(\ln2)/6$. The [Tauberian estimate](notes/2026-12-22/from-one-increment-of-the-unlabelled-walk-to-the-full-binary-count.md#the-tauberian-direction) gives $`\liminf D\ln(n/\log_2|\Sigma|)\ge(\ln2)/2`$ whenever $D\to0$. The [Abelian implication](notes/2026-12-22/from-one-increment-of-the-unlabelled-walk-to-the-full-binary-count.md#the-abelian-direction) shows that a fixed positive lower bound for $D$ would suffice for uniform exponential growth.
+
 **What a narrow transition forces in the full set of sums.** Take the first $n$ powers of $x$ of order at least $n$ at an $n$-bit prime. Let $\Sigma$ be their set of binary sums and $`S=\ln|\Sigma|`$. Write $`H_j`$ for the mean entropy in bits of a fair binary sum on $j$ independent uniform positions given the positions. Set
 
 ~~~math
