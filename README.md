@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Long geometric progressions and small additive growth.** A [sufficient finite-field estimate](notes/2026-12-22/long-geometric-progressions-inside-a-set-with-small-additive-growth.md#a-sufficient-statement-using-two-set-operations) is now open in the following form. Take a symmetric set $A$ containing zero in a prime field, write $`M=|A|`$, and count starts of geometric progressions in $A$. It suffices to find absolute $C>0$, $`0<\epsilon<1`$ and $`M_0`$ such that
+
+~~~math
+ |A+A|\le M^{1+\epsilon}\quad\Longrightarrow\quad
+ \#\{a:x^i a\in A\ \text{for all }0\le i\le\lceil C\ln M\rceil\}
+       \le M^{1-\epsilon}
+~~~
+
+for $`M_0\le M\le\ln p`$ and $x$ of order greater than $\sqrt p$ on a density-one set of primes. One can restrict $A$ to explicit intersections of two difference sets. The implication to uniform growth is proved. The displayed estimate itself is unproved.
+
+The [new Abel test](notes/2026-12-22/one-intersection-of-difference-sets-at-each-binary-width.md#a-finite-test-with-a-window-of-shifts) uses the prime and multiplier selected below at $n=2^j$. Let $W$ be the subset sums of the first $n$ powers, $B=(W-W)\cap x^n(W-W)$ and $`L=\ln|B|`$. Uniform positive exponential growth is equivalent to boundedness of $`\sum_j z^j L/\ln|W|`$ as $z\uparrow1$. If growth fails, a common intersection of more than $C L$ consecutive dilates of $B$ has log size $(1-o(1))L$ for every fixed $C$. Even adding a growing number of copies of their union gives log size $(1+o(1))L$. The difference between the two log sizes, divided by $`\ln|W|`$, is summable.
+
+A [support bound using biased signs](notes/2026-12-22/a-support-lower-bound-at-the-minimum.md#the-projected-volume-and-a-summable-error) transfers a [large fiber for a fixed digit alphabet](notes/2026-12-22/a-lower-bound-for-the-doubling-loss-with-63-digits.md#a-large-fiber-at-the-double-length) to ordinary subset sums. A [factor comparison](notes/2026-12-22/which-factors-can-change-the-doubling-loss.md#keeping-the-polynomial-fixed) isolates a series that still detects divergence. In that series the [extra term in the intersection count](notes/2026-12-22/the-radial-term-in-an-ordinary-intersection.md#comparing-the-two-counts) depends only on root moduli up to a summable error after normalization.
+
 **Which part of the Abel series remains?** At each $n=2^j$ choose a [minimizing prime and multiplier](notes/2026-12-22/a-summable-comparison-on-a-single-prime-cycle.md#two-integer-minima-and-a-doubled-word). For $m$ powers let $A_m(b)$ minimize $b^{m-r}\det(MM^{\mathsf T})$ over integer matrices with $r$ independent rows of relations among those powers. Use penalty two for the choice and keep the same pair for all three evaluations. Set
 
 ~~~math
