@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much the count can fall across a box of shifts.** Fix a prime $p$ of bit length at least $n$ and a multiplier $x$ of order at least $n$. Let $`C_m(y)`$ count subsets of its first $m$ powers with sum $y$. Put $`S_m=\ln|\{y:C_m(y)>0\}|`$, $`s=S_n/n`$, and let $Y$ be the sum of a uniform subset of the first $n$ powers. Choose any set $D$ of $k$ sites in the middle half of the word before sampling. For small $s$, every $L\ge1$ and every fixed $`0<\lambda<(\ln2)/2`$, the [simultaneous estimate](notes/2026-12-21/the-multiplicities-on-an-entire-box-of-middle-powers.md#a-bound-using-only-the-given-multiplier) gives
+
+```math
+ \mathbb E\left(1-
+    \min_{a\in([-L,L]\cap\mathbb Z)^D}
+       \frac{C_n(Y+\sum_{i\in D}a_i x^i)}{C_n(Y)}
+                \right)^2
+     \ll_\lambda k^2L^2\left(\frac{2S_n-S_{2n}}{n}+e^{-\lambda/s}\right).
+```
+
+The first cost telescopes over doublings at one multiplier. A fixed probability of a fixed fractional drop anywhere in a bounded box would give a positive growth rate. The required lower bound on the frequency of drops remains open.
+
+**How predictable are the bits after seeing the sum?** For $n=2^j$ let $`s_j`$ be the minimum of $s$ over $n$-bit primes and eligible multipliers. If uniform exponential growth fails, the [dyadic estimate](notes/2026-12-21/a-larger-range-for-the-box-of-middle-powers.md#summing-at-the-original-minima) and [prescribed deletion theorem](notes/2026-12-21/prescribed-deletions-and-uniform-patterns-near-the-minimum.md#what-one-learns-after-erasing-specified-positions) imply the following outside a set of $j$ of density zero. At any minimizing pair, remove up to $`c/s_j`$ chosen middle sites, and choose $`k\le s_j^{-5/6}`$ other middle sites. Draw a uniform subset of the remaining sites. Given its sum, all $2^k$ patterns on the chosen sites have probability $(1+o(1))2^{-k}$ simultaneously with probability tending to one. The threshold extends to $`k=o(\ln(1/s_j)s_j^{-5/6})`$. The positions are chosen before sampling.
+
+A [lower bound on the deficit of the least likely pattern](notes/2026-12-21/eigenvalues-near-the-circle-and-the-influence-of-a-single-site.md#exact-transfer-for-prescribed-bits) goes in the opposite direction. Suppose an algebraic unit gives the same equalities of binary sums at length $n$ as the given prime and multiplier. Let $b$ count its conjugates of modulus between $e^{-1/n}$ and $e^{1/n}$. The expected relative deficit of the least likely pattern from $2^{-k}$ is at least a constant times $\min(1,k\sqrt{b/n})$, with no angular separation hypothesis. Whether this forces a positive deficit often enough is open.
+
+**An Abel average at the critical size.** Use $`k=\lfloor\ln(1/s_j)s_j^{-5/6}\rfloor`$ sites, clipped to the available range, with no deletions. Let $`a_j`$ be the largest mean squared relative deficit of the least likely pattern over all minimizing pairs and choices of sites. Suppose uniform growth fails. If $`(1-r)\sum_{j\ge2}a_j r^j`$ has positive limsup as $r\uparrow1$, the [record theorem](notes/2026-12-21/an-abel-average-of-the-least-likely-binary-pattern.md#many-strict-records-or-a-vanishing-average) forces at least $cJ$ strict degree records through degree $2^J$ with log measures comparable to $(\ln J/J)^3$ for arbitrarily large $J$. A positive liminf forces this for every large $J$ and determines the first two divergent terms of the original Abel average below. The lower bound on the new average and the exclusion of such dense records are both open.
+
+**A linear bound for deletions.** If removing some $k$ sites anywhere in the word leaves no translate of the deleted sites’ subset sums in the remaining sums, the full word has more than $2^{n/(256k)}$ distinct sums by the [disjoint changes argument](notes/2026-12-21/deletions-and-disjoint-windows.md#two-estimates-for-an-arbitrary-set-of-sites). With small $s$, the same argument gives disjoint changes of the remaining bits realizing every prescribed pattern on $k\le c/s$ sites with failure probability exponentially small in $1/s$. The positions are prescribed before sampling.
+
+Two further bounds restrict possible slow growth. The [polynomial comparison at each level](notes/2026-12-21/charging-the-decreases-of-the-binary-rate.md) proves summability of the part of the logarithmic decreases with a sufficiently inexpensive comparison polynomial. The [stride restrictions at orders with small totient](notes/2026-12-21/ordinary-sums-near-the-totient.md) force nearly full growth on short progressions at almost all small strides for primorial orders when the full rate vanishes.
+
 **Abel limits away from the real axis.** Let $`W_j`$ be the minimum number of distinct subset sums on the first $n=2^j$ powers, over $n$-bit primes and multipliers of order at least $n$. Put $`u_0=u_1=0`$, $`u_j=\ln(2^j/\min(2^j,300\lceil\log_2 W_j\rceil))`$ for $j\ge2$ and $`F(z)=(1-z)\sum_{j\ge1}u_jz^j`$. Write $h$ for the infimum of positive log Mahler measures of algebraic units and $\rho=(\ln2)/300$. The [arc estimate](notes/2026-12-21/an-abel-test-on-arcs-away-from-the-real-axis.md) gives, as $r\uparrow1$ and $t\downarrow0$ at **independent rates**,
 
 ```math
@@ -22,7 +44,7 @@ If $h=0$ the integral tends to positive infinity. The note gives a finite polyno
 
 A uniform bound on the smaller parity sum, chosen after seeing all counts, is equivalent to uniform exponential growth. This bound remains open.
 
-A [direct test by deleting positions](notes/2026-12-21/the-cost-of-predicting-all-the-bits-at-the-determinant-crossing.md#translating-the-sums-on-arbitrary-deleted-positions) gives $`S_n/n\ge1/(12(k+1)2^k)`$ if deleting some $k$ positions leaves no translate of their set of sums among the remaining sums. The same note bounds conditional bit predictions at the determinant crossing. If the order $r$ has $\varphi(r)\le Kn$, the [estimate using the divisors of the order](notes/2026-12-21/a-resolvent-on-the-divisors-of-the-order-for-ordinary-binary-sums.md) gives $`S_n/n\gg_K((\ln\ln\ln n)^2/\ln\ln n)^{3/7}`$. In this range any fixed loss from $\ln 2$ in the log count per chosen bit on a subset of a progression of length $O(n/\ln\ln n)$ and stride dividing $r$ gives a positive constant lower bound.
+The [estimates at the determinant crossing](notes/2026-12-21/the-cost-of-predicting-all-the-bits-at-the-determinant-crossing.md) bound conditional bit predictions. If the order $r$ has $\varphi(r)\le Kn$, the [estimate using the divisors of the order](notes/2026-12-21/a-resolvent-on-the-divisors-of-the-order-for-ordinary-binary-sums.md) gives $`S_n/n\gg_K((\ln\ln\ln n)^2/\ln\ln n)^{3/7}`$. In this range any fixed loss from $\ln 2$ in the log count per chosen bit on a subset of a progression of length $O(n/\ln\ln n)$ and stride dividing $r$ gives a positive constant lower bound.
 
 **A Tauberian test using only the original subset sums.** At $n=2^j$ let $`W_j`$ be the minimum number of distinct sums on the first $n$ powers over all $n$-bit primes and multipliers of order at least $n$. Put $`R_1=1`$ and $`R_j=2^j/\min\{2^j,300\lceil\log_2 W_j\rceil\}`$ for $j\ge2$. Write $h$ for the infimum of positive log measures of algebraic units and $\rho=(\ln2)/300$. The [signed sum and alternating product theorem](notes/2026-12-21/a-tauberian-test-at-one-odd-frequency-for-the-original-binary-counts.md) gives, uniformly for odd $1\le q\le(N+1)/\ln^2(2N)$ and $z=\exp(\pi i q/(N+1))$,
 
