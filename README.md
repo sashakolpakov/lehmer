@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A single logarithm after capping the losses.** At $n=2^j$ choose an $n$-bit prime and a multiplier of order at least $n$ minimizing the log count $`S_j`$ of ordinary subset sums. Keep only positions divisible by an odd prime $q$ and let $`L_j(q)`$ be the fraction of $`S_j`$ lost. If uniform exponential growth fails, then for every fixed odd prime
+
+~~~math
+   \sum_{2\le j\le T}\min\left(L_j(q),\frac{\ln j}{j}\right)
+                           \ll \ln(2+T).
+~~~
+
+The [new sufficient inequality](notes/2026-12-22/a-logarithmic-bound-for-capped-losses-at-odd-prime-strides.md) asks for a loss larger than $1/j$ by a factor tending to infinity on a set of positive upper logarithmic density. The same bound holds for the maximum over ties and odd primes through $`cn/S_j`$ for a small absolute $c$. The proof charges the loss to a decrease at the next width, then sums. [A second argument includes every fixed composite stride and two](notes/2026-12-22/a-logarithmic-bound-for-capped-losses-at-odd-prime-strides.md#including-two-fixed-composite-strides-and-order-indices). The needed lower bound remains open.
+
+Three lower bounds address that question. [Perturbing conjugates](notes/2026-12-22/a-lower-bound-from-the-even-position-subgroup.md) counts the full order index and close rotated pairs at almost all scales. [Expansion in a finite quotient](notes/2026-12-22/lower-bounds-for-a-single-residue-class-by-expansion.md) applies at an individual prime. [Iterating strides](notes/2026-12-22/loss-on-iterating-several-strides.md) combines losses for coprime factors of a fixed product.
+
+There is a separate [Tauberian restriction on shorter prefixes](notes/2026-12-22/the-jumps-in-the-log-count-before-the-first-prefix-crossing.md). At the first prefix whose rate falls to at most three halves of the final rate, normalize lengths by that prefix length and rates by the final rate. Under failure, outside a density-zero set of indices, every limiting log-count profile has slope drops of at least one. This gives a test with five prefix counts and a description of the measure recovered from the Abel averages.
+
 **An Abel test on the first word alone.** At $n=2^j$ choose an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$ minimizing the log count $`S_j`$ of subset sums on $1,x,\ldots,x^{n-1}$. For a fixed prime $k$ keep only the positions divisible by $k$ and write $`L_j(k)`$ for the fraction of $`S_j`$ lost. If uniform exponential growth fails, then
 
 ~~~math
