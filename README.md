@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**What does the generating function detect?** At an $n$-bit prime $p$ take $m=Ln$, $L\ge68$, and a multiplier $x$ of order at least $m$. Let $`C_L(n)`$ be the largest fraction of nonzero frequencies $\xi$ for which some nonzero ordinary subset sum $b$ on the first $m$ powers satisfies
+
+~~~math
+             \|\xi b x^i/p\|\le 1/(mQ_n)\qquad (0\le i\lt m),\qquad
+             Q_n=2^{6+\lceil\lceil\log_2 n\rceil^{2/3}\rceil}.
+~~~
+
+The maximum is over $p,x$. The [coverage theorem](notes/2026-12-22/the-proportion-of-frequencies-covered-by-ordinary-subset-sums.md#the-experiment) gives either zero at every bit length or $`C_L(n)\asymp_L n^{-h} Q_n^{-d}`$. Among nontorsion units of measure below $2^{1/L}$, $h$ is the smallest number of conjugates off the unit circle and $d$ is the least degree attaining it. The lower bound uses [coprime pairs](notes/2026-12-22/the-proportion-of-frequencies-covered-by-ordinary-subset-sums.md#counting-coprime-pairs-in-the-order) to control how often different sums cover the same frequency.
+
+For $`F_L(z)=\sum_{n\ge2}C_L(n)z^n`$, the [Abelian and Tauberian estimates](notes/2026-12-22/the-first-unbounded-derivative-of-the-frequency-series.md#abelian-estimate-and-its-converse-for-partial-sums) give the first unbounded derivative order $h$ in the nonzero case. A [Mellin integral](notes/2026-12-22/the-first-unbounded-derivative-of-the-frequency-series.md#why-a-polynomial-recurrence-is-impossible-in-the-nonzero-case) then rules out any nontrivial linear recurrence with polynomial coefficients. Proving such a recurrence for one fixed $L$ would settle uniform exponential growth. This remains open.
+
+**One progression count remains open.** With the same $m,p,x$, take $U$ to be the set of nonzero frequencies at radius $1/(64mn)$. Write $D$ for the steps $\xi\ne0$ with $\xi,2\xi,\ldots,8n\xi\in U$. Each multiple can use a different subset sum. The [remaining inequality](notes/2026-12-22/the-proportion-of-frequencies-covered-by-ordinary-subset-sums.md#progressions-at-one-precision) is
+
+~~~math
+                             (p-1)|D|\le n |U|^2 .
+~~~
+
+One fixed $L\ge68$ working at every eligible input for infinitely many bit lengths would suffice. If growth fails, every fixed $L$ has inputs at every sufficiently large bit length with $`(p-1)|D|/|U|^2\gg_L n^2`$.
+
 **How long can one multiplier and all its shifts align?** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and a fixed period $q\ge10^6$. Put $m=\lfloor n/2\rfloor$. Allow the signed sums
 
 ~~~math
