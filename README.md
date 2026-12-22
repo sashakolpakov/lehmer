@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The ratio of consecutive differences of ordinary subset counts.** At an $n$-bit prime, take $x$ of order at least $n$. For $`A\subseteq F=\{0,\ldots,n-1\}`$ let $`Y_A`$ count the distinct binary sums of the powers indexed by $A$, and let $`y_j`$ be its average over $j$-sets. Write
+
+~~~math
+     m=\lceil\log_2 Y_F\rceil,\qquad
+     U_s=\sum_{j=0}^s(-1)^{s-j}\binom sj y_j .
+~~~
+
+If uniform exponential growth fails, there are inputs at every sufficiently large bit length with $m/n\to0$ for which [the ratio of consecutive differences](notes/2026-12-22/alternating-differences-at-almost-every-sample-size.md#the-ratio-on-adjacent-sizes) satisfies
+
+~~~math
+       \frac{U_{s+1}}{U_s}=-(1+o(1))\frac{s+1}{s+1-m}
+             \quad\text{at all but }o(m)\text{ sizes }3m/2\lt s<2m.
+~~~
+
+On $8m/5\le s,s+1\le9m/5$, at most $`C(1+\ln(2^m/y_m))`$ pairs have $`|U_{s+1}|\le 2|U_s|`$ or $`U_sU_{s+1}\ge0`$ for any list with $1\le3m\le n$. Proving that [a positive fraction of pairs meet either condition](notes/2026-12-22/alternating-differences-at-almost-every-sample-size.md#a-sign-test-for-uniform-growth) for the powers would prove uniform growth. This remains open.
+
+An [equivalent test on a prescribed sample](notes/2026-12-22/a-doubling-test-on-a-prescribed-number-of-random-powers.md#a-finite-cyclic-problem) uses $`k=2\lfloor\log_2 n\rfloor`$ positions chosen uniformly from the first $Dk$ powers. Compute the same differences within the sample. Call it a pass if $`|U_{s+1}|\le2|U_s|`$ for at least $k/20$ sizes with $4k/5\le s,s+1\le9k/10$. For every $\epsilon>0$, the target is a passing fraction of at least $e^{-\epsilon k}$ at every eligible input for infinitely many bit lengths, for arbitrarily large fixed integers $D$.
+
+The proof gives a [finite inequality between positive and alternating sums](notes/2026-12-22/from-positive-weights-to-parity-of-zero-sum-free-sets.md#transferring-a-logarithmic-bound-to-the-opposite-ray). Applied to zero-sum-free subsets, it forces [superlinearly many distinct intersections](notes/2026-12-22/how-many-minimal-zero-subsets-can-survive-every-restriction.md#a-consequence-of-failure) with minimal zero subsets on every positive fraction of a typical signed sample of $2m$ powers. Related tests use [homology of deletion complexes](notes/2026-12-22/the-deletion-complexes-of-ordinary-subset-sums.md#a-test-on-one-sample-size) and [the effect of deleting pairs of positions](notes/2026-12-22/the-cost-of-deleting-two-positions-at-the-same-mask.md#a-test-with-rational-arithmetic).
+
+For reciprocal degree records $P$ of degree $2b$ with $H=\ln M(P)\to0$, the [two-coefficient perturbation](notes/2026-12-22/the-mahler-cost-of-perturbing-the-two-neighbours-of-the-middle.md) necessarily satisfies $M(qP+X^{b+1}-X^{b-1})-q\to\infty$ for $q=\lceil1/H\rceil$. The [integral formula](notes/2026-12-22/the-mahler-cost-of-perturbing-the-two-neighbours-of-the-middle.md#fixed-polynomial-and-moving-scale) identifies the tail estimate that would exclude such a sequence.
+
 **An annulus determined by ordinary subset counts.** At an $n$-bit prime take $x$ of order at least $n$. For each set of positions $A$ let $`Y_A`$ be its number of distinct ordinary subset sums of powers of $x$. Put $`B=\log_2 Y_{[0,n)}`$ and $`G(z)=\sum_A Y_A z^{|A|}`$. If uniform exponential growth fails, there are inputs at every sufficiently large bit length with $B/n\to0$ such that the [zero count](notes/2026-12-22/two-radii-and-the-zeros-of-the-polynomial-of-ordinary-subset-counts.md#one-sufficient-strict-inequality) satisfies
 
 ~~~math
