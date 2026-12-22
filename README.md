@@ -4,6 +4,37 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel average and a Tauberian bound for signed pairs.** Take the first $n$ powers of a multiplier of order at least $n$ at an $n$-bit prime. Draw $k$ powers independently and uniformly with replacement. Write $`H_k`$ for the entropy in bits of their binary sum given the draws, averaged over the draws. Let $`P_k`$ be the corresponding quantity when each bit multiplies the sum or difference of two independently sampled powers, with a fair sign also revealed.
+
+The ordinary entropy increments determine a positive integer random variable $X$ by $`\Pr(X>k)=H_{k+1}-H_k`$. Put $A(q)=\mathbb E q^X$, choose $q$ by $A(q)=1/2$ and let $h=1/\ln(1/q)$. The [two-sided comparison](notes/2026-12-22/the-abel-gain-of-signed-pairs-and-the-variance-of-the-ordinary-transition.md#the-prime-cycle) gives
+
+~~~math
+ (1-q^2)^2\sum_{k\ge1}q^{2k}(P_k-H_k)
+     \asymp A(q^2)-\tfrac14
+     \gg \frac hn\gg\left(\frac{\ln\ln n}{\ln n}\right)^3 .
+~~~
+
+The [Tauberian estimate](notes/2026-12-22/the-abel-gain-of-signed-pairs-and-the-variance-of-the-ordinary-transition.md#the-tauberian-conclusion) recovers the width of the ordinary transition from this average. **The open step** is to prove $A(q^2)\ge1/4+c$ with an absolute $c>0$. This would give uniform exponential growth of ordinary subset sums. It suffices to test orders above $p^{1/3}$.
+
+The [finite version](notes/2026-12-22/the-abel-gain-of-signed-pairs-and-the-variance-of-the-ordinary-transition.md#two-finite-polynomials-at-the-same-argument) uses only counts up to $n$. Set $`A_n(t)=1-(1-t)\sum_{k=0}^{n-1}(H_{k+1}-H_k)t^k`$ and define $`B_n`$ by using $P$ in place of $H$. At the unique $s\in(0,1)$ with $`A_n(s)=1/2`$ we prove
+
+~~~math
+         \frac12-B_n(s)\asymp A_n(s^2)-\frac14
+                   \gg\left(\frac{\ln\ln n}{\ln n}\right)^3 .
+~~~
+
+A fixed positive lower bound for either difference would suffice. The cutoff in the number of draws leaves the prime size unbounded.
+
+The key [comparison at fixed counts](notes/2026-12-22/recovering-a-fixed-fraction-of-the-entropy-deficit-with-signed-pairs.md#the-comparison) uses the entire entropy deficit $`\Delta=M-H_M`$. In any finite abelian group,
+
+~~~math
+        P_{\lfloor M-\Delta/3\rfloor}\ge H_M-O(M^{3/4}).
+~~~
+
+[Sharing one bit among several random positions](notes/2026-12-22/matching-ordinary-entropy-with-one-bit-on-several-random-weights.md#a-finite-bound) lets the count approach $`H_M`$ itself. For two positions, an [independent estimate with square-root error](notes/2026-12-22/how-many-signed-pairs-match-the-entropy-of-ordinary-weights.md#the-finite-comparison) saves asymptotically $M^2/(4n)$ bits before rounding at sparse counts. Its leading coefficient is sharp on powers of two. The proof uses [repetitions and local uncertainty](notes/2026-12-22/repeated-directions-and-information-in-a-signed-pair.md).
+
+Two further estimates bound how quickly the one-bit test below can change. [Forcing equal positions](notes/2026-12-22/planting-equal-positions-at-a-sharp-change-of-overlap.md#bounds) gives a Gaussian lower bound on the combined errors at two fixed counts. [Merging positions that occur once](notes/2026-12-22/tilting-towards-an-observed-position-in-the-prediction-test.md#a-lower-bound-on-the-number-of-new-comparisons) bounds the improvement from $h$ additional comparisons by $1/2-c\exp(-C\min(h,h^2 n/k^2))$. The required fixed margin at $h=\lfloor\sqrt m\rfloor$ remains open.
+
 **Predicting one bit of an ordinary subset sum.** At an $n$-bit prime take $x$ of order above $p^{1/3}$. Draw $2m+k+1$ independent uniform positions in $[0,n)$ and a fair bit on each draw, with $m\ge16$ and $m\le k\le2m$. Observe the positions and the sum of the selected powers modulo $p$. Reveal whether the bits agree on $m$ disjoint pairs. Then do the same for $\lfloor\sqrt m\rfloor$ more disjoint pairs. Let $`e_0,e_1`$ be the optimal error probabilities for predicting a fixed untouched bit before and after those extra comparisons.
 
 The [open inequality](notes/2026-12-22/predicting-one-bit-after-a-few-more-pair-comparisons.md#the-finite-question) asks for an absolute $\delta>0$ with
