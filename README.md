@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian test using only ordinary binary words.** At bit length $`n_j=2^{j^2}`$, $j\ge2$, let $`W_j`$ be the least number of subset sums of the first $`n_j`$ powers over primes of that bit length and multipliers of order at least $`n_j`$. Put $`t_j=\lceil\log_2 W_j\rceil/n_j`$ and choose the shortest length $`d_m=n_j`$ minimizing $`2^{n_j}t_j^m`$. The [changes of winning length](notes/2026-12-22/a-tauberian-test-from-changes-of-the-winning-word-length.md#the-cost-of-a-change) give nonnegative coefficients $`a_m=(d_{m+1}-d_m)/m`$. With $`X_j=2^{j^2+j}`$ and a finite constant $C$,
+
+~~~math
+         \sum_{m\ge1}a_m e^{-m/X_j}
+           =\log_2\frac{1}{\min_{2\le i\le j}t_i}+C+O(2^{-j}).
+~~~
+
+Boundedness is equivalent to uniform exponential growth. After [removing a summable part](notes/2026-12-22/a-tauberian-test-from-changes-of-the-winning-word-length.md#which-changes-matter) only $O(\sqrt{\ln X})$ switches remain through $X$. If growth fails, then for every fixed threshold, the [sine sum](notes/2026-12-22/a-tauberian-test-from-changes-of-the-winning-word-length.md#a-positive-fraction-instead-of-a-maximum) exceeds that threshold on a positive fraction of each fixed open arc at all sufficiently large test sizes. This persists on [almost every common dilation of the original power list](notes/2026-12-22/testing-the-switch-series-on-a-single-multiplicative-orbit.md#at-the-prime-and-word-length-of-the-original-problem). The required upper bound is open.
+
+**A restriction at every retained change.** If the growth conjecture fails, then at all sufficiently late retained changes into length $`n_j`$, [every minimizing multiplier](notes/2026-12-22/all-the-short-progressions-at-a-change-of-word-length.md#a-restriction-on-the-original-minimizing-multipliers) has at least $2^{(1-o(1))k}$ sums on each set of $k$ positions in any arithmetic progression of length at most $`n_{j-1}/j^{10}`$ inside the word. This holds simultaneously for all steps. The proof gives an explicit bound on every fiber, including for larger digit alphabets.
+
+**Angular discrepancy and the annulus test.** With $`D_2`$ the centered root-mean-square discrepancy of the actual arguments in turns, [the transport estimate](notes/2026-12-22/forcing-mean-square-displacement-of-the-actual-angles.md#two-bounds-in-turns) gives $`\ln M\gg D_2^{-3}`$ and forces clustering when the discrepancy is near this lower scale. For the annulus test below, a [comparison with early ordinary counts](notes/2026-12-22/excess-of-the-early-binary-count-at-the-annulus-minimum.md#a-restriction-at-every-early-width) removes another summable part. After discarding a further summable part, [each new profile of log radii](notes/2026-12-22/independent-alternating-actions-across-changes-of-minimizer.md#consequences-for-profiles-and-products) comes from a unit of large degree even over the splitting fields of all earlier retained distinct profiles.
+
 **An annulus test using only subset sums.** At each integer $m\ge8$, put $n=m^6$ and $K=m^5$. For primes of bit length $10n^2$ and multipliers $x$ of order at least $10n^2$, let $`Y_k`$ count subset sums of the powers $x^{-n},\ldots,x^n$ with nine binary digits at each site and $k$ additional binary digits at the middle $4m$ sites. [Choose the prime and multiplier](notes/2026-12-22/the-annulus-test-from-subset-counts-on-one-prime-cycle.md#a-finite-experiment) minimizing $`\prod_{k=1}^K Y_k`$. The uniform exponential growth conjecture is equivalent to
 
 ~~~math
