@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One sequence and its Abel limit.** Put at most $n$ identical marks on positions $0,\ldots,2n-2$, allowing repetitions. Write their counts in a row. Take all $n$ consecutive windows of length $n$ as the rows of a matrix. Minimize its rank modulo an $n$-bit prime $p$ subject to the row span containing $(1,x,\ldots,x^{n-1})$ for some $x$ of order at least $n$. Write $`\rho_n`$ for this minimum, $`F(z)=\sum_{n\ge3}\rho_n z^n`$ and $h$ for the infimum of positive log Mahler measures of algebraic units. The [rank formula and Tauberian argument](notes/2026-12-21/the-exact-hankel-rank-limit-with-a-single-budget-of-marks.md#the-abel-limit-and-partial-sums) give
+
+```math
+     \lim_{n\to\infty}\frac{\rho_n\ln n}{n}
+       =\lim_{z\uparrow1}(1-z)^2\ln\frac1{1-z}\,F(z)
+       =2\lim_{N\to\infty}\frac{\ln N}{N^2}\sum_{n\le N}\rho_n=2h .
+```
+
+The limits are unchanged if the marks are confined to multiples of a single spacing with at most $C(n)\ln n$ available positions, where $C(n)$ tends to infinity arbitrarily slowly. The [finite bound](notes/2026-12-21/the-exact-hankel-rank-limit-with-a-single-budget-of-marks.md#a-finite-degree-bound-with-an-arbitrarily-slow-cutoff) only uses measures through degree $\lceil3C(n)\rceil$ for $1\le C(n)\le\ln n$. A positive upper limit for any one of the three expressions would suffice. Positivity is open.
+
+**An integral test at every dyadic index.** At $n=2^j$ let $Y$ be a smallest set of distinct subset sums of $1,x,\ldots,x^{n-1}$ over $n$-bit primes and multipliers of order at least $n$. Use the repeated sums below to choose $q$ and count the most frequent value of $`u_0+qu_1+\cdots+q^{k-1}u_{k-1}`$ on $Y^k$. Let $`B_{k,j}`$ be the largest log count divided by $`k\ln|Y|`$ among the tied minima. The [integral criterion](notes/2026-12-21/one-integer-interval-for-every-system-of-linear-equations.md#an-integral-with-no-exceptional-indices-removed) is
+
+```math
+     A_k(z)=\sum_{j\ge3}\min(1,jB_{k,j})z^{j-1},\qquad
+     \int_0^1 A_k(z)\,dz=\sum_{j\ge3}\min(1/j,B_{k,j}).
+```
+
+If uniform exponential growth fails, every fixed $k$ gives a finite integral. Under growth some fixed $k$ gives $1/(1-z)$ plus a polynomial. To prove growth it would suffice to get $`B_{k,j}\ge c/(j\ln j\ln\ln j)`$ on a set of positive lower density. This improves the threshold below. The [comparison with an integer interval](notes/2026-12-21/one-integer-interval-for-every-system-of-linear-equations.md#a-finite-criterion-for-growth) allows systems of integer linear equations on the same variables with a bound on each row length. One can also use [lists with unrestricted repetitions](notes/2026-12-21/dense-lists-of-integer-weights-at-the-repeated-addition-spacing.md#a-sufficient-deficit-at-any-one-dense-list). The required divergence remains open.
+
+**Two questions about the powers themselves.** Choose residues with $n$ copies of each and divide some or all of the copies into groups summing to the first $n$ powers, one group per power. If $r$ is the least number of residues over the same prime and multiplier range, then $r\ln n/n$ [converges](notes/2026-12-21/the-least-number-of-residues-with-a-budget-on-each-summand.md) to the infimum of positive log Mahler measures of algebraic units. A second test asks for [one short relation detected by a Hankel matrix](notes/2026-12-21/a-single-hankel-matrix-for-every-bounded-integer-relation.md).
+
+**A range of orders with exponential growth.** For any fixed $`0<\epsilon<1/2`$, outside $O(2^n/n^3)$ primes, [the least gap after rotation](notes/2026-12-21/the-first-integer-collision-after-rotating-the-binary-sums.md#longer-searches-and-short-multiplicative-orbits) gives $`\ln |Y|\gg\epsilon n`$ for every multiplier of order between $n$ and $p^{1/2-\epsilon}$. Under failure at the minimizing pairs there is also [full binary coverage on a single sparse progression](notes/2026-12-21/binary-coverage-at-the-sharp-time-on-a-single-sparse-progression.md#a-finite-result-at-the-minimum) outside a set of dyadic indices of finite reciprocal sum.
+
 **Counting representations at a spacing chosen by addition.** For $n=2^j$, minimize the number of distinct binary sums $Y$ of the first $n$ powers over $n$-bit primes and multipliers of order at least $n$. Starting from $Y$, repeatedly replace the set by its sum with itself. Stop when the count reaches $`|Y|^2`$ and let $q$ be two raised to the number of steps. Take $q=2$ if the target exceeds the prime. For a fixed $k$ let $`R_k`$ be the largest number of tuples in $Y^k$ representing the same residue as
 
 ```math
