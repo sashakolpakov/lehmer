@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A doubling question at a fixed support rate.** At an $n$-bit prime take the full list $1,x,\ldots,x^{n-1}$ with multiplier order at least $n$. Write $\Sigma$ for its set of binary subset sums, $`s=(\log_2|\Sigma|)/n`$, $A=\ln(1/s)$ and $m=\lfloor A\rfloor$. Draw a uniform word of length $j$ from the list with replacement. Resample independently given its sum, keeping the length. Let $`X_j`$ be the expected number of original occurrences left after cancelling common indices with multiplicity.
+
+We prove a [dichotomy on each fixed band](notes/2026-12-22/a-two-position-chain-interpolates-coordinate-capture.md#unbounded-doubling-inside-each-fixed-band). If uniform exponential growth fails, then for **every sufficiently large fixed integer** $m$ the ratio below is unbounded at arbitrarily large widths in that band. Thus it would suffice to prove
+
+~~~math
+        \frac{1+X_j}{1+X_{\lfloor j/2\rfloor}}\le C_m
+           \qquad
+        \left(\frac{n}{\ln^2 n}\le j\le
+                   \left\lceil\frac{4ns}{1+A}\right\rceil\right)
+~~~
+
+on arbitrarily large integer bands for all sufficiently large widths in each. **Any finite constant per band would do.** This bound remains open. The same test works with any fixed fraction in place of half. A violation can be forced under failure with $`X_j\ge n^{1-o(1)}`$ for each fixed target ratio.
+
+There is also a [single-radius Abel test](notes/2026-12-22/a-two-position-chain-interpolates-coordinate-capture.md#an-ordinary-generating-polynomial-at-one-radius). Put $`X_0=0`$ and $`P_n(z)=\sum_{j=0}^n(1+X_j)z^j`$. Under failure of growth, within each sufficiently large fixed band there is a sequence along which $`P_n(\exp(-(\ln n)^2/n))/n^2`$ tends to zero faster than every inverse power of $\ln n$. A polynomial lower bound in $1/\ln n$ with an arbitrary exponent for each of arbitrarily large bands would settle the problem.
+
+The proof uses [one power removing all signed relations of prescribed cost](notes/2026-12-22/a-single-power-removes-all-short-signed-relations.md#descent-through-prime-powers). For every $r\ge2$ there is an exponent $`M_r=\exp(O(r))`$ such that at every nontorsion algebraic unit $\alpha$ with no torsion quotient of distinct conjugates, no nonzero integer polynomial of coefficient one-norm at most $r$ vanishes at $`\alpha^{M_r}`$. There is no degree cutoff. Further powers preserve the exclusion, allowing the [rate and the cost to be chosen independently](notes/2026-12-22/a-single-power-removes-all-short-signed-relations.md#prescribing-the-support-rate-and-the-cost-independently). Counting the larger sides of primitive relations then yields an [unbounded threshold for the two-position chain](notes/2026-12-22/a-two-position-chain-interpolates-coordinate-capture.md#an-unbounded-threshold-on-the-full-list).
+
+**A Tauberian test at two word lengths.** Draw a list of $`w=\lceil\log_2|\Sigma|\rceil`$ powers independently from the original list, giving separate labels to repeated entries. For words on this disclosed list let $`d_j`$ be the expected squared Euclidean distance between the two count vectors after resampling, divided by $2j$. Uniform exponential growth is equivalent to the [open inequality](notes/2026-12-22/a-jump-of-unit-mass-for-two-draw-predictions-on-random-lists.md#a-finite-test-at-two-word-lengths)
+
+~~~math
+         \mathbb E[d_{\lfloor w/2\rfloor}-d_{\lfloor w/4\rfloor}]
+                       \le 1-\epsilon
+~~~
+
+for some absolute $\epsilon>0$ and all sufficiently large inputs. Under failure, [concavity of the entropy sequences](notes/2026-12-22/a-jump-of-unit-mass-for-two-draw-predictions-on-random-lists.md#the-tauberian-step) forces a jump from zero to one on a sequence of inputs. Its location is the rate at which the entropy of a Poisson count reaches one bit. This gives a [test by revealing a single draw](notes/2026-12-22/a-jump-of-unit-mass-for-two-draw-predictions-on-random-lists.md#a-test-with-no-spectral-computations).
+
+Other comparisons use [predictions at distant positions](notes/2026-12-22/predicting-a-second-draw-at-separated-positions.md#two-tests-with-distant-positions), [one deletion of odd exponents at unchanged word length](notes/2026-12-22/one-parity-deletion-at-the-same-word-length.md#allowing-an-error-of-order-the-rate-times-the-squared-logarithm), [amplification by averaging over subwords](notes/2026-12-22/amplifying-changes-at-one-position-by-averaging-subwords.md#the-amplification-bound) and [counting sparse patterns up to translation](notes/2026-12-22/disclosing-translated-patterns-once-in-a-sparse-word.md#tests-at-a-power-and-at-a-logarithmic-density).
+
 **How much can a word change while keeping its sum?** For $1,x,\ldots,x^{n-1}$ at an $n$-bit prime with multiplier order at least $n$, write $`S=\log_2|\Sigma|`$ for the number of bits in the binary support, $s=S/n$ and $A=\ln(1/s)$. Draw $j$ independent uniform indices. Resample uniformly among ordered words of the same length and sum, with repetitions allowed. Cancel common terms with multiplicity. Let $`R_j`$ be the expected fraction of the first word left over.
 
 We prove that uniform exponential growth is equivalent to the [following lower bound](notes/2026-12-22/how-much-of-one-coordinate-can-zero-relations-capture.md#returning-to-a-fixed-number-of-draws), with absolute $c,C>0$ at all sufficiently large inputs.
