@@ -4,6 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One collision separated by reversal.** Take an $n$-bit prime $p$ and an $x$ of order at least $n$. Suppose the first $v=\lceil\ln n\rceil$ powers have at most $e^{v/1000}$ distinct subset sums. The [reversal problem](notes/2026-12-21/the-first-drop-of-binary-rank-in-one-prime-cycle.md#one-pair-of-binary-words-separated-by-reversal) asks for a fixed integer $C$ such that, for every such input at all sufficiently large $n$, some two subsets of the first $Cn$ positions give the same sum at $x$ and different sums at $x^{-1}$. This is equivalent to uniform exponential growth. The first such pair appears exactly when the nullity below first decreases after length $n$.
+
+**The first drop in a binary nullity.** For an $n$-bit prime $p$ and an $x$ of order at least $n$, let $`R_m`$ be the nullity over the prime field of all signed relations among the first $m$ powers, with coefficients in $`\{-1,0,1\}`$. Put $u=\lceil\ln n\rceil$. Uniform exponential growth is equivalent to [one strict inequality between two nullities](notes/2026-12-21/the-first-drop-of-binary-rank-in-one-prime-cycle.md#two-ranks-to-compare). For some fixed positive integer $C$, at arbitrarily large $n$ every such input must satisfy
+
+~~~math
+                      R_u\lt u\quad\Longrightarrow\quad R_{Cn}\lt R_u .
+~~~
+
+For inputs with a collision at $u$, let $`T_n`$ be the maximum last length before the nullity decreases, using zero for an empty maximum. The [ordinary and Abel limits](notes/2026-12-21/the-first-drop-of-binary-rank-in-one-prime-cycle.md#duration-and-the-abel-limit) of $`n/\max(68n,T_n)`$ both equal $\min(1/68,h/\ln2)$, where $h$ is the infimum of positive log Mahler measures of algebraic units. We prove $`T_n\ll n(\ln\ln n/\ln\ln\ln n)^3`$. The needed linear bound is open. If a particular input survives through $300n$, the nullity [reaches one](notes/2026-12-21/the-first-drop-of-binary-rank-in-one-prime-cycle.md#from-the-first-drop-to-nullity-one) within $`R_u-2`$ more positions after the first drop.
+
+A separate [bound from the size of a rank change](notes/2026-12-21/one-reflection-for-the-labels-of-ordinary-subset-sums.md#a-test-with-no-labeling-witness) uses the longer prefix $`v=\lfloor n/(4\lceil\log_2 n\rceil)\rfloor`$. If $`R_n\le\ln n`$ and $`R_v=R_n+1`$, the first $n$ powers already give exponentially many distinct binary sums.
+
+**An exponential lower bound from one labeling.** A labeling gives each of the first $n$ powers a residue modulo the prime and preserves every equality of binary subset sums. Let $R$ be the dimension of the labeling space. Write $Y$ for the set of ordinary subset sums and $`K=\ln(|Y+Y|/|Y|)`$. At every sufficiently large $n$-bit prime and every multiplier of order at least $n$, suppose $R\le n^{1/127}$ and $K\le c n/\ln n$ for a small absolute $c$. One labeling with at most $n/(R(\ln n)^4)$ distinct entries forces $`|Y|\ge e^{c'n}`$ if it fails the [explicit recurrence in the dimension bound](notes/2026-12-21/one-reflection-for-the-labels-of-ordinary-subset-sums.md#a-dimension-bound-up-to-a-power-of-the-prime-bit-length). Under slow growth all such labelings together span at most half the space. A [reflection theorem](notes/2026-12-21/one-reflection-for-the-labels-of-ordinary-subset-sums.md#a-restriction-on-repetitions-at-the-original-prime-width) controls the individual equalities at a penalized minimum. Forcing enough repetitions remains open.
+
+**Rounding one doubling ratio.** Put $q=2^{\lceil\sqrt n\rceil}$, and form the sum $B$ of $q$ copies of $Y$. When $`|B|\le 2^{n/3}`$ the [ratio of two counts](notes/2026-12-21/recovering-the-degree-by-rounding-a-single-doubling-ratio.md#two-counts-at-the-original-prime-width) satisfies
+
+```math
+          \left|\frac{|B+B|}{|B|}-2^d\right|\le 2^{-\sqrt n/4},
+```
+
+where $d$ is the degree of the algebraic unit explaining all digit equalities through $2q$. At $n=k^4$ these two cardinalities give a [finite count of integer minima](notes/2026-12-21/recovering-the-degree-by-rounding-a-single-doubling-ratio.md#an-integer-decision-from-the-two-counts) whose weighted sum through $`k<K`$ is at most $3\ln\ln K-3\ln\ln\ln K+O(1)$. A uniform bound would settle the conjecture.
+
+**The effect of signs and repetitions.** In the [short Hankel matrix](notes/2026-12-21/the-exact-cost-of-nonnegative-entries-in-a-short-hankel-matrix.md) the exact cost of requiring nonnegative entries is zero or one extra rank. For the original matrix the [lower bound for scattered marks](notes/2026-12-21/scattered-positions-and-distinct-multiplicities-in-the-hankel-rank-test.md#a-lower-bound-near-the-shortest-sparse-test) gives $r>2n/(5\ln n)$ on sparse progressions with few distinct multiplicities. Other results concern [a single collision on a prefix](notes/2026-12-21/one-collision-on-a-prefix-for-an-integer-system.md#a-single-witness) and [the multiplicative group generated by short subset sums](notes/2026-12-21/the-multiplicative-group-generated-by-a-short-binary-prefix.md#testing-very-large-orders).
+
 **One sequence and its Abel limit.** Put at most $n$ identical marks on positions $0,\ldots,2n-2$, allowing repetitions. Write their counts in a row. Take all $n$ consecutive windows of length $n$ as the rows of a matrix. Minimize its rank modulo an $n$-bit prime $p$ subject to the row span containing $(1,x,\ldots,x^{n-1})$ for some $x$ of order at least $n$. Write $`\rho_n`$ for this minimum, $`F(z)=\sum_{n\ge3}\rho_n z^n`$ and $h$ for the infimum of positive log Mahler measures of algebraic units. The [rank formula and Tauberian argument](notes/2026-12-21/the-exact-hankel-rank-limit-with-a-single-budget-of-marks.md#the-abel-limit-and-partial-sums) give
 
 ```math
