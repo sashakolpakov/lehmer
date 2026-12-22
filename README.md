@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A finite Abel average and a test with two counts.** For $`n=\lceil\log_2p\rceil`$ and $x$ of order at least $n$ modulo $p$, write $`Y_m`$ for the set of binary sums of the first $m$ powers of $x$, beginning at one. Put $`J=\lfloor\ln p/\ln|Y_n|\rfloor`$. Uniform exponential growth is equivalent to finding a fixed $\epsilon>0$ such that, at all sufficiently large inputs,
+
+~~~math
+                        |Y_{Jn}|\le p^{1-\epsilon}|Y_n|.
+~~~
+
+The [finite Abel average](notes/2026-12-22/a-finite-abel-test-at-the-last-whole-block.md) exceeds $1/e$ by between $D/e$ and $2D$, where $`D=1-\ln(|Y_{Jn}|/|Y_n|)/\ln p`$. If $D\to0$, the mean fraction $\delta$ unmatched at step one on half the positions satisfies $`\delta^2\sim 8\ln|Y_n|/(\pi n)`$, even when the initial count does not minimize anything. A uniform positive lower bound for $D$ remains open.
+
+For any sequence with $\delta\to0$, the [growth formula and its Tauberian converse](notes/2026-12-22/the-growth-after-matching-on-half-the-positions.md) describe longer words at both $x$ and the pair $x,x^{-1}$. The proof uses [entropy from a single endpoint](notes/2026-12-22/entropy-and-support-on-longer-words-from-one-endpoint.md), [degree and angular bounds](notes/2026-12-22/the-endpoint-leverage-and-angular-clusters-at-half-density.md), [the cost of enlarging the digit alphabet](notes/2026-12-22/the-support-cost-in-the-half-mask-bound.md) and [logarithmic control of the determinant excess](notes/2026-12-22/a-logarithmic-bound-for-the-excess-at-every-divisor.md). For orders $r$ with $\varphi(r)=O(n)$, [a short list of frequencies](notes/2026-12-22/a-short-list-of-frequencies-for-the-cyclotomic-resultant.md) must account for nearly $2\ln p$ in a cyclotomic resultant.
+
 **Matching at half the positions.** For each $n$-bit prime $p$ and $x$ of order $r\ge n$, choose exactly $\lfloor n/2\rfloor$ positions uniformly from $1,\ldots,n-1$. Match subsets to distinct subsets whose sums of powers are larger by $1$ modulo $p$. Let $d$ be the expected fraction left unmatched in a maximum matching. [Uniform exponential growth is equivalent to the unmatched fraction staying bounded away from zero](notes/2026-12-22/matching-at-half-the-positions-and-the-entropy-of-210-roots.md). We prove at every sufficiently large input
 
 ~~~math
