@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting representations at a spacing chosen by addition.** For $n=2^j$, minimize the number of distinct binary sums $Y$ of the first $n$ powers over $n$-bit primes and multipliers of order at least $n$. Starting from $Y$, repeatedly replace the set by its sum with itself. Stop when the count reaches $`|Y|^2`$ and let $q$ be two raised to the number of steps. Take $q=2$ if the target exceeds the prime. For a fixed $k$ let $`R_k`$ be the largest number of tuples in $Y^k$ representing the same residue as
+
+```math
+                u_0+q u_1+\cdots+q^{k-1}u_{k-1}.
+```
+
+Let $`B_{k,j}`$ be the maximum of $`\ln R_k/(k\ln |Y|)`$ over minimizing pairs. The [generating function dichotomy](notes/2026-12-21/choosing-the-spacing-by-repeated-addition-and-counting-every-fiber.md#a-finite-test-and-its-generating-function) uses every $j\ge2$. Under failure of uniform growth, every fixed $k$ satisfies
+
+```math
+     \sum_{j\ge2} B_{k,j}z^j\ll_k\left(1+\ln\frac1{1-z}\right)^2
+                              \qquad (0\lt z<1).
+```
+
+Under uniform growth the series is comparable to $1/(1-z)$ near one for some fixed $k$. Exceeding the squared logarithm by an unbounded factor for one $k$ would suffice. That lower bound is open.
+
+**A sufficient lower bound.** The [summation argument and Fourier formula](notes/2026-12-21/choosing-the-spacing-by-repeated-addition-and-counting-every-fiber.md#a-lower-bound-with-an-exponent-tending-to-zero) show that it suffices to get $`R_k\ge |Y|^{c/(j\ln\ln j)}`$ for some fixed $k$ and $c>0$ at one minimizing pair on each of a set of indices $j$ of positive lower density.
+
+**Other ways to detect growth.** The [prime stride argument](notes/2026-12-21/a-forest-of-prime-strides-and-the-first-separating-shift.md#a-summable-bound-with-every-dyadic-index-included) bounds the reciprocal time needed to reach $`|Y|^{3/2}`$, summed with weights $1/\ln j$ under failure. The [directed graph on differences](notes/2026-12-21/a-directed-cycle-in-the-ordinary-difference-set.md#a-finite-graph-with-one-parameter) asks for one cycle of any length. Another test allows [one collision at a long spacing](notes/2026-12-21/long-binary-shifts-interleaved-with-powers-of-one-generator.md#one-collision-at-any-long-spacing). For the first spacing separating two copies, the [first-digit estimate](notes/2026-12-21/the-ambiguity-of-the-first-digit-at-the-exact-spacing.md#the-entire-abel-curve-at-the-original-spacing) bounds the entire Abel curve.
+
 **A test using only doubling and addition.** At an $n$-bit prime $p$ take $x$ of order at least $n$ and let $Y$ be the distinct subset sums of $1,x,\ldots,x^{n-1}$. Find the first $1\le a\le n$ with $`|Y+2^aY|=|Y|^2`$. If none exists the test passes. Otherwise keep that very same spacing and ask for one repeated sum,
 
 ~~~math
