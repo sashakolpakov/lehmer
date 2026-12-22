@@ -4,6 +4,32 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A bound at every fixed position.** Retain each site $1,\ldots,n-1$ independently with probability $q$. Let $`F_i(q)`$ be the expected fraction of subsets of the retained sites that can be matched injectively to subsets whose sums differ by $x^i$. A [decoder that reads from left to right](notes/2026-12-22/decoding-the-first-error-at-a-fixed-position.md#a-finite-comparison-by-decoding-in-order) gives
+
+~~~math
+            q+F_0(q)+1-F_j(q)\ \ge\ \frac{1}{12\sqrt{j+1}}
+                        \qquad (0\le j\le n/2).
+~~~
+
+A [positive lower bound independent of the position](notes/2026-12-22/decoding-the-first-error-at-a-fixed-position.md#why-the-uniform-version-would-suffice) would prove uniform exponential growth. It suffices to treat $n$-bit primes and multipliers of order greater than $p^{1/3}$. Any sequence approaching zero on the left must have $q\to0$ and $jq\to\infty$.
+
+**An Abel test with an exact Tauberian converse.** Fix any integer position $j=j(n)\to\infty$ with $j\le n/2$. It can grow arbitrarily slowly. At an $n$-bit prime $p$ take a multiplier $x$ of order greater than $p^{1/3}$ and put $y=x^j(1-x)$. Sample $k$ sites uniformly among $1,\ldots,n-1$. Let $`a_k`$ be the expected fraction of subsets of these sites that can be matched injectively to subsets whose sums of powers differ by $y$. Put $`C(z)=(1-z)\sum_{k=0}^{n-1}a_kz^k`$. Uniform exponential growth is equivalent to the existence of an absolute $\eta>0$ such that, at all sufficiently large inputs,
+
+~~~math
+                C(z)-C(z^2)\le\tfrac14-\eta\qquad(0\lt z<1).
+~~~
+
+The [exact error formula](notes/2026-12-22/a-two-radius-test-at-an-arbitrarily-slowly-growing-position.md#exact-abel-error-and-its-tauberian-converse) gives the bound with $\eta=0$ and recovers the individual coefficients in the case of near equality. The [reduction](notes/2026-12-22/a-two-radius-test-at-an-arbitrarily-slowly-growing-position.md#moving-the-test-towards-the-start) also works with the single translation $y=x^j$. For a hypothetical sequence of Salem numbers tending to one, [the difference can be tested at the first two positions](notes/2026-12-22/two-adjacent-powers-at-the-critical-sample-size.md#two-translations-on-the-same-mask). On the very same sampled sites, the matched fraction for $1-x$ would tend to one while the fraction for $1$ tends to zero. The strict uniform gap remains open.
+
+**A stronger estimate from a single split.** Let $S$ be the log count of all binary sums and $\Gamma$ the difference between $m\ln2$ and the mean log gain in maximum multiplicity on joining two random disjoint $m$-sets. For consecutive powers,
+
+~~~math
+                   \frac Sn\ll\frac mn+
+                    \left(\frac{1+\Gamma}{m}\right)^{7/6}.
+~~~
+
+The [entropy argument](notes/2026-12-22/an-entropy-bound-for-one-peak-split-of-consecutive-powers.md) uses an extra set of positions to absorb bit changes and [a bound on the entropy retained after random deletions](notes/2026-12-22/retaining-the-rank-cost-after-thinning-to-a-power-of-the-rate.md). A [frequency estimate](notes/2026-12-22/the-frequency-band-at-a-nearly-sharp-collision-split.md) gives a linear bound for the collision split on arbitrary lists. There are also [a variance bound by analytic interpolation](notes/2026-12-22/smoothing-the-variance-by-forcing-repeated-positions.md#extending-the-repetition-number-analytically) and [a convergent sum controlling the first alphabet covering the prime field](notes/2026-12-22/from-the-first-covering-alphabet-to-a-summable-expansion-bound.md#summability-at-the-actual-minimizing-pairs).
+
 **A sharp Abel bound for ordinary binary sums.** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and $N(U)$ equal to the largest number of subsets of positions in $U$ giving the same sum of powers. Choose a uniform $k$-set among the first $n$ positions and divide it uniformly into two parts $U,W$ differing in size by at most one. Put $`d_k=\mathbb E\ln(N(U\cup W)/(N(U)N(W)))`$. For every $`0<z<1`$,
 
 ~~~math
