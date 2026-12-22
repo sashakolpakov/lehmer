@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A sharp Abel bound for ordinary binary sums.** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and $N(U)$ equal to the largest number of subsets of positions in $U$ giving the same sum of powers. Choose a uniform $k$-set among the first $n$ positions and divide it uniformly into two parts $U,W$ differing in size by at most one. Put $`d_k=\mathbb E\ln(N(U\cup W)/(N(U)N(W)))`$. For every $`0<z<1`$,
+
+~~~math
+             2(1-z)^2\sum_{k=1}^n d_k z^{k-1}
+                             \le \tfrac12\ln2 .
+~~~
+
+The [bound and exact deficit](notes/2026-12-22/the-sharp-abel-bound-for-splitting-ordinary-binary-sums.md#exact-deficit-and-the-location-of-the-change) hold for every finite list in any finite abelian group. They also apply to the probability that two equal sums stay equal on both parts. Near equality at one scale forces [sharp counts at every comparable size](notes/2026-12-22/the-sharp-abel-bound-for-splitting-ordinary-binary-sums.md#from-one-split-to-every-sample-size). The [remaining inequality](notes/2026-12-22/the-sharp-abel-bound-for-splitting-ordinary-binary-sums.md#two-statistics-using-the-same-subsets) asks for $`d_{2m}\le(1-\epsilon)m\ln2`$ for all $1\le m\le cn$ at eligible inputs with $n$ sufficiently large, for some fixed $c,\epsilon>0$. This would prove uniform growth.
+
+There is a separate [variance test at a random crossing](notes/2026-12-22/the-variance-at-a-random-crossing-of-the-abel-bound.md#what-a-counterexample-would-require). On the sequence forced by failure, the sample size times the conditional variance of a single trigonometric average must diverge in probability at that crossing. A [second argument](notes/2026-12-22/from-one-nearly-maximal-difference-count-to-all-short-sumsets.md) bounds the original weighted difference average assuming one of its coefficients is nearly maximal. The strict uniform saving remains open.
+
+[Expansion by all digits up to a polynomial bound](notes/2026-12-22/all-polynomial-size-alphabets-from-one-critical-stride.md) can also be estimated from the loss on retaining just one residue class of positions.
+
 **An Abel bound and its Tauberian converse.** Sample $k$ positions among the first $n$ powers. Within one class of subsets with equal sums, count each distinct symmetric difference once and discount it by the largest multiplicities on both parts. Let $`f_k`$ be the expected log of the largest weighted count over the classes, and put $`A(z)=(1-z)^2\sum_{k=0}^n f_k z^k`$. The [remaining inequality](notes/2026-12-22/abel-averaging-and-recovery-for-differences-in-one-class.md#a-finite-inequality) asks for $A(e^{-1/h})\le(\ln2)/2-\epsilon$ for some fixed $\epsilon,c>0$, all eligible inputs of sufficiently large bit length $n$, and integers $1\le h\le cn$.
 
 Failure of uniform growth would force a sequence with $L\to\infty$, $L=o(n)$ and
