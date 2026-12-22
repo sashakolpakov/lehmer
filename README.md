@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many matches can one change of sum admit?** Take an $n$-bit prime and $x$ of order at least $n$. Write $`S=\log_2|\Sigma|`$ for the log count of binary sums of $1,x,\ldots,x^{n-1}$. For $m=\lceil S^2/n\rceil$ we prove at every sufficiently large input that the largest fraction of words of length $m$ matchable across **any nonzero change of sum** is
+
+~~~math
+             O\!\left(\frac Sn\ln^2\!\frac{en}S\right).
+~~~
+
+The [new sufficient lower bound](notes/2026-12-22/a-square-bound-for-matching-two-separated-powers.md#a-smaller-target-for-the-positive-bound) needs only **one pair** with indices at least $n/3$ apart. At each sufficiently large input, a matched fraction of at least $c(S/n)\ln(en/S)$ for one such pair would prove uniform exponential growth. This fraction can tend to zero. The [matching bound](notes/2026-12-22/matching-at-every-nonzero-translation-of-the-ordinary-walk.md#the-uniform-bound) also gives an [exact optimization over exchanges](notes/2026-12-22/matching-at-every-nonzero-translation-of-the-ordinary-walk.md#exchanges-of-any-length-and-an-exact-second-moment). A single swap gives only order $m/n$. The new [one-draw information bound](notes/2026-12-22/amplifying-matching-and-guessing-a-hidden-position.md#one-early-increment-at-the-matching-length) shows that observing the sum of $m+1$ draws reveals at least $A-2\ln(1+A)-O(1)$ nats about the first draw, where $A=\ln(n/S)$.
+
+**A square bound and an exponential curve.** On the long reductions that can be selected under failure of uniform growth, let $H$ be the log Mahler measure of the unit, $M=nH$, $L=\ln(1/H)$ and $T=M/L$. Write $`V_j`$ here in nats for the entropy of the sum of $j$ independent uniform powers with their indices hidden. Let $`B_j(i,k)`$ be the fraction matched in the two-list experiment below at length $j$. For $d\ln(6n)=o(T)$ with $d$ the degree, the [mean over independent uniform indices](notes/2026-12-22/a-square-bound-for-matching-two-separated-powers.md#statement) satisfies
+
+~~~math
+   \mathbb E_{i,k} B_j(i,k)\le
+     \begin{cases}
+       (V_j/M)^2+o(1) & j\sim uT,\ u>0\text{ fixed},
+       \\ o(j/T) & 1\le j=o(T).
+     \end{cases}
+~~~
+
+In particular at the two-list length the mean is $o(HL)$. We also relate [the entire entropy curve and its Abel value](notes/2026-12-22/charging-a-matched-translation-to-the-loss-on-adding-two-walks.md#how-a-short-matching-controls-the-full-curve) to the largest match at short lengths. If that largest fraction reaches $(1+o(1))j/T$ at some $j=o(T)$, then $`V_{\lfloor uT\rfloor}/M\to1-e^{-u}`$ for every fixed $u>0$. A [necessary condition for persistent matching below saturation](notes/2026-12-22/the-likelihood-ratio-of-a-shift-and-rare-positions-in-a-matched-list.md#large-jumps-at-single-positions) identifies individual draws that must sharply raise the conditional probability of a match. The positive matching bound remains open.
+
 **A matching problem for two lists of words.** Let $`S=\log_2|\Sigma|`$ for the ordinary binary sums of the first $n$ powers of $x$, of order at least $n$ at an $n$-bit prime. Put $m=\lceil S^2/n\rceil$. Choose two indices $i,j$ independently and uniformly from $[0,n)$. On each side list all $n^m$ ordered words of length $m$ on $[0,n)$, allowing repetitions. Match words $u,v$ when
 
 ~~~math
