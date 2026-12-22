@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Predicting one bit of an ordinary subset sum.** At an $n$-bit prime take $x$ of order above $p^{1/3}$. Draw $2m+k+1$ independent uniform positions in $[0,n)$ and a fair bit on each draw, with $m\ge16$ and $m\le k\le2m$. Observe the positions and the sum of the selected powers modulo $p$. Reveal whether the bits agree on $m$ disjoint pairs. Then do the same for $\lfloor\sqrt m\rfloor$ more disjoint pairs. Let $`e_0,e_1`$ be the optimal error probabilities for predicting a fixed untouched bit before and after those extra comparisons.
+
+The [open inequality](notes/2026-12-22/predicting-one-bit-after-a-few-more-pair-comparisons.md#the-finite-question) asks for an absolute $\delta>0$ with
+
+~~~math
+                          e_0-e_1\le\tfrac12-\delta .
+~~~
+
+This is equivalent to uniform exponential growth for ordinary binary subset sums at order at least $n$. There is also a [two-block version](notes/2026-12-22/predicting-one-bit-after-a-few-more-pair-comparisons.md#two-whole-blocks-instead-of-one-bit) using conditional mutual information.
+
+**The proved transition law.** Under failure, on certain inputs the mean overlap with a fresh power must [jump from almost zero to almost one](notes/2026-12-22/following-the-half-bit-transition-while-replacing-ordinary-weights.md#an-inequality-involving-just-two-deterministic-lists-of-counts) over $\lfloor\sqrt m\rfloor$ additional ordinary samples, in the presence of $m$ signed pairs. The [proof at two fixed counts](notes/2026-12-22/the-transition-with-both-sample-counts-fixed.md) uses the variance of the log probability of the sampled sum and equality of mixed differences. [Following the half-bit level](notes/2026-12-22/following-the-half-bit-transition-while-replacing-ordinary-weights.md#the-half-bit-equation-as-a-maximum) gives a Gaussian transition after Poisson averaging even when the location changes with the number of pairs.
+
+For the initial range of replacements, [revealing and hiding parity](notes/2026-12-22/how-fast-the-gain-from-signed-pairs-can-change.md) bounds the cumulative change in entropy gain over all logarithmic scales. A [covariance bound at a cut](notes/2026-12-22/a-cut-estimate-from-the-covariance-of-two-parts.md) sharpens the degree dependence using one Gram determinant and separates residue classes when the minimal polynomial is a polynomial in a power of its variable.
+
 **A finite inequality for signed pairs.** Take the first $n$ powers of a multiplier of order above $p^{1/3}$ at an $n$-bit prime and an integer $1\le M\le n/4$. Choose $k$ uniformly from $M$ through $M+\lfloor\sqrt M\rfloor$ and $r$ uniformly from zero through $k$. Use $k-r$ ordinary weights $x^i$ and $r$ signed pairs $x^i\pm x^j$, with independent uniform indices and signs. Use **one fair bit per weight**. At the sampled sum $Z$, let $N$ count representations on that list and put
 
 ~~~math
