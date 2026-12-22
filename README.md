@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Which part of the Abel series remains?** At each $n=2^j$ choose a [minimizing prime and multiplier](notes/2026-12-22/a-summable-comparison-on-a-single-prime-cycle.md#two-integer-minima-and-a-doubled-word). For $m$ powers let $A_m(b)$ minimize $b^{m-r}\det(MM^{\mathsf T})$ over integer matrices with $r$ independent rows of relations among those powers. Use penalty two for the choice and keep the same pair for all three evaluations. Set
+
+~~~math
+   t_j=\frac{\ln A_n(2)}{2n},\qquad
+   a_j=1-\frac{\ln A_{2n}(2)}{2\ln A_n(2)},\qquad
+   c_j=\frac{\ln A_n(3)}{\ln A_n(2)}-1.
+~~~
+
+Uniform positive exponential growth of ordinary binary subset sums is equivalent to boundedness of $\sum_j a_j z^j$ as $z\uparrow1$. That bound is open. Under failure, $t_j\to0$ and [the penalty change satisfies](notes/2026-12-22/a-summable-comparison-on-a-single-prime-cycle.md#the-summable-change-of-penalty) $\sum_j c_j\ln(1/t_j)/t_j^\eta<\infty$ for some absolute $\eta>0$. This separates the cost of unused dimensions from the loss on doubling the word.
+
+The [degree estimate for the minimum shift determinant](notes/2026-12-22/a-summable-degree-cost-at-the-minimum-shift-determinant.md#a-finite-minimization-at-each-width) uses [injectivity on nontorsion roots](notes/2026-12-22/injectivity-at-power-sized-primes-for-global-minima.md#the-criterion-at-the-original-width) when the degree is large, followed by [a comparison at unequal widths](notes/2026-12-22/forward-decay-with-unequal-widths.md#a-cut-retaining-the-marked-root). For an individual multiplier a [separate degree estimate](notes/2026-12-22/a-power-saving-in-the-degree-of-a-collision-polynomial.md#the-estimate) gives a [power bound on the difference between log support and collision entropy](notes/2026-12-22/a-power-comparison-of-ordinary-and-collision-counts.md#the-two-estimates) under an explicit condition on units in the lifted field.
+
+For degree records the [angular formula below now reaches](notes/2026-12-22/the-binary-count-at-a-polynomial-distance-from-the-abel-scale.md#the-abel-limit) $N=\lceil dZ L^A\rceil$ for any sufficiently large fixed $A$, still assuming the angular Abel limit. The same proof gives a lower bound without angular equality when the long determinant excess is $O(dZL)$.
+
 **From an Abel limit to the ordinary binary count.** Let $P$ be the minimal polynomial of a nontorsion algebraic unit of degree $d$ and log measure $H\to0$. Put $Z=(9/(4H))^{1/3}$, $L=\ln Z$, $X=dZL$ and $\gamma=4^{-1/3}$. Suppose the [normalized Abel sum of the squared folded moments](notes/2026-12-22/the-binary-count-between-the-first-and-second-powers-of-the-angular-scale.md#closing-the-interval-above-one) tends to its lower bound $\ln2$. At a complex root or any root modulo a prime of at least $N$ bits, let $W_N$ be the log number of subset sums of the first $N$ powers, or the negative log probability of agreement of two independent fair sums. Then
 
 ~~~math
