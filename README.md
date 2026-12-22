@@ -4,6 +4,39 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two tail counts at a fixed width.** For an $n$-bit prime $p$ and $x$ of order at least $n$, put $`m=\lfloor\log_2 n\rfloor`$, $k=2m$ and $\ell=\lfloor k/128\rfloor$. Take a uniform $k$-subset $T$ of the first $Dk$ positions for a fixed integer $D\ge2$. Average the number of distinct binary sums over all $m$-subsets of $T$, and let $`P_j`$ be the probability this average is at most $2^{m-j}$. The [open inequality](notes/2026-12-22/one-doubling-inequality-for-two-ordinary-tail-counts.md#the-finite-inequality) is
+
+~~~math
+                           P_{2\ell}\le P_\ell^2+2^{-k}.
+~~~
+
+Uniform exponential growth is equivalent to this holding for arbitrarily large fixed $D$ at infinitely many bit lengths for each such $D$, simultaneously for all eligible $p,x$ of that length. Under failure, some inputs violate the inequality by an exponential factor. The proof uses [two maximizing distributions at a critical width](notes/2026-12-22/the-two-maximizers-at-the-critical-width.md#the-transition-and-uniqueness).
+
+With a binary collision among the first $\lfloor\sqrt m\rfloor$ powers, we [prove the stronger inequality](notes/2026-12-22/one-doubling-inequality-for-two-ordinary-tail-counts.md#a-range-where-the-inequality-holds) $`P_{2\ell}\le P_\ell^2`$ whenever the full list of $Dk$ positions has at most $2^{1.001m}$ distinct sums, for sufficiently large $D$ followed by sufficiently large $n$. It suffices to prove the displayed inequality when the full count lies strictly between $2^{1.001m}$ and $2^{1.007m}$ under the same collision condition.
+
+**Swapping one position.** Give each sample weight $Z(T)^{-q}$ using its average count $Z(T)$. If growth fails, at each fixed $`q_*<q\le1`$ some widths admit a [balanced cut with exponentially small crossing probability](notes/2026-12-22/a-balanced-cut-in-the-graph-of-samples.md#two-limiting-values-at-one-width). At those widths the [nearest complex zero](notes/2026-12-22/a-balanced-cut-in-the-graph-of-samples.md#variance-and-complex-zeros) approaches $q$ at a specified rate. For the short collision class, cuts of balanced mass have a subexponential lower bound through $`q_*=0.795484\ldots`$, and the [full spectral gap](notes/2026-12-22/a-uniform-spectral-gap-estimate-for-small-inverse-powers.md#statement) has one through $\ln(4/3)/\ln(3/2)=0.709511\ldots$.
+
+**One sample size suffices.** At the parameters below, draw a $2m$-set $T$ with probability proportional to $1/Z(T)$. Then draw uniformly an $m$-subset of $T$ paired with one of its distinct sums. Let $`p_i(T)`$ be the conditional probability that position $i$ occurs in this subset. A [mean square bound of 1/236](notes/2026-12-22/two-inclusion-probabilities-on-the-weighted-sample.md#a-rational-cutoff-at-the-first-inverse-power) on the deviations of $`p_i(T)`$ from $1/2$ would prove uniform exponential growth. This bound remains open. With the short collision condition in that test, [the mean square vanishes](notes/2026-12-22/the-mean-square-bias-at-one-sample-size.md#the-boundary-for-other-sample-sizes) at all weights $Z(T)^{-q}$ through $`q_*`$ below. At $q=1$ it vanishes for outer sample sizes $j\ge\lceil m/(1/\ln2-1)\rceil$ with centering at $m/j$.
+
+**A uniform inverse moment bound in prime cycles.** Take an $n$-bit prime, $x$ of order at least $n$, $`m=\lfloor\log_2 n\rfloor`$ and $W=2Dm$ for an integer $D\ge2$. Let $`Y_A`$ count the ordinary subset sums of the powers of $x$ indexed by $A$. On a uniform $2m$-subset $T$ of the first $W$ positions set
+
+~~~math
+      Z(T)=\binom{2m}m^{-1}\sum_{A\subseteq T,\ |A|=m}Y_A,
+        \qquad B=\min(2^m,Y_{[0,W^2)}^{1/W}).
+~~~
+
+Let $`q_*`$ be the positive solution of $(2/3)^q=1-q(\ln2)/2$, about $0.79548445$. For $`0<q\le q_*`$ the [uniform estimate](notes/2026-12-22/the-sharp-inverse-moment-threshold-over-all-prime-cycles.md#the-prime-cycle-inequality) is
+
+~~~math
+        \limsup_{D\to\infty}\limsup_{n\to\infty}
+              \max_{p,x}\frac1{2m}\ln\mathbb E_T
+                               \left(\frac B{Z(T)}\right)^q=0 .
+~~~
+
+Extending this to **any one fixed** $`q>q_*`$ would prove uniform exponential growth. If growth fails, the same limit is strictly positive at every such $q$. The [full rate formula](notes/2026-12-22/the-exact-loss-in-the-mean-count-on-half-of-a-random-sample.md#the-law) has [a unique pair of optimizing proportions](notes/2026-12-22/strict-convexity-and-the-unique-prefix-in-the-half-sample-rate.md#a-single-maximum) above the threshold. A [comparison of two harmonic means](notes/2026-12-22/two-harmonic-means-and-the-bias-of-one-extra-position.md#a-test-on-the-first-powers) removes $B$ entirely. A related [bound on the mean square bias of individual positions](notes/2026-12-22/two-harmonic-means-and-the-bias-of-one-extra-position.md#how-far-the-mean-square-bound-already-goes) holds through the same endpoint. The extension remains open.
+
+For the doubling test below, [a sufficiently small rank of the signed relations](notes/2026-12-22/the-doubling-test-at-small-rank-of-the-signed-relations.md) guarantees passage. There is also a [weighted Sauer inequality and a uniform lower bound](notes/2026-12-22/a-weighted-sauer-bound-and-a-uniform-range-for-the-doubling-test.md) when the pool size divided by the sample size $k$ grows faster than $(\ln k/\ln\ln k)^3$. The required order of limits keeps the ratio fixed while the sample grows.
+
 **The ratio of consecutive differences of ordinary subset counts.** At an $n$-bit prime, take $x$ of order at least $n$. For $`A\subseteq F=\{0,\ldots,n-1\}`$ let $`Y_A`$ count the distinct binary sums of the powers indexed by $A$, and let $`y_j`$ be its average over $j$-sets. Write
 
 ~~~math
