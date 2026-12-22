@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A compact annulus.** A [second test with an explicit error bound](notes/2026-12-22/a-compact-annulus-with-a-uniform-error-after-every-shift.md#the-finite-calculation) gives an integer $`0\le b_m\le m`$ from a finite minimization at each shift. Its numerator uses just roots with $`(m-1)/(m+1)<|z|<(m+1)/(m-1)`$. For the minimum $`g_m`$, the sum over $m\ge M$ of the absolute differences between $`b_m/m^2`$ and $`\ln(g_m/g_{m+1})`$ is at most $9/M$. The remaining question is whether $`\sum_{m\ge8}b_m/m^2`$ converges. Its partial sums through $N$ are bounded by $3\ln\ln N-3\ln\ln\ln N+O(1)$.
+
+**A shrinking annulus and an Abel series.** The [new test](notes/2026-12-22/a-radial-abel-test-for-the-growth-of-one-shifted-sum.md#what-the-coefficients-count) uses ordinary binomial counts. At each shift $m$ minimize $`\prod_i(1+|z_i|^m)`$ over the conjugate lists of nontorsion units and write $`a_m`$ for the natural log of the minimum divided by $m$. For each dyadic block the rational coefficient $`C_j`$ counts subsets at selected shifts using only roots with $`|\ln|z_i||=O((\ln\ln m)/m)`$ in the numerator. The error is absolutely summable,
+
+~~~math
+         \sum_{j\ge16}\left|C_j-\log_2\frac{a_{2^j}}{a_{2^{j+1}}}\right|<\infty.
+~~~
+
+The resulting Abel series is at most $`3\log_2(1/(1-r))+O(1)`$ as $r$ increases to one. Uniform boundedness would prove the conjecture and remains open.
+
+**Growth at a single shift.** In the prime experiment below the [unconditional exponent above one](notes/2026-12-22/a-uniform-exponent-for-one-shifted-sum.md#the-bound) is at least $(9/(4\ln2)-o(1))(\ln\ln n/\ln n)^3$, where $n$ is the length of the shorter word. At any shift $1\le m\le n$, if $`K=|W+x^mW|/|W|`$ and $(\ln K)/m\to0$, then [the same minimum](notes/2026-12-22/a-radial-abel-test-for-the-growth-of-one-shifted-sum.md#why-this-score-controls-the-finite-sum) gives $`\ln K\ge(1-o(1))ma_m`$. The proof uses [volume in ordered coordinates](notes/2026-12-22/the-volume-gain-in-a-single-shifted-sum.md#a-comparison-in-ordered-embedding-coordinates) and [integration of the smoothed counts](notes/2026-12-22/rounding-a-shifted-sum-at-every-relative-width.md#integrating-the-superlevel-sets).
+
 **One sum of two dilates.** An [equivalent test](notes/2026-12-22/a-single-sum-of-two-dilates-at-the-bit-length-of-the-count.md#one-fixed-shift-rule) uses a prime $p$ of bit length $N$ and a multiplier $x$ of order at least $N$. Let $W$ consist of the ordinary subset sums of the first $\lfloor\sqrt N\rfloor$ powers starting at one. Put $`M=|W|`$ and $`m=\lceil\log_2 M\rceil`$. The remaining problem is to prove, for some absolute $\epsilon>0$ at all sufficiently large primes,
 
 ~~~math
