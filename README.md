@@ -4,6 +4,40 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One completion after fixing a few signs.** For an $n$-bit prime $p$ and $x$ of order above $p^{1/3}$, prescribe signs at some positions of $1,x,\ldots,x^{n-1}$. Then partition the positions uniformly into $q$ equal classes of even size. The [new finite criterion](notes/2026-12-22/the-probability-of-bisecting-every-class-of-an-equal-partition.md#a-finite-test-with-exactly-one-completion) only counts partitions with **exactly one** completion having zero signed count and zero signed sum in every class. It suffices to bound their probability by $e^{-\eta n}$ for some $\eta>0$ and $Q\ge2$, for every prescription of at most $\eta n$ signs and every $q\ge Q$ dividing $n/2$, at every such input for infinitely many factorial widths $n=j!$. This bound remains open.
+
+The same open bound can be stated [over the two-element field](notes/2026-12-22/the-probability-of-bisecting-every-class-of-an-equal-partition.md#an-equivalent-order-of-vanishing-over-two-elements). For each class take the Boolean indicator of its successful choices of a plus set. Bound the probability that all these indicators are nonzero and their degrees sum to at least $(1-\eta)n$. This version has no prescribed positions.
+
+If growth fails, we prove a [sharp transition for the probability that any completion exists](notes/2026-12-22/the-probability-of-bisecting-every-class-of-an-equal-partition.md#the-threshold-for-existence) before fixing signs. At every sufficiently large factorial width there are inputs with ordinary log support per position $g\to0$ on which, whenever $qg\to u>0$,
+
+~~~math
+         -\frac1n\ln\Pr(\text{every class admits a split})
+          \longrightarrow
+             \begin{cases}
+                0 & u\le\ln2,
+                \\ u-\ln2 & \ln2\le u\le1,
+                \\ 1+\ln u-\ln2 & u\ge1 .
+             \end{cases}
+~~~
+
+At $q=\lfloor(\ln2)/g\rfloor$, one fixed prescription on $o(n)$ positions would isolate a unique solution with probability $e^{-o(n)}$. The proof recovers the existence probability from [moments just above one](notes/2026-12-22/the-probability-of-bisecting-every-class-of-an-equal-partition.md#removing-the-weight-on-the-successful-sets). An [entropy inequality](notes/2026-12-22/the-probability-of-bisecting-every-class-of-an-equal-partition.md#the-cost-of-requiring-disjointness) controls the dependence among classes, and [two different colour probabilities](notes/2026-12-22/the-probability-of-bisecting-every-class-of-an-equal-partition.md#attaining-the-real-moments) give the matching lower bound.
+
+**Splitting every position into equal classes.** At an $n$-bit prime take the first $n$ powers of a multiplier of order above $p^{1/3}$. Partition the positions uniformly into $q$ equal classes of even size. Can each class be split into two halves of equal sum? The [remaining finite bound](notes/2026-12-22/the-exact-cost-of-splitting-a-complementary-signing-into-colours.md#a-finite-test-by-existence-at-equal-sizes) asks for absolute $Q,\eta>0$ such that the probability of this event is at most $e^{-\eta n}$ for every $q\ge Q$ dividing $n/2$, at every such input of width $n=j!$ for infinitely many $j$. This is equivalent to uniform exponential growth. The bound is open.
+
+Let $W$ be the fraction of all $2^n$ signings that accomplish these splits and let $g$ be the natural log of the number of distinct ordinary subset sums divided by $n$. If growth fails, there are inputs at **every sufficiently large factorial width** with $g\to0$ on which, for $qg\to u>0$ and every fixed positive integer $s$, the [equal-size coefficient](notes/2026-12-22/the-exact-cost-of-splitting-a-complementary-signing-into-colours.md#a-single-coefficient-with-equal-colour-sizes) satisfies
+
+~~~math
+        -\frac1n\ln\mathbb E W^s \longrightarrow
+          \begin{cases}
+              su & su\le1,
+              \\1+\ln(su)&su\ge1 .
+          \end{cases}
+~~~
+
+In particular at $q=\lfloor1/(2g)\rfloor$ the chance of **some** split is at least $e^{-o(n)}$ while a random signing succeeds with probability $e^{-n/2+o(n)}$. The proof uses a [finite bound on any target](notes/2026-12-22/the-exact-cost-of-splitting-a-complementary-signing-into-colours.md#a-finite-upper-bound-for-any-target), an [exact inequality for merging colours](notes/2026-12-22/the-exact-cost-of-splitting-a-complementary-signing-into-colours.md#merging-colours-without-rounding-their-number-up) and a [complex polynomial estimate](notes/2026-12-22/the-exact-cost-of-splitting-a-complementary-signing-into-colours.md#recovering-a-nearly-full-set-from-a-polynomial) to cover the last positions.
+
+Three related results concern a single pair of complementary subsets. We can [match several powers and their derivatives](notes/2026-12-22/one-complementary-pair-for-simultaneous-powers-and-derivatives.md#a-finite-test-with-a-choice-of-equations), including a growing number of ordinary integer moments at factorial lengths. We bound the [cost of arbitrary binary parity constraints](notes/2026-12-22/the-cost-of-a-full-signing-after-arbitrary-parity-tests.md#a-bound-in-every-affine-subspace) on a signing. At sufficiently small strict degree records, differences in [one complementary family generate the entire integral relation lattice](notes/2026-12-22/the-integral-lattice-and-binary-sums-of-one-complementary-fiber.md#statements) even after deleting exponentially many members.
+
 **One count of complementary subsets.** At an $n$-bit prime $p$ take $1,x,\ldots,x^{n-1}$. For even $n$, let $T(p,x)$ count subsets of exactly $n/2$ positions whose sum agrees with the sum on their complement. The uniform exponential growth conjecture is [equivalent to the following bound](notes/2026-12-22/balanced-signings-with-no-holes-and-with-prescribed-separated-holes.md#a-finite-test-using-the-constant-term-alone). For some absolute $\eta>0$ and infinitely many integers $j$, at **every** prime of bit length $n=j!$ and every multiplier of order above $p^{1/3}$,
 
 ~~~math
