@@ -223,3 +223,65 @@ For this check use $`0.309216<t<0.309217`$ in the log bounds above. The relative
 At both endpoints the displayed bounds give $`2D(r\Vert z)+P_\alpha(1)<0.010822<2\tau`$. Hence this holds throughout by convexity. The prefix event gives lower log rate at least $-D(r\Vert z)$ for $`P_\ell`$, while Markov gives upper log rate at most $`-2\tau+P_\alpha(1)`$ for $`P_{2\ell}`$. Thus $`P_{2\ell}/P_\ell^2`$ again tends to zero exponentially. This completes the proof of (6).
 
 Finally the critical ratio for (3) is at most $`\alpha_c(1)`$, since $`P_\alpha(q)\le qP_\alpha(1)`$ for $`0<q\le1`$ by convexity and zero value at $q=0$. Hence the inputs proving (2) have full log count strictly below $1.007mL$ eventually by the full count law and the rational check. By (6) their counts must also exceed the lower endpoint in (7). This proves sufficiency of the indicated interval.
+
+## A narrower interval and arbitrary precision
+
+We can sharpen (6) to $`Y_{[0,W)}\le 2^{1.0014m}`$ with the same hypotheses. More importantly the sufficient interval (7) can be replaced by
+
+~~~math
+                   \boxed{\displaystyle
+                        2^{1.0031m}\lt Y_{[0,W)}<2^{1.0037m}.}            \tag{8}
+~~~
+
+For a second version allow $Dk\le W\le 2Dk$ and require (1) only at the first width in this range with $`Y_{[0,W)}\ge2^{\alpha_*m}`$, skipping the input if there is none. Here $`\alpha_*`$ is fixed strictly between the exponents in (8). It suffices to test only first crossings satisfying
+
+~~~math
+                  \left|\frac{\log_2 Y_{[0,W)}}{m}-\alpha_*\right|
+                         <1/m .                           \tag{9}
+~~~
+
+Here $`\alpha_*`$ can be taken to be the critical ratio at the least $q\in[0.94,0.95]$ satisfying (3). Thus the relative precision can be made smaller than any prescribed positive tolerance depending on $D$ by taking $n$ large at that $D$. This still leaves unbounded sample sizes.
+
+### Rational bounds for the critical ratios
+
+Use $`p_0=q\alpha h`$, $`M=q(hr-C)-F_{p_0}`$, $`M'=qJ-F_{p_0}'`$ in the rational calculation above. In the table $`r_-,r_+`$ bracket the interior maximum and the pairs in the next columns give lower endpoints for $(z,t)$ at those two $r$ values. In each coordinate add $0.000001$ to obtain the upper endpoint. The last column bounds $`10^6M(r_-)`$.
+
+| $q$ | $\alpha$ | $`(r_-,r_+)`$ | $(z,t)$ at $`r_-`$ | $(z,t)$ at $`r_+`$ | Bound |
+| --- | --- | --- | --- | --- | --- |
+| 0.94 | 1.0031 | (0.834,0.835) | (0.777460,0.282413) | (0.778682,0.282729) | (18,20) |
+| 0.94 | 1.0033 | (0.833,0.834) | (0.776225,0.282096) | (0.777446,0.282413) | (-33,-31) |
+| 0.95 | 1.0035 | (0.824,0.825) | (0.764518,0.279241) | (0.765731,0.279558) | (25,27) |
+| 0.95 | 1.0037 | (0.823,0.824) | (0.763292,0.278923) | (0.764504,0.279241) | (-26,-24) |
+| 0.95 | 1 | (0.849,0.851) | (0.795423,0.287150) | (0.797909,0.287779) | (925,927) |
+| 0.95 | 1.0014 | (0.839,0.841) | (0.782974,0.283995) | (0.785435,0.284626) | (561,562) |
+
+For each row substitute the endpoints in the two increasing equations for $z,t$ and use the nine-term log inequality above. The same substitutions give $`M'(r_-)>0.00001`$, $`M'(r_+)<-0.00001`$ and $`qJ(r_+)-F_{p_0}'(r_-)<0.0003`$. Thus the upper bound on the maximum exceeds the upper bound at the left endpoint by at most $0.0000006$ in unscaled units. The first four rows give
+
+~~~math
+       1.0031<\alpha_c(0.94)<1.0033,\qquad
+       1.0035<\alpha_c(0.95)<1.0037 .
+~~~
+
+Since $M'$ decreases with $\alpha$ at fixed $q,r$, at the first transition $`0.833<r<0.835`$ and at the second $`0.823<r<0.825`$. Using $`r=z+p_0z(1-z)`$ gives $z>0.776$ at the first and $`z<0.766`$ at the second, both with $`0.76<z<0.78`$.
+
+At fixed $z$ the relative entropy $`D(z+p_0z(1-z)\Vert z)`$ increases with $`p_0`$. At fixed $`p_0`$ it decreases with $z$ on this range. Indeed it equals
+
+~~~math
+       p_0^2 z(1-z)
+        \int_0^1
+          \frac{1-t}{(1+p_0(1-z)t)(1-p_0 zt)}\,dt .
+~~~
+
+The log derivative of the integrand including the prefactor is bounded above for $`t<1`$ by $`1/z-1/(1-z)+p_0+p_0/(1-p_0)<0`$, since $`p_0<0.34`$. Thus for an upper bound at $q=0.94$ use $z=0.776$, $`p_0=0.94\cdot 1.0033\cdot0.34657360`$. For a lower bound at $q=0.95$ use $z=0.766$, $`p_0=0.95\cdot1.0035\cdot0.34657359`$. Substitution in $D/q$ with the same log bounds gives
+
+~~~math
+                 u(0.94)<0.01058\lt L/64<0.01100\lt u(0.95).
+~~~
+
+Continuity gives the specified root, and monotonicity of $`\alpha_c`$ follows since $`P_\alpha(q)/q`$ is nondecreasing in $q$. This proves (8) by using that root in the proof of (2).
+
+For the positive estimate repeat the convexity argument with $q=0.95$ and the same prefix $r=0.92$, $z=0.89181/\alpha$. The last two rows of the table give $`P_1(q)<0.000928`$ and $`P_{1.0014}(q)<0.000563`$. The corresponding relative entropies are below $0.004482$ and $0.004853$ by the nine-term bounds. Thus $`2D(r\Vert z)+P_\alpha(q)<1.9\tau`$ at both ends and throughout by convexity. This proves the extension of (6).
+
+### Testing the first crossing
+
+Choose the units in the proof of (2) with $`DH\to 2\alpha_*h/3`$, and take reductions preserving all equalities through $2Dk$. The full count law gives $`\log_2 Y_{[0,W)}/m\to 2\alpha_*/3`$ at $Dk$ and $`4\alpha_*/3`$ at $2Dk$. Thus the first crossing exists away from the left endpoint. One new position increases the count by at most a factor of two, proving (9). At this crossing $`WH/(kh)\to\alpha_*`$ by the same full count law, since $WH\asymp k$ and $d\ln(6W)=o(k)$. The proof of (2) requires only this ratio limit and these degree bounds, so the same violation occurs there. Conversely, under uniform growth the upper estimate leading to (1) is uniform over the enlarged width interval.
