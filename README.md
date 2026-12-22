@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Matching at half the positions.** For each $n$-bit prime $p$ and $x$ of order $r\ge n$, choose exactly $\lfloor n/2\rfloor$ positions uniformly from $1,\ldots,n-1$. Match subsets to distinct subsets whose sums of powers are larger by $1$ modulo $p$. Let $d$ be the expected fraction left unmatched in a maximum matching. [Uniform exponential growth is equivalent to the unmatched fraction staying bounded away from zero](notes/2026-12-22/matching-at-half-the-positions-and-the-entropy-of-210-roots.md). We prove at every sufficiently large input
+
+~~~math
+       d\gg \max\left\{\left(\frac{\ln\ln n}{\ln n}\right)^{3/2},
+                                     \sqrt{n/r}\right\}.
+~~~
+
+The [bounded-order criterion](notes/2026-12-22/when-one-step-matching-can-saturate-at-bounded-order-ratios.md) and an [integer certificate for 210 roots of unity](notes/2026-12-22/verify_half_mask_210.py) rule out vanishing loss when $r/n$ stays bounded. If $d\to0$, the [lower bound from a longer word](notes/2026-12-22/a-lower-bound-for-every-small-endpoint-deficit.md) gives $`d\ge(\sqrt{8/\pi}-o(1))\sqrt{h_n}`$ where $`h_n`$ is the least positive log Mahler measure through degree $n$. A uniform bound for $r/n\to\infty$ remains open.
+
+There are also [lower bounds across sampling sizes](notes/2026-12-22/the-endpoint-transition-at-every-multiplier.md) and [necessary conditions for matching every power using the same positions](notes/2026-12-22/the-rank-and-the-two-ends-of-a-common-matching-set.md).
+
 **A single step on a random set of positions.** For an $n$-bit prime $p$ and $x$ of order at least $n$, take a uniform $k$-element subset of the exponents $1,\ldots,n-1$. Match subsets of those positions to distinct subsets whose sums are larger by $1$ modulo $p$. Let $`d_k`$ be the mean fraction left unmatched and $r$ the largest number of positions among $0,\ldots,n-1$ with all subset sums distinct. The [fixed-size estimate and Abel average](notes/2026-12-22/one-endpoint-on-a-uniform-set-of-fixed-size.md) give
 
 ~~~math
