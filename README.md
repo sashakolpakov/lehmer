@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One count of complementary subsets.** At an $n$-bit prime $p$ take $1,x,\ldots,x^{n-1}$. For even $n$, let $T(p,x)$ count subsets of exactly $n/2$ positions whose sum agrees with the sum on their complement. The uniform exponential growth conjecture is [equivalent to the following bound](notes/2026-12-22/balanced-signings-with-no-holes-and-with-prescribed-separated-holes.md#a-finite-test-using-the-constant-term-alone). For some absolute $\eta>0$ and infinitely many integers $j$, at **every** prime of bit length $n=j!$ and every multiplier of order above $p^{1/3}$,
+
+~~~math
+                          T(p,x)\le(2-\eta)^n .
+~~~
+
+The saving remains open. At a fixed nontorsion algebraic unit of log measure $H\le1/1000$ we prove a [criterion over the two-element field](notes/2026-12-22/balanced-signings-with-no-holes-and-with-prescribed-separated-holes.md#the-pointwise-theorem) for balanced signings at all sufficiently large lengths. When the criterion holds, the full list admits at least $2^{n-160Hn-O(1)}$ signings. The starting length and additive constant depend on the unit. Failure of growth would force the maximum of $T(p,x)^{1/n}$ to tend to two along the entire factorial sequence.
+
+**Filling nearly all positions.** Let $A$ be minus the log probability that two independent fair subsets agree in sum and size. Omit exactly $r$ uniformly chosen positions and assign independent fair signs to all others. At every odd prime and every nonzero multiplier the probability of a balanced return [lies in the interval](notes/2026-12-22/the-cost-of-filling-nearly-all-sites-with-a-balanced-return.md#no-logarithmic-loss-in-the-number-of-stages) $[e^{-C A},e^{-c A}]$ for $`C_0 A\le r\le n/2`$ and $n-r$ even, with absolute constants. Accounting for the [possible partitions of the final word](notes/2026-12-22/the-cost-of-filling-nearly-all-sites-with-a-balanced-return.md#how-much-the-labels-cost-given-the-final-word) removes the factor $\ln(n/r)$ in the earlier cost.
+
+For the integer $E$ below, the saving $\ln(64^n/E)$ [is comparable to the collision cost](notes/2026-12-22/recovering-the-collision-cost-from-one-central-coefficient.md#quantitative-comparison-in-both-directions). We give [upper bounds from biased collisions](notes/2026-12-22/two-collision-bounds-for-the-central-coefficient.md#the-bounds) and identify [the transition at every even stride](notes/2026-12-22/dilating-the-balanced-return-bound-at-every-even-stride.md#the-change-of-rate-as-the-stride-increases) on long reductions of strict records.
+
 **One central coefficient.** At an odd $n$-bit prime take $1,x,\ldots,x^{n-1}$ with multiplier order at least $n$. Let $`N_j`$ count ordered pairs of disjoint $j$-sets of positions with equal sums, including $`N_0=1`$. Put
 
 ~~~math
