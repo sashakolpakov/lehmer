@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test using only doubling and addition.** At an $n$-bit prime $p$ take $x$ of order at least $n$ and let $Y$ be the distinct subset sums of $1,x,\ldots,x^{n-1}$. Find the first $1\le a\le n$ with $`|Y+2^aY|=|Y|^2`$. If none exists the test passes. Otherwise keep that very same spacing and ask for one repeated sum,
+
+~~~math
+            |Y+2^aY+\cdots+2^{(k-1)a}Y|<|Y|^k .
+~~~
+
+The [binary shift theorem](notes/2026-12-21/from-two-disjoint-binary-shifts-to-the-first-repeated-sum.md#one-integer-to-bound) proves that a single absolute $k$ working for all these inputs is equivalent to uniform exponential growth. It would suffice to prove it at primitive roots for almost all primes at arbitrarily large bit lengths. The bound on $k$ remains open.
+
+**The Abel and Tauberian statements.** Draw independent uniform $`U_i`$ from the distinct values in $Y$. Put $`c_j=H(U_0\mid\sum_{i=0}^j 2^{ia} U_i)/\ln |Y|`$. Then $`c_j`$ increases from zero to one. Its first positive index is one less than the first $k$ with a repetition. The [exact identity](notes/2026-12-21/from-two-disjoint-binary-shifts-to-the-first-repeated-sum.md#an-exact-abel-identity) is
+
+~~~math
+             \sum_{j\ge0}(1-c_j)=\frac{\ln p}{\ln |Y|}.
+~~~
+
+A positive lower bound on the Abel average at $r=1/2$ would suffice. Under failure, at $2^{n-o(n)}$ primes with a suitable primitive root, the logarithm of $`(1-r)\sum_{j\ge0} c_j r^j`$ divided by $\ln r$ is asymptotic to $`\ln p/\ln|Y|`$ uniformly for $`0<r<1`$. A [test omitting the linear term](notes/2026-12-21/one-missing-linear-term-in-the-original-subset-sums.md#an-abel-average-that-detects-the-gap) gives this asymptotic at **every** minimizing pair at $n=2^j$ outside a set of $j$ of finite reciprocal sum.
+
+**Related estimates.** For the [affine walk](notes/2026-12-21/two-counts-and-the-abel-limit-of-the-affine-walk.md#two-counts-predict-the-whole-transition), two cardinalities determine the transition to uniform probabilities at every residue on a large set of minimizing primes under failure. Other necessary conditions concern [products of consecutive subset sums](notes/2026-12-21/products-of-consecutive-binary-sums-up-to-the-prime-size.md#simultaneously-for-all-numbers-of-factors), [fractional powers at one primitive root](notes/2026-12-21/fractional-shifts-of-ordinary-windows-at-one-primitive-root.md#a-test-by-one-relation), and [representations of nonzero sums of two slopes](notes/2026-12-21/nonzero-sums-of-two-small-slopes-at-every-prime.md).
+
 **How many slopes give few distinct subset sums?** At $n=2^j$ minimize the number of binary subset sums of $1,x,\ldots,x^{n-1}$ over all $n$-bit primes $p$ and all $x$ of order at least $n$. Write $s$ for the natural log of that number divided by $n$ and $M=\lfloor\ln(p)/s\rfloor$. Take any minimizing pair. For each nonzero $z$ form
 
 ~~~math
