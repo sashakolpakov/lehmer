@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How long can one multiplier and all its shifts align?** Take an $n$-bit prime $p$, a multiplier $x$ of order at least $n$ and a fixed period $q\ge10^6$. Put $m=\lfloor n/2\rfloor$. Allow the signed sums
+
+~~~math
+           E_q=\left\{(1-x)\sum_{j=0}^{\lfloor n/q\rfloor-1}
+                                c_j x^{qj}: c_j\in\{0,\pm1\}\right\}.
+~~~
+
+A nonzero frequency $\xi$ has a run through $L$ if one $b\ne0$ satisfies $`x^j b\in E_q`$ for every $0\le j\le L$ and $`\|\xi b x^i/p\|\le n^{-10}`$ for all $`0\le i<m+L`$. Here the norm denotes distance to the nearest integer. Put $L=\lfloor(n-m)/2-A\ln n\rfloor$.
+
+For fixed $`0<A\le q/5`$, the [fraction of frequencies with a run](notes/2026-12-22/the-longest-aligned-run-and-its-logarithmic-deficit.md#the-finite-experiment) is below $1/n$ at every sufficiently large input. At any fixed $A>0$, an exception forces [a bounded-degree lift](notes/2026-12-22/the-longest-aligned-run-and-its-logarithmic-deficit.md#each-shift-counts-twice). Its degree is at most $3A/q$, so the list of possible polynomials is finite at fixed $q,A$. Proving that **one fixed period** works for **every fixed allowance** $A>0$ would settle uniform exponential growth. This remains open.
+
+Under failure, some inputs at every sufficiently large bit length have a [sharp transition](notes/2026-12-22/the-longest-aligned-run-and-its-logarithmic-deficit.md#every-bounded-polynomial-of-shifts-at-once) at $L=(n-m)/2-(10d-\nu)\ln(n)/(2H)+O(1)$ for a fixed unit of degree $d$, log measure $H$ and $\nu$ neutral conjugates. The [first possible covering width](notes/2026-12-22/the-first-width-where-scaled-copies-of-one-frequency-set-cover.md#a-test-using-a-single-interval) can also be defined by just two cardinalities. Related results give [one frequency detecting divisibility](notes/2026-12-22/one-frequency-for-all-multipliers-of-small-absolute-norm.md#the-test-and-the-norm-cutoff) and [the exact exponential rate after erasing sampled positions](notes/2026-12-22/the-probability-of-an-uncovered-frequency-after-erasing-sampled-positions.md#the-experiment).
+
 **One uncovered frequency.** At an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$, let $b$ run over nonzero differences of two equally large subset sums on the first $\lfloor3n/4\rfloor$ powers, using at most $\delta n$ positions per subset. The [open assertion](notes/2026-12-22/how-many-powers-are-needed-to-align-a-frequency-on-chosen-intervals.md#a-test-in-a-prime-cycle) asks for a single $\xi$ such that
 
 ~~~math
