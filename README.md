@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Recovering the first rank drop exactly.** Start at $`v=\lfloor\log_2\log_2 n\rfloor`$ positions and count the maximum number of complete $n$-position blocks before the nullity of the signed binary relations first decreases, over every $n$-bit prime and every multiplier of order at least $n$ with a collision by $v$. With the previous lower cutoff of 300, the [short Abel average](notes/2026-12-22/recovering-the-first-rank-drop-from-a-short-abel-average.md) recovers this integer exactly for all sufficiently large $n$. The longest word used has only $\lceil e^{(\ln n)^{4/5}}(\ln n)^4\rceil=n^{o(1)}$ positions. The calculation still ranges over the primes. Boundedness of the recovered integers is open.
+
+**An Abel average predicts the last coset.** For an $n$-bit prime $p$ use a prime divisor $q$ of $p-1$ with $\sqrt n\le\ln q\le2\sqrt n$ and a multiplier $x$ of order at least $n$ with a binary collision in its first $\lfloor n^{1/4}\rfloor$ positions. Let $`\tau_C`$ be the first width at which a binary subset sum hits the multiplicative coset $C$ of $`(\mathbb F_p^\times)^q`$. If $`P_m`$ is the fraction of cosets hit by width $m$, put
+
+~~~math
+     A=(1-r)\sum_{m\ge0}r^m P_m=\frac1q\sum_C r^{\tau_C},
+                           \qquad r=e^{-1/\ln q}.
+~~~
+
+At each prime maximize $-\ln A$ and $`\max_C\tau_C/\ln q`$ separately over eligible pairs, using zero for empty lists. Take the $`\lceil\pi_n/n\rceil`$-th largest value of each over the $`\pi_n`$ primes. The [Tauberian comparison](notes/2026-12-22/an-abel-average-predicts-the-last-power-coset.md) bounds the difference by $O(1/\ln n)$. A uniform positive lower bound for $A$ outside fewer than $`\lceil\pi_n/n\rceil`$ primes at arbitrarily large bit lengths would prove uniform exponential growth. This bound remains open.
+
+The proof uses [all intervals of cosets at once](notes/2026-12-22/all-intervals-of-power-cosets-from-additive-doubling.md). A four-variable multiplicative energy bound controls the tuples that survive centering. For a [single prescribed coset](notes/2026-12-22/the-threshold-for-hitting-a-prescribed-power-coset.md) the first hit occurs when the log count of distinct binary sums reaches $\ln q$ up to a lower-order error, even for the larger prime divisors in the next test. Separately, at strict degree records, [products of conjugates with radix weights](notes/2026-12-22/radix-products-of-conjugates-at-degree-records.md) are distinct modulo torsion for every radix that does not divide the degree.
+
 **One congruence forces exponential growth.** For an $n$-bit prime $p$ set $X=2^n$ and let $`Y_m`$ consist of all binary sums of $1,x,\ldots,x^{m-1}$. For a prime $q\mid p-1$ with $X^{1/100000}\le q\le X^{1/1000}$, consider
 
 ~~~math
