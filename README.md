@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One uncovered frequency.** At an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$, let $b$ run over nonzero differences of two equally large subset sums on the first $\lfloor3n/4\rfloor$ powers, using at most $\delta n$ positions per subset. The [open assertion](notes/2026-12-22/how-many-powers-are-needed-to-align-a-frequency-on-chosen-intervals.md#a-test-in-a-prime-cycle) asks for a single $\xi$ such that
+
+~~~math
+               \max_{0\le i<\lfloor n/2\rfloor}
+                     \|\xi b x^i/p\|> n^{-10}
+                \qquad\text{for every such }b .
+~~~
+
+Here the norm is distance to the nearest integer. An absolute $\delta>0$ working at every eligible input for infinitely many bit lengths is equivalent to uniform growth.
+
+If growth fails, some inputs have the following [sharp covering property](notes/2026-12-22/how-many-powers-are-needed-to-align-a-frequency-on-chosen-intervals.md#the-exact-count-of-multipliers). Every frequency can be aligned to precision $n^{-10}$ on any prescribed interval using a difference drawn from **any** set of available positions larger by a fixed fraction of $n$. The two sets used in the difference have size $o(\ln Y)$, where $Y$ counts distinct sums on the full list. For almost all frequencies, shorter intervals of available positions fail by the same margin even with coefficients up to $n^{10}$. We also determine [the maximum Fourier bias](notes/2026-12-22/how-many-powers-are-needed-to-align-a-frequency-on-chosen-intervals.md#the-maximum-over-sparse-multipliers-at-one-frequency) and [the exponential cost of a bias outside the aligned positions](notes/2026-12-22/how-many-powers-are-needed-to-align-a-frequency-on-chosen-intervals.md#the-cost-of-a-fourier-bias-outside-the-aligned-positions).
+
+Writing $B=\ln Y$ for the log number of ordinary subset sums, [an uncovered frequency is guaranteed](notes/2026-12-22/how-many-powers-are-needed-to-align-a-frequency-on-chosen-intervals.md#a-range-where-an-uncovered-frequency-is-guaranteed) at every sufficiently large input up to size $B/(32\ln(en/B))$ per subset. Removing the logarithm from this bound with any positive absolute constant would suffice.
+
 **How abruptly can the mean sample size change?** For an $n$-bit prime $p$ and $x$ of order at least $n$, take $`k=2\lfloor\log_2 n\rfloor`$, $W=Dk$, and let $`Y_A`$ count distinct subset sums of the powers indexed by $A$. Draw $T\subseteq[0,W)$ with probability proportional to
 
 ~~~math
