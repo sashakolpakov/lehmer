@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**What a narrow transition forces in the full set of sums.** Take the first $n$ powers of $x$ of order at least $n$ at an $n$-bit prime. Let $\Sigma$ be their set of binary sums and $`S=\ln|\Sigma|`$. Write $`H_j`$ for the mean entropy in bits of a fair binary sum on $j$ independent uniform positions given the positions. Set
+
+~~~math
+    A_n(t)=1-(1-t)\sum_{j=0}^{n-1}(H_{j+1}-H_j)t^j,\qquad
+    A_n(s)=\tfrac12,\quad b=1/\ln(1/s),\quad W=A_n(s^2)-\tfrac14 .
+~~~
+
+We prove $W\gg S/n$. For sufficiently small $W$ the [full count estimate](notes/2026-12-22/from-the-variance-of-the-transition-to-the-full-count-of-sums.md#the-bound) gives
+
+~~~math
+       b(\ln2)^2-O(bW)\le S\le b(\ln2)^2+O(bW\ln(2n/b)).
+~~~
+
+The proof [bounds each position separately](notes/2026-12-22/from-the-variance-of-the-transition-to-the-full-count-of-sums.md#every-position-has-a-long-side) and [adds binomial noise](notes/2026-12-22/from-the-variance-of-the-transition-to-the-full-count-of-sums.md#bounding-the-whole-support-from-one-increment) to control even rare sums. The [rank estimate](notes/2026-12-22/the-rank-in-the-late-tail-of-the-ordinary-transition.md#early-and-late-contributions-to-the-variance) separates the contributions of repeated positions and linear constraints, with a further bound for [all digit alphabets](notes/2026-12-22/the-rank-in-the-late-tail-of-the-ordinary-transition.md#the-cost-and-the-full-digit-range).
+
+For small $W$, the set $\Sigma$ contains [arithmetic progressions with one common starting point](notes/2026-12-22/how-many-corrections-are-needed-for-simultaneous-multiples.md#exponentially-many-common-differences), length at least $\exp(c S/(bW))$ and at least $\exp(c'S)$ distinct nonzero steps. [Simultaneous primitive changes](notes/2026-12-22/simultaneous-primitive-changes-with-one-small-correction-set.md#a-finite-estimate) and a [count of short corrections](notes/2026-12-22/how-many-corrections-are-needed-for-simultaneous-multiples.md#the-result-for-powers) describe how to realize prescribed multiples on disjoint sets of positions.
+
+On long reductions of units with log measure tending to zero, [shifting one interval or changing one root](notes/2026-12-22/signed-sums-on-shifted-intervals-and-distinct-conjugate-orbits.md#the-three-counts) changes the entropy of signed pairs by an explicit amount. The gain on one unshifted orbit is still the open case. The bound needed for uniform exponential growth is $W\gg1$. The estimates above leave open the regime $S=o(n)$.
+
 **An Abel average and a Tauberian bound for signed pairs.** Take the first $n$ powers of a multiplier of order at least $n$ at an $n$-bit prime. Draw $k$ powers independently and uniformly with replacement. Write $`H_k`$ for the entropy in bits of their binary sum given the draws, averaged over the draws. Let $`P_k`$ be the corresponding quantity when each bit multiplies the sum or difference of two independently sampled powers, with a fair sign also revealed.
 
 The ordinary entropy increments determine a positive integer random variable $X$ by $`\Pr(X>k)=H_{k+1}-H_k`$. Put $A(q)=\mathbb E q^X$, choose $q$ by $A(q)=1/2$ and let $h=1/\ln(1/q)$. The [two-sided comparison](notes/2026-12-22/the-abel-gain-of-signed-pairs-and-the-variance-of-the-ordinary-transition.md#the-prime-cycle) gives
