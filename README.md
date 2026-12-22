@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A finite inequality for signed pairs.** Take the first $n$ powers of a multiplier of order above $p^{1/3}$ at an $n$-bit prime and an integer $1\le M\le n/4$. Choose $k$ uniformly from $M$ through $M+\lfloor\sqrt M\rfloor$ and $r$ uniformly from zero through $k$. Use $k-r$ ordinary weights $x^i$ and $r$ signed pairs $x^i\pm x^j$, with independent uniform indices and signs. Use **one fair bit per weight**. At the sampled sum $Z$, let $N$ count representations on that list and put
+
+~~~math
+     A_{k,r}=\frac1n\sum_i\min\left(1,\frac{N(Z+x^i)}{N(Z)}\right),
+     \qquad F=\mathbb E A_{k,0},\qquad V=\mathbb E[A_{k,r}(1-A_{k,r})].
+~~~
+
+Uniform exponential growth of ordinary binary sums at order at least $n$ is [equivalent to an absolute positive lower bound](notes/2026-12-22/a-rational-inequality-for-one-uniform-split-of-binary-weights.md#one-number-to-bound) for $`M/n+|F-1/2|+V`$. For reductions of units of degree $d$ satisfying the stated length and measure conditions, write $D=d\ln(2d)$. We prove $`|F-1/2|+V\gg 1/D`$ for $M\ge C D^2$. A degree-independent bound remains open.
+
+At [exactly one sample size](notes/2026-12-22/a-rational-inequality-for-one-uniform-split-of-binary-weights.md#a-gain-at-exactly-one-sample-size), if the ordinary mean overlap with $M$ bits is within $1/16$ of one half, replacing **all** $M$ weights by signed pairs increases the mean entropy by at least $cM/D$ bits under the same assumptions. A fixed positive gain per bit on this range would suffice.
+
+[Two finite telescoping sums](notes/2026-12-22/a-rational-inequality-for-one-uniform-split-of-binary-weights.md#two-finite-telescoping-sums) bound $V^2$ by the mean entropy gain per bit from replacing all ordinary weights by pairs, up to $O(M^{-1/2})$. The [parity identity](notes/2026-12-22/the-first-drop-after-replacing-single-powers-by-signed-pairs.md#a-derivative-with-a-nonnegative-correction) controls this gain. At ordinary half overlap the [first drop](notes/2026-12-22/the-first-drop-after-replacing-single-powers-by-signed-pairs.md#keeping-the-initial-gain) cannot come before a fraction $c/D$ of replacements, using [a Tauberian estimate for the effect of added weights](notes/2026-12-22/localization-of-the-posterior-for-ordinary-powers.md#a-larger-range-for-the-added-edges-on-powers).
+
+**Decisions on one word.** In a [triangle experiment](notes/2026-12-22/one-decision-for-almost-all-powers-on-a-single-word.md#a-finite-test), failure of growth forces the neighboring counts on almost every power to agree on one of two outcomes, near equality or negligible relative size. The proof uses [the entropy of samples at several independent positions](notes/2026-12-22/the-entropy-of-samples-with-several-independent-positions.md). A [test for polynomial translations](notes/2026-12-22/a-common-erasure-experiment-at-the-critical-sample-size.md#extending-the-list-of-shifts) uses [two posterior rectangles](notes/2026-12-22/two-rectangles-control-the-posterior-of-a-binary-sum.md) and a [rank inequality for translated polynomial spaces](notes/2026-12-22/the-rank-of-translated-polynomial-spaces-and-entropy-of-paired-bits.md#recording-the-position-moments).
+
+Further bounds concern the [size of a dissociated set](notes/2026-12-22/a-short-prefix-at-large-thresholds-and-the-size-of-a-dissociated-set.md), [peak multiplicities at two sample sizes](notes/2026-12-22/the-increase-of-the-log-inverse-peak-at-two-sample-sizes.md) and [the two lists formed by agreement and disagreement at the Abel transition](notes/2026-12-22/the-multiplicities-on-both-sides-of-a-disagreement-at-the-abel-transition.md).
+
 **A bound on the original count from two sample sizes.** At an $n$-bit prime take the first $n$ powers of a multiplier of order at least $n$. Let $S$ be the log number of their distinct binary sums. Sample $j$ sites uniformly, take two independent fair subsets of them and compute the probability that their sums agree. Write $`A_j`$ for the mean negative logarithm of this probability, taking the logarithm before averaging over the sites. For $S/n$ sufficiently small and $2\le h\le 2S$, put $`v=(A_{2h}-A_h)/h`$. Then
 
 ~~~math
