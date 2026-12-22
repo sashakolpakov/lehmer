@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many slopes give few distinct subset sums?** At $n=2^j$ minimize the number of binary subset sums of $1,x,\ldots,x^{n-1}$ over all $n$-bit primes $p$ and all $x$ of order at least $n$. Write $s$ for the natural log of that number divided by $n$ and $M=\lfloor\ln(p)/s\rfloor$. Take any minimizing pair. For each nonzero $z$ form
+
+~~~math
+ C_m(z)=\sum_{i=0}^{m-1}\{0,x^i+zx^{m-1-i}\},\qquad
+ h_p(z)=2\log_p|C_M(z)|-1,\qquad Z_c=\{z:h_p(z)\le c\}.
+~~~
+
+If uniform exponential growth fails, the following conclusions hold outside a set of dyadic indices of density zero. The [height formula](notes/2026-12-21/the-height-and-distribution-of-all-projection-slopes.md#recovering-all-widths-from-a-single-width) gives, simultaneously at all slopes $z$ and all $m\ge n$, with $t=ms/\ln p$,
+
+~~~math
+    \log_p |C_m(z)|=\min\{t,(t+h_p(z))/2,1\}+o(1).
+~~~
+
+For fixed $`0<c<1`$, the set $`Z_c`$ has $p^{c+o(1)}$ elements. For each fixed $k$, products of $k$ slopes in this set attain [the sharp count](notes/2026-12-21/the-product-moments-of-the-small-projection-slopes.md#the-counts) of $p^{\min(kc,1)+o(1)}$ different values. The [reflection inequality](notes/2026-12-21/the-size-of-every-shifted-reflection-of-one-random-mask.md#a-restriction-on-all-the-projection-sizes) excludes nonconstant three-term arithmetic progressions in $`Z_c`$ for $`c<1/3`$. For $2^{n-o(n)}$ primes realizing a chosen minimizing partition, $`|Z_c+Z_c|=p^{\min(2c,1)+o(1)}`$ as well.
+
+**Consecutive and random positions at the same prime.** The first $n$ consecutive positions would give only $\exp(o(n))$ sums. At the same $2^{n-o(n)}$ primes, a [random set](notes/2026-12-21/the-full-random-subset-transition-around-the-prime-orbit.md#a-finite-experiment) of $n$ positions among the first $m$ powers, for $M\le m\le p$, would have at most $\exp(o(n))$ binary words per sum with high probability. This works simultaneously for all those widths by ordering the sites with one sequence of random marks. For [arbitrary ideal quotients](notes/2026-12-21/ordinary-subsets-beyond-the-first-saturation-width.md#the-bound) the corresponding bound interpolates between integer multiples of the saturation width.
+
+Two other restrictions concern [intersections with cyclotomic fields at small orders](notes/2026-12-21/a-relative-totient-obstruction-and-separated-windows-of-powers.md) and [Frobenius permutations at frequent degree drops](notes/2026-12-21/small-primes-and-frobenius-on-the-blocks-of-a-degree-record.md#simultaneous-restriction-at-frequent-degree-drops). We have not excluded the simultaneous occurrence of these properties.
+
 **Which part of the spectrum contributes to the Abel average?** Put $n=2^j$. Minimize the number of distinct subset sums of the first $n$ powers of $x$ over all $n$-bit primes $p$ and all $x$ of order at least $n$. Write $`s_j`$ for the natural log of the minimum divided by $n$, and $`K_j=\ln(1/s_j)s_j^{-5/6}`$. Choose any minimizing pair, draw a uniform subset, write $X$ for its vector of signs and $Y$ for its sum. Set
 
 ~~~math
