@@ -4,6 +4,31 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One signed sum in an interval.** Let $p$ be an $n$-bit prime and let $x$ have order at least $n$. The remaining problem is to find a fixed $\epsilon>0$ such that, for arbitrarily large $n$, at every such input **one** sum
+
+~~~math
+       \sum_{i=0}^{n-1}c_i x^i \pmod p,\qquad c_i\in\{-1,0,1\}
+~~~
+
+has positive representative between $n$ and $p^{1-\epsilon}$. For the first hit $T$ at or above $n$, the minimum of $\ln(p/T)/n$ over all inputs, capped at $(\ln2)/68$, converges to the infimum of positive log Mahler measures with the same cap. The [first-hit estimates](notes/2026-12-22/one-rational-slope-below-the-square-root.md#the-first-integer-hit-at-the-original-width) remove the cap for every growing digit bound $q=o(n)$ with digits from $-q$ to $q$. The fixed saving in the exponent remains open.
+
+One may also look for [one ratio of signed sums](notes/2026-12-22/one-rational-slope-below-the-square-root.md) using a fixed multiple of the width. If uniform growth fails, a positive fraction of primes at every sufficiently large bit length admit multipliers where **all** such ratios with rational height below $p^{1/2-\epsilon}$ come from a fixed finite list. This holds simultaneously for integers below $p^{1-\epsilon}$. The [same proof at slope two](notes/2026-12-22/one-rational-slope-below-the-square-root.md#even-a-fixed-slope-gives-a-test) forces exponentially small relative overlap with every translate of the doubled set at these multipliers.
+
+**One band of affine intersections.** At an $n$-bit prime take a multiplier $x$ of order at least $6n$ and let $B$ be the binary sums of the first $Cn$ powers, starting at $1$. Write $`U(a)=\max_b|B\cap(aB+b)|`$. Uniform exponential growth of the original sums is equivalent to the following [single-band estimate](notes/2026-12-22/the-abel-average-of-the-multiplicative-moments-at-full-width.md#one-band-of-ratios-removes-the-factor-of-n) for some fixed positive integer $C$.
+
+~~~math
+  \limsup_{n\to\infty}\ \min_{p,x}\ \max_{2\le t\le |B|}
+          \frac{t^2}{|B|^2}\#\{a\ne0:t\le U(a)<2t\}=+\infty .
+~~~
+
+The gain can be arbitrarily slow. The proof also gives an [exact Abel limit for the multiplicative moments](notes/2026-12-22/the-abel-average-of-the-multiplicative-moments-at-full-width.md#the-whole-sequence-of-moments). If growth fails, for each fixed $K$ a positive fraction of primes at every large bit length admit one input with normalized moments $`F_k\ll_K n^{(k-1)^2}`$ simultaneously for $2\le k\le K$. The gain in the displayed estimate is open.
+
+**A rank transition at every prime.** Translate the readings by $z$, invert them and group them into $\lceil e^j\rceil$ equal-sized intervals up to rounding. Use differences of words giving distinct readings in the same group. For all but an $O(n^{-10})$ fraction of translations, the [rank of these rows](notes/2026-12-22/the-first-rank-threshold-after-an-additive-translation.md) at width $n$ passes from full to zero within $O(\ln n)$ of twice the log support, when this transition lies in the tested range. An Abel average recovers the growth rate capped at $1/40$ with error $O((\ln n)/n)$. The [untranslated multiplicative coset test](notes/2026-12-22/the-boolean-degree-of-a-label-at-the-first-coset-collisions.md) asks for just one quadratic vector in a rational span.
+
+**Ordinary binary growth at products of slow multipliers.** Write $`Y_m(x)=\sum_{i=0}^{m-1}\{0,x^i\}`$ and $X=2^n$. Suppose $x,y$ have order at least $n$, both log counts at width $n$ are at most $sn$ for sufficiently small $s$, and $x^u\ne y^v$ for $`1\le|u|,|v|\le n^8`$. Outside $O(X\exp(-cn/\ln^4 n))$ primes, [both the product and the quotient](notes/2026-12-22/ordinary-binary-growth-at-products-of-slow-multipliers.md) have at least $2^m\exp(-m s^{6/5})$ binary sums at every $m\le n$. A bound of $2^{m/68}$ costs only $X^{o(1)}$ exceptional primes. The proof uses [independence of small-measure units](notes/2026-12-22/no-short-relations-between-distinct-lines-of-small-measure.md). There are also [rank bounds for a common word on a product grid](notes/2026-12-22/polynomial-anti-concentration-of-mixed-binary-words.md) and a [description of the multiplicative lattice at degree records](notes/2026-12-22/the-multiplicative-lattice-of-a-large-reciprocal-record.md).
+
+At **every prime**, if the log count per position tends to zero, each pair of large subsets of arbitrary translates of the binary sums has [almost the maximum possible number of products](notes/2026-12-22/multiplicative-growth-of-every-large-translated-subset-of-binary-sums.md) on the logarithmic scale. A [fixed-field calculation](notes/2026-12-22/the-sharp-scale-for-products-in-a-fixed-number-field.md) gives the exact leading constant in the largest possible loss under its hypotheses.
+
 **Recovering the first rank drop exactly.** Start at $`v=\lfloor\log_2\log_2 n\rfloor`$ positions and count the maximum number of complete $n$-position blocks before the nullity of the signed binary relations first decreases, over every $n$-bit prime and every multiplier of order at least $n$ with a collision by $v$. With the previous lower cutoff of 300, the [short Abel average](notes/2026-12-22/recovering-the-first-rank-drop-from-a-short-abel-average.md) recovers this integer exactly for all sufficiently large $n$. The longest word used has only $\lceil e^{(\ln n)^{4/5}}(\ln n)^4\rceil=n^{o(1)}$ positions. The calculation still ranges over the primes. Boundedness of the recovered integers is open.
 
 **An Abel average predicts the last coset.** For an $n$-bit prime $p$ use a prime divisor $q$ of $p-1$ with $\sqrt n\le\ln q\le2\sqrt n$ and a multiplier $x$ of order at least $n$ with a binary collision in its first $\lfloor n^{1/4}\rfloor$ positions. Let $`\tau_C`$ be the first width at which a binary subset sum hits the multiplicative coset $C$ of $`(\mathbb F_p^\times)^q`$. If $`P_m`$ is the fraction of cosets hit by width $m$, put
