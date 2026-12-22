@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A matching problem for two lists of words.** Let $`S=\log_2|\Sigma|`$ for the ordinary binary sums of the first $n$ powers of $x$, of order at least $n$ at an $n$-bit prime. Put $m=\lceil S^2/n\rceil$. Choose two indices $i,j$ independently and uniformly from $[0,n)$. On each side list all $n^m$ ordered words of length $m$ on $[0,n)$, allowing repetitions. Match words $u,v$ when
+
+~~~math
+                x^i+\sum_{a=1}^m x^{u_a}
+                    =x^j+\sum_{a=1}^m x^{v_a}.
+~~~
+
+The [open inequality](notes/2026-12-22/matching-two-lists-of-ordinary-walks-after-changing-one-power.md#a-finite-counting-question) asks whether the expected maximum fraction matched is bounded below by an absolute positive constant. This is equivalent to uniform exponential growth. Swapping the first occurrence of $j$ when it precedes any $i$ gives a matching of fraction at least $(1-(1-2/n)^m)/2$ for $i\ne j$. In the other direction, [independent walks on shifted intervals](notes/2026-12-22/matching-two-lists-of-ordinary-walks-after-changing-one-power.md#how-independent-rows-limit-the-information-in-a-new-summand) show that failure of growth forces the maximum fraction to tend to zero in mean on a sequence of long reductions.
+
+**How much the Abel value determines.** In the walk below, the entropy of the vector of multiplicities bounds each coefficient separately. At the first time when this vector carries $`V_K`$ bits, let $\delta$ be the fraction lost on passing to the sum. The [quantitative Tauberian bound](notes/2026-12-22/an-exact-information-benchmark-for-the-abel-polynomial.md#the-cost-of-a-missing-fraction) gives, for $K/n\to0$ and $\delta\to d\le1/2$,
+
+~~~math
+                  \liminf D\ln(n/K)\ge(\ln2)(1/2+2d^2).
+~~~
+
+There is a stronger bound for larger losses. At the lower endpoint the entire coefficient law approaches a uniform distribution in total variation. We also bound [the contribution of the rank to the Abel deficit](notes/2026-12-22/the-rank-seen-by-the-unlabelled-walk.md#an-extra-contribution-to-the-abel-deficit), determine [the transition after restricting the available indices](notes/2026-12-22/the-transition-on-every-sparse-set-of-available-positions.md#a-sparse-sampling-law) at that endpoint, and give [two sufficient conditions for recovering a positive fraction of the entropy](notes/2026-12-22/the-walk-at-one-over-the-logarithm-of-the-sparse-rate.md#the-sample-size) at the early scale.
+
+**Revealing part of each index.** On long reductions of successive strict records under failure of growth, even disclosing all but the last two bits of each index leaves $K-o(K)$ bits in the sum after $\lfloor K/2\rfloor$ draws from complete blocks of four. The [sampling theorem](notes/2026-12-22/entropy-from-any-fixed-number-of-choices-at-a-random-power.md#the-sampling-theorem) allows any fixed number of distinct field values chosen before the positions are drawn. A [uniform fractional loss with four choices](notes/2026-12-22/entropy-from-any-fixed-number-of-choices-at-a-random-power.md#a-test-with-four-choices) would prove exponential growth.
+
 **A one-step test on the ordinary random walk.** Take $x$ of order at least $n$ at an $n$-bit prime. Start at zero and at each step add one of $1,x,\ldots,x^{n-1}$ uniformly and independently. Let $`V_j`$ be the entropy in bits of the position after $j$ steps, with the individual draws hidden. Set
 
 ~~~math
