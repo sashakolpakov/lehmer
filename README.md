@@ -4,6 +4,36 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How far does one Abel sum control ordinary subsets?** Take a nontorsion algebraic unit of degree $d$ with minimal polynomial $P$ and log measure $H\to0$. Write $Z=(9/(4H))^{1/3}$, $L=\ln Z$, $n=\lceil dZ^4L^2\rceil$ and $M=dZ\sqrt L$. The log volume of the first $n$ coefficient shifts minus $nH$ is $J_P(n)$.
+
+At an $N$-bit prime take any root $x$ of $P$ and any $k$ positions among $1,x,\ldots,x^{N-1}$. Assume $J_P(n)=O(dZL)$ and $dH+\sqrt d=o(N)$. Then [outside a single exceptional set of primes](notes/2026-12-22/one-exceptional-set-for-every-mask-at-the-original-prime-width.md#a-positive-result-in-prime-cycles) of relative size tending to zero, the number of distinct subset sums is
+
+~~~math
+   \begin{cases}
+      \exp((\ln2-o(1))k) & N=o(M),
+      \\ \ge\exp(c k) & N\le A M
+   \end{cases}
+~~~
+
+for each fixed $A$, with $c>0$ depending on the fixed bounds. The estimates hold simultaneously over all the position sets and all lifts within the prescribed bounds. The [complex proof](notes/2026-12-22/almost-full-entropy-on-every-mask-up-to-the-square-root-logarithm.md#the-positive-rate) also bounds the largest class of equal sums. The determinant hypothesis follows from either a bounded normalized Abel sum or the [discriminant bound](notes/2026-12-22/the-angular-correction-from-crowded-arcs.md#two-bounds-from-the-discriminant) $`\ln d-\ln|\mathop{\mathrm{disc}} P|/d=O(ZL)`$.
+
+At [every prime](notes/2026-12-22/a-degree-constraint-on-every-slow-prime-cycle.md#the-bound-at-an-individual-prime), if $x$ has order at least $N$ and its negative log collision probability is $u=o(N)$, there is a lift with $H\ll u/N$ satisfying
+
+~~~math
+  u\gg dZ\sqrt{\frac{L\min(L,\ln(N/u))}{1+J_P(n)/(dZL)}} .
+~~~
+
+The bound still permits a small degree or a large determinant. The uniform positive rate remains open.
+
+At the [minimum Abel value](notes/2026-12-22/recovering-the-ordinary-binary-count-from-the-angular-sum.md#the-result-in-a-prime-cycle) at $u=\ln2$ in the notation below, the [full count across an interval of widths](notes/2026-12-22/the-binary-count-across-an-interval-of-widths.md#a-count-from-one-angular-measurement) is determined up to $o(dZL)$ in the logarithm. At each prime of at least $N$ bits with a root of $P$, and at each complex root, the log count and collision entropy both equal
+
+~~~math
+       NH+\frac{4^{-1/3}}2\,dZ\ln(N/d)+o(dZL)
+           \qquad(dZ^2\le N\le n).
+~~~
+
+Related estimates use [clusters of conjugates](notes/2026-12-22/ordinary-binary-entropy-from-a-positive-proportion-of-clustered-roots.md#bounds-from-an-angular-measurement), [the cost of close pairs in the discriminant](notes/2026-12-22/the-cost-of-close-pairs-in-the-degree-bound.md#two-exclusions) and [the change in the longest run when denominators can have signs](notes/2026-12-22/how-signed-denominators-extend-the-shift-span.md#comparison-with-ordinary-sums).
+
 **What can one Abel sum force?** For the minimal polynomial of a nontorsion unit of degree $d$ with log measure $H\to0$, put $Z=(9/(4H))^{1/3}$ and $K=\lfloor4^{1/3}d/Z\rfloor$. Write $s_j$ for the sum of the $`j`$th powers of the roots after replacing each exterior root $\alpha$ by $1/\bar\alpha$. The [Tauberian estimate](notes/2026-12-22/a-tauberian-bound-and-rigidity-at-the-first-angular-scale.md#the-lower-bound) gives, for each fixed $u>0$,
 
 ~~~math
