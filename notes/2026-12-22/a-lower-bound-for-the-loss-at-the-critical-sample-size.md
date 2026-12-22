@@ -4,14 +4,20 @@ A sample may have the prescribed total size and still contain many intervals wit
 
 ## The two bounds
 
-Take a sequence of nontorsion algebraic units $\beta$ of degree $d$ and log Mahler measure $H$. Use $x=\beta$ or any reduction $x$ of $\beta$ in a prime field. Put
+Take a sequence of nontorsion algebraic units $\beta$ of degree $d$ and log Mahler measure $H$. Write $`\Delta=|\mathop{\mathrm{disc}}F|`$ for the absolute discriminant of its monic minimal polynomial $F$. Use $x=\beta$ or any reduction $x$ of $\beta$ in a prime field. Put
 
 ~~~math
-   a=\ln2,\qquad D=d\ln d,\qquad M=WH,\qquad
-                    H\to0,\qquad M/D^2\to\infty .
+   a=\ln2,\qquad D=d\ln d-\tfrac12\ln\Delta,\qquad M=WH,
+   \qquad H\to0,\qquad M/D^2\to\infty .
 ~~~
 
-Here $W$ is the number of positions. We have $d\to\infty$, since in bounded degree and bounded Mahler measure the coefficients of the minimal polynomial are bounded by expanding its linear factors. The results only use upper bounds on counts, so reduction may identify additional sums.
+Here $W$ is the number of positions. We have $d\to\infty$, since in bounded degree and bounded Mahler measure the coefficients of the minimal polynomial are bounded by expanding its linear factors. The Vandermonde matrix of the conjugates has absolute determinant $\sqrt\Delta$. Its row at $z$ has length at most $`\sqrt d\max(1,|z|)^{d-1}`$. Hadamard's inequality and integrality give
+
+~~~math
+           \tfrac12 d\ln d-(d-1)H\le D\le d\ln d .
+~~~
+
+Thus $D$ has order $d\ln d$. At the center of the window the factors $1/D$ and $1/D^2$ in the bounds below can be up to $2+o(1)$ and $4+o(1)$ times those obtained by omitting the discriminant. The results only use upper bounds on counts, so reduction may identify additional sums.
 
 Choose a uniform $k$-set $A$ from $[0,W)$ and let $`Y_A`$ count its distinct binary sums of the powers $x^i$. Suppose
 
@@ -56,7 +62,16 @@ For any fixed $K,C>0$, any interval of width $w$ and any $l\le C D^2$ sampled si
      G(E)\ge\min\{Kb,\ (al-Hw-b)_+\}.                              \tag{3}
 ~~~
 
-We prove this at the unit. Translate the exponents to lie in $[0,w)$. In each real embedding $\beta\mapsto z$ take the real coordinate and for one embedding in each complex pair take both real coordinates. Divide each by $`s_j=\max(1,|z|^w)`$, so $`\prod_j s_j=e^{Hw}`$. Let $P$ be the $d$ by $l$ real matrix whose columns are the scaled powers. All entries have absolute value at most one. Put $Q=I+PP^{\mathsf T}$.
+We prove this at the unit. If $w\le d$, then $`al\le ad<b`$ for all sufficiently large degrees, so the right side of (3) is zero. In fact all sums there are distinct at the unit, since a nonzero difference would give a vanishing polynomial of degree below $d$ after shifting.
+
+Suppose $w>d$. Translate the exponents to lie in $[0,w)$. In each real embedding $\beta\mapsto z$ take the real coordinate and for one embedding in each complex pair take both real coordinates. Divide each by $`s_j=\max(1,|z|^w)`$, so $`\prod_j s_j=e^{Hw}`$. Let $P$ be the $d$ by $l$ real matrix whose columns are the scaled powers. Let $V$ be the $d$ by $d$ matrix of the same scaled powers for the first $d$ exponents $0,\ldots,d-1$. Entries of both matrices have absolute value at most one. Put
+
+~~~math
+         Q=I+PP^{\mathsf T}+VV^{\mathsf T},\qquad
+          |\det V|=2^{-r_2}\sqrt\Delta\,e^{-Hw},
+~~~
+
+where $`r_2`$ counts the complex pairs. The determinant follows by replacing each complex pair of rows in the Vandermonde matrix by real and imaginary parts and then applying the coordinate scalings. The columns of $V$ are a lattice basis for the scaled image of $`\mathbb Z[\beta]`$ since $F$ is monic.
 
 Under uniform independent bits let $v$ be the centered scaled sum. For a unit vector $h$ the random variable $h^{\mathsf T} Q^{-1/2}v$ is a sum of independent fair signs times coefficients whose squared sum is at most $1/4$, since $PP^{\mathsf T}\le Q$. Using $\cosh y\le e^{y^2/2}$ and optimizing the exponential bound gives upper tail at most $e^{-2t^2}$ at $t>0$. A maximal $1/2$-separated family on the sphere has size at most $5^d$ by comparing the volumes of disjoint balls of radius $1/4$ with the ball of radius $5/4$. Some member sees at least half of the norm in its direction. Thus, except for a fraction at most $e^{-(K+1)b}$ of the words,
 
@@ -66,14 +81,19 @@ Under uniform independent bits let $v$ be the centered scaled sum. For a unit ve
 
 for a sufficiently large fixed $`C_K`$.
 
-Center boxes of side lengths $`1/(3s_j)`$ at the distinct scaled readings satisfying this inequality. Their interiors are disjoint. An overlap would give a nonzero algebraic integer whose conjugates all have modulus at most $\sqrt2/3$, contrary to its integral norm. After centering by the same mean, the boxes lie in the image under $Q^{1/2}$ of a ball of radius $`C_K\sqrt b+\sqrt d`$, since $Q\ge I$. The volume of a radius $R$ ball in dimension $d$ is at most $(2\pi eR^2/d)^{d/2}$ by integrating $`\exp(-d\|v\|^2/(2R^2))`$. Also $\det Q\le(1+l)^d$ by the diagonal bound. Dividing by the box volume gives a log count of at most
+Center a copy of $`V[-1/2,1/2)^d`$ at each distinct scaled reading satisfying the displayed bound. The translates have disjoint interiors since the differences of their centers belong to the lattice. Subtract the same mean from all centers. As $`VV^{\mathsf T}\le Q`$ we have $`\|Q^{-1/2}V\|_{\rm op}\le1`$, so the translates lie in the image under $Q^{1/2}$ of a ball of radius $`C_K\sqrt b+\sqrt d`$. The volume of a radius $R$ ball in dimension $d$ is at most $(2\pi eR^2/d)^{d/2}$ by integrating $`\exp(-d\|v\|^2/(2R^2))`$. Also $\det Q\le(1+l+d)^d$ by the diagonal bound. Dividing by the volume $`|\det V|`$ gives a log count of at most
 
 ~~~math
-     Hw+\tfrac d2\ln(1+l)+\tfrac d2\ln(b/d)+O_K(d)
-           \le Hw+D+O_{K,C}(d\ln\ln d)\le Hw+b-\ln2 .
+ \begin{aligned}
+    &Hw-\tfrac12\ln\Delta+\tfrac d2\ln(1+l+d)
+                        +\tfrac d2\ln(b/d)+O_K(d)
+    \\ &\qquad\le Hw+D+O_{K,C}(d\ln\ln d)\le Hw+b-\ln2 .
+ \end{aligned}
 ~~~
 
-The exceptional readings number at most $\exp(al-(K+1)b)$. Adding these two bounds and using $`Y_E\le 2^l`$ proves (3). The ellipsoid keeps the leading charge at $d\ln d$ even though we need the exceptional probability exponentially small in that charge.
+The last step uses $`b-D=D/\sqrt{\ln d}\gg d\sqrt{\ln d}`$.
+
+The exceptional readings number at most $\exp(al-(K+1)b)$. Adding these two bounds and using $`Y_E\le 2^l`$ proves (3). Using a fundamental parallelepiped inside the enlarged ellipsoid saves $\tfrac12\ln\Delta$ in the charge even though we need the exceptional probability exponentially small in that charge.
 
 ## The optimal disjoint intervals in one block
 

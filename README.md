@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**What can one Abel sum force?** For the minimal polynomial of a nontorsion unit of degree $d$ with log measure $H\to0$, put $Z=(9/(4H))^{1/3}$ and $K=\lfloor4^{1/3}d/Z\rfloor$. Write $s_j$ for the sum of the $`j`$th powers of the roots after replacing each exterior root $\alpha$ by $1/\bar\alpha$. The [Tauberian estimate](notes/2026-12-22/a-tauberian-bound-and-rigidity-at-the-first-angular-scale.md#the-lower-bound) gives, for each fixed $u>0$,
+
+~~~math
+        \liminf\frac{K}{d^2}\sum_{j\ge1}
+                \frac{|s_j|^2}{j} e^{-uj/K}
+                  \ge -\ln(1-e^{-u}).
+~~~
+
+Equality in the limit at **one** $u$ forces equality at every $u$. The squared traces rescaled by $K$ then have [unit mass at each positive integer in the limit](notes/2026-12-22/a-tauberian-bound-and-rigidity-at-the-first-angular-scale.md#equality-at-one-parameter). In a suitably shifted partition into $K$ equal arcs, all but $o(K)$ arcs must contain [groups of conjugates](notes/2026-12-22/a-tauberian-bound-and-rigidity-at-the-first-angular-scale.md#clusters-of-the-actual-conjugates) of size about $d/K$ within angular length $O(1/(dZ^{3-\epsilon}))$. At $u=\ln2$, even an upper limit of $3/2$ forces [a positive fraction of the roots](notes/2026-12-22/a-tauberian-bound-and-rigidity-at-the-first-angular-scale.md#clustering-well-above-the-equality-value) each to have at least $cZ$ neighbors within $1/(dZ^\delta)$ turns for some $c,\delta>0$. Proving this upper bound and excluding those clusters would suffice for a positive gap. Both steps remain open.
+
+For ordinary binary sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime with $x$ of order at least $n$, [two further terms in the lower bound](notes/2026-12-22/the-next-term-in-the-prime-cycle-growth-bound.md#the-bound-at-every-prime) are eventually positive. The [implicit formula](notes/2026-12-22/the-next-term-in-the-prime-cycle-growth-bound.md#a-lower-bound-given-by-four-scalar-equations) determines corrections at every fixed order. The leading lower bound on the log count divided by $n$ is still $(9/4-o(1))(\ln\ln n/\ln n)^3$.
+
 **Counting long progressions.** At an $n$-bit prime $p$ take $m=Ln$, $L\ge68$ fixed, and a multiplier $x$ of order at least $m$. Put $\xi\ne0$ in $U$ if some nonzero ordinary subset sum $b$ of the first $m$ powers satisfies
 
 ~~~math
@@ -20,12 +32,16 @@ Let $\mu$ be the density of $U$ among nonzero frequencies and $`\delta_T`$ the d
 
 This gives the exponent $3/2$ at $8n$ steps and $2$ at $n^2$ steps. Proving **exponent two at $8n$ steps** for one fixed $L$, even with $\epsilon=1$ and only at infinitely many bit lengths, would settle uniform exponential growth. This remains open. The proof uses [one subset sum for the entire progression](notes/2026-12-22/long-progressions-of-covered-frequencies.md#one-denominator-for-the-entire-progression) above the error threshold. A separate [shift estimate](notes/2026-12-22/consecutive-shifts-of-covered-frequencies.md#the-shift-count) treats consecutive multiplications by $x$ and gives a matching count through the last possible shifts in the positive Salem case.
 
-For a [uniform random sample](notes/2026-12-22/a-lower-bound-for-the-loss-at-the-critical-sample-size.md#the-two-bounds) of $k$ powers among the first $W$, let $Y$ count the distinct sums on the sample. At a unit of degree $d$ and log measure $H$ or any of its reductions, put $D=d\ln d$, $M=WH$. If $H\to0$, $M/D^2\to\infty$ and $k\ln2=M+o(M/D)$, then
+The [relative count](notes/2026-12-22/primitive-pairs-for-dense-numerator-bodies.md#statements) gives $\delta_T/\mu=e^{O(d)}T^{-d}$ under a volume condition on a degree-$`d`$ lift. The condition is automatic at polynomial lengths with two off-circle conjugates for $d\le c\ln n$ and $mH<\ln p$, where $H$ is the log measure and $c$ is sufficiently small. The [one-denominator conclusion](notes/2026-12-22/primitive-pairs-for-dense-numerator-bodies.md#iterating-prime-steps) now holds down to $\mu>\exp(-c(\ln n)^2)$.
+
+For a [uniform random sample](notes/2026-12-22/a-lower-bound-for-the-loss-at-the-critical-sample-size.md#the-two-bounds) of $k$ powers among the first $W$, let $Y$ count the distinct sums on the sample. At a unit of degree $d$ and log measure $H$ or any of its reductions, put $D=d\ln d-\tfrac12\ln\Delta$, $M=WH$, where $\Delta$ is the absolute discriminant of the minimal polynomial. If $H\to0$, $M/D^2\to\infty$ and $k\ln2=M+o(M/D)$, then
 
 ~~~math
                      \mathbb E(Y/2^k)\le
              \exp\left[-(\pi^2\ln2/2-o(1))M/D^2\right].
 ~~~
+
+For real powers $e^{Hi}$ with $H\to0$, [a complementary estimate](notes/2026-12-22/the-entropy-loss-of-a-real-geometric-sample.md#bounds-at-fixed-sample-size) bounds the loss from above without a degree parameter. It applies to Salem numbers and to reductions preserving all the equalities of binary sums.
 
 **What does the generating function detect?** At an $n$-bit prime $p$ take $m=Ln$, $L\ge68$, and a multiplier $x$ of order at least $m$. Let $`C_L(n)`$ be the largest fraction of nonzero frequencies $\xi$ for which some nonzero ordinary subset sum $b$ on the first $m$ powers satisfies
 
