@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A single step on a random set of positions.** For an $n$-bit prime $p$ and $x$ of order at least $n$, take a uniform $k$-element subset of the exponents $1,\ldots,n-1$. Match subsets of those positions to distinct subsets whose sums are larger by $1$ modulo $p$. Let $`d_k`$ be the mean fraction left unmatched and $r$ the largest number of positions among $0,\ldots,n-1$ with all subset sums distinct. The [fixed-size estimate and Abel average](notes/2026-12-22/one-endpoint-on-a-uniform-set-of-fixed-size.md) give
+
+~~~math
+      1-d_k\le \frac{2(k+1)}r,\qquad
+      \frac1n\sum_{k=0}^{n-1}(1-1/n)^k d_k^3\asymp \frac rn .
+~~~
+
+Uniform exponential growth is equivalent to $`d_{\lfloor cn\rfloor}\ge1/2`$ for some fixed $`0<c<1`$ at all sufficiently large inputs. This bound remains open.
+
+Put $`S=\ln|Y|`$ for the full set $Y$ of ordinary binary sums and $s=S/n$. When $s\to0$ and $`s/h_n\to1`$, where $`h_n`$ is the least positive log Mahler measure through degree $n$, the [Gaussian law for translates](notes/2026-12-22/the-sharp-unmatched-fraction-at-an-endpoint.md) gives $`d_k\sim 2\sqrt{S/(\pi k)}`$ for $k/S\to\infty$. In the [test for every power](notes/2026-12-22/a-common-set-of-positions-for-matching-every-power.md), one can select a [common set of asymptotically optimal size](notes/2026-12-22/the-optimal-size-of-a-common-matching-set-near-the-minimum.md) before retention at rate $1/\lceil\ln(1/s)\rceil$. It leaves about $`\log_2|Y|`$ positions on average and matches a $1-o(1)$ fraction in expectation for each power, with the target position removed.
+
+Additional results give [half the positions free at full log size](notes/2026-12-22/half-the-binary-positions-free-at-full-log-size.md), [translated paths with arbitrary signed middle steps](notes/2026-12-22/euclidean-balls-of-signed-changes-from-the-collision-ratio.md) and a [formula for the norm of the quadratic Fourier weight](notes/2026-12-22/the-norm-of-the-quadratic-fourier-weight.md).
+
 **A quadratic weight on the binary Fourier product.** Let $p$ have $n$ bits and $x$ have order at least $n$. Use the least nonnegative representatives of $x^i/(2n)$ in the prime field for $`z_i`$. Put $`w(k)=\prod_{i=0}^{n-1}\cos^2(\pi k z_i/p)`$ and
 
 ~~~math
