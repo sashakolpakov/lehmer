@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel and Tauberian test for directions.** At an $n$-bit prime take $x$ of order at least $n$. Count the directions $`D_m`$ between distinct points $(f(x),f(x^{-1}))$ as $f$ runs over binary polynomials of degree below $m$, including zero. The [moving and Abel averages](notes/2026-12-22/abel-and-moving-averages-of-secant-directions.md) of $`\ln(D_{m+1}/D_m)`$ give the same limiting rate after maximizing over starting sites, minimizing over inputs and capping at $1/100$. There is a [test at a single argument](notes/2026-12-22/abel-and-moving-averages-of-secant-directions.md#a-positive-series-at-a-single-argument). For each fixed $`0<c\le1/100`$ the quantity
+
+~~~math
+   \min_{p,x}\max_{1\le t\le n}
+                \sum_{k=0}^{n-t}e^{-ck}\frac{D_{t+k}}{D_t}
+~~~
+
+is either bounded or at least $n/2$ at every length $n\ge3$. Proving unboundedness for any one such $c$ would give the uniform gap. Equivalently, one can use the [least singular value of a bidiagonal matrix](notes/2026-12-22/abel-and-moving-averages-of-secant-directions.md#a-path-with-two-possible-edge-weights) with two possible edge weights, determined by the original binary counts. Both tests remain open.
+
+**One shifted collision forces growth.** Put $`P_m^\pm=\sum_{i=1}^m\{0,x^i\pm x^{-i}\}`$. Outside $`O_A(2^n/n^A)`$ primes, [one collision](notes/2026-12-22/one-palindromic-collision-without-a-prefix-test.md) of $a+x^j b$ on distinct pairs from any two of these sets at radius $Cn$, with $`0<|j|\le p^{1/2-\epsilon}`$, forces at least $`\exp(c_0\epsilon n/C)`$ ordinary binary sums at width $n$ for an absolute $`c_0>0`$. This uses no prefix condition. The [count at all slopes](notes/2026-12-22/the-first-palindromic-collision-at-every-slope.md) and [simultaneous large orders](notes/2026-12-21/joint-orders-at-a-maximizing-palindromic-count.md) show how many collisions a counterexample would have and [how far apart](notes/2026-12-22/one-palindromic-collision-without-a-prefix-test.md#counting-and-separating-the-same-positions) they must be. A [two-radius discrepancy](notes/2026-12-21/the-excess-in-binary-palindromes-and-the-first-overflow.md) also detects persistent increases of the integer in the next test.
+
 **One count determines the last injective block.** At an $n$-bit prime let $x$ have order at least $n$ and put $`P_m=\sum_{i=1}^m\{0,x^i+x^{-i}\}`$. Keep inputs with $`\ln|P_v|\le v/4000`$ for some $`1\le v\le\lfloor\log_2\log_2 n\rfloor`$. For sufficiently large $n$ the [last integer block](notes/2026-12-21/a-tauberian-test-from-one-count-of-palindromic-sums.md#the-finite-statistic) is given exactly by
 
 ~~~math
