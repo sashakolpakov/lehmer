@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting long progressions.** At an $n$-bit prime $p$ take $m=Ln$, $L\ge68$ fixed, and a multiplier $x$ of order at least $m$. Put $\xi\ne0$ in $U$ if some nonzero ordinary subset sum $b$ of the first $m$ powers satisfies
+
+~~~math
+                      \|\xi b x^i/p\|\le 1/(64mn)\qquad(0\le i\lt m).
+~~~
+
+Let $\mu$ be the density of $U$ among nonzero frequencies and $`\delta_T`$ the density of $\xi$ with $\xi,2\xi,\ldots,T\xi\in U$. Each multiple may use a different subset sum. For every $\epsilon>0$ we [prove uniformly](notes/2026-12-22/long-progressions-of-covered-frequencies.md#the-uniform-bound), with some $c>0$ and all sufficiently large $n$,
+
+~~~math
+          \delta_T\le n^\epsilon\mu^{1+s/2}
+                     +\exp\left(-c\frac{(\ln n)^2}{\ln\ln n}\right)
+          \quad(1\le s\le2,\ \max(8n,n^s)\le T\lt p).
+~~~
+
+This gives the exponent $3/2$ at $8n$ steps and $2$ at $n^2$ steps. Proving **exponent two at $8n$ steps** for one fixed $L$, even with $\epsilon=1$ and only at infinitely many bit lengths, would settle uniform exponential growth. This remains open. The proof uses [one subset sum for the entire progression](notes/2026-12-22/long-progressions-of-covered-frequencies.md#one-denominator-for-the-entire-progression) above the error threshold. A separate [shift estimate](notes/2026-12-22/consecutive-shifts-of-covered-frequencies.md#the-shift-count) treats consecutive multiplications by $x$ and gives a matching count through the last possible shifts in the positive Salem case.
+
+For a [uniform random sample](notes/2026-12-22/a-lower-bound-for-the-loss-at-the-critical-sample-size.md#the-two-bounds) of $k$ powers among the first $W$, let $Y$ count the distinct sums on the sample. At a unit of degree $d$ and log measure $H$ or any of its reductions, put $D=d\ln d$, $M=WH$. If $H\to0$, $M/D^2\to\infty$ and $k\ln2=M+o(M/D)$, then
+
+~~~math
+                     \mathbb E(Y/2^k)\le
+             \exp\left[-(\pi^2\ln2/2-o(1))M/D^2\right].
+~~~
+
 **What does the generating function detect?** At an $n$-bit prime $p$ take $m=Ln$, $L\ge68$, and a multiplier $x$ of order at least $m$. Let $`C_L(n)`$ be the largest fraction of nonzero frequencies $\xi$ for which some nonzero ordinary subset sum $b$ on the first $m$ powers satisfies
 
 ~~~math
