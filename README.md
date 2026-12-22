@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A theta series from finite cyclic groups.** At an $n$-bit prime take $x$ of order at least $n$. Use the weights $`v_{jk+i}=y^i x^j`$ for $`0\le i<k`$ and $`0\le jk+i<n`$. Fix an integer $L\ge2$. Test whether the largest subset with distinct binary sums has size below $n/L$ for a majority of $y$. Let $`C_n`$ be the largest $m$ for which $k=m^2$ passes at some prime and $x$, with $`2\lceil\log_2 n\rceil\le k\le n`$, using zero if none pass.
+
+For $`b_n=\mathbf1_{\{C_{n+1}>C_n\}}`$ the [series from these jumps](notes/2026-12-22/a-theta-series-from-square-numbers-of-rows-in-one-prime-cycle.md#finite-coefficients) is either a polynomial in $e^{\pi i z}$ or differs from one by $\theta(tz)$ for a positive integer $t$. Put
+
+~~~math
+     U_{L,j}=2^{-j/4}\left|1+2\sum_{n\ge1}b_n
+                  e^{\pi i n\sqrt2-\pi n2^{-j}}\right| .
+~~~
+
+In the second case the limsup of $`U_{L,j}-U_{L,j+1}`$ exceeds $1/20$ by the [modular transformation argument](notes/2026-12-22/an-absolute-gap-at-one-irrational-phase-of-the-row-series.md#the-gap), uniformly in how late the first crossing occurs. In the polynomial case the differences tend to zero. **It remains to show that for one fixed $L$ this limsup is at most $1/20$.** That would give uniform exponential growth of ordinary subset sums. The same test works with the deletion statistic below.
+
 **A test modulo three for ordinary subset sums.** Let $x$ have order at least $n$ at an $n$-bit prime. On positions $`I\subseteq\{0,\ldots,n-1\}`$ take the span $`L_3(I)`$ over $`\mathbb F_3`$ of all signed words on $I$ with digits $`0,\pm1`$ whose sum of powers is zero at the original prime. Call $I$ passing if
 
 ~~~math
