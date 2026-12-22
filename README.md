@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much can a word change while keeping its sum?** For $1,x,\ldots,x^{n-1}$ at an $n$-bit prime with multiplier order at least $n$, write $`S=\log_2|\Sigma|`$ for the number of bits in the binary support, $s=S/n$ and $A=\ln(1/s)$. Draw $j$ independent uniform indices. Resample uniformly among ordered words of the same length and sum, with repetitions allowed. Cancel common terms with multiplicity. Let $`R_j`$ be the expected fraction of the first word left over.
+
+We prove that uniform exponential growth is equivalent to the [following lower bound](notes/2026-12-22/how-much-of-one-coordinate-can-zero-relations-capture.md#returning-to-a-fixed-number-of-draws), with absolute $c,C>0$ at all sufficiently large inputs.
+
+~~~math
+        R_j\ge c s^{1/50},\qquad
+        j=\min\{n,\lceil Cn s^{2-1/49}\rceil\}.
+~~~
+
+The bound remains open at this length. At $j=\lceil S\ln 2/A\rceil$ we [prove a positive bound for the same experiment](notes/2026-12-22/how-much-of-one-coordinate-can-zero-relations-capture.md#a-positive-lower-bound-for-the-same-experiment). When $A\to\infty$ the fraction changed is at least $(1-o(1))\ln A/A$ except with probability at most $2e^{-j}$. This even holds when the second word is chosen optimally using the sum alone.
+
+At the shorter length in the display, on the long reductions that would exist if growth failed, we prove $`R_j\ll s^{1/48}(1+A)^2`$. The [sparse digit theorem](notes/2026-12-22/detecting-one-sparse-digit-by-a-low-rank-projection.md#a-projection-separating-large-coefficients) uses the contracting conjugates to detect a single digit. [Two independent Poisson layers](notes/2026-12-22/how-much-of-one-coordinate-can-zero-relations-capture.md#two-independent-poisson-layers) give a recovery estimate at **every site**, observing only the sum. The sum of $1+\lceil S^2/n\rceil$ draws on these reductions carries $2A+o(1)$ nats of information about the first draw. This removes the whole logarithmic loss in the [integer series estimate](notes/2026-12-22/what-one-sum-determines-at-the-matching-length.md#a-single-coefficient-and-a-sufficient-inequality).
+
+**Disjoint replacements.** For $A\to\infty$ and any fixed $\eta>0$, we can [pair equal-sum words on disjoint indices](notes/2026-12-22/a-disjoint-matching-at-every-length-above-the-counting-threshold.md#a-positive-bound-at-each-length) covering at least an $e^{-4j}$ fraction of all words at **every** length
+
+~~~math
+                    (2+\eta)\frac{S\ln2}{A}\le j\le n/8.
+~~~
+
+No word is reused. If $S/A=o(j)$ and $j=o(n)$ the fraction is at least $e^{-o(j)}$. On long reductions the lower endpoint improves to $(1+\eta)S\ln 2/A$. The [comparison between two values of a generating polynomial](notes/2026-12-22/a-disjoint-matching-at-every-length-above-the-counting-threshold.md#two-evaluations-of-one-generating-polynomial) specifies the missing lower bound at the smaller argument.
+
+The [signed linear test using zero relations](notes/2026-12-22/a-signed-linear-test-for-matching-from-zero-relations.md#one-site-and-zero-relations) now needs only a [vanishing fraction of one coordinate](notes/2026-12-22/how-much-of-one-coordinate-can-zero-relations-capture.md#a-finite-inequality). Related results locate [fixed sets of positions carrying matched words](notes/2026-12-22/deterministic-positions-for-every-short-matched-translation.md#the-results) and give a [sparse entropy bound using several simultaneous near periods](notes/2026-12-22/using-several-near-periods-in-one-random-power.md#several-simultaneous-near-periods) under hypotheses on the contracting conjugates.
+
 **How many matches can one change of sum admit?** Take an $n$-bit prime and $x$ of order at least $n$. Write $`S=\log_2|\Sigma|`$ for the log count of binary sums of $1,x,\ldots,x^{n-1}$. For $m=\lceil S^2/n\rceil$ we prove at every sufficiently large input that the largest fraction of words of length $m$ matchable across **any nonzero change of sum** is
 
 ~~~math
