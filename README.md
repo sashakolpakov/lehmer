@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One central coefficient.** At an odd $n$-bit prime take $1,x,\ldots,x^{n-1}$ with multiplier order at least $n$. Let $`N_j`$ count ordered pairs of disjoint $j$-sets of positions with equal sums, including $`N_0=1`$. Put
+
+~~~math
+  D(X)=\sum_{0\le 2j\le n}2^{n-2j}N_j(1+X)^{n-2j}(1-X)^{n+2j},
+       \qquad E=(-1)^n[X^{2n}]D(X)^2 .
+~~~
+
+We prove $`0<E\le64^n 2^{-b}`$, where $b$ is the largest number of positions with all subset sums distinct. [A uniform saving in the base](notes/2026-12-22/one-central-coefficient-for-the-real-parts-of-the-roots.md#a-single-integer), $E\le(64-\epsilon)^n$ for some absolute $\epsilon>0$, is **equivalent** to uniform exponential growth. It remains open. This test uses one positive integer at each input.
+
+**From averages to counts.** Let $g$ be the natural log of the number of distinct subset sums divided by $n$. For the roots $`\xi_i`$ of $`Q(z)=\sum_j N_j z^{n-2j}`$, the [Tauberian estimate](notes/2026-12-22/the-cauchy-law-for-roots-of-balanced-subset-collisions.md#removing-the-radial-average) gives
+
+~~~math
+    \frac Rn\#\{i:|\xi_i|>R\}=\frac4\pi+O((Rg)^{1/3}+R^{-2})
+                      \qquad(4\le R\le1/g).
+~~~
+
+If growth fails, long reductions with $g\to0$ have a [limit on two tangent circles](notes/2026-12-22/two-tangent-circles-at-the-end-of-the-cauchy-tail.md#the-limiting-measure). There $`n^{-1}\sum_i|\xi_i|=(4/\pi)\ln(2/g)+o(1)`$ and [the mean absolute real part](notes/2026-12-22/one-central-coefficient-for-the-real-parts-of-the-roots.md#an-exact-integral-of-the-deficit) approaches its universal upper bound of two. The latter limit yields the central coefficient test.
+
+**Sparse relations.** Excluding relations of cost below $K$ now gives a [contour estimate](notes/2026-12-22/merging-several-neighbors-at-once-in-the-return-polynomial.md#the-evolving-polynomial) up to a small absolute multiple of $H/K$ for log measure $H$. It improves the deletion bound below under failure of growth to $Cb e^{-c m^6}$ at sample size $b$. It also gives [many distant alternatives to a minimum deletion](notes/2026-12-22/how-many-sites-can-belong-to-a-minimum-deletion.md#distant-alternatives-to-any-chosen-minimum) and a test allowing [a choice of stride](notes/2026-12-22/one-successful-stride-from-a-whole-interval.md#a-direct-test-starting-with-the-whole-list). With short relations present we obtain [a quantitative remainder for the loss expansion](notes/2026-12-22/counting-connected-sets-in-the-subset-loss-expansion.md#a-bound-with-explicit-dependence-on-the-order) through growing orders.
+
 **How many deletions make all subset sums distinct?** At an $n$-bit prime take $1,x,\ldots,x^{n-1}$ with multiplier order above $p^{1/3}$. Write $\Sigma$ for all binary subset sums, $`s=(\log_2|\Sigma|)/n`$ and $m=\lfloor\ln(1/s)\rfloor$. Choose a uniform set $I$ of $b=\lfloor n e^{-m}/m^6\rfloor$ positions. Let $L(I)$ be the fewest positions to delete from $I$ so that all remaining subset sums are distinct.
 
 We prove that the [following lower bound](notes/2026-12-22/the-fraction-of-a-random-set-lost-to-subset-collisions.md#a-finite-test-with-ordinary-subset-sums) would imply uniform exponential growth if it held on arbitrarily large integer bands $m$, at every sufficiently large width in each band.
