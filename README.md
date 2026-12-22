@@ -4,6 +4,31 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A bound on the original count from two sample sizes.** At an $n$-bit prime take the first $n$ powers of a multiplier of order at least $n$. Let $S$ be the log number of their distinct binary sums. Sample $j$ sites uniformly, take two independent fair subsets of them and compute the probability that their sums agree. Write $`A_j`$ for the mean negative logarithm of this probability, taking the logarithm before averaging over the sites. For $S/n$ sufficiently small and $2\le h\le 2S$, put $`v=(A_{2h}-A_h)/h`$. Then
+
+~~~math
+        0\le S-A_h\ll S v\big(\ln(n/S)+\ln^2(2/v)\big).
+~~~
+
+In particular $h\ln2\le(1-\eta)S$ forces $`v\gg_\eta1/\ln(n/S)`$. The [two-sample proof](notes/2026-12-22/how-much-a-small-increase-in-collision-entropy-leaves-unseen.md#consequence-for-the-original-subset-count) uses a rank estimate on two words conditioned to agree and [successive masks of unequal densities](notes/2026-12-22/how-much-a-small-increase-in-collision-entropy-leaves-unseen.md#repeating-the-estimate-at-unequal-densities). The estimate allows a very small increase once $`A_h`$ is already near $S$.
+
+**A quantitative Tauberian bound.** Let $`L=(\ln2)/2-D_Q(e^{-1/h})`$ be the deficit in the [finite Abel inequality](notes/2026-12-22/the-sharp-abel-bound-for-splitting-ordinary-binary-sums.md#two-statistics-using-the-same-subsets), using either peak or collision multiplicities. For all sufficiently large prime inputs as above and $1\le h\le cn$,
+
+~~~math
+                 L\gg (h\ln(2h))^{-2/3}.
+~~~
+
+When $L$ is sufficiently small, [the degree of a unit reducing to the multiplier](notes/2026-12-22/the-degree-between-two-sample-sizes-after-the-abel-transition.md#a-rank-estimate-from-the-later-interval) satisfies both $1/\sqrt L\ll d\ln(2d)$ and $d\ll hL$. Also [the location of the transition](notes/2026-12-22/the-degree-between-two-sample-sizes-after-the-abel-transition.md#where-the-transition-must-occur) satisfies
+
+~~~math
+                \left|1-\frac{h(\ln2)^2}{S}\right|
+                       \ll\sqrt L+L\ln(n/S).
+~~~
+
+The uniform lower bound $L\gg1$ needed for exponential growth is open.
+
+**From one largest class to collisions.** Write $`\delta=\Gamma_N/m`$ for the relative deficit at a single peak split of a $2m$-set into halves. For any list in a finite abelian group, $2\le m\le n/2$, [two conditional draws with a common intermediate word](notes/2026-12-22/two-conditional-draws-from-one-peak-fiber.md#canceling-the-intermediate-state) give $`\Gamma_M/m\ll\sqrt{\delta\ln(2/\delta)}`$ for the corresponding collision split. For powers the [lower bound below the lattice cost](notes/2026-12-22/the-peak-split-deficit-with-a-single-logarithm.md) extends to the [full subset count](notes/2026-12-22/how-much-a-small-increase-in-collision-entropy-leaves-unseen.md#location-from-one-split). With $S/n$ sufficiently small and $m\ln2\le(1-\eta)S$, either split has deficit $`\gg_\eta m/\ln(n/S)`$. There are also simultaneous constraints on [intermediate sums on all small subsets](notes/2026-12-22/every-intermediate-sum-after-revealing-nearly-half-the-exterior.md#the-finite-estimate) and on [the number of primitive signed changes visible on every large part of one sample](notes/2026-12-22/forcing-many-changes-inside-every-large-part-of-one-mask.md#a-common-sample-in-a-prime-cycle).
+
 **A bound at the critical split.** Take two uniform disjoint $m$-sets $U,W$ among the first $n$ exponents. Write $N(I)$ for the largest multiplicity of a binary sum on $I$. At all sufficiently large $n$-bit primes and multipliers of order at least $n$, for $2\le m\le cn$,
 
 ~~~math
