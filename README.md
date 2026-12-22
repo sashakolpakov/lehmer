@@ -4,6 +4,29 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel test on the first word alone.** At $n=2^j$ choose an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$ minimizing the log count $`S_j`$ of subset sums on $1,x,\ldots,x^{n-1}$. For a fixed prime $k$ keep only the positions divisible by $k$ and write $`L_j(k)`$ for the fraction of $`S_j`$ lost. If uniform exponential growth fails, then
+
+~~~math
+    \sum_{2\le j\le T}L_j(k)\ll_k\ln^2(2+T),\qquad
+    \sum_{j\ge2} L_j(k)z^j\ll_k\ln^2\!\left(\frac{2}{1-z}\right)
+                      \quad(0\lt z<1).
+~~~
+
+[Beating either bound by an unbounded factor for one fixed prime would prove uniform growth](notes/2026-12-22/an-abel-series-for-deleting-residue-classes-in-the-original-word.md). Conversely uniform growth makes the partial sums linear for every sufficiently large fixed prime. Finding a lower bound that beats the logarithmic square remains open.
+
+There is a [smaller sufficient lower bound](notes/2026-12-22/an-abel-series-for-deleting-residue-classes-in-the-original-word.md#a-lower-target-after-weighting-by-the-observed-rate). Write $`s_j=S_j/2^j`$. Failure of uniform growth would imply
+
+~~~math
+             \sum_{2\le j\le T}\frac{L_j(k)}{j s_j^{1/3}}
+                      \ll_k 1+\ln\ln(3+T).
+~~~
+
+It would therefore suffice to prove $`L_j(k)\ge c s_j^{1/3}`$ for one fixed prime $k$ on a set of indices of positive upper logarithmic density. The same result gives [a single series whose divergence for some fixed prime is equivalent to uniform growth](notes/2026-12-22/an-abel-series-for-deleting-residue-classes-in-the-original-word.md#a-single-convergence-question).
+
+The proof uses [a descent excluding substitutions at a minimum](notes/2026-12-22/the-log-count-on-a-repeated-pattern-at-prime-periods.md#no-substitution-at-an-actual-minimum) and [degree preservation for a class of composite strides](notes/2026-12-22/the-last-whole-block-after-taking-powers-of-a-minimizer.md#which-powers-can-identify-two-roots). For longer words, [one sparse pattern repeated in every period](notes/2026-12-22/using-one-sparse-pattern-in-every-period.md) gives a test at the last whole block. At prime periods the [log count formula](notes/2026-12-22/the-log-count-on-a-repeated-pattern-at-prime-periods.md) measures the loss from coincident powered roots, including multiplicities.
+
+At the boundary of the two-count test below, a [sharp transition in information](notes/2026-12-22/the-critical-sample-size-after-the-last-whole-block.md) occurs at a sample of $`\log_2|Y_n|`$ positions in the first word. We also bound [multiplicities in linear combinations of blocks](notes/2026-12-22/linear-combinations-of-whole-blocks-at-the-abel-boundary.md) and [the deficit at small totients of the order](notes/2026-12-22/a-shorter-list-of-orders-at-the-last-whole-block.md#a-lower-bound-on-the-last-whole-block-deficit).
+
 **A finite Abel average and a test with two counts.** For $`n=\lceil\log_2p\rceil`$ and $x$ of order at least $n$ modulo $p$, write $`Y_m`$ for the set of binary sums of the first $m$ powers of $x$, beginning at one. Put $`J=\lfloor\ln p/\ln|Y_n|\rfloor`$. Uniform exponential growth is equivalent to finding a fixed $\epsilon>0$ such that, at all sufficiently large inputs,
 
 ~~~math
