@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How abruptly can the mean sample size change?** For an $n$-bit prime $p$ and $x$ of order at least $n$, take $`k=2\lfloor\log_2 n\rfloor`$, $W=Dk$, and let $`Y_A`$ count distinct subset sums of the powers indexed by $A$. Draw $T\subseteq[0,W)$ with probability proportional to
+
+~~~math
+         \frac{(s/D)^{|T|}}{\sum_{A\subseteq T}z^{|A|}Y_A},
+         \qquad A_z(s)=\frac{\mathbb E_s|T|}{sk}.
+~~~
+
+At $z=1$ the [open inequality](notes/2026-12-22/a-sharp-continuity-test-for-the-mean-size-of-a-random-set.md#a-rational-test-on-ordinary-counts) $`100 A_1(7)\le149 A_1(5)`$ is equivalent to uniform exponential growth. It suffices to prove it for arbitrarily large fixed integers $D$ and infinitely many bit lengths at each such $D$, at every eligible input with a binary collision among the first $\lfloor\sqrt{k/2}\rfloor$ powers. Failure forces the [mean overlap with a random translate](notes/2026-12-22/a-sharp-continuity-test-for-the-mean-size-of-a-random-set.md#the-overlap-measured-by-the-test) to go from zero to one in the limit on the same inputs.
+
+At $z=1/2$ we [prove](notes/2026-12-22/a-sharp-continuity-test-for-the-mean-size-of-a-random-set.md#a-range-with-a-proved-modulus) that for fixed $s>0$, $R>1$ the limiting upper bound on $`A_z(Rs)/A_z(s)`$ is $1+\sqrt{1-1/R}$, taking $n$ to infinity before $D$. At any one fixed $z>1/2$, continuity as $R$ decreases to one would imply uniform growth. The corresponding [variance integral](notes/2026-12-22/coefficients-and-variances-at-a-fixed-unit.md#a-jump-at-six) at $z=1$ would concentrate at a single point if the gap failed. For fixed outer size, the [three-point log-concavity inequality](notes/2026-12-22/three-positive-arguments-for-the-subset-count-polynomial.md#a-rational-test) holds on the exponential scale through $z=1/2$, with a sharp cubic obstruction just beyond it under failure.
+
+Two further results give [simultaneous matching of all signed changes on a single interval](notes/2026-12-22/the-projections-of-fibers-on-a-single-interval.md#at-the-first-crossing) at the crossing below and [a lower bound on binary sums from consecutive residue classes](notes/2026-12-22/consecutive-residue-classes-and-the-index-at-each-divisor.md#ordinary-binary-sums-in-a-prime-cycle) using the indices at each divisor.
+
 **Two tail counts at a fixed width.** For an $n$-bit prime $p$ and $x$ of order at least $n$, put $`m=\lfloor\log_2 n\rfloor`$, $k=2m$ and $\ell=\lfloor k/128\rfloor$. Take a uniform $k$-subset $T$ of the first $Dk$ positions for a fixed integer $D\ge2$. Average the number of distinct binary sums over all $m$-subsets of $T$, and let $`P_j`$ be the probability this average is at most $2^{m-j}$. The [open inequality](notes/2026-12-22/one-doubling-inequality-for-two-ordinary-tail-counts.md#the-finite-inequality) is
 
 ~~~math
