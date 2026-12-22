@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many products can fit in two blocks.** At width $n=2^j$ minimize the size of the set $B$ of ordinary subset sums over $n$-bit primes and multipliers $x$ of order at least $n$. Write $C=B+x^n B$, $`S=\ln |B|`$ and $`Q=2S-\ln |C|`$. If uniform growth fails, infinitely many widths have $Q\gg S/(j(\ln j)^2)$ and the following property at every minimizing pair. For independent uniform $a,b\in B$ and arbitrary translations $u,v$, the [largest probability over targets of size at most the two-block count](notes/2026-12-22/higher-moments-of-the-product-multiplicity-at-a-decrease.md) satisfies
+
+~~~math
+      \max_{|E|\le |C|}\Pr\big((a-u)(b-v)\in E\big)
+                                  =\exp(-Q+o(Q)).
+~~~
+
+Higher moments recover the full exponent. [For products from a single progression](notes/2026-12-22/higher-moments-of-the-product-multiplicity-at-a-decrease.md#approaching-the-full-loss-at-one-stride), if deleting to that progression costs at most $(1-\delta)Q$ in log count, then a product of any fixed $b>1/\delta$ independent nonzero readings hits any affine copy of the $b$-block set with probability exponentially small in $Q$. A lower bound contradicting this remains open.
+
+Three results constrain the same deletion losses. [A matrix of signs](notes/2026-12-22/many-integer-dilates-from-one-residue-class-loss.md) uses one progression to control simultaneous integer dilates. [A shorter prefix](notes/2026-12-22/the-cost-of-changing-minimizers-before-a-stride-loss.md) measures how much of the loss can be accounted for by changing minimizers. [A distribution on positive frequencies](notes/2026-12-22/the-prime-times-of-a-clipped-order-index.md) gives an estimate for the index of a powered order together with a contribution from close pairs of roots.
+
 **A single logarithm after capping the losses.** At $n=2^j$ choose an $n$-bit prime and a multiplier of order at least $n$ minimizing the log count $`S_j`$ of ordinary subset sums. Keep only positions divisible by an odd prime $q$ and let $`L_j(q)`$ be the fraction of $`S_j`$ lost. If uniform exponential growth fails, then for every fixed odd prime
 
 ~~~math
