@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel bound and its Tauberian converse.** Sample $k$ positions among the first $n$ powers. Within one class of subsets with equal sums, count each distinct symmetric difference once and discount it by the largest multiplicities on both parts. Let $`f_k`$ be the expected log of the largest weighted count over the classes, and put $`A(z)=(1-z)^2\sum_{k=0}^n f_k z^k`$. The [remaining inequality](notes/2026-12-22/abel-averaging-and-recovery-for-differences-in-one-class.md#a-finite-inequality) asks for $A(e^{-1/h})\le(\ln2)/2-\epsilon$ for some fixed $\epsilon,c>0$, all eligible inputs of sufficiently large bit length $n$, and integers $1\le h\le cn$.
+
+Failure of uniform growth would force a sequence with $L\to\infty$, $L=o(n)$ and
+
+~~~math
+                   A(e^{-t/L})\longrightarrow
+                              2\ln2\,(e^{-t}-e^{-2t}).
+~~~
+
+The maximum of this limit is $(\ln2)/2$. The [Tauberian converse](notes/2026-12-22/abel-averaging-and-recovery-for-differences-in-one-class.md#the-tauberian-direction) recovers the individual coefficients at every scaled size from just the positive integer values of $t$. The strict upper bound remains open.
+
+**How many different sets can give a signed sum of zero?** Let $`Y_m`$ consist of binary sums on the first $m$ powers of $x$ at an $n$-bit prime $p$, with $x$ of order at least $n$. Put $`S=\ln|Y_n|`$ and $J=\lfloor\ln(p)/S\rfloor$. Failure of uniform growth would give inputs with $`\ln|Y_{Jn}|-S\sim\ln p`$. At every such sequence, choose a uniform sample of $k$ of the first $n$ positions.
+
+The [Tauberian coefficient formula](notes/2026-12-22/counting-distinct-disagreement-sets-inside-one-random-sample.md#a-coefficient-formula) counts subsets of the sample admitting at least one zero signing. At $k\sim 2S/\ln2$ there are $2^{k-o(k)}$ different such sets with high probability. This remains true [inside one largest class of equal sums](notes/2026-12-22/counting-distinct-disagreement-sets-inside-one-random-sample.md#a-test-that-keeps-only-small-multiplicities), counting symmetric differences and keeping only sets on which every sum has at most $2^{\eta k}$ representations, with the same restriction on the complement, for any fixed $\eta>0$. An exponential saving on this restricted count, on average at all sufficiently small sampling fractions, would suffice for uniform growth. It remains open.
+
+The [sum of the differing positions](notes/2026-12-22/every-local-classifier-in-a-nearly-largest-binary-fiber.md#disagreement-sets-and-their-sums) reaches full collision entropy earlier, at $k\sim 3S/(2\ln2)$. The proof uses the ranks of the sixteen possible bit patterns of four subsets.
+
+There are also two estimates for [enlarging the digits using one stride](notes/2026-12-22/the-whole-digit-alphabet-from-one-stride-loss.md) including one [without an additive error](notes/2026-12-22/the-entire-digit-alphabet-without-an-additive-error.md), a [pointwise bound for products of common differences](notes/2026-12-22/translated-products-of-common-differences-at-the-full-width.md) and a [lower bound for the probability that a product lands in a translate of the two-block sumset](notes/2026-12-22/a-lower-bound-for-products-in-a-translate-of-two-ordinary-blocks.md).
+
 **How many products can fit in two blocks.** At width $n=2^j$ minimize the size of the set $B$ of ordinary subset sums over $n$-bit primes and multipliers $x$ of order at least $n$. Write $C=B+x^n B$, $`S=\ln |B|`$ and $`Q=2S-\ln |C|`$. If uniform growth fails, infinitely many widths have $Q\gg S/(j(\ln j)^2)$ and the following property at every minimizing pair. For independent uniform $a,b\in B$ and arbitrary translations $u,v$, the [largest probability over targets of size at most the two-block count](notes/2026-12-22/higher-moments-of-the-product-multiplicity-at-a-decrease.md) satisfies
 
 ~~~math
