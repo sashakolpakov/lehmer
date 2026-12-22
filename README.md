@@ -4,6 +4,14 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One sum of two dilates.** An [equivalent test](notes/2026-12-22/a-single-sum-of-two-dilates-at-the-bit-length-of-the-count.md#one-fixed-shift-rule) uses a prime $p$ of bit length $N$ and a multiplier $x$ of order at least $N$. Let $W$ consist of the ordinary subset sums of the first $\lfloor\sqrt N\rfloor$ powers starting at one. Put $`M=|W|`$ and $`m=\lceil\log_2 M\rceil`$. The remaining problem is to prove, for some absolute $\epsilon>0$ at all sufficiently large primes,
+
+~~~math
+                       |W+x^m W|\ge M^{1+\epsilon}.
+~~~
+
+This is equivalent to uniform positive exponential growth at the full bit length. The forward implication follows by [appending shifted copies](notes/2026-12-22/a-single-sum-of-two-dilates-at-the-bit-length-of-the-count.md#appending-one-shifted-copy-at-a-time). For the reverse implication even a density-one set of primes with $`\sqrt p<\mathrm{ord}_p(x)\le(p-1)/2`$ suffices. On reductions of a fixed unit of sufficiently small log measure $h$, the exponent above one tends to $h/\ln2$. The uniform gain remains open.
+
 **Long geometric progressions and small additive growth.** A [sufficient finite-field estimate](notes/2026-12-22/long-geometric-progressions-inside-a-set-with-small-additive-growth.md#a-sufficient-statement-using-two-set-operations) is now open in the following form. Take a symmetric set $A$ containing zero in a prime field, write $`M=|A|`$, and count starts of geometric progressions in $A$. It suffices to find absolute $C>0$, $`0<\epsilon<1`$ and $`M_0`$ such that
 
 ~~~math
