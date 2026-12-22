@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**From an Abel limit to the ordinary binary count.** Let $P$ be the minimal polynomial of a nontorsion algebraic unit of degree $d$ and log measure $H\to0$. Put $Z=(9/(4H))^{1/3}$, $L=\ln Z$, $X=dZL$ and $\gamma=4^{-1/3}$. Suppose the [normalized Abel sum of the squared folded moments](notes/2026-12-22/the-binary-count-between-the-first-and-second-powers-of-the-angular-scale.md#closing-the-interval-above-one) tends to its lower bound $\ln2$. At a complex root or any root modulo a prime of at least $N$ bits, let $W_N$ be the log number of subset sums of the first $N$ powers, or the negative log probability of agreement of two independent fair sums. Then
+
+~~~math
+     W_N=NH+\left(\frac{\gamma\lambda}{2}+o(1)\right)X,
+            \qquad \frac{\ln(N/d)}{L}\to\lambda,\qquad 1<\lambda\le4 .
+~~~
+
+The [proof for the new range between one and two](notes/2026-12-22/the-binary-count-between-the-first-and-second-powers-of-the-angular-scale.md#congruences-along-one-sequence-of-powers) uses the congruence of the polynomials obtained by raising roots to successive powers of three. The [proof at the boundary](notes/2026-12-22/the-count-when-the-width-exponent-tends-to-one.md#a-shrinking-interval) gives the same coefficient at $\lambda=1$ if $R=\ln(N/(dZ))=o(L)$ and $R\ge L^{1-\kappa}$ for an absolute $\kappa>0$. Both results are conditional. They leave open the width $N\asymp X$ and the uniform positive rate.
+
+Separately, [sorting all powered layers together](notes/2026-12-22/one-sorted-list-for-all-the-prime-powers-of-a-collision-polynomial.md#a-smaller-degree-cutoff) bounds the degree of the polynomial common to the first slope relations using only units in the field of the marked root. The [short angular test](notes/2026-12-22/a-short-angular-cutoff-when-the-collision-polynomial-is-known.md#one-sum-below-the-degree) compares a factor with a collision polynomial at every prime using moments below $d/L$. For a degree record there is also a [count for roots of a given multiplier](notes/2026-12-22/the-ordinary-binary-count-at-roots-of-a-degree-record.md#a-lower-bound-at-the-full-prime-width) under explicit determinant and prime size conditions.
+
 **How far does one Abel sum control ordinary subsets?** Take a nontorsion algebraic unit of degree $d$ with minimal polynomial $P$ and log measure $H\to0$. Write $Z=(9/(4H))^{1/3}$, $L=\ln Z$, $n=\lceil dZ^4L^2\rceil$ and $M=dZ\sqrt L$. The log volume of the first $n$ coefficient shifts minus $nH$ is $J_P(n)$.
 
 At an $N$-bit prime take any root $x$ of $P$ and any $k$ positions among $1,x,\ldots,x^{N-1}$. Assume $J_P(n)=O(dZL)$ and $dH+\sqrt d=o(N)$. Then [outside a single exceptional set of primes](notes/2026-12-22/one-exceptional-set-for-every-mask-at-the-original-prime-width.md#a-positive-result-in-prime-cycles) of relative size tending to zero, the number of distinct subset sums is
