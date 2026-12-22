@@ -4,6 +4,48 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian test at one angle.** For each $n$-bit prime and multiplier of order at least $n$, require a binary collision on a short prefix. Count the number of complete blocks of $n$ positions before the nullity of the binary relations first drops from its prefix value, and maximize over the qualifying inputs. Call that number $b_n$, with a floor of 300. With the prefix lengths in [the integer threshold theorem](notes/2026-12-21/the-integer-part-of-the-last-constant-nullity-length.md#the-finite-statistic), the jumps of $b_n$ eventually occur only at widely separated prescribed indices. For the choices in [the radial test](notes/2026-12-21/the-integer-part-of-the-last-constant-nullity-length.md#radial-samples-and-integer-jumps), a finite radial limit of
+
+~~~math
+                    (1-z)\sum_{n\ge1}(b_n-300)z^n
+~~~
+
+at even one point on the unit circle implies uniform exponential growth. Conversely, growth makes this function a polynomial. Establishing the limit remains open.
+
+**Counting zeros on annuli.** At the prescribed indices $N_s=2^{2^s}$, mark the strict increases of $b_n$. Form $F_X(z)=1+\sum z^{N_s}$ over the marks up to $X$. Let $J(X)$ count those marks. For every arc $I$ of normalized length $\sigma$, the [weighted zero count](notes/2026-12-21/counting-zeros-on-the-annuli-of-the-nullity-jumps.md#the-accumulated-mass-with-bounded-error) satisfies
+
+~~~math
+       \sum_{\substack{F_X(z)=0,\ |z|<1\\ z/|z|\in I}} (1-|z|)
+                  =\frac{\sigma}{2}\ln(1+J(X))+O(1).
+~~~
+
+The error is uniform in the arc and cutoff. A bounded sum on one arc of positive length along any unbounded sequence of cutoffs would suffice for uniform growth. There is also a [count on each annulus](notes/2026-12-21/counting-zeros-on-the-annuli-of-the-nullity-jumps.md#the-count-at-each-marked-index) if there are infinitely many marks.
+
+**A sharp exponent for complete periods.** For every $n$-bit prime $p$ and every $x$ of order $r\ge n$, a [fixed number of periods](notes/2026-12-21/how-many-residues-are-covered-in-a-fixed-number-of-periods.md#a-lower-bound-at-every-order) gives at least $p^{e^{-\gamma}/(2\ln 2)}$ distinct binary sums, with Euler's constant $\gamma$. This exponent is optimal. The number of positions used is a fixed multiple of $r$, which can be much larger than $n$.
+
+**Expansion under a single permutation.** Take an $n$-bit prime $p$, put $k=\lfloor n^{1/4}\rfloor$ and divide the residues in order into intervals of length $\lfloor p^{1/k}\rfloor$, merging any shorter final interval into the previous one. Select any nonempty union $A$ of these intervals with $`|A|\le p^{1/3}`$. For every $x$ of order at least $n$, how many elements leave $A$ under multiplication by $x$? The [interval bound](notes/2026-12-21/how-many-residues-leave-a-union-of-intervals-under-one-multiplication.md#the-finite-problem) is
+
+~~~math
+         |xA\setminus A|\gg \frac{|A|}{\ln p}
+                      \left(\frac{\ln\ln k}{\ln k}\right)^3 .
+~~~
+
+Removing the last factor is equivalent to uniform exponential growth. The same conclusion holds if $k$ tends to infinity arbitrarily slowly, with $k\le n^{1/4}$. In the small expansion range, two interval sizes [give the degree by rounding](notes/2026-12-21/how-many-residues-leave-a-union-of-intervals-under-one-multiplication.md#quantitative-result-and-two-interval-sizes).
+
+At each prime the [lost fraction](notes/2026-12-21/how-many-residues-leave-a-union-of-intervals-under-one-multiplication.md#the-pointwise-estimate-without-a-cutoff) is at least $(3\ln 2-o(1))/\ln p$ except possibly at roots of unit polynomials of degree below $k/3$ and measure strictly between one and two. There are at most $\exp(O(k^2))$ possible exceptional multipliers. For all but $O(n^3 p^{1/3})$ multipliers the [smallest lost fraction](notes/2026-12-21/how-many-residues-leave-a-union-of-intervals-under-one-multiplication.md#a-different-scale-for-most-multipliers) is asymptotic to $3/k$.
+
+The [same growth criterion for shorter intervals](notes/2026-12-21/how-many-residues-are-covered-in-a-fixed-number-of-periods.md#multiplication-on-unions-of-short-intervals) works with any prescribed length $q(n)\to\infty$ satisfying $\ln q=o(n)$. Existence of a single fixed length $q\ge2$ with the required bound is also equivalent to uniform growth.
+
+**The graph of two affine permutations.** On the same residues use $z\mapsto xz$ and $z\mapsto xz+1$ together with their inverses. Let $\lambda$ denote the spectral gap and $\rho$ the [logarithmic Sobolev constant](notes/2026-12-21/the-logarithmic-sobolev-constant-of-two-affine-permutations.md#energy-and-the-first-reversal-failure). If the first $\lceil\ln n\rceil$ powers have at most $e^{\lceil\ln n\rceil/1000}$ binary sums, and $J$ is the first length at which a collision breaks under reversal, then
+
+~~~math
+             \lambda\sim\frac4{27}(\ln p)\rho\sim\frac{\pi^2}{2J^2}.
+~~~
+
+Without a prefix restriction, the minimum of $(\ln p)^3\rho$ at bit length $n$ tends to $27\pi^2 h^2/8$, where $h$ is the infimum of positive log Mahler measures of algebraic units. Its positivity is open.
+
+**The first reversal.** Under the same prefix restriction as for the graph formula, the [norm of a first witness](notes/2026-12-21/the-cofactor-at-the-first-reversal-failure.md#the-integer-left-after-dividing-by-the-prime) divided by $p$ has a bound depending only on the degree. Within $\lceil(\ln n)^3\rceil$ more positions one nonzero reversed difference can be realized on [disjoint sets](notes/2026-12-21/many-disjoint-collisions-with-one-reversed-difference.md#common-values-on-disjoint-sets-of-positions) numbering $\asymp J/n$, with at most $300n$ sites each. The span of those sites remains the issue.
+
 **One collision separated by reversal.** Take an $n$-bit prime $p$ and an $x$ of order at least $n$. Suppose the first $v=\lceil\ln n\rceil$ powers have at most $e^{v/1000}$ distinct subset sums. The [reversal problem](notes/2026-12-21/the-first-drop-of-binary-rank-in-one-prime-cycle.md#one-pair-of-binary-words-separated-by-reversal) asks for a fixed integer $C$ such that, for every such input at all sufficiently large $n$, some two subsets of the first $Cn$ positions give the same sum at $x$ and different sums at $x^{-1}$. This is equivalent to uniform exponential growth. The first such pair appears exactly when the nullity below first decreases after length $n$.
 
 **The first drop in a binary nullity.** For an $n$-bit prime $p$ and an $x$ of order at least $n$, let $`R_m`$ be the nullity over the prime field of all signed relations among the first $m$ powers, with coefficients in $`\{-1,0,1\}`$. Put $u=\lceil\ln n\rceil$. Uniform exponential growth is equivalent to [one strict inequality between two nullities](notes/2026-12-21/the-first-drop-of-binary-rank-in-one-prime-cycle.md#two-ranks-to-compare). For some fixed positive integer $C$, at arbitrarily large $n$ every such input must satisfy
