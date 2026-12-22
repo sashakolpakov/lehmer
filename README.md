@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many deletions make all subset sums distinct?** At an $n$-bit prime take $1,x,\ldots,x^{n-1}$ with multiplier order above $p^{1/3}$. Write $\Sigma$ for all binary subset sums, $`s=(\log_2|\Sigma|)/n`$ and $m=\lfloor\ln(1/s)\rfloor$. Choose a uniform set $I$ of $b=\lfloor n e^{-m}/m^6\rfloor$ positions. Let $L(I)$ be the fewest positions to delete from $I$ so that all remaining subset sums are distinct.
+
+We prove that the [following lower bound](notes/2026-12-22/the-fraction-of-a-random-set-lost-to-subset-collisions.md#a-finite-test-with-ordinary-subset-sums) would imply uniform exponential growth if it held on arbitrarily large integer bands $m$, at every sufficiently large width in each band.
+
+~~~math
+                         \mathbb E L(I)\ge b e^{-m^2}.
+~~~
+
+The inequality is open. Under failure of growth, **every sufficiently large fixed band** admits arbitrarily large inputs with $\mathbb E L(I)\le C b e^{-c m^3}$. The sample size is linear in the width in each band. We also obtain a [uniform expansion to every fixed order](notes/2026-12-22/the-fraction-of-a-random-set-lost-to-subset-collisions.md#a-uniform-expansion-through-every-fixed-order) for both the deletion count and the loss in the number of bits of subset sums at algebraic units. The [two-sided contour estimate](notes/2026-12-22/a-two-sided-contour-bound-for-integer-relations.md#summing-in-both-directions) is uniform in degree and allows conjugates on the unit circle.
+
+**Exact exponent of the Abel polynomial.** For a fixed nontorsion algebraic unit with positive log measure at most $1/10$, minimize the size $k$ of the larger side of a nontrivial equality of sums of powers, allowing repetition. With $`X_j`$ the expected number changed upon resampling at fixed length and sum, and $`P_n(z)=\sum_{j=0}^n(1+X_j)z^j`$, we prove
+
+~~~math
+             X_j\asymp n(j/n)^k,\qquad
+             P_n\big(\exp(-(\ln n)^2/n)\big)
+                           \asymp n^2/(\ln n)^{2(k+1)}.
+~~~
+
+The first estimate holds for $1\le j\le n$ with $n(j/n)^k\ge1$ at sufficiently large widths. [Swapping two translates](notes/2026-12-22/the-exact-sparse-exponent-is-the-larger-side.md#swapping-two-translates-preserves-the-length) proves the lower bound even for unequal sides. [The upper bound and Abel exponent](notes/2026-12-22/the-exact-sparse-exponent-is-the-larger-side.md#the-abel-exponent) transfer to sufficiently long prime reductions. The outstanding issue is uniformity of $k$ across a band.
+
+There is also a [single-length test on the full list](notes/2026-12-22/a-fixed-band-test-at-linear-word-lengths.md#a-single-length-per-band). A lower bound of $n\exp(-m^2)$ on $`X_{\lfloor n e^{-3m}\rfloor}`$ in the same range of bands would suffice. A separate sufficient lower bound on $`P_n(\exp(-e^{3m}/n))`$ is $n^2\exp(-m^2)$.
+
 **A doubling question at a fixed support rate.** At an $n$-bit prime take the full list $1,x,\ldots,x^{n-1}$ with multiplier order at least $n$. Write $\Sigma$ for its set of binary subset sums, $`s=(\log_2|\Sigma|)/n`$, $A=\ln(1/s)$ and $m=\lfloor A\rfloor$. Draw a uniform word of length $j$ from the list with replacement. Resample independently given its sum, keeping the length. Let $`X_j`$ be the expected number of original occurrences left after cancelling common indices with multiplicity.
 
 We prove a [dichotomy on each fixed band](notes/2026-12-22/a-two-position-chain-interpolates-coordinate-capture.md#unbounded-doubling-inside-each-fixed-band). If uniform exponential growth fails, then for **every sufficiently large fixed integer** $m$ the ratio below is unbounded at arbitrarily large widths in that band. Thus it would suffice to prove
