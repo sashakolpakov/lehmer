@@ -4,6 +4,32 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Which part of the spectrum contributes to the Abel average?** Put $n=2^j$. Minimize the number of distinct subset sums of the first $n$ powers of $x$ over all $n$-bit primes $p$ and all $x$ of order at least $n$. Write $`s_j`$ for the natural log of the minimum divided by $n$, and $`K_j=\ln(1/s_j)s_j^{-5/6}`$. Choose any minimizing pair, draw a uniform subset, write $X$ for its vector of signs and $Y$ for its sum. Set
+
+~~~math
+ P=\mathbb E[\mathbb E(X\mid Y)\mathbb E(X\mid Y)^{\mathsf T}],
+ \qquad r=\dim\ker(I-P),\qquad
+ b_j=\min\{1,K_j^2\mathop{\mathrm{tr}}(P)/n\}.
+~~~
+
+Here $r$ counts independent real linear combinations of the bits determined by $Y$. If uniform exponential growth fails, the [spectral estimate](notes/2026-12-21/comparing-one-bit-predictions-at-two-densities.md#counting-the-small-eigenvalues-as-well) gives
+
+~~~math
+  \frac{K_j^2}{n}\sum_{\lambda(P)<1}\lambda(P)^{2/3}\longrightarrow0
+~~~
+
+outside a set of indices of density zero. Thus replacing the trace in $`b_j`$ by $r$ or by $`\mathop{\mathrm{tr}}(P^{2/3})`$ changes $`(1-z)\sum_{j\ge2} b_j z^j`$ by $o(1)$ as $z\uparrow1$. The [thinning theorem](notes/2026-12-21/thinning-the-binary-word-measures-its-linear-rank.md#a-test-on-the-original-minimizing-pairs) also recovers $r$ to this accuracy by comparing two entropies.
+
+**The Tauberian converse.** Let $`h_D`$ be the least positive log Mahler measure of an algebraic unit of degree at most $D$ and $f(J)=(\ln J/J)^3$. Under the same failure hypothesis the Abel average has [positive limsup exactly when](notes/2026-12-21/when-one-bit-predictions-detect-frequent-degree-records.md#equivalence-at-the-critical-size) some fixed $c,C>0$ give arbitrarily large $J$ with at least $cJ$ indices $l\in[cJ,J]$ satisfying
+
+~~~math
+ h_{2^{l+1}}\le C f(J),\qquad h_{2^l}-h_{2^{l+1}}\ge c f(J)/J.
+~~~
+
+Positive liminf corresponds to every sufficiently large $J$. The [independence theorem](notes/2026-12-21/mixed-radicals-of-distinct-small-degree-records.md) restricts multiplicative relations between distinct strict records in this range. Whether such drops occur frequently is open.
+
+**The same random positions at every later width.** Under failure, outside a set of $j$ of density zero, retain each position independently with probability $`s_j/\ln 2`$. At each width $m\ge n$ take a uniform subset of the retained positions below $m$. Read its sum at $x$ for $t=1$ or jointly at $x,x^{-1}$ for $t=2$. With probability tending to one over the retained positions, [the log support, Shannon entropy and negative log largest mass](notes/2026-12-21/one-random-set-of-powers-for-all-ideal-quotients.md#at-a-single-prime) are all $`(1+o(1))\min(ms_j,t\ln p)`$ simultaneously at every such width for both readings. The [order bound](notes/2026-12-21/a-totient-obstruction-at-minimizing-multipliers.md#the-bound-and-the-two-lengths) forces $`s_j\varphi(\mathop{\mathrm{ord}}_p x)\ge(2-o(1))\ln p`$. For the original unthinned sum [the prescribed pattern estimate](notes/2026-12-21/prescribing-more-than-the-reciprocal-rate-of-many-bits.md#the-finite-conclusions) allows a growing multiple of $`1/s_j`$ middle positions to be prescribed in advance. These conclusions still allow $`s_j\to0`$.
+
 **How much the count can fall across a box of shifts.** Fix a prime $p$ of bit length at least $n$ and a multiplier $x$ of order at least $n$. Let $`C_m(y)`$ count subsets of its first $m$ powers with sum $y$. Put $`S_m=\ln|\{y:C_m(y)>0\}|`$, $`s=S_n/n`$, and let $Y$ be the sum of a uniform subset of the first $n$ powers. Choose any set $D$ of $k$ sites in the middle half of the word before sampling. For small $s$, every $L\ge1$ and every fixed $`0<\lambda<(\ln2)/2`$, the [simultaneous estimate](notes/2026-12-21/the-multiplicities-on-an-entire-box-of-middle-powers.md#a-bound-using-only-the-given-multiplier) gives
 
 ```math
