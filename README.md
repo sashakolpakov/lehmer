@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A lower bound for every multiplier of the ordinary sums.** At an $m$-bit prime take $z$ of order at least $m$. Write $B$ for the subset sums of its first $m$ powers starting at one, $`s=\ln|B|/m`$ and $`t=\min_{y\ne0}\ln(|B+yB|/|B|)`$. When $s\le10^{-5}$ and $t\le c(\ln m/\ln\ln m)^2$, the row lifts to a common algebraic unit of degree $d\ll t$. If $d\to\infty$ with boundedly many conjugates off the unit circle, the [bound for all dilates](notes/2026-12-23/every-dilate-pays-the-neutral-volume-loss.md#ordinary-sums-at-the-full-bit-length) gives
+
+~~~math
+        \min_{y\ne0}\frac{|B+yB|}{2^d|B|}
+             \ge \exp\left((3/(2\pi)-o(1))d s^2\right).
+~~~
+
+The exponent tends to infinity in this range. The proof uses a [volume estimate for the projections on the unit circle](notes/2026-12-23/the-volume-lost-at-the-neutral-boundary-of-binary-sums.md) and [uniform coverage of additive quotients](notes/2026-12-23/a-uniform-neutral-gain-on-two-adjacent-binary-rows.md#uniform-coverage-of-additive-quotients). The [two-row version](notes/2026-12-23/a-uniform-neutral-gain-on-two-adjacent-binary-rows.md#a-finite-inequality) retains the full index of the second row modulo the first. These results allow the degree to stay bounded at a fixed stride.
+
+Further estimates give [equidistribution of distinct readings in growing quotients](notes/2026-12-23/residue-saturation-of-every-long-binary-row.md#the-additive-quotients) for a fixed unit, [exponential growth of subset sums of dilates](notes/2026-12-23/exponential-subset-growth-across-classes-of-small-dilates.md#a-bound-in-the-prime-cycle) under a bound on their number of classes modulo roots of unity, and a [strict gain in the Abel estimate](notes/2026-12-23/separated-neutral-roots-and-the-observed-binary-excess.md#the-gain-at-a-given-observation) when the degree times the sum of squared log radii is bounded.
+
 **A zero count for ordinary subset sums.** For each $2\le Q\le L$ take $m=L^3$. In the two-row problem below let $`b_Q`$ be the largest ratio $`|B|/|B+xB|`$ for $`m/200\le S<m/100`$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$, using zero for an empty maximum. Write $`N_L`$ for the number of zeros of $`1+\sum_{Q=2}^L b_Q z^{Q-1}`$ in $`|z|<2^L`$, with multiplicity. The [finite and Abel limits](notes/2026-12-23/counting-zeros-of-a-polynomial-of-two-row-ratios.md#a-zero-count-with-an-integer-limit) give
 
 ~~~math
