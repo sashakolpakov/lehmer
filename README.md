@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two products of overlaps in one prime cycle.** At a minimizing input of length $n$ write $`A_v`$ for the binary subset sums of the first $v$ powers of $x$. Define $D(a,b)$ as the nonzero elements in $`x^{-a}(A_a-A_a)\cap(A_b-A_b)`$. For $h\mid n$, compare two products in the multiplicative group,
+
+~~~math
+      U=\prod_{t=1}^{n/h}D(n,n+th),\qquad
+      V=\prod_{t=1}^{n/h}D(n+h,n+(t-1)h).
+~~~
+
+Moving the cut $h$ places to the right swaps the first pair of lengths and makes the later pairs more balanced. At the [specified lengths and primes](notes/2026-12-23/two-products-of-adjacent-block-overlaps-and-the-abel-sum.md#a-fixed-percentage-that-would-suffice), **$`|V|\ge|U|\cdot |D(n,n)|^{0.28}`$ would suffice for uniform exponential growth**. The gain is open. The [log ratio corrected by the equal-block overlap](notes/2026-12-23/two-products-of-adjacent-block-overlaps-and-the-abel-sum.md#recovering-the-log-drop-with-coefficient-one) recovers the Abel sum with absolutely summable error. There are [two-sided bounds for other cuts](notes/2026-12-23/two-products-of-adjacent-block-overlaps-and-the-abel-sum.md#moving-the-initial-boundary) under failure and [multiplicity estimates for every nonzero product](notes/2026-12-23/products-in-the-overlap-of-two-binary-blocks.md#all-nonzero-factors-without-choosing-a-subset) of the equal-length overlaps.
+
+**Sparse binary subsets.** With $`s=\ln|A_n|/n`$ sufficiently small, [one subset](notes/2026-12-23/keeping-the-ordinary-count-on-a-sparse-binary-subset.md#a-weighted-choice-closer-to-the-square-root) of $O(ns^{0.49})$ positions preserves the log count up to a power saving relative to the loss from joining two blocks. The exponent 0.49 can be any fixed positive number below one half. Translates of this subset suffice for the [same product test](notes/2026-12-23/two-products-of-adjacent-block-overlaps-and-the-abel-sum.md#a-version-using-only-sparse-binary-blocks). A [joint estimate with independent signs](notes/2026-12-23/one-binary-word-at-several-minima-with-independent-signs.md#amplification-of-the-two-block-loss) measures the effect of using the same bits at several minima.
+
+**A power saving near saturation.** At an $N$-bit prime with order at least $3N$, put $q=m/N$ and let $`h_d`$ be the least positive log measure of a unit through degree $d$. For all sufficiently large $q$ and all integers $j\ge1$, the [support bound at every prime](notes/2026-12-23/a-power-saving-at-saturation-for-every-prime-and-every-alphabet.md#counts-at-one-multiplier) gives
+
+~~~math
+ \ln|jA_m|\ge\min\left\{(1-Cq^{-1/20})\ln p,
+       \ \min_{2\le d\le N}\big(mh_d+d\ln j+c d q^{1/3}\ln q\big)\right\}.
+~~~
+
+At the original width, [one unit works for every alphabet below the cutoff](notes/2026-12-23/one-last-increment-through-the-entropy-threshold.md#one-unit-through-the-power-saving-cutoff), with a degree penalty determined by the last Shannon entropy increment. The [fiber bound by weighted projection](notes/2026-12-23/the-loss-in-each-residue-before-saturation.md#a-summable-bound-over-lengths-and-alphabets) controls the total loss over both alphabet sizes and lengths.
+
 **The smallest binary count at long widths.** Write $`S_m`$ for the log number of distinct sums of subsets of the first $m$ powers, starting with one. Take minima over $N$-bit primes $p$ and multipliers of order at least $N$. Put $`s_N=\min S_N/N`$ and $q=m/N$. For $N,q\to\infty$, [one original count determines the long-width minimum](notes/2026-12-23/the-minimum-at-every-long-width-from-one-binary-count.md#two-order-ranges-and-one-formula),
 
 ~~~math
