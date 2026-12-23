@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A ratio of two differences.** For an $n$-bit prime $p$ and $x$ of order at least $n$, let $A$ be the subset sums of the first $n$ powers starting at one. Put $`S=\ln|A|`$ and $`k=\log_2(|A+A|/|A|)`$. Let $`D_m`$ consist of all differences of subset sums on $1,x^2,\ldots,x^{2m-2}$, and let $`U_m`$ be the ratios of two members of $`D_m`$ with nonzero denominator. For $S\le10^{-7}n$ and $\sqrt n/2\le k\le2\sqrt n$, the [remaining finite question](notes/2026-12-23/from-a-ratio-of-differences-to-an-entire-digit-alphabet-at-the-square.md#a-finite-implication) is
+
+~~~math
+           n\in U_{\lceil C\sqrt n\ln n\rceil}.
+~~~
+
+An absolute $C$ working at arbitrarily large $n$ for all such inputs is equivalent to uniform exponential growth. The proof gives [an entire interval of ratios](notes/2026-12-23/from-a-ratio-of-differences-to-an-entire-digit-alphabet-at-the-square.md#an-interval-of-integer-ratios-without-a-field-condition) from one through $n$ at the longer length $C\sqrt n(\ln n)^4/(\ln\ln n)^3$ after rounding up. If $`x\in U_n`$, at that length an [exact affine embedding](notes/2026-12-23/from-a-ratio-of-differences-to-an-entire-digit-alphabet-at-the-square.md#what-the-first-ratio-detects) works for the whole alphabet from $-n$ to $n$. The [finite Abel average](notes/2026-12-23/from-a-ratio-of-differences-to-an-entire-digit-alphabet-at-the-square.md#the-finite-abel-average) has an explicit error bound. Its uniform positive lower bound remains open.
+
+The [simultaneous construction](notes/2026-12-23/exact-affine-embeddings-into-every-stride-with-fixed-extra-length.md#independent-targets-at-several-powers) realizes independent integer inputs at several powers by one binary word on a prescribed residue class, with extra length independent of the input length. A [separate identity for integer dilates](notes/2026-12-23/the-largest-fiber-of-two-integer-dilates-in-the-prime-cycle.md#an-identity-between-the-largest-and-average-fibers) relates the largest number of pairs giving the same sum to the average over the nonempty sums.
+
 **The square of the original count.** At an $n$-bit prime take $x$ of order at least $n$. Let $A$ be the subset sums of the first $n$ powers of $x$ starting at one. Write $`S=\ln|A|`$ and $`k=\log_2(|A+A|/|A|)`$. For a positive integer list $a$ with gcd one, set $`R=\sum_i a_i`$ and $`A(a)=\{\sum_i a_i y_i:y_i\in A\}`$. A [single deficit test](notes/2026-12-23/a-single-missing-value-for-any-primitive-list-of-weights.md#a-question-at-the-original-bit-length) is equivalent to uniform growth. For some fixed $c>0$ and arbitrarily large $n$, at every input with $\sqrt n/2\le k\le2\sqrt n$, find any list satisfying
 
 ~~~math
