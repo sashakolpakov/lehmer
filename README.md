@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two finite probabilities at the collision transition.** For an $n$-bit prime and $x$ of order greater than $p^{1/3}$ use $q$ rows $a+q[0,L)$, $`0\le a<q`$, with $n/2\le qL\le n$. Let $C$ be the probability that two independent fair binary words on all $qL$ powers give the same sum. Set
+
+~~~math
+        v_*=\ln(C^{-1/q}-1),\qquad v_\pm=v_*\pm\frac{8}{L\ln L}.
+~~~
+
+Select rows independently with probability $1/(1+e^{-v})$. Let $m(v)$ be the mean fraction selected after conditioning two independent binary words on these rows to have equal sums. By the [high moment estimate and test (7)](notes/2026-12-22/high-moments-of-rows-at-the-binary-collision-transition.md#two-evaluations-determined-by-the-full-count), uniform growth is equivalent to proving the following for all sufficiently large $L$,
+
+~~~math
+             |v_*|\le1/L\quad\Longrightarrow\quad
+                         m(v_+)-m(v_-)\le1/4 .
+~~~
+
+The inequality remains open. Failure would force a conditional variance of the row count above $0.03qL\ln L$ somewhere in $`|v|\le2/L`$ at every large bit length. It would also force [local phase statistics](notes/2026-12-22/local-orbits-at-the-row-collision-transition.md#the-two-types-of-rows) and a [specific density of zeros](notes/2026-12-22/angular-density-at-the-scale-of-one-row-length.md#zeros-close-to-the-positive-real-axis) down to every radius $r$ with $r\to0$ and $rL\ln L\to\infty$ about the positive transition point. The [intersection bounds](notes/2026-12-22/higher-intersections-at-many-strides.md#the-experiment) describe how much the supports on many different progressions can overlap after translation.
+
+**Integer traces constrain the angles.** For log Mahler measure $H\to0$, the [mean square discrepancy estimate](notes/2026-12-22/integer-traces-and-displacement-of-the-angles.md#two-mean-square-bounds) gives a lower bound of order $H^{-1/2}/(\ln\ln(1/H))^3$ for both the root mean square discrepancy of the angles in counts and the standard deviation of the log modulus of the minimal polynomial on the unit circle. The logarithmic loss disappears if any conjugate carries a fixed positive fraction of the expansion. This includes Salem numbers.
+
 **A circle of zeros from binary collisions.** At an $n$-bit prime take $x$ of order at least $n$. Form $q$ rows of positions $a+q[0,L)$ with $`0\le a<q`$ and $qL\le n$. For a set $A$ of rows let $c(A)$ be the probability that two independent fair binary words on those rows give the same sum of powers. Put $`Z(z)=\sum_A c(A)z^{|A|}`$. If uniform growth fails, then for **any** fixed $R>1$, at every sufficiently large bit length there are inputs with $q,L\to\infty$ and $qL\sim n$ for which [the zeros become uniformly distributed around the circle](notes/2026-12-22/the-circle-of-zeros-of-the-row-collision-polynomial.md#a-finite-experiment) $`|z+1|=R`$, and
 
 ~~~math
