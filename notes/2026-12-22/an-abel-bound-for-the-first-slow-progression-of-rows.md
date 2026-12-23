@@ -38,7 +38,7 @@ $`L_*(t)=(\ln(3+t)/\ln\ln(3+t))^3`$ for $t\ge1$.
 
 | Experiment | Cumulative count | Abel bound |
 | --- | --- | --- |
-| Progressions | $`N(t)\ll t L_*(t)\ln(3+t)`$ | $`P(z)\ll X L_*(X)\ln(3+X)`$ |
+| Progressions | $`N(t)\ll t L_*(t)\ln\ln(3+t)`$ | $`P(z)\ll X L_*(X)\ln\ln(3+X)`$ |
 | Permutations | $`N(t)\ll t L_*(t)`$ | $`P(z)\ll X L_*(X)`$ |
 
 For **either** experiment separately, uniform positive exponential growth of the ordinary subset counts is equivalent to
@@ -92,7 +92,7 @@ For any candidate not dividing $s$, the single row has log count per bit greater
 
 for sufficiently small $\lambda$. The selected $q$ therefore does not divide $s$.
 
-For integer $t\ge1$ with $`t+v\le q^{\gamma_1}`$, use $k=1,D=t$ with this fixed $v$. Every prefix through $t$ is a mask inside the sampled progression. The ordinary row theorem leaves at most $`(2+t+v)^{C_1}`$ exceptional steps, and every other prefix has rate exceeding $\lambda$. For larger $t$, $`Q\le q<(t+v)^{1/\gamma_1}`$ suffices. This first argument gives $N(t)\ll t^C$ for an absolute $C$. The [linear count of early steps](a-linear-count-of-early-slow-steps.md) gives $N(t)\ll\lambda^2t$ through a constant times $`\sqrt q/L_*(n)`$. The [prime multiple argument](prime-multiples-of-a-slow-step-and-the-abel-bound.md) proves the global bound in the first row of the table. Both use only the choice of $q$ just proved above, the covering estimate and the common lift as inputs from this note.
+For integer $t\ge1$ with $`t+v\le q^{\gamma_1}`$, use $k=1,D=t$ with this fixed $v$. Every prefix through $t$ is a mask inside the sampled progression. The ordinary row theorem leaves at most $`(2+t+v)^{C_1}`$ exceptional steps, and every other prefix has rate exceeding $\lambda$. For larger $t$, $`Q\le q<(t+v)^{1/\gamma_1}`$ suffices. This first argument gives $N(t)\ll t^C$ for an absolute $C$. The [linear count of early steps](a-linear-count-of-early-slow-steps.md) gives $N(t)\ll\lambda^2t$ through a constant times $`\sqrt q/L_*(n)`$. The [nested factor argument](nested-factors-and-shorter-progressions-of-rows.md) gives the global bound in the first row, improving the [prime multiple estimate](prime-multiples-of-a-slow-step-and-the-abel-bound.md) by a factor of order $\ln t/\ln\ln t$. These proofs use the choice of $q$ just established, the covering estimate and the common lift independently of the global bound.
 
 There is also a restriction on the exceptional steps themselves. When $t\le q^\xi$ for a sufficiently small absolute $\xi>0$, every two steps counted by $N(t)$ are rational multiples of each other modulo $q$ with numerator and denominator of magnitude at most $(2+t)^{C'}$. Indeed their slow prefixes force a lattice of slope below $v$ by [the projection bound](arithmetic-progressions-of-residue-classes-at-every-slow-multiplier.md#counting-after-orthogonal-projection) and the binary fiber lower bound $`B_I\ge \exp((\ln2-\lambda)|I|)`$. Transfer the minimum at $v$ to the common lift, then use [the polynomial witness (3)](near-full-entropy-on-a-fixed-number-of-random-residue-classes.md#from-a-relation-lattice-to-one-polynomial) with $D=t,V=(t+1)v$. Its powered log measure satisfies $`b\gg q/L_*(n)\ge q^{3/4}`$ for large $n$. Thus [the inverse theorem (1)–(2)](inverse-structure-for-two-exceptional-tuples.md#affine-congruences-for-the-exceptional-steps) applies for small enough $\xi$.
 
