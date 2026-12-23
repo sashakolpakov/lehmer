@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One common nonzero difference would suffice.** Let $q=2^d$, let $p$ be a prime of $d^3$ bits and let $x$ have order at least $d^3$ modulo $p$. Write $`A_m`$ for the distinct binary subset sums on the first $m$ powers of $x$, starting at one, and $`D_m=A_m-A_m`$. Suppose two different words with digits $0,\ldots,q-1$ give the same sum on the first $d+1$ powers and $`|A_{d^2}|^2\le2^{d^2}`$. The [remaining problem](notes/2026-12-23/a-single-intersection-and-the-exact-delay-in-a-prime-cycle.md#one-common-nonzero-difference) is to prove, for some fixed integer $K\ge36$ and arbitrarily large $d$, that every such input has
+
+~~~math
+       D_m\cap\{qv:v\in D_m\}\ne\{0\},\qquad m=Kd^2 .
+~~~
+
+This would imply $M(\alpha)\ge2^{1/K}$ for every nontorsion algebraic unit. A slightly longer deadline makes the implication an equivalence even at equality. For this longer deadline the [generating function of successful sizes](notes/2026-12-23/a-single-intersection-and-the-exact-delay-in-a-prime-cycle.md#what-the-generating-functions-determine) is a polynomial or a polynomial plus $1/(1-z)$. It remains open whether a pole occurs for any fixed $K$.
+
+**An unconditional bound on rational ratios.** For the same inputs use $`D=D_{d^2}`$. Every positive reduced fraction $a/b$ up to the following height is a ratio of two nonzero elements of $D$,
+
+~~~math
+      \ln\max(a,b)\le(9/4-o(1))d\left(\frac{\ln\ln d}{\ln d}\right)^3.
+~~~
+
+It would suffice to find [a single such ratio](notes/2026-12-23/a-single-intersection-and-the-exact-delay-in-a-prime-cycle.md#choosing-just-one-fraction-among-exponentially-many) with $e^{cd}\le\max(a,b)\le 2^{\lfloor d^2/2\rfloor}$ at each input, for some absolute $c>0$ and arbitrarily large $d$.
+
+**How the length depends on the test.** With slope $2m$ and a first crossing at $n$, the alternative test asks for exponentially many pairs with the same value of $a+2mb$. An [alphabet that can be concatenated without collisions](notes/2026-12-23/one-residue-class-of-binary-sums-and-an-alphabet-for-every-number-of-blocks.md#an-alphabet-that-concatenates-without-collisions) proves the reduction. The width $m=\lceil Cn\ln n\rceil$ suffices conditionally on the gap, and an [explicit family](notes/2026-12-23/one-residue-class-of-binary-sums-and-an-alphabet-for-every-number-of-blocks.md#the-transition-in-terms-of-the-first-crossing) rules out every $C\le 3/(\kappa\ln\theta)\simeq0.223549$ for that test.
+
+For differences that cancel across adjacent binary blocks, the new estimates bound [entropy growth under addition](notes/2026-12-23/conditional-entropy-across-all-later-middle-cuts.md#one-ordinary-sum-of-two-arbitrary-laws), locate [the interval containing the drop in rates](notes/2026-12-23/one-field-and-the-initial-interval-of-rate-loss-in-a-prime-cycle.md#the-length-of-the-interval) and give [matching estimates for doubling at selected lengths](notes/2026-12-23/the-doubling-and-dilates-of-the-middle-states-at-retained-lengths.md#the-expansion-of-every-subset).
+
 **A test using only ordinary addition.** Let $p$ be an $N$-bit prime and $x$ of order at least $N$. For $n=2^i\le N/2$ write $`A_n`$ for the distinct subset sums of $1,x,\ldots,x^{n-1}$ and put
 
 ~~~math
