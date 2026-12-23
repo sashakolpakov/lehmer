@@ -4,6 +4,33 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A sufficient finite inequality.** At $B=2^n$ let $`t=T_n`$ be the largest passing stride in the [fixed cutoff test](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts), and let $`A_B(y)`$ be the set of ordinary subset sums of $1,y,\ldots,y^{B-1}$ modulo the chosen prime. It would suffice to find a fixed $`t_0\ge2`$ and a set of indices of positive upper density where either $`t<t_0`$ or each passing input at $t$ admits one prime $q\le4t$ with
+
+~~~math
+                     |A_B(x^q)|\le |A_B(x)|^{q(1-1/\sqrt t)} .
+~~~
+
+The [reduction to one prime exponent](notes/2026-12-23/ordinary-counts-at-shorter-lengths-and-many-powers.md#a-sufficient-inequality-using-just-one-prime-exponent) is proved. This loss estimate is open.
+
+**An Abel limit for ordinary binary sums.** Take the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts) $`t=T_n`$ on $B=2^n$ bits. Among inputs attaining it choose one with the smallest joint count through stride $t$. On this same input count just the ordinary sums of the first $B$ powers, writing $`C_n`$ for $t/B$ times the natural log of that count. Use zero if no input passes. The [Abel and Cesàro limits](notes/2026-12-23/from-the-maximal-stride-to-one-ordinary-sum.md#a-full-length-count-with-a-specified-tie-rule) exist and agree. The remaining problem is the strict inequality
+
+~~~math
+       \lim_{z\uparrow1}(1-z)\sum_{n\ge1}C_n z^n
+                              \lt \frac{\ln 2}{150}.
+~~~
+
+Under failure of uniform growth there would be equality. In fact [every maximizing input](notes/2026-12-23/the-ordinary-rate-at-every-maximizing-input.md) would give this same limit, and the [average worst absolute discrepancy](notes/2026-12-23/the-ordinary-rate-at-every-maximizing-input.md#the-abelian-and-tauberian-implications) would tend to zero. A [bound on the lattice cost](notes/2026-12-23/the-lattice-cost-above-the-fitted-measure.md) then gives [ordinary counts at shorter lengths and many powers](notes/2026-12-23/ordinary-counts-at-shorter-lengths-and-many-powers.md#finite-consequences). On a set of indices of natural density one, for each fixed $`0<\gamma<2/3`$ the rate times $t$ would approach $(\ln2)/150$ uniformly from $B/t^\gamma$ bits through $B$ bits. On the same indices the log count from reading one word at all multipliers $x^q$ for $1\le q\le\lfloor\sqrt{7t}\rfloor$ would be asymptotic to the sum of the individual log counts.
+
+At the shorter length $\lceil B/t\rceil$, let $`W_n`$ be the **largest** ordinary log count per bit among all passing inputs at $t$. With $`U_n=\max(1,T_n)`$ and $`W_n=\ln2`$ when $`T_n=0`$, we prove [a bound for the short words](notes/2026-12-23/from-the-maximal-stride-to-one-ordinary-sum.md#the-logarithmic-weight),
+
+~~~math
+                     \sum_{n\le N}\frac{U_n W_n}{\ln^2(2U_n)}\ll N .
+~~~
+
+Thus a lower bound $`W_n\ge c/U_n^\gamma`$ with any fixed $`0\le\gamma<1`$ and $c>0$ on a set of positive upper density would suffice. The proof splits the word into rows at [successively larger prime exponents](notes/2026-12-23/from-the-maximal-stride-to-one-ordinary-sum.md#reaching-a-prescribed-smaller-stride). A [Vandermonde argument](notes/2026-12-23/where-prediction-fails-at-a-maximizing-stride.md#a-sharp-law-from-interlacing-with-degree-loss) also computes the average number of possible powered readings in a fiber at fixed proportions of the maximal stride.
+
+**Binary counts and extra factors.** For a recurrence of log contraction $h$, [two test functions](notes/2026-12-23/sampling-all-suffixes-with-two-test-functions.md) give order $1/h$ disjoint classes of positions, each retaining a fixed fraction of the average squared norm for every start time. This yields [bounds on the largest probability of a weighted sum](notes/2026-12-23/weighted-binary-atoms-after-revealing-the-mask.md) even after independent positions are erased and the mask is revealed. A separate [bound on distinct factors](notes/2026-12-23/many-distinct-factors-in-a-short-common-collision.md) applies to short simultaneous collisions. When $B=O(dt^2)$, $t\ge(\ln B)^\epsilon$ for fixed $\epsilon>0$ and no two different conjugates of the lift have a root of unity as quotient, the optimizing lattice requires at least $t^{1/3-o(1)}$ distinct extra nontorsion factors.
+
 **A rank cost at every successful input.** For the simultaneous stride count below put $\lambda=(\ln2)/150$. At any success with $t\ge2$ let $B=2^n$ be the number of bits, $d$ the degree of the ordinary lifted unit and $H$ its log measure. Put $D=dt(t+1)/2$. The [rank estimate](notes/2026-12-23/partitioning-binary-positions-for-an-arbitrary-recurrence.md#back-to-every-successful-input) gives
 
 ~~~math
