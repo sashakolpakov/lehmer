@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel average and a Tauberian converse for ordinary subset sums.** Let $`S_j`$ be the log number of subset sums of the first $j$ powers of $x$, starting with one, modulo an $N$-bit prime $p$ with $`\mathop{\mathrm{ord}}_p x\ge N`$. Put $`s=S_N/N`$. At sufficiently small $s$, [one average controls every earlier prefix](notes/2026-12-23/an-abel-mean-that-detects-the-number-of-neutral-roots.md#a-tauberian-comparison-up-to-the-full-length) for all sufficiently large $m\le N$,
+
+~~~math
+   \frac1m\sum_{j=1}^N (1-1/m)^{j-1}(S_j-js)
+                   \asymp\max_{1\le j\le m}|S_j-js|.
+~~~
+
+The left side has signed summands. For $m\le\rho N$ with an absolute $\rho>0$, the single value $`S_m-ms`$ is comparable to the same maximum. At two scales a [rounding test](notes/2026-12-23/an-abel-mean-that-detects-the-number-of-neutral-roots.md#from-the-average-to-every-length) recovers the exact number of unit-circle roots of the lift under a small-average hypothesis.
+
+**How much of the required saving follows.** For integers $q\ge278$ and sufficiently large $m\le N^{1/3}$, the [short prefix and Abel tests](notes/2026-12-23/an-abel-mean-that-detects-the-number-of-neutral-roots.md#a-short-average-and-a-nearly-linear-saving) give
+
+~~~math
+      \frac{S_m}{m}\le\frac{\ln 2}{q}
+       \quad\Longrightarrow\quad
+      \frac{S_N}{N}\le\frac{\ln 2}{q}
+                    -c\,q^{1/3}(\ln q)\frac{\ln\ln m}{m}.
+~~~
+
+For example $m=\lfloor\ln\ln N\rfloor$ gives a saving of $N^{1-o(1)}$ in the log count at fixed $q$. For **any** divergent choice of $m$ in this range, [a fixed positive saving in the rate](notes/2026-12-23/an-abel-mean-that-detects-the-number-of-neutral-roots.md#the-remaining-uniform-bound) for one fixed $q$ at infinitely many bit lengths is equivalent to uniform exponential growth. This remains open. At the [dyadic minima](notes/2026-12-23/an-abel-mean-that-detects-the-number-of-neutral-roots.md#the-series-of-averages-at-consecutive-minima), the series of normalized Abel averages is $O(1+\ln(1/(1-z)))$ on the small-rate tail. A bounded sum would suffice.
+
+**The full word and its even powers.** Writing $`C_i`$ for the count on the first $N$ powers of $x^i$, [the all-prime bound](notes/2026-12-23/a-strict-saving-for-the-even-powers-at-every-prime.md#how-much-is-saved) gives $`C_2\le p^{2/q}/(\ln N)^{c q^{1/3}\ln q}`$ whenever $`C_1^q\le p`$ and $q\ge68$ is integral, for all sufficiently large $N$. For the fixed positive saving it suffices to treat $`2\ln C_1-\ln C_2\le(\ln N)^2`$. The new estimates include [all annuli in a single word](notes/2026-12-23/counting-all-annuli-of-a-binary-recurrence-without-separating-the-roots.md#adding-the-degree-term-to-the-annulus-sum), [a common algebraic lift](notes/2026-12-23/a-common-lift-through-the-saturation-width-from-two-ordinary-strides.md#a-degree-bound-and-an-exact-range-for-all-coefficients), [recovery of its polynomial from frequencies](notes/2026-12-23/frequency-boxes-after-keeping-either-parity-on-each-interval.md#recovering-the-marked-polynomial) and [bounds for sparse polynomial dilates](notes/2026-12-23/the-cost-of-a-sparse-polynomial-dilate-at-the-second-power.md#a-projection-with-one-repeated-input).
+
 **Two ordinary counts at strides one and two.** For an $N$-bit prime $p$ and a multiplier $y$ of order at least $N$, let $`C_t`$ count the distinct subset sums of $1,y^t,\ldots,y^{(N-1)t}$ for $t\ge1$. The following [fixed-stride inequality](notes/2026-12-23/equal-steps-in-the-ordinary-counts-at-one-prime.md#keeping-just-the-first-two-strides) is equivalent to uniform exponential growth. Find integers $q\ge68$ and $b\ge1$ such that at infinitely many bit lengths, every eligible pair satisfies
 
 ~~~math
