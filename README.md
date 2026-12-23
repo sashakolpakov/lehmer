@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A graph test for the growth gap.** On a finite set $C$ in a prime cycle, put mass $1/2$ on the transition $y-xz=0$ and $1/4$ on each of $y-xz=\pm1$. At length $m$ minimize $`\ln|C|-m\ln\rho`$ in a [specified finite range](notes/2026-12-23/a-finite-perron-minimum-and-its-abel-sum.md#the-finite-test), where $\rho$ is the spectral radius. At $m=2^j$ let $`a_j`$ be the fraction of this cost spent on $`\ln|C|`$ for a smallest optimizer. Then
+
+~~~math
+       \text{uniform exponential growth}
+          \quad\Longleftrightarrow\quad
+       \sup_{0\lt z<1}\sum_{j\ge0}a_j z^j<\infty.
+~~~
+
+The partial sums are at most $6\ln J-6\ln\ln J+O(1)$ through index $J$. For any fixed $`1<\kappa<2`$ one may [keep only indices](notes/2026-12-23/a-finite-perron-minimum-and-its-abel-sum.md#only-jumps-approaching-a-square) where the new vertex count exceeds the previous count to the power $\kappa$. Failure would force jumps of power tending to two and [changes in the degree](notes/2026-12-23/a-finite-perron-minimum-and-its-abel-sum.md#the-degree-must-change-at-these-jumps) of the algebraic source. Every nontrivial optimizer also passes a [finite test on the sections of its return words](notes/2026-12-23/a-finite-perron-minimum-and-its-abel-sum.md#a-finite-obstruction-on-the-return-words-of-an-optimizer). Boundedness remains open.
+
+Under failure the optimized cost is asymptotic to the minimum collision entropy. The [state count](notes/2026-12-23/the-state-cost-of-surviving-every-binary-mask.md#sharpness-at-a-low-rate) holds simultaneously for all periodic on/off patterns. [Recording the block boundaries](notes/2026-12-23/recording-block-boundaries-for-every-binary-mask.md) bounds the rate error by an increment of a determinant. There are also [bounds for truncation at a fixed radius](notes/2026-12-23/a-quadratic-error-bound-for-truncating-neutral-carry-states.md).
+
+**Closing a path and prescribing its output.** A [single repetition count](notes/2026-12-23/a-fixed-repeat-count-for-every-cycle-of-inputs.md) closes paths for all input periods divisible by the stride when the powered unit has sufficiently small measure and preserves degree. In the prime cycle, [a matrix for bounded integer inputs](notes/2026-12-23/the-perron-rate-of-a-bounded-carry-in-a-prime-cycle.md) recovers the least log measure through a prescribed degree at the given multiplier, clipped at $\ln 2$. The estimate covers every prescribed output word. A [contour estimate](notes/2026-12-23/a-contour-bound-for-carries-at-larger-widths.md#enlarging-the-coefficient-interval) allows degree up to $`c_A(n/\ln n)^{2/3}`$ with larger coefficients and error $`O_A(n^{-A})`$.
+
 **A word problem in a prime cycle.** At $`n=\lceil\log_2p\rceil`$ take a multiplier $x$ of order at least $n$. Allow states $y$ formed from the first $`\lceil\log_2\log_2(4n)\rceil`$ powers of $x$ with integer coefficients of absolute value at most $n^3$. Given a binary input $u$, ask for a binary output $b$ supported on multiples of $q$ and states satisfying
 
 ~~~math
