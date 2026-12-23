@@ -4,6 +4,32 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How often does a sum repeat?** For an $n$-bit prime $p$ and $x$ of order at least $n$, let $A$ be the set of distinct binary subset sums on $1,x,\ldots,x^{n-1}$. Rank the residues by their number of ordered representations as $a+b$ with $a,b\in A$, largest first. Let $m(A)$ be the count at rank $`|A|`$ and $`R(A)=m(A)/|A|`$. For each positive integer $k$ choose $p,x$ in this window maximizing
+
+~~~math
+                             m(A)^n/|A|^{n+k}.
+~~~
+
+The [Tauberian test using only these two counts](notes/2026-12-23/the-number-of-popular-translates-of-distinct-binary-sums.md#a-test-using-only-ranks-and-cardinalities) would prove uniform exponential growth if, for some $`0<C<27/4`$ and every sufficiently large $k$, at arbitrarily large widths at least one maximizer satisfies
+
+~~~math
+            R(A)\ge\exp\left(-Ck\frac{(\ln\ln k)^3}{(\ln k)^4}\right).
+~~~
+
+This lower bound remains open. A [second test](notes/2026-12-23/the-number-of-popular-translates-of-distinct-binary-sums.md#a-test-at-one-rank) uses maximizers of the energy statistic below.
+
+**The representation counts at small rates.** For reductions of a fixed unit take the width limit first. Then let its degree $d$ grow along any sequence on which its log Mahler measure $H$ satisfies $H\ln d\to0$. We obtain
+
+~~~math
+      -\ln R(A)=\left(\tfrac12\ln(4/3)+o(1)\right)d,\qquad
+      -\ln E(A)=\left(\ln(3\sqrt3/4)+o(1)\right)d,
+                 \quad E(A)=\Pr(a+b-c\in A)
+~~~
+
+for independent uniform members of $A$. The [full distribution on the exponential scale](notes/2026-12-23/the-number-of-popular-translates-of-distinct-binary-sums.md#the-profile) comes from [moments of fixed linear images](notes/2026-12-23/moments-of-fixed-linear-images-of-distinct-binary-sums.md). The [sharp energy proof](notes/2026-12-23/the-sharp-energy-cost-at-small-logarithmic-rates.md) uses a [fourth moment estimate for directions](notes/2026-12-23/controlling-endpoint-directions-by-fourth-powers-of-the-folded-trace.md) and a [volume estimate for zonoids](notes/2026-12-23/the-energy-of-a-zonoid-with-small-fourth-moment.md). It gives a [necessary degree threshold](notes/2026-12-23/the-sharp-energy-cost-at-small-logarithmic-rates.md#the-threshold-at-all-indices) under failure with no rate hypothesis. At equality the [number of exposed degree records](notes/2026-12-23/exposed-degree-records-and-the-tauberian-threshold.md#a-higher-threshold-for-sparse-records) through $D$ divided by $\ln D$ must tend to infinity.
+
+**Reciprocal dilates and disjoint words.** With bounded doubling and $`S=\ln|A|\le n/400`$, the [first cutoff](notes/2026-12-23/the-square-root-threshold-for-all-short-two-term-denominators.md#the-threshold) for $`A+\sum_{j=1}^m(1+x^j)^{-1}A`$ to cover the prime cycle is $(\pi/2+o(1))\sqrt{n((\ln p)/S-1)}$. A [single scalar](notes/2026-12-23/compressing-reciprocal-denominators-into-one-dilate.md#a-formula-using-just-the-width-and-multiplier) built from the first $O(\sqrt n)$ reciprocals gives a cover by $A+yA+\cdots+y^{k-1}A$ with exactly $\lceil(\ln p)/S\rceil$ rows, the minimum allowed by counting. For a fixed unit with $H\le 2^{-33}q^{-4}$ and $q\ge3$, the [simultaneous counting theorem](notes/2026-12-23/counting-simultaneous-disjoint-representations-in-the-central-box.md#two-lower-bounds-for-the-number-of-colorings) gives at least $\exp(n(\ln q-800(q-1)H(\ln q+1/4)-o(1)))$ colorings realizing each compatible central tuple of $q-1$ prescribed sums and counts, even for repeated targets.
+
 **A Tauberian test using additive energy.** At an $n$-bit prime $p$ take $x$ of order at least $n$. Form the support $A$ of the binary sums on $1,x,\ldots,x^{n-1}$. For three independent uniform choices $a,b,c$ from $A$ put $E(A)=\Pr(a+b-c\in A)$. For each integer $k\ge0$ the [ordinary limit](notes/2026-12-23/a-tauberian-bound-from-the-additive-energy-of-distinct-sums.md#ordinary-convergence-before-the-abel-average)
 
 ~~~math
