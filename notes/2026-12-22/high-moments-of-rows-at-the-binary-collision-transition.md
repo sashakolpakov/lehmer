@@ -172,7 +172,7 @@ To prove this use $`\theta_0=\ln2`$ and $`v_0=\ln(e^\theta-1)`$. Then $`|v_0|\le
 
 The maximum is therefore at least $(1-o(1))q r^2 h/(8\ln2)$. Since $r\to1/2$ and $h\sim \lambda L\ln L/\ln2$, one can take any fixed $`\lambda<1/2`$ sufficiently close to $1/2$ to obtain (6).
 
-A uniform upper bound below this constant would suffice for the growth conjecture. The step needed is to control the variance **after** conditioning on the equality. The unconditioned variance is at most $q/4.
+A uniform upper bound below this constant would suffice for the growth conjecture. The step needed is to control the variance **after** conditioning on the equality. The unconditioned variance is at most $q/4$.
 
 ## Two evaluations determined by the full count
 
