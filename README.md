@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A strict Abel inequality equivalent to exponential growth.** Let $p$ have $N$ bits and $x$ have order at least $N$ modulo $p$. Write $`Z_j`$ for the sum of the first $j$ powers of $x$ with independent fair binary coefficients $`\epsilon_i`$, and $`L_j`$ for its Shannon entropy in nats. Put
+
+~~~math
+       G(z)=\frac1{\ln p}\sum_{j\ge1}j I(\epsilon_0;\epsilon_j\mid Z_{j+1})z^j .
+~~~
+
+The coefficients are nonnegative and sum to one. The [endpoint information theorem](notes/2026-12-23/a-strict-abel-inequality-for-the-information-between-two-bits.md#three-equivalent-strict-inequalities) shows that uniform growth is equivalent to finding absolute $C>1$ and $\delta>0$ so that at all sufficiently large eligible inputs
+
+~~~math
+                 G(e^{-t})-G(e^{-2t})\le 1/4-\delta
+                        \qquad (N^{-2}\le t\le 1/(CN)).
+~~~
+
+An equivalent finite test asks for $`L_{2n}-L_n\le (1/2-\delta)\ln p`$ throughout $CN\le n\le N^2$. Both inequalities hold with $\delta=0$. The strict margins remain open.
+
+The [Abel limits and their Tauberian converse](notes/2026-12-23/abel-means-and-one-step-gains-of-periodic-subset-sums.md) describe what failure would force on a family of prime cycles. For blocks of $l$ positions starting every $h$ sites, $h\ge l$, the rate is the smaller of the single-block log count and $h$ times the original rate per bit. The proof uses [interpolation for short blocks](notes/2026-12-23/periodic-subset-sums-of-short-blocks-at-every-spacing.md). There are [pointwise gains before saturation](notes/2026-12-23/one-block-changes-of-the-support-and-the-collision-count.md) and [exact coverage with enlarged alphabets](notes/2026-12-23/covering-the-prime-cycle-on-a-periodic-set-of-positions.md) after the transition.
+
+For any two lists at **every** prime, a [determinant inequality](notes/2026-12-23/a-determinant-bound-for-two-binary-sums-at-every-frequency.md) bounds their combined collision entropy using the singular values of a real matrix lifting the pairwise products at each frequency. A [Fourier estimate from dissociated shifts](notes/2026-12-23/fourier-decay-from-a-dissociated-set-of-shifts.md) gives binary coverage after a longer sequence of blocks.
+
+The [shorter word profile](notes/2026-12-23/the-piecewise-linear-profile-before-the-block-length.md) is piecewise linear away from zero. Its slope drops by at least one at every break. Two estimates treat [prime strides with a fixed number of positions](notes/2026-12-23/harmonic-averaging-of-the-earlier-count-at-prime-powers.md) and [prime strides in a fixed interval](notes/2026-12-23/harmonic-averaging-on-a-fixed-interval-of-positions.md). The latter uses a [count of simultaneous power coincidences](notes/2026-12-23/a-directional-count-for-simultaneous-power-maps.md).
+
 **What failure would force in a single prime cycle.** Let $A$ consist of the ordinary subset sums of $1,x,\ldots,x^{m-1}$ modulo a prime. Put $W=x^m$ and $`S=\ln|A|`$. If uniform exponential growth fails, [the block theorem](notes/2026-12-23/the-overlap-and-every-other-block-in-one-prime-cycle.md#a-necessary-configuration-for-failure) gives inputs with $S/m\to0$ and
 
 ~~~math
