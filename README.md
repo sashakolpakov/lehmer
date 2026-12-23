@@ -4,6 +4,38 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Tauberian test using additive energy.** At an $n$-bit prime $p$ take $x$ of order at least $n$. Form the support $A$ of the binary sums on $1,x,\ldots,x^{n-1}$. For three independent uniform choices $a,b,c$ from $A$ put $E(A)=\Pr(a+b-c\in A)$. For each integer $k\ge0$ the [ordinary limit](notes/2026-12-23/a-tauberian-bound-from-the-additive-energy-of-distinct-sums.md#ordinary-convergence-before-the-abel-average)
+
+~~~math
+         M_k=\lim_{n\to\infty}\max\left(e^{-10^{-5}k},
+                         \max_{p,x} E(A)|A|^{-k/n}\right)
+~~~
+
+exists and equals the Abel limit. The [two logarithmic envelopes](notes/2026-12-23/a-tauberian-bound-from-the-additive-energy-of-distinct-sums.md#one-finite-statistic) of $`-\ln M_k`$ recover those of the least log measures through each degree. The generating function is smooth up to the unit circle. If uniform growth fails, then
+
+~~~math
+       \limsup_{\substack{k\to\infty\\ k=2^j}}
+            \frac{(\ln k)^4}{k(\ln\ln k)^3}
+               \ln\frac{M_{2k}}{M_k^2}\ \ge\ \frac{27}{2}\ln2.
+~~~
+
+A strict upper bound below this constant would prove the gap. The [finite test](notes/2026-12-23/a-tauberian-bound-from-the-additive-energy-of-distinct-sums.md#testing-the-energy-at-a-single-finite-width) only requires bounding the log inverse energy at one maximizer for each scale in the specified range. This estimate remains open.
+
+**A differential equation would suffice.** If growth fails, the Taylor series at one of $`\mathcal M(z)=\sum_k M_k z^k`$ satisfies [no nonzero analytic differential equation](notes/2026-12-23/analytic-differential-equations-at-the-abel-boundary.md), even allowing nonlinear equations singular at one. The proof also rules out [identities coupling fixed powers](notes/2026-12-23/analytic-differential-equations-at-the-abel-boundary.md#equations-coupling-several-powers-of-the-argument) such as $z,z^2,z^3$, including derivatives. Finding such an identity remains open.
+
+**What a recurrence would prove.** Write $`A_j=\mathcal M^{(j)}(1)/j!`$ for $`\mathcal M(z)=\sum_k M_k z^k`$. Under failure, $`A_{j+1}/A_j`$ tends to infinity but grows at most as $(4/9+o(1))(\ln j/\ln\ln j)^3$. Consequently in any fixed polynomial-coefficient linear recurrence on these [boundary Taylor coefficients](notes/2026-12-23/a-tauberian-bound-from-the-additive-energy-of-distinct-sums.md#derivatives-at-one-and-polynomial-recurrences), one term must dominate all others. A nontrivial recurrence even along an unbounded subsequence would suffice. For the [original coefficients](notes/2026-12-23/a-tauberian-bound-from-the-additive-energy-of-distinct-sums.md#a-recurrence-on-the-original-coefficients) we bound how often cancellation can occur.
+
+**Disjoint representations.** Ask how large a fraction of $A$ can support every ordered $(q-1)$-tuple of requests, including repetitions, with disjoint representing subsets of size $\lfloor n/q\rfloor$. The [simultaneous rounding theorem](notes/2026-12-23/simultaneous-rounding-for-disjoint-binary-representations.md#the-finite-test) gives a positive fraction at every fixed $q$ if growth fails. A [covering argument for binary sets](notes/2026-12-23/a-finite-list-from-small-doubling-on-a-fraction-of-the-subset-sums.md#disjoint-tuples) bounds the fraction at every eligible input by
+
+~~~math
+       \max\left\{\exp\left(-\frac n{(\ln n)^7}\right),
+             (q-1)^{-\exp(c q^{1/3}(\ln q)^{2/3})}\right\}
+~~~
+
+for some absolute $c>0$ and sufficiently large $q,n$. The open step is decay to zero with $n$ at a fixed $q$.
+
+**Further tests in one prime cycle.** [Completing a balanced signing](notes/2026-12-23/completing-most-of-a-balanced-signing-on-one-prescribed-progression.md#the-prime-experiment) gives a criterion at probability $1/2$. For containment in a prescribed progression, [bounded-sensitivity measurements](notes/2026-12-23/how-many-fourier-tests-are-needed-to-fit-an-interior-word-into-one-progression.md#nonlinear-measurements-of-the-binary-inputs) require one real coordinate for each conjugate on the unit circle. A [finite projection estimate](notes/2026-12-23/neutral-projections-of-sparse-binary-sums-at-finite-width.md#the-finite-bound) bounds sparse readings even with arbitrarily clustered roots. Finally, when $`\ln|A|=o(n)`$ the [binary reciprocal construction](notes/2026-12-23/binary-reciprocal-covers-without-a-doubling-assumption.md#the-theorem) covers the prime cycle using $O((\ln n/\ln\ln n)^3)$ rows without a doubling assumption.
+
 **A test with two representations of the same sum.** At an $n$-bit prime $p$ take $x$ of order between $\sqrt p$ (excluded) and $(p-1)/2$ (included). Let $A$ be the subset sums of $1,x,\ldots,x^{n-1}$, $c$ the sum of all these powers, and $D(u)$ the sums using at most $un$ of them. Uniform exponential growth of ordinary binary sums is equivalent to
 
 ~~~math
