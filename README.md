@@ -4,6 +4,26 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The smallest binary count at long widths.** Write $`S_m`$ for the log number of distinct sums of subsets of the first $m$ powers, starting with one. Take minima over $N$-bit primes $p$ and multipliers of order at least $N$. Put $`s_N=\min S_N/N`$ and $q=m/N$. For $N,q\to\infty$, [one original count determines the long-width minimum](notes/2026-12-23/the-minimum-at-every-long-width-from-one-binary-count.md#two-order-ranges-and-one-formula),
+
+~~~math
+     \min\frac{S_m}{\ln p}
+        =(1+o(1))\min\left\{1,\frac{q s_N}{\ln2},
+                \frac{e^{-\gamma}}{\ln2}
+                  \left(\frac12+\frac{\ln q}{\ln\ln N}\right)\right\}.
+~~~
+
+Here $\gamma$ is Euler's constant. The formula holds on the bands $`2^i\le N<2^{i+1}`$ outside indices with finite harmonic sum. A [finite limit for the Abel difference](notes/2026-12-23/the-minimum-at-every-long-width-from-one-binary-count.md#when-no-exceptional-lengths-are-needed) removes those exceptions. The [short cycles](notes/2026-12-23/the-exact-cost-of-traversing-a-short-cycle-many-times.md#sharp-minima-at-each-bit-length) give the third entry. For orders at least $3N$ it disappears. At **every sufficiently large bit length**, all inputs have $p^{1-o(1)}$ distinct sums by width $\lceil(4\ln2/9)N(\ln N/\ln\ln N)^3\rceil$. A uniform positive lower bound for $`s_N`$ remains open.
+
+**From an Abel mean to individual counts.** The [comparison of four inputs](notes/2026-12-23/one-abel-sum-for-two-binary-counts-and-two-determinant-tests.md#four-interchangeable-inputs) and the [time to reach a fixed power of the prime](notes/2026-12-23/the-first-passage-of-ordinary-subset-sums-beyond-the-bit-length.md#a-fifth-input-for-the-abel-test) give the same transform after normalization. A [signed finite product](notes/2026-12-23/one-abel-sum-for-two-binary-counts-and-two-determinant-tests.md#a-finite-signed-product-at-each-scale) evaluates it at one complex point per scale. A uniform bound on a set of [upper logarithmic density](notes/2026-12-23/one-abel-sum-for-two-binary-counts-and-two-determinant-tests.md#how-often-must-the-bound-fail) above $\ln2/\ln3$ would suffice. At an individual multiplier, if $`s=S_N/N`$ is sufficiently small and below twice the least positive log measure through degree $N$, the [best uniform error over all lengths](notes/2026-12-23/the-entire-prefix-count-from-the-divisors-of-one-recurrence.md#a-single-slope-through-saturation) satisfies
+
+~~~math
+            \inf_{b\ge0}\sup_{u\ge0}|S_u-\min(ub,\ln p)|
+                                     \asymp 2S_N-S_{2N}.
+~~~
+
+**Determinants and random positions.** The [integer matrix test](notes/2026-12-23/an-integer-matrix-test-for-growth-on-prime-cycles.md#one-threshold-for-integer-matrices) uses matrices with entries congruent to $\xi x^{i+j}$ modulo $p$. A [small determinant bounds the binary count at the same prime](notes/2026-12-23/from-a-small-determinant-to-the-ordinary-count-at-the-same-prime.md#the-local-conclusion) in a growing range of widths. There are [matching determinant bounds at reducing primes](notes/2026-12-23/a-sharp-determinant-threshold-for-products-of-two-power-lists.md#the-transition) in the small-measure regime. Under failure, on certain long words, just over $N$ random positions [give pointwise mixing](notes/2026-12-23/the-sharp-threshold-for-pointwise-mixing-on-random-positions.md#every-residue-at-the-counting-threshold) even after adaptive deletions. Related results [preserve a full count on fewer positions](notes/2026-12-23/keeping-the-full-ordinary-count-on-an-alphabet-of-optimal-size.md#a-power-saving-on-the-entire-count) and [compare odd and even shifts of paired readings](notes/2026-12-23/the-effect-of-one-half-step-on-several-ordinary-minimizers.md#a-consequence-of-failure-of-uniform-growth).
+
 **One positive Abel average and its Tauberian converse.** At length $n$ let $r(n)$ be the least log number of binary sums per site among $n^3$-bit primes and multipliers of order at least $n^3$. Write $`s_i=r(2^i)`$. At each of several lengths in a doubling interval we shorten a winning word and count again at the **same** input. The [resulting nonnegative losses](notes/2026-12-23/summing-the-loss-on-shortening-a-minimizing-word.md#the-finite-counts) satisfy, for sufficiently large $I$ with $`s_I`$ sufficiently small,
 
 ~~~math
