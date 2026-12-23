@@ -4,6 +4,39 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One orbit intersection and one repeated sumset.** Take $`n=m\lceil\log_2(2m)\rceil^4`$, an $n$-bit prime $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. For any symmetric set $C$ of at most $2^m$ residues containing zero, count $`J_m(C)=\{z\ne0:z,xz,\ldots,x^mz\in C\}`$. Here $rC$ means the sum of $r$ copies. [Uniform exponential growth is equivalent](notes/2026-12-23/one-orbit-intersection-versus-one-repeated-sumset.md) to an absolute $\eta>0$ such that for all sufficiently large $m$,
+
+~~~math
+                   |(m+3)C|\ge e^{\eta m}|J_m(C)|.
+~~~
+
+The proved exponent is $(9/4-o(1))m(\ln\ln m/\ln m)^3$. If the uniform bound fails, the worst log ratio divided by $m$ tends to zero through **every** large width. This gives a [dichotomy for Abel derivatives](notes/2026-12-23/one-orbit-intersection-versus-one-repeated-sumset.md#abel-derivatives-and-a-finite-test-of-the-same-alternative). An equivalent [random path test](notes/2026-12-23/one-orbit-intersection-versus-one-repeated-sumset.md#a-single-length-using-just-doubling-and-random-paths) only requires sets with $`|C+C|\le m|C|`$.
+
+**An Abel transform of paths in one prime cycle.** Use the overlap $D$ below, $`k=|D|`$, $B=1+\ln k$, and $T(y,z)=\Pr(y-xz=\xi)$ on $D$ for the difference $\xi$ of two independent fair bits. From a uniform starting point the probability of staying inside through step $l$ is $`P_l=\mathbf 1^{\mathsf T}T^l\mathbf 1/k`$. At **every** eligible multiplier the [two-sided estimate](notes/2026-12-23/an-abel-transform-of-paths-in-one-prime-cycle.md#a-two-sided-bound-with-absolute-constants) is
+
+~~~math
+        F(\lambda)=\frac1B\sum_{l=0}^n P_l^{1/B}e^{-\lambda l/B}
+                   \asymp\frac1{s+\lambda}\qquad(0\le\lambda\le1),
+        \qquad s=\frac{\ln|A_n|}n .
+~~~
+
+Uniform boundedness at $\lambda=0$ remains open. [It suffices to test](notes/2026-12-23/joining-paths-and-recovering-the-abel-limit-at-any-decay-speed.md#an-exact-limiting-test-for-failure-of-exponential-growth) powers of two $n$ with $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$, $\ln k\le(\ln n)^2$ and $`4S_n-S_{4n}\le4\ln k`$. If growth fails there are such inputs with $s\to0$ and $sF(\lambda s)\to1/(1+\lambda)$ for every fixed $\lambda\ge0$. The [Tauberian converse](notes/2026-12-23/an-abel-transform-of-paths-in-one-prime-cycle.md#abelian-and-tauberian-directions) recovers the limiting survival profile from just the integer parameters.
+
+There is also an equivalent [binary code question](notes/2026-12-23/binary-codes-separated-by-paths-in-the-two-block-overlap.md#a-test-at-a-fixed-multiple-of-the-logarithm-of-the-number-of-states). Does some absolute $C$ allow a choice of $k$ binary words of length $\lceil C\ln k\rceil$ such that no difference of two distinct words can be read along a path in $D$ with edge labels $y-xz$? Require this for all sufficiently large primes and eligible multipliers whenever $k\ge3$ and the length is at most $n/2$.
+
+**Consecutive powers inside a single overlap.** Let $`n=\lceil\log_2p\rceil`$, let $x$ have order at least $n$ and put $`A_t=\sum_{i=0}^{t-1}\{0,x^i\}`$, $`S_t=\ln|A_t|`$ and $`s=S_n/n`$. In the prime cycle set
+
+~~~math
+  D=(A_n-A_n)\cap x^{-n}(A_n-A_n),\qquad b=\ln|D|,
+  \qquad I_l=\bigcap_{i=0}^l x^{-i}D,\quad U_l=\bigcup_{i=0}^l x^iD .
+~~~
+
+If $s\to0$ at **any speed**, then $`b\sim 2S_n-S_{2n}\to\infty`$. Taking $l=\lfloor b/\sqrt s\rfloor$, the [common orbit theorem](notes/2026-12-23/a-common-orbit-in-the-two-block-overlap-at-every-prime.md#no-assumed-speed-of-decay) gives $l/b\to\infty$ and $`\ln|I_l|\sim\ln|U_l+U_l|\sim b`$. Thus it would suffice to bound $l$ by $`C\ln|D|`$ when $`|I_l|\ge|D|^{0.99}`$, $`|U_l+U_l|\le|D|^{1.01}`$, $b\ge1$ and $l\le n/2$. This remains open.
+
+If $s\sim(9/4)(\ln\ln n/\ln n)^3$, the [first shift](notes/2026-12-23/the-first-injective-shift-of-ordinary-subset-sum-differences.md#a-threshold-in-one-prime-cycle) at which every pair from $D^2$ gives a distinct sum $u+x^lv$ is asymptotic to $b/s$. So is the longest consecutive run of shifts keeping a single nonzero element in $D$. These conclusions use a [common ellipsoid for two representations](notes/2026-12-23/when-a-block-determines-both-endpoint-states.md#a-common-ellipsoid-from-the-discriminant).
+
+**Restrictions on the graph test below.** It suffices to keep [one graph per strict degree record](notes/2026-12-23/one-graph-at-each-strict-degree-record.md), at most $m$ candidates. There are [discriminant bounds on the state count](notes/2026-12-23/the-discriminant-and-close-root-pairs-in-the-cost-of-a-finite-carry-graph.md) and [additive energy and information estimates](notes/2026-12-23/additive-energy-and-memory-in-an-optimizing-state-set.md) at small rates. Charging the [average state entropy on a finite path](notes/2026-12-23/the-entropy-of-the-states-and-mixing-on-an-optimal-path.md) gives another Abel criterion. Every optimizer for this version loses at least half the information about a past state in $2m$ steps.
+
 **A graph test for the growth gap.** On a finite set $C$ in a prime cycle, put mass $1/2$ on the transition $y-xz=0$ and $1/4$ on each of $y-xz=\pm1$. At length $m$ minimize $`\ln|C|-m\ln\rho`$ in a [specified finite range](notes/2026-12-23/a-finite-perron-minimum-and-its-abel-sum.md#the-finite-test), where $\rho$ is the spectral radius. At $m=2^j$ let $`a_j`$ be the fraction of this cost spent on $`\ln|C|`$ for a smallest optimizer. Then
 
 ~~~math
