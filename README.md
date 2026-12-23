@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**When the variance per bit vanishes.** Let $\alpha$ be any nontorsion algebraic unit. Evaluate a uniform binary word of length $n$ at $\alpha$ and let $r$ count all words with that value. Write $h$ for the Shannon entropy rate of the sums in nats and $H=\ln M(\alpha)$. The [zero-variance theorem](notes/2026-12-23/when-the-information-variance-per-bit-vanishes.md#an-exact-alternative-at-every-algebraic-unit) proves
+
+~~~math
+          \lim_{n\to\infty}\frac{\mathrm{Var}(\ln r)}n=0
+                      \quad\Longleftrightarrow\quad h=\min(H,\ln2).
+~~~
+
+This includes units with conjugates on the unit circle. When $h=H$, [any bounded number of interior bits](notes/2026-12-23/independence-of-every-fixed-block-at-full-entropy-rate.md#two-tests-with-a-translation-by-one) become independent of the sum as their distances to both ends grow. We also obtain the [entropy loss per sparse periodic deletion](notes/2026-12-23/independence-of-every-fixed-block-at-full-entropy-rate.md#moving-deletions-and-the-slope-at-zero-density).
+
+When no conjugate lies on the circle, a [bilateral character](notes/2026-12-23/positive-information-variance-from-a-bilateral-character.md#the-result) proves strict positivity as soon as two binary words collide. We have an [explicit lower bound](notes/2026-12-23/a-finite-lower-bound-for-variance-by-separating-block-totals.md#an-explicit-length-when-there-are-no-neutral-roots) for each such unit with $H\le1/50$ and a [Fourier estimate in every prime cycle](notes/2026-12-23/a-single-frequency-lower-bound-on-the-variance-of-representation-counts.md#a-test-in-a-prime-cycle). These bounds still depend on the individual unit or the observed Fourier values.
+
+**Matching after interior deletions.** The [finite matching theorem](notes/2026-12-23/a-common-matching-for-every-interior-deletion-pattern.md#two-finite-tests-in-a-prime-cycle) gives two sufficient tests for the uniform gap. In the size range of the counting test below, it suffices to find up to $\lfloor4k/5\rfloor$ positions in the middle half such that a fraction at least $2^{-k/10}$ of the remaining words cannot be matched simultaneously across all binary assignments to those positions. Finding such positions uniformly remains open.
+
 **An integer counting test for a positive gap.** Fix one $k\ge256$. At an $N$-bit prime, let $A$ be the subset sums of the first $N$ powers of a multiplier of order at least $N$, and let $r(y)$ count representations of $y$. Test only $`2^N\le |A|^k\le4^N`$. For two independent uniform subsets with sums $Y,Y'$, it would suffice to prove
 
 ~~~math
