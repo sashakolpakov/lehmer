@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A constant to beat in the Abel test.** At bit length $n=2^j$, let $`s_j`$ be the minimum log count of ordinary subset sums per bit over eligible primes and multipliers. Select a prime stride $q$ near $\sqrt n$ by comparing two row counts. For a fixed $A>1$, count the nonzero steps modulo $q$ whose first $t$ rows admit a nonempty mask with log count per position at most $`\min(\lambda,A s_j)`$, allowing translations. Here $\lambda>0$ is a sufficiently small fixed cap. Maximize the count divided by $t$ over the pairs and prefix lengths to obtain $`C_j(A)`$.
+
+The [single-width Abel test](notes/2026-12-22/the-critical-constant-in-a-single-width-abel-test.md) gives
+
+~~~math
+ \mathcal K(A)=\limsup_{z\uparrow1}
+   \left(\frac{\sum_{j\ge4} C_j(A)^{1/3}z^j/j}{\ln(1/(1-z))}\right)^3
+         \ll A\ln(2+A).
+~~~
+
+Uniform exponential growth is equivalent to **$`\mathcal K(A)<A`$ for one fixed $A>1$**. That strict bound remains open. The proof compares [ordinary counts at two nearby bit lengths](notes/2026-12-22/a-linear-count-at-the-minimum-rate-of-a-larger-prime-cycle.md) and bounds the contribution of the indices where the minimum drops rapidly.
+
 **Counting the first slow sample.** Shuffle the first $n$ powers of a multiplier of order at least $n$ modulo an $n$-bit prime. Let $J$ be the first sample size $j$ at which the first $j$ shuffled positions have at most $e^{\lambda j}$ distinct binary sums. Put $J=\infty$ if this never happens. For sufficiently small fixed $\lambda>0$, uniformly in the prime and multiplier, the [counting estimates](notes/2026-12-22/an-abel-bound-for-the-first-slow-progression-of-rows.md) give
 
 ~~~math
