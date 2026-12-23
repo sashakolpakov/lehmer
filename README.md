@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Can a single pole be ruled out?** Three consecutive minimum counts in prime cycles determine each interval of a set $U\subset(0,1]$. The [jump construction and its Mellin integral](notes/2026-12-23/the-integer-jumps-of-one-minimum-in-prime-cycles.md#a-generating-function-with-only-one-possible-pole) give two alternatives for $`F(z)=\int_U x^{-z}\,dx`$. With uniform exponential growth, $F$ is entire. Under failure, $F(z)-1/(1-z)$ is entire and
+
+~~~math
+        0\le r!-\int_U\ln^r(1/x)\,dx\le(3\ln r+C)^r
+~~~
+
+for all sufficiently large integers $r$. Thus a saving of $(4\ln r)^r$ from $r!$ at arbitrarily large orders would suffice. Proving this saving is open.
+
+**A series from five and ten copies.** At $k=2^j$ with $j\ge7$, take $n=k^3$. For an $n$-bit prime and a multiplier of order at least $n$, let $A$ be the distinct binary sums on the first $n$ powers. Put $B=5A$, the sum of five copies. Write $`K=\ln(|B+B|/|B|)`$. Minimize $`W=(\ln|B|)/n+K/k`$ over all these inputs, including the constant option $W=2^{-20}\ln2$, $K=0$. Use $`W_j,K_j`$ for any winner. The [dyadic theorem](notes/2026-12-23/a-dyadic-summability-test-using-five-and-ten-copies.md#the-two-sets) gives $`W_j\to h`$ and, uniformly for $`0\le s<1`$ and all sufficiently large $J$,
+
+~~~math
+      \sum_{j\ge J}\frac{K_j}{2^j W_j^s}
+             \asymp \frac{W_J^{1-s}-h^{1-s}}{1-s}.
+~~~
+
+At $s=1$ convergence is equivalent to uniform exponential growth of the ordinary binary sums. It would suffice to beat the bound $O(1/(1-s))$ by a factor tending to zero along any sequence $s\uparrow1$. This remains open. The [integer jump test](notes/2026-12-23/the-integer-jumps-of-one-minimum-in-prime-cycles.md#the-count-and-the-test) uses three consecutive minimum counts. The rounded slopes increase weakly, and the indices where they jump have finite reciprocal sum.
+
+**Doubling at all later widths.** The [five-copy bound](notes/2026-12-23/the-doubling-cost-at-all-later-widths-and-alphabets.md#uniform-bounds) applies whenever $\ln M\le 10^{-5}$ and the word is sufficiently long in terms of degree. For ordinary binary sums the [rank estimate](notes/2026-12-23/the-doubling-cost-at-all-later-widths-and-alphabets.md#all-fixed-moments-without-a-lower-cutoff-on-doubling) below now holds with **no lower bound** on doubling. The proofs use [rounding into one block](notes/2026-12-23/rounding-all-prefixes-into-one-entropy-estimate.md), a [longer starting width](notes/2026-12-23/a-longer-starting-width-for-doubling-at-small-measure.md) and [fourth moments at all longer widths](notes/2026-12-23/fourth-moments-at-all-long-binary-widths.md). For the earlier rank score we also get [summability across whole blocks](notes/2026-12-23/summability-over-blocks-of-eligible-inputs.md) under failure of uniform growth.
+
 **One prescribed width per index.** Let $`b=\lceil\log_2 k\rceil`$, $`c=\lceil\log_2 b\rceil`$ and $n=kb^8$. At each $n$-bit prime $p$ take $x$ of order at least $n$. Form the set $A$ of distinct sums of subsets of $1,x,\ldots,x^{n-1}$. Let $m$ be the $`|A|`$-th largest number of ordered representations of a residue as $a+a'$ with $a,a'\in A$. Keep the maximum of $`m^n/|A|^{n+k}`$ at each prime. Among the best $2^{n-kb^2}$ primes, can one maximizing input satisfy either of
 
 ~~~math
