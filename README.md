@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One multiplier and a fixed cutoff.** Take $B=2^n$ bits. For stride $i$, split a word into its $i$ residue classes and evaluate each separately at the same multiplier, restarting with weight one. Let $`T_n`$ be the largest $t$ for which the array of readings at **all** strides through $t$ has at most $2^{B/150}$ distinct values for some [admissible prime and multiplier](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts). Use zero if the test never passes at that width. Concatenation shows that each success persists at every larger width in the test. Thus $`T_n`$ is nondecreasing, and the following statement is equivalent to uniform growth. It remains open.
+
+> For every sufficiently large $N$ there is an $n$ in $[N,2N)$ with $`T_{2n+1}=T_n`$.
+
+The [Abel mean](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-two-abel-kernels) $`A(s)=(1-e^{-s})\sum_{n\ge1}T_ne^{-sn}`$ converges to a finite limit under uniform growth. Under failure,
+
+~~~math
+           \limsup_{s\downarrow0}(-sA'(s))\ge 1/e,\qquad
+           \limsup_{s\downarrow0}(A(s)-A(2s))\ge1/4 .
+~~~
+
+A [second count](notes/2026-12-23/a-tauberian-jump-for-simultaneous-binary-sums.md) gives these bounds with just one reading per stride at different multipliers. A [trace construction](notes/2026-12-23/independent-letters-inside-short-trace-collisions.md) allows independent choices in $t$ columns using a single subset in a short block at all translations. In these last two tests [one proper factor in a substitution](notes/2026-12-23/when-every-column-is-an-irreducible-substitution.md) forces a fixed reduction in the upper bound for $`t^3 h_B`$, where $`h_B`$ is the least positive log measure through degree $B$.
+
+**Restrictions from small log measure.** Near equality in the leading degree bound, [the small prime divisors of angular frequencies](notes/2026-12-23/the-divisibility-law-at-a-small-angular-energy.md) have the ordinary joint law up to vanishing total variation. There are also [lower bounds for individual divisibility patterns](notes/2026-12-23/forcing-angular-energy-into-a-prescribed-divisibility-pattern.md) and [bounds after deleting families of periods](notes/2026-12-23/deleting-a-family-of-periods-at-the-discriminant-bound.md). The [trace discrepancy bound](notes/2026-12-23/a-trace-gap-after-arbitrary-periodic-corrections.md) survives arbitrary cyclotomic corrections and removal of every multiple of any one period. At the critical discriminant [forced multiplicities](notes/2026-12-23/forcing-derivatives-in-simultaneous-integer-words.md) raise the leading lower bound for log Euclidean norm by a factor of $5/3$ in the indicated range of simultaneous words.
+
 **One word evaluated twice.** For a prime $r\ge17$ let $m=\lfloor\sqrt r\rfloor$ and $Y=2^{8mr^2}$. Take primes $`Y<p\le Y^{10m}`$ and residues $x$ of order at least $`\lceil\log_2p\rceil`$. Let $`B_r`$ be the minimum of $`\sum_{i=0}^m|a_i|`$ over these inputs and integer words with $`a_0\ne0`$ satisfying
 
 ~~~math
