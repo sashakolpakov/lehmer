@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One deviation would suffice.** Use a prime of $n^3$ bits and a multiplier $x$ of order at least $n^3$, chosen to minimize the number of distinct binary sums $A$ of $1,x,\ldots,x^{n-1}$ over these pairs. Put $`s=\ln|A|/n`$, $`B=(A-A)\setminus\{0\}`$ and
+
+~~~math
+                F_l=sl+\ln\frac{|B\cap x^l B|}{|B|}.
+~~~
+
+If uniform growth fails there must be a sequence of [lengths and reference delays](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#the-two-estimates) $n,h$ with $s\to0$ and $`M=\lfloor L_i^{1/3}\rfloor\to\infty`$ such that **every** minimizing input satisfies
+
+~~~math
+       \frac{F_h}{\ln n}\longrightarrow\infty,\qquad
+       \max_{1\le l\le Mh}\left|F_l-\frac{l}{h}F_h\right|=o(F_h).
+~~~
+
+The [uniform estimate (13)–(14)](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#a-common-exponential-law-on-a-growing-interval) controls the worst delay even after choosing the input. Thus it would suffice at each prescribed endpoint with small rate to find one minimizer with $`F_h\le C\ln n`$ or one delay giving a deviation at least $`c F_h`$, for fixed $C,c>0$. In the deviation the linear terms $sl$ cancel. The [stronger allowance in (16)](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#a-finite-sufficient-inequality-with-a-choice-of-delay) also permits an error depending on the multiplicative energy. Proving such a deviation remains open.
+
 **A Poisson integral and the Abel sum.** At a length-$`n`$ binary minimum let $A$ be the distinct sums, $`s=n^{-1}\ln|A|`$ and $`B=(A-A)\setminus\{0\}`$. Give each multiplicative character probability $`\mu(\chi)=|\sum_{b\in B}\chi(b)|^2/((p-1)|B|)`$. Write $`\chi(x)=e^{i\theta_\chi}`$. The [two statistics](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#the-two-estimates) are
 
 ~~~math

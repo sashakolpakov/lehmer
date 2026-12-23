@@ -202,6 +202,136 @@ For $`|z|<1`$ we obtain
 
 This is the Abelian direction. The error has a continuous boundary value on the entire circle. Conversely if the left side is bounded even along a sequence of real radii tending to one, positivity bounds every finite partial sum by the same bound. Equation (3) then bounds $`\ln(s_I/s_{J+1})`$ uniformly in $J$. Equivalently, if the rates tend to zero then the left side tends to infinity. The [ordinary minimum transfer](the-relative-drops-carried-by-two-ordinary-readings.md#finding-a-short-interval-with-little-decrease) and the [original prime comparison](a-power-error-in-the-abel-mean-at-the-original-prime-size.md#the-reciprocal-rate) identify a positive limiting dyadic rate with uniform exponential growth at the original bit length. If no sufficiently small starting rate ever occurs, this conclusion already holds. For a specified divergent asymptotic, the [Tauberian theorem with constant term](the-constant-term-in-the-abel-sum-of-ordinary-losses.md#one-window-and-the-individual-rates) also applies to (12).
 
+## A common exponential law on a growing interval
+
+In fact one can replace a single angular test by a restriction on **all short delays at once**. This gives a necessary condition for failure using only intersections of ordinary difference sets. Continue with the same lengths. Write $`L=L_i`$, $M=\lfloor L^{1/3}\rfloor$ and take
+
+~~~math
+   a_{i,j}=\frac{S}{h}\ln\frac{g_*(n)}{g_*(n+h)} ,
+                      \qquad n=N+jh,\quad 0\le j\lt L .
+~~~
+
+This number lies in $[0,s]$ since $`g_*`$ is nonincreasing and $`t g_*(t)`$ is nondecreasing. It is independent of the winning input. For $1\le l\le Mh$ form $`Q_l`$ by (2), replacing $h$ by $l$ with the **same** $s$. Use the weight $`w_l=Mh/\max(l,h/M)`$, which is at least one throughout this interval. Set
+
+~~~math
+ \mathcal D_{i,j}=
+ \max_{\text{winners},\ \nu}
+  \left( \ln(nE)+
+    \max_{1\le l\le Mh} w_l
+       \max\left\{
+         \left|\ln Q_l-l a_{i,j}\right|,
+         \left|\ln T(x^l)+l(s-a_{i,j})\right|
+            \right\}\right).
+~~~
+
+The inner maximum is over integers. The two choices of probability are allowed as before. Decreasing $\gamma>0$ if necessary,
+
+~~~math
+ \boxed{\begin{aligned}
+    \sum_{i\ge I}s_i^{-\gamma}
+          \sum_{j=0}^{L_i-1}\mathcal D_{i,j}/S&\ll s_I^\gamma,
+    \\ \sum_{i=I}^J\sum_{j=0}^{L_i-1} h a_{i,j}/S
+             &=\ln\frac{g_*(2^I)}{g_*(2^{J+1})}.
+ \end{aligned}}                                                       \tag{13}
+~~~
+
+In particular, if uniform growth fails there must be a sequence of endpoints with $s\to0$, $`a=a_{i,j}>0`$, such that **at every winner**
+
+~~~math
+ \boxed{\begin{aligned}
+          &\ln(nE)=o(s^\gamma h a),
+          \\ &\ln\frac{|B\cap x^l B|}{|B|}
+                 =-l(s-a)+o(s^\gamma h a/w_l)\qquad (1\le l\le Mh).
+ \end{aligned}}                                                       \tag{14}
+~~~
+
+The same little-oh works for the worst delay. Indeed under failure the second sum in (13) diverges, so there are endpoints with $`s_i^{-\gamma}\mathcal D_{i,j}/(ha_{i,j})\to0`$. Use $`s\asymp s_i`$ and $\nu=\mu$. The excess $ha$ at the reference delay dominates $\ln n$ by a growing factor. For every $l$ from $\lceil h/M\rceil$ to $Mh$ the error relative to $la$ is $o(s^\gamma/M)$. The common absolute bound also covers the smaller delays.
+
+### Proof of the simultaneous estimate
+
+The second identity in (13) telescopes. For the first put $`G_*(t)=t g_*(t)`$, $`t_j=N+jh`$ and
+
+~~~math
+  b_j=\frac{G_*(t_{j+1})-G_*(t_j)}{h}\qquad(0\le j<2L),\qquad
+  b_{-1}=g_*(N),\qquad B_i^*=\ln\frac{g_*(N)}{g_*(2N)}.
+~~~
+
+These secant slopes decrease weakly by concavity, including the first comparison since $`g_*`$ is nonincreasing. For $`j<L`$ we have $`b_{j-1}\le g_*(n)`$ by comparison with the slope from zero. Also for $L$ sufficiently large,
+
+~~~math
+     b_{-1}-b_{L+M-2}
+          \le g_*(N)-\frac{G_*(4N)-G_*(3N)}{N}
+          \le 4(g_*(N)-g_*(4N))
+          \ll s_i(B_i^*+B_{i+1}^*).                                  \tag{15}
+~~~
+
+Here $`t_{L+M-1}\le3N`$ and $`G_*(3N)\le3N g_*(N)`$.
+
+At $`n=t_j`$ on the mesh and for $0\le l\le Mh\le n/2$, the integer-length minimum at $n+l$, (10) and concavity give
+
+~~~math
+    S_{n+l}\ge G_*(n+l)-O(SP_i)\ge S+l b_{j+M-1}-O(SP_i).
+~~~
+
+For the opposite bound the [supporting line at this winner](a-supporting-line-at-every-ordinary-minimum.md#one-slope-for-all-lengths-and-alphabets), applied at $n-h$ and $n+l$, gives for $j\ge1$
+
+~~~math
+     S_{n+l}-S\le(l/h)(S-S_{n-h})+O((1+l/h)SP_i)
+                  \le l b_{j-1}+O((1+l/h)SP_i).
+~~~
+
+Indeed $`S_{n-h}\ge G_*(n-h)-O(SP_i)`$ and $`S\le G_*(n)`$. At $j=0$ this last bound follows from the supporting slope being at most $`s+O(sP_i)`$ and $`s\le b_{-1}`$.
+
+It follows from (5), (8) and (9) that both $sl+\ln T(x^l)$ and $`\ln Q_l`$ lie between
+
+~~~math
+           l(s-b_{j-1})\qquad\text{and}\qquad l(s-b_{j+M-1}),
+~~~
+
+up to $`O((1+l/h)SP_i+\epsilon)`$ on either side. For the maximum in (9), use $`s-b_{j+M-1}\ge s-g_*(n)\ge-O(sP_i)`$ to allow the largest index on the upper side. The desired slope $`a_{i,j}`$ differs from $`s-b_j`$ by at most $`O(sP_i+s z_j)`$ where $`z_j=\ln(g_*(n)/g_*(n+h))`$. In fact
+
+~~~math
+    g_*(n)-b_j=(1+n/h)g_*(n)(1-e^{-z_j}),\qquad
+    a_{i,j}=(n/h)s z_j,\qquad 0\le z_j\le h/n .
+~~~
+
+Using $`|s-g_*(n)|\ll sP_i`$ and $`1-e^{-z_j}=z_j+O(z_j^2)`$ gives the stated error.
+
+Since $`w_l\le M^2`$ and $`l w_l\le Mh`$, we get
+
+~~~math
+     \mathcal D_{i,j}/S
+       \ll \frac{M}{L}\left(\frac{b_{j-1}-b_{j+M-1}}{s_i}+z_j\right)
+           +M^2(P_i+i^4 2^{-i}).
+~~~
+
+Each successive difference in (15) is charged at most $M$ times and $`\sum_{j<L}z_j=B_i^*`$. Summing over $j$ therefore costs
+
+~~~math
+          O\left(\frac{M^2}{L}(B_i^*+B_{i+1}^*)
+                        +LM^2(P_i+i^4 2^{-i})\right).
+~~~
+
+Now $`M^2/L\ll s_i^{\beta/3}`$ and $`LM^2\ll s_i^{-5\beta/3}`$. Apply (10) and the [weighted variation estimate (8)](summing-the-loss-on-shortening-a-minimizing-word.md#a-concave-upper-bound-for-the-minimum), using $`s_{i+1}\asymp s_i`$. Taking $\gamma\le\beta/8$ and $`\beta<\delta/4`$ proves (13).
+
+### A finite sufficient inequality with a choice of delay
+
+For each endpoint and any winning input put
+
+~~~math
+      F_l=sl+\ln\frac{|B\cap x^lB|}{|B|}.
+~~~
+
+One can now ask for **one** delay $1\le l\le Mh$ at which the straight-line fit through $`F_h`$ breaks down. It suffices that for some fixed $c>0$ and $C>0$ one can choose a winner at each sufficiently late small-rate endpoint for which
+
+~~~math
+     \boxed{\displaystyle
+       \max_{1\le l\le Mh}\left| F_l-\frac{l}{h}F_h\right|
+                 +C s^{-\gamma}\ln(nE)\ \ge\ c (F_h)_+.}             \tag{16}
+~~~
+
+Here $E$ is taken for $\mu$. Indeed the maximum is at most $`2\mathcal D_{i,j}`$ since $`w_h=M`$ and $l/h\le M$. On the sequence in (14) the left side would be $o(ha)$ while the right side would be asymptotic to $c h a$. In the maximum, the linear contributions $sl$ cancel identically. Either sign of the deviation would suffice, with no need to choose the delay in advance. We have not proved (16).
+
 ## Why a global second moment alone leaves a gap
 
 The angular estimate is substantive even for nonnegative Fourier coefficients. For instance at the same prime and order take the character probability coming from the two-point set $`\{1,x^h\}`$ in place of $B$. Its transform is one at $1$, one half at $x^{\pm h}$ and zero elsewhere. Thus $E=3/2$ while $`Q_h\ge e^{sh}/2`$ by (8). Here $s,h$ are the original test parameters. This illustrates the limitation of a general inequality on probabilities, without giving a counterexample for the required binary difference sets. A proof of (4) must use further structure.
