@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A lower bound in every band of rates.** Take a binary subset-sum partition with the fewest classes $`D_n`$ at length $n=2^i$ over $n^3$-bit primes with order at least $n^3$. Set $`s_i=(\ln D_n)/n`$. In $\mathbb Z^n$ take the integer span of all within-part differences and adjoin the fitting translates of $`e_0+e_m+e_N`$. Let $`J_i`$ be the resulting index. The [band theorem](notes/2026-12-23/two-sided-control-of-the-abel-sum-by-integer-indices.md#a-test-using-one-specified-triple-at-each-width) specifies $N$ and allows any one of the stated middle positions $m$. If exponential growth fails, **every** sufficiently small $t>0$ satisfies
+
+~~~math
+       \sum_{i:\ t\le s_i<16t}
+                \left(1-\frac{\ln J_i}{\ln D_n}\right)_+\ge c>0
+~~~
+
+for an absolute $c$. To prove growth it suffices to make this sum arbitrarily small along a sequence $t\downarrow0$. This remains open. A [second integer matrix](notes/2026-12-23/two-sided-control-of-the-abel-sum-by-integer-indices.md#the-abel-and-tauberian-steps) gives two-sided bounds on each band and on the Abel series.
+
+The [common recurrence](notes/2026-12-23/one-recurrence-for-linear-readings-over-every-field.md#the-integer-conclusion) behind these estimates controls all linear forms determined by the binary partition, including parity checks, over every field at once. It extends the [rational rank bound](notes/2026-12-23/the-rank-of-all-linear-readings-of-the-binary-partition.md) by keeping finite characters in the Fourier integral. Related estimates control [determinant loss under quotients](notes/2026-12-23/the-determinant-loss-on-passing-to-an-additive-image.md) and [extra factors of the common polynomial](notes/2026-12-23/extra-factors-in-the-binary-partition.md).
+
+For the [test on the original positions](notes/2026-12-23/three-position-relations-without-padding-the-words.md) one can also [fix the last position and average only the middle one](notes/2026-12-23/averaging-only-the-middle-position.md#the-integer-test-with-one-arithmetic-mean). Two companion results treat [simultaneous quotients at the leading degree rate](notes/2026-12-23/many-trinomial-quotients-with-one-last-position.md) and [deleting the largest singular directions](notes/2026-12-23/the-loss-after-removing-the-largest-singular-directions.md).
+
 **A test using only binary equalities.** At $n=2^i$ take a partition of binary words attaining the fewest subset sums $`D_n`$ at $n^3$-bit primes with order at least $n^3$. The [three-position test](notes/2026-12-23/three-position-relations-on-the-binary-partition.md#a-question-about-equal-subset-sums) first takes all integer consequences in the rational span of translated word differences. Then it adds the integer relations $`e_j+e_{j+m}+e_{j+N}=0`$. Let $`C_i`$ be the largest surviving count over the specified offset pairs. The [trinomial estimate](notes/2026-12-23/a-trinomial-at-comparable-length.md#a-test-on-the-original-words) gives an equivalence. Uniform exponential growth holds exactly when the following series is bounded as $z\uparrow1$, for any sufficiently small fixed $\tau>0$.
 
 ~~~math
