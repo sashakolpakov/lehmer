@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two ways to detect a bounded first span.** Let $n$ be the bit length of a prime $p$, and let $x$ have order at least $n$ modulo $p$. Fix a small rate $w>0$. A nonempty set of positions $I$ is slow if the powers at those positions have at most $`\exp(w|I|)`$ distinct binary sums. For each nonzero step $a$ modulo an auxiliary prime $`n<q<2n`$, let $`J_a`$ be the first length at which a translate of the progression contains a slow set from the first $n$ positions. Put $`B_n(z)=\sum_a z^{J_a-1}`$, omitting infinite lengths.
+
+The [finite classification](notes/2026-12-22/the-first-slow-progressions-at-almost-every-auxiliary-prime.md) determines the coefficients of $`B_n`$ through degree $\lfloor n^{1/1000}\rfloor-1$ for all but a vanishing proportion of the auxiliary primes. Let $`L_r`$ be the least span of a slow set at $x^r$. The steps in this range are exactly $\pm r/s$ in lowest terms with $r,s\ge1$, $`rL_r<n`$ and $`sL_r<\lfloor n^{1/1000}\rfloor`$, at first length $`1+sL_r`$.
+
+The [Tauberian theorem](notes/2026-12-22/when-the-two-regularized-limits-exist.md) compares two signed differences. Set $`V_n(T)=\sum_a(1-(J_a-1)/T)_+`$. Along any sequence of inputs and allowed auxiliary primes, the limits of
+
+~~~math
+       B_n(e^{-1/T})-2B_n(e^{-2/T}),\qquad V_n(2T)-2V_n(T)
+~~~
+
+exist together and agree when a common finite limit is required over **every** $T\to\infty$ with $`\limsup\ln T/\ln n<1/1000`$. Put $`L=\min_{rL_r<n}L_r`$, taking an empty minimum as infinity. The limit is one exactly for bounded $L$, and zero exactly when $\liminf\ln L/\ln n\ge1/1000$. Otherwise neither limit exists in this sense.
+
+For a fixed unit the [generating function and the integer test](notes/2026-12-22/the-exact-first-slow-steps-on-a-prime-cycle.md) apply through a positive fraction of the word. If uniform growth fails, for each sufficiently small fixed rate there are inputs at every large bit length for which $`N_q(2T,w)-2N_q(T,w)=2`$, with $`N_q(t,w)`$ counting steps with $`J_a\le t`$ and $T=\lfloor\ln\ln n\rfloor!$. This holds even with $q$ the first prime above $n$. Excluding this integer for every eligible pair at one rate on infinitely many bit lengths would prove uniform growth. That exclusion remains open.
+
+Two related estimates concern [retaining the full Mahler term from the contracting conjugates](notes/2026-12-22/exact-retention-from-the-contracting-conjugates.md) and [recovering a product from a window of its coefficients](notes/2026-12-22/reading-a-product-from-half-its-coefficient-positions.md).
+
 **How many positions retain the full log count?** At $n=2^j$ let $`S_j`$ be the minimum log count of binary subset sums of the first $n$ powers over $n$-bit primes and multipliers of order at least $n$. Suppose uniform exponential growth fails. On a set of indices $j$ of natural density one, a [single random progression](notes/2026-12-22/retention-at-a-constant-times-the-log-count.md) with $`O_\epsilon(S_j)`$ positions retains at least $`(1-\epsilon)S_j`$ of the log count with probability at least $1-\epsilon$ at each minimizing input. The estimate holds simultaneously for all translates and gives a proportional lower bound after arbitrary erasures. Counting binary words alone requires at least $`(1-\epsilon)S_j/\ln2`$ positions.
 
 The [bounded Abel test](notes/2026-12-22/retention-at-a-constant-times-the-log-count.md#a-finite-counting-criterion-and-the-abel-limit) now allows any factor tending to infinity arbitrarily slowly above that scale. Its Abel and Cesàro limits would both be $1/\mathrm e$ under failure. A strict upper limit below $1/\mathrm e$ for one cap would prove uniform growth and remains open. The [Tauberian converse and a second-moment estimate](notes/2026-12-22/retaining-the-binary-count-on-progressions-of-vanishing-density.md) give a separate proof at a logarithmically larger scale.
