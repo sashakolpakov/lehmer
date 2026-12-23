@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test with two representations of the same sum.** At an $n$-bit prime $p$ take $x$ of order between $\sqrt p$ (excluded) and $(p-1)/2$ (included). Let $A$ be the subset sums of $1,x,\ldots,x^{n-1}$, $c$ the sum of all these powers, and $D(u)$ the sums using at most $un$ of them. Uniform exponential growth of ordinary binary sums is equivalent to
+
+~~~math
+      \exists\,0\lt u<1/2,\qquad
+      \liminf_{n\to\infty}
+      \mathop{\mathrm{Avg}}_{p}\max_x
+                 \frac{|D(u)\cap(c-D(u))|}{|A|}=0 .
+~~~
+
+The [proof](notes/2026-12-23/how-few-powers-can-reach-a-positive-fraction-of-the-distinct-sums.md#the-test-in-prime-cycles) also works with just the fraction of distinct sums attainable using **exactly** $\lfloor un\rfloor$ sites. If growth fails, at every sufficiently large width a positive fraction of primes have a multiplier with positive fractions simultaneously for every cardinality from $un$ through $(1-u)n$, bounded below in terms of $u$. The [threshold at a fixed unit](notes/2026-12-23/how-few-powers-can-reach-a-positive-fraction-of-the-distinct-sums.md#bounds-for-the-transition) is asymptotic to $H/\ln(1/H)$ along any sequence of Salem numbers with log measure $H\to0$. The [generating function of the averaged moments](notes/2026-12-23/how-few-powers-can-reach-a-positive-fraction-of-the-distinct-sums.md#the-abel-average-and-a-converse-from-successive-moments) has positive coefficients $`M_k`$ with $`M_k/M_{k+1}`$ decreasing to its radius. The remaining vanishing estimate is equivalent to this radius being strictly above one. This remains open.
+
+**Abel averages determine the overlap profile.** For a fixed unit of small log measure with $b$ conjugates on the unit circle, take the log gain from adding a binary row to a copy shifted by $j$ positions. After subtracting the linear, endpoint and dimension terms, the limit as a function of the relative shift is the log of a polynomial of degree at most $b$. The [inverse result](notes/2026-12-23/the-exact-abel-deficit-at-a-fixed-binary-row.md#recovering-the-profile-from-counts-or-from-abel-averages) recovers it from any $b$ distinct positive Abel parameters. Four counts at a single prime recover its value at zero in the width limit. The proof uses a [volume formula for consecutive alphabets](notes/2026-12-23/the-volume-of-consecutive-blocks-with-different-alphabets.md#the-product-limit). For Salem numbers the [excess in the Abel deficit](notes/2026-12-23/the-order-of-the-neutral-volume-deficit-for-salem-units.md#the-estimates) has order $bH^2$ at large degree.
+
+**Covering the whole prime cycle.** Let $`S=\ln|A|\le n/400`$ and suppose $`\ln(|A+A|/|A|)\le K`$. For sufficiently large $n$ depending on $K$, the [optimal cover](notes/2026-12-23/optimal-coverage-by-reciprocals-of-two-term-binary-sums.md#a-theorem-in-one-prime-cycle) uses exactly $\lceil\ln p/S\rceil$ dilates, one of them $A$ and the others $(1+x^j)^{-1}A$ for consecutive $j$. A bound on the number of rows independent of $K$ remains open. When $S=o(n)$ and $`\ln(|A+A|/|A|)\ln n=o(S)`$, the [growing-doubling theorem](notes/2026-12-23/near-minimal-coverage-by-two-term-reciprocals-with-growing-doubling.md#the-statement-at-one-prime) still gives exact coverage with $(1+o(1))\ln p/S$ rows, using exponents in a single arithmetic progression. This remains true if taking powers lowers the degree. A [separate construction](notes/2026-12-23/simultaneous-growth-from-small-dilates-of-one-binary-row.md#the-amplification) gives simultaneous growth at different prescribed scales. For the two-row coefficients below, [divisibility of minor ideals](notes/2026-12-23/divisibility-of-every-minor-ideal-along-nested-power-orders.md#the-general-statement) controls the index at every divisor of a stride, and the limiting coefficients obey $`\beta_{mt}^t\le\beta_m`$ for $m\ge2$.
+
 **A pointwise limit behind the Abel average.** For a fixed nontorsion algebraic unit $\theta$ with $H=\ln M(\theta)\le1/100$ and $b$ conjugates on the unit circle, let $`A_m`$ be the distinct binary sums of $1,\theta,\ldots,\theta^{m-1}$. There is a positive constant $C$ such that
 
 ~~~math
