@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two averages in one cyclic group.** Use the prime-period recurrence below. Let $`Y_m`$ be the number of distinct binary sums through index $m$, including $`Y_0=1`$. Set $\ell=\ln p$, $z=e^{-1/\ell}$, and form
+
+~~~math
+        A=(1-z)\sum_{m\ge0}z^m\ln Y_m,\qquad
+        J=\frac{1-z}{p}\sum_{m\ge0}z^mY_m,\qquad
+        f(x)=\frac{1-x}{\ln(1/x)} .
+~~~
+
+If uniform growth fails, then for arbitrarily small fixed $H>0$ and **every sufficiently large prime period** there are inputs with $J\to e^{-1/H}$ where rounding
+
+~~~math
+             \frac{A-\ell f(J)}{(1-f(J))\ln\ell}
+~~~
+
+recovers the number of pairs of conjugates on the unit circle of the fixed source. At these inputs the [first width covering every residue](notes/2026-12-22/exact-coverage-by-a-fixed-number-of-traces.md) is $`(\ell-u\ln\ell)/H+O_\alpha(1)`$, with $u$ the recovered integer. The [Abelian calculation and test (9)](notes/2026-12-22/the-binary-trace-count-through-saturation.md#recovering-an-integer-from-two-averages-at-the-same-radius) reduce the open problem to bounding $J$ away from zero for inputs passing a finite test of proximity to an integer.
+
+A [second finite test](notes/2026-12-22/the-exceptional-traces-in-one-cyclic-quotient.md#a-finite-consequence) counts generators with nearly minimal support in one cyclic quotient, identifying opposite generators. At rank $j=\lfloor\sqrt m\rfloor$, a [test using only the sorted integer counts](notes/2026-12-22/the-exceptional-traces-in-one-cyclic-quotient.md#a-test-using-only-the-order-of-integer-counts) restricts attention to inputs where the generators through rank $j$, including ties, contain every inverse $1/k$ through $k=0.99j$ and lie among those through $k=1.01j$. The proof classifies the small supports by rational fractions and gives a count through lengths proportional to the period at a fixed source. A separate [weighted estimate for integer traces](notes/2026-12-22/the-number-of-prime-divisors-at-the-first-trace-crossing.md) restricts where the error from moving the expanding roots inside the circle can concentrate.
+
 **From counts to generating functions and back.** For a Salem number $\beta$ of degree $d$ let $`Y_n`$ count binary sums of its first $n$ powers. The [two estimates and the Tauberian converse](notes/2026-12-22/binary-sums-in-every-neutral-direction.md#abelian-and-tauberian-estimates) hold for all $`1<\beta\le 2-\sigma`$ at each fixed $\sigma>0$,
 
 ~~~math
