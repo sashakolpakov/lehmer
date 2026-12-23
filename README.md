@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A pointwise limit behind the Abel average.** For a fixed nontorsion algebraic unit $\theta$ with $H=\ln M(\theta)\le1/100$ and $b$ conjugates on the unit circle, let $`A_m`$ be the distinct binary sums of $1,\theta,\ldots,\theta^{m-1}$. There is a positive constant $C$ such that
+
+~~~math
+                      |A_m|\sim C e^{(m-1)H}m^b .
+~~~
+
+The [volume theorem](notes/2026-12-23/a-volume-limit-for-binary-sums-with-neutral-conjugates.md#the-counting-theorem) gives $C$ for $b>0$ and extends to any fixed sum of weighted rows in the same field. A [return tiling](notes/2026-12-23/return-tilings-for-the-neutral-displacement.md#the-return-tiling-lemma) makes displacements seen on positive volume along a subsequence available at all large lengths. With even one pair of neutral conjugates, the [limiting expansion of two rows](notes/2026-12-23/a-strict-two-row-limit-from-one-neutral-plane.md#the-inequality) strictly exceeds the product of the lattice index and the embedding factors. The [case with no neutral conjugates](notes/2026-12-23/residue-saturation-of-every-long-binary-row.md#hyperbolic-units-and-each-fixed-modulus) has exponential convergence.
+
+In the prime window below, the [maximal inverse ratios](notes/2026-12-23/the-limit-of-each-two-row-coefficient-and-its-abel-mean.md#the-prime-coefficients) now converge as $m\to\infty$ uniformly in stride $Q$. Their ordinary and Abel limits agree. Writing those limits as $`\beta_Q`$ gives one entire function $`F(z)=1+\sum_{Q\ge2}\beta_Q z^{Q-1}`$. Its [real integral](notes/2026-12-23/the-limit-of-each-two-row-coefficient-and-its-abel-mean.md#product-and-a-real-integral-for-the-count) satisfies
+
+~~~math
+      \lim_{u\downarrow0} u^2 \int_0^\infty
+                          \ln F(r)\,\frac{dr}{r^{1+u}}
+                =\#\{Q\in\mathbb Z:Q\ge2,\ QH_*<1/100\},
+~~~
+
+where $`H_*`$ is the infimum of log measures of nontorsion units. Finiteness of this limit remains open.
+
 **A lower bound for every multiplier of the ordinary sums.** At an $m$-bit prime take $z$ of order at least $m$. Write $B$ for the subset sums of its first $m$ powers starting at one, $`s=\ln|B|/m`$ and $`t=\min_{y\ne0}\ln(|B+yB|/|B|)`$. When $s\le10^{-5}$ and $t\le c(\ln m/\ln\ln m)^2$, the row lifts to a common algebraic unit of degree $d\ll t$. If $d\to\infty$ with boundedly many conjugates off the unit circle, the [bound for all dilates](notes/2026-12-23/every-dilate-pays-the-neutral-volume-loss.md#ordinary-sums-at-the-full-bit-length) gives
 
 ~~~math
