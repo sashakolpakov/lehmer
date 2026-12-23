@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**What adding one binary word does to a slope.** At a minimum over $n^3$-bit primes and $x$ of order at least $n^3$, let $A$ be the distinct subset sums of $1,x,\ldots,x^{n-1}$, $`S=\ln|A|`$, $s=S/n$, and
+
+~~~math
+    B(u)=|A+uA|,\qquad Z=\ln\frac{|A|^2}{B(x^n)}.
+~~~
+
+Take $Y$ uniformly among the distinct elements of $A$. For small $s$, [the moment estimate](notes/2026-12-23/the-abel-sum-from-perturbing-one-slope-by-a-binary-word.md#a-moment-on-every-translate) gives, uniformly in the center $z$, for an absolute $\rho>0$,
+
+~~~math
+   \Pr\!\left(B(z+Y)\le |A|^2e^{-t}\right)
+           \le \exp\big(-(1-s^\rho)t+O(s^{2\rho}Z)\big).
+~~~
+
+In particular, adding $Y$ to $x^n$ increases the support by a factor of at least $e^{Z/2}$ except on a fraction at most $e^{-(1/2-o(1))Z}$. The same estimate holds after many sparse changes to the center. The proof uses [packing algebraic integers by their sums](notes/2026-12-23/the-extra-growth-for-two-coefficients-from-a-short-word.md#counting-algebraic-integers-by-their-sums) and [a height bound for one direction](notes/2026-12-23/dividing-a-list-of-dilates-at-several-powers-of-the-multiplier.md#a-direction-estimate-at-every-intervening-width). For pairs of directions there is also a [coloring bound at every prime](notes/2026-12-23/coloring-directions-by-the-size-of-three-binary-sums.md#a-graph-in-one-prime-cycle).
+
+One bounded average of the change in support per doubling gives a [Tauberian test for uniform growth](notes/2026-12-23/the-abel-sum-from-perturbing-one-slope-by-a-binary-word.md#recovering-the-rate-drops). With shorter delays the Abel series recovers the log drop with coefficient one. Boundedness remains open.
+
+**Simultaneous readings.** A [polynomial matrix formula](notes/2026-12-23/binary-counts-for-polynomial-matrices-at-a-minimum.md#an-estimate-in-any-prime-cycle) estimates the size of any simultaneous linear image in terms of ordinary counts and costs of the coefficients. A [common set of additive frequencies](notes/2026-12-23/one-dual-set-for-all-linear-readings-of-a-binary-word.md#simultaneous-tests-on-additive-frequencies) works for all matrices at a minimum. If uniform growth fails, we can select [endpoints with a common slope for the overlap](notes/2026-12-23/the-shift-of-an-overlap-at-every-short-scale.md#endpoints-with-arbitrarily-small-relative-losses-over-three-doublings) and [intervals of nearly constant rate](notes/2026-12-23/stable-degrees-on-long-intervals-of-the-ordinary-minimum.md#a-choice-of-endpoints) extending for any prescribed $o(i)$ further doublings from stage $i$. At the selected endpoints, [no matrix in the specified range loses rank](notes/2026-12-23/binary-counts-for-polynomial-matrices-at-a-minimum.md#no-rank-drop-at-the-selected-endpoints) on evaluation at the reference delay.
+
 **One deviation would suffice.** Use a prime of $n^3$ bits and a multiplier $x$ of order at least $n^3$, chosen to minimize the number of distinct binary sums $A$ of $1,x,\ldots,x^{n-1}$ over these pairs. Put $`s=\ln|A|/n`$, $`B=(A-A)\setminus\{0\}`$ and
 
 ~~~math
