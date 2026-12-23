@@ -4,13 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
-**A sufficient finite inequality.** At $B=2^n$ let $`t=T_n`$ be the largest passing stride in the [fixed cutoff test](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts), and let $`A_B(y)`$ be the set of ordinary subset sums of $1,y,\ldots,y^{B-1}$ modulo the chosen prime. It would suffice to find a fixed $`t_0\ge2`$ and a set of indices of positive upper density where either $`t<t_0`$ or each passing input at $t$ admits one prime $q\le4t$ with
+**A two-block Abel criterion.** For each $B=2^n$ take the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts) $`t=T_n`$. Write $`S_m`$ for the log number of ordinary binary sums of the first $m$ powers of the same multiplier. Let $`D_n`$ be the largest value of $`t^2(2S_B-S_{2B})/B`$ over the inputs passing at $t$, using one if $t=0$. The [Abel and Cesàro limits](notes/2026-12-23/an-abel-limit-for-the-loss-from-joining-two-ordinary-blocks.md#the-limit-and-a-positive-lower-bound) of $`\sqrt{D_n}`$ exist and agree. Proving their common value positive is equivalent to uniform exponential growth. The same test works with a specified smaller number of strides, where a relative loss of at least $(1-o(1))t^{-1.52}$ can be forced on a set of density one if $t$ tends to infinity.
+
+**Ordinary sums through the shortest row.** At $B=2^n$ let $`t=T_n`$ be the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts), and let $`A_m(x)`$ be the ordinary subset sums of $1,x,\ldots,x^{m-1}$ in the input prime field. If uniform exponential growth fails, then on a set of indices of natural density one, [every maximizing input](notes/2026-12-23/two-prime-factors-and-the-ordinary-count-at-the-last-stride.md) satisfies
 
 ~~~math
-                     |A_B(x^q)|\le |A_B(x)|^{q(1-1/\sqrt t)} .
+     \frac{t\ln|A_m(x)|}{m}=\frac{\ln 2}{150}+o(1)
+               \qquad (B/t^{1.01}\le m\le B).
 ~~~
 
-The [reduction to one prime exponent](notes/2026-12-23/ordinary-counts-at-shorter-lengths-and-many-powers.md#a-sufficient-inequality-using-just-one-prime-exponent) is proved. This loss estimate is open.
+The proof tests products of two primes and [bounds the effect of coinciding powers](notes/2026-12-23/separating-cyclotomic-factors-by-averaging-powered-correlations.md). It gives [an Abel and Cesàro criterion](notes/2026-12-23/two-prime-factors-and-the-ordinary-count-at-the-last-stride.md#an-abel-limit-at-the-shortest-rows) for the worst discrepancy on a range including $m=\lceil B/t\rceil$.
+
+**A sufficient finite inequality.** It would suffice to find constants $c>0$, $`t_0\ge2`$ and a set of indices of positive upper density where either $`t<t_0`$ or **some** passing input at $t$ has
+
+~~~math
+                     |A_{2B}(x)|\le |A_B(x)|^{2-c/t}.
+~~~
+
+The [reduction to a loss on one input](notes/2026-12-23/two-prime-factors-and-the-ordinary-count-at-the-last-stride.md#a-sufficient-loss-on-one-input) also works with $c/t^{1.01}$. A [lower bound at one of two cutoffs](notes/2026-12-23/a-simultaneous-lower-bound-on-the-loss-at-every-power.md) reaches order $t^{-2}$. For the separate test at prime exponents, [graphs on the residue classes and arbitrary masks](notes/2026-12-23/one-power-loss-controls-every-shifted-graph-on-the-binary-rows.md) give finite lower bounds. The required loss at the original cutoff remains open.
 
 **An Abel limit for ordinary binary sums.** Take the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts) $`t=T_n`$ on $B=2^n$ bits. Among inputs attaining it choose one with the smallest joint count through stride $t$. On this same input count just the ordinary sums of the first $B$ powers, writing $`C_n`$ for $t/B$ times the natural log of that count. Use zero if no input passes. The [Abel and Cesàro limits](notes/2026-12-23/from-the-maximal-stride-to-one-ordinary-sum.md#a-full-length-count-with-a-specified-tie-rule) exist and agree. The remaining problem is the strict inequality
 
