@@ -4,6 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A prefix test with integer coefficients.** Let $`Y_m(x)`$ count distinct ordinary subset sums on $1,x,\ldots,x^{m-1}$ modulo a prime, with $`Y_0=1`$. At each bit length $n\ge3$ and fixed integer $q\ge136$ form
+
+~~~math
+     C_n(q)=\min_{p,x}\max_{1\le m\le n}
+        \left\lceil\frac{Y_m(x)}{Y_{\lfloor m/q\rfloor}(x^q)}\right\rceil ,
+        \qquad F_q(z)=\sum_{n\ge3} C_n(q) z^n ,
+~~~
+
+using $n$-bit primes and multipliers of order at least $n$. The [stabilization theorem](notes/2026-12-22/a-bounded-cardinality-ratio-or-exponential-growth-at-one-fixed-stride.md) shows that a fixed integer bound recurring infinitely often forces an eventually constant sequence. The first forced binary collision leaves finitely many polynomials for each bound. A single surviving unit works at every large bit length. Under failure of uniform exponential growth, $`(1-z)F_q(z)`$ is a polynomial for every $q$. Under uniform growth, every sufficiently large fixed $q$ gives radius strictly below one. **It remains to prove unboundedness of $`C_n(q)`$ for just one fixed $q$.**
+
+The [finite comparison for growing bounds](notes/2026-12-22/a-bounded-cardinality-ratio-or-exponential-growth-at-one-fixed-stride.md#a-finite-comparison-for-growing-bounds) gives a threshold depending on the proposed bound. Above it, once that bound is exceeded it stays exceeded. For each fixed stride the sequence capped at $\lfloor\exp(n/(\ln n)^2)\rfloor$ is eventually nondecreasing. Its increment series converges throughout the open unit disk. Infinitely many positive increments at one fixed stride would suffice.
+
+**Prime strides at the minimizing lattice.** At dyadic width $n=2^j$, write $`t_j`$ for the minimum normalized lattice cost in the [single prime experiment](notes/2026-12-22/a-summable-comparison-on-a-single-prime-cycle.md) and $D$ for the degree of its defining polynomial. For small $`t_j`$, [powering is injective on the distinct nontorsion roots](notes/2026-12-22/no-prime-collisions-up-to-and-beyond-the-reciprocal-rate.md) at any prime $q\le cn/D$. This includes strides beyond $`1/t_j`$. If growth fails, the [loss on the original orbit](notes/2026-12-22/one-binary-word-at-every-reciprocal-rate-stride.md) satisfies
+
+~~~math
+   \sum_{j\le J}\max_{\substack{q\ {\rm prime}\\q\le \ln(49/48)/(2t_j)}}
+     \left(1-\frac{\ln Y_{\lfloor n/q\rfloor}(x^q)}{\ln Y_n(x)}\right)
+                  =O(\ln J).
+~~~
+
+Here the prime has $10n^2$ bits, and the same minimizing pair is used for every stride at each index. Empty maxima count as zero. Above the reciprocal scale, outside $O(\ln J)$ indices, the largest multiplicity has a subexponential bound on every mask when $`qt_j\to\infty`$ in the indicated range.
+
+The [simultaneous alphabet bound](notes/2026-12-22/one-alphabet-for-all-finite-lists-of-simultaneous-readings.md) and [cumulative reading test](notes/2026-12-22/cumulative-readings-of-all-the-changes-on-one-binary-word.md) give a second way to count the changes of minimizer. Separate estimates control [the prime factors and size ranges of multiples carrying angular energy](notes/2026-12-22/how-many-bands-must-carry-the-multiples-of-a-short-list.md) and [the degrees and measures of factors arising from repeated powers](notes/2026-12-22/the-degree-and-measure-of-the-branches-in-the-marked-field.md).
+
 **When the number of independent positions is small.** For a prime $p$ of bit length $n$ and a multiplier of order at least $n$, let $S$ be the log number of subset sums of the first $n$ powers and $R$ the largest number of positions on which all subset sums are distinct. In the short prefix test below let $\gamma$ be the unit after removing pure substitutions and $`h_0`$ the number of distinct factors related by equality of positive powers. For $Y\ge2$ and fixed $`0<\xi<1`$ the [new branching estimate](notes/2026-12-22/branching-unless-the-prime-degree-loss-is-nearly-full.md#the-cost-of-an-exceptional-interval) gives
 
 ~~~math
