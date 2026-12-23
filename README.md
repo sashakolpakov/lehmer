@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A positive integral for the remaining tail.** At an $N$-bit prime take $x$ of order at least $N$ and reserve the middle site $i$. Keep each other site independently with probability $q$. A set succeeds if at least half its subsets can be paired injectively to subsets of the same set across a difference $x^i$. Let $`F(q)=\sum_j c_jq^j`$ be its success probability. For an absolute $\alpha>0$ let $E(q)$ be the probability that the sample succeeds but **every** subset of at most $q^{-\alpha}$ sites fails. The [uniform expansion and positive integral](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#a-uniform-expansion-with-one-positive-remainder) give
+
+~~~math
+      \sum_{j\ge2}\frac{c_j}{j-1}
+            =\int_0^1\frac{E(q)}{q^2}\,dq+O(1).
+~~~
+
+[Both sides plus an absolute constant](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#a-tauberian-interpretation-of-the-signed-coefficients) are comparable to $N/m$, where $m$ is the largest number of positions with distinct binary sums. Each [fixed coefficient is bounded uniformly](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#absolute-coefficient-bounds-in-the-prime-cycle). The integral is finite for each input. By (21) one can restrict it further to successes where **every** pair of subsets with the target difference differs on more than $q^{-\alpha}$ sites, at bounded additive cost. The [finite version (22)](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#a-finite-sum-of-positive-counts) uses $\alpha=1/1024$ and counts only subsets of the original positions. Bounding either version uniformly would give exponential growth and remains open.
+
+The proof uses [angular estimates for powers of one unit](notes/2026-12-23/small-height-determinants-and-a-unit-equation-in-powers-of-one-base.md#merging-two-phases-at-a-time) and a [count with a prescribed rational span](notes/2026-12-23/small-height-determinants-and-a-unit-equation-in-powers-of-one-base.md#a-target-in-a-prescribed-rational-span). At small growth the [primitive return estimate](notes/2026-12-23/how-primitive-returns-control-the-early-chance-of-a-half-matching.md) and [component argument](notes/2026-12-23/short-components-outside-the-original-half-matching-window.md) give a separate [real Taylor error estimate](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#a-polynomial-cost-per-site-in-the-taylor-remainder). For [matchings with only long changes](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#the-remaining-long-changes), a [rank bound](notes/2026-12-23/the-rank-of-the-changes-in-a-half-matching.md) forces many independent change vectors.
+
 **One target and one sample size.** At an $N$-bit prime take a multiplier $x$ of order at least $N$. Reserve $i=\lfloor N/2\rfloor$. Among the other positions sample exactly $b=\lfloor N/K\rfloor$ uniformly. Write $`r_J(y)`$ for the number of subsets of this sample $J$ whose powers sum to $y$. Uniform exponential growth is equivalent to finding **one** integer $K\ge2$ such that for every sufficiently large eligible input
 
 ~~~math
