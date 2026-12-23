@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**What failure would force in a single prime cycle.** Let $A$ consist of the ordinary subset sums of $1,x,\ldots,x^{m-1}$ modulo a prime. Put $W=x^m$ and $`S=\ln|A|`$. If uniform exponential growth fails, [the block theorem](notes/2026-12-23/the-overlap-and-every-other-block-in-one-prime-cycle.md#a-necessary-configuration-for-failure) gives inputs with $S/m\to0$ and
+
+~~~math
+    \ln|A+W A|=(3/2+o(1))S,\qquad
+    \ln|A+W^2 A|=(2-o(1))S .
+~~~
+
+The second estimate extends to a growing number of alternate blocks, with total loss $o(S)$ in logarithms. The corresponding estimate holds for consecutive powers of $W$ acting on the overlap $D=(A-A)\cap W^{-1}(A-A)$ with $S$ replaced by $`\ln|D|`$. The [rank formula](notes/2026-12-23/a-linear-rank-formula-for-subset-sums-on-a-grid.md#the-finite-prediction) predicts log support and largest fibers for matrices on a growing grid of shifts. For [separated intervals of binary positions](notes/2026-12-23/a-linear-rank-formula-for-subset-sums-on-a-grid.md#arbitrary-positions-and-separated-intervals) of lengths at least $m$, the prediction depends only on their lengths and the intervening gaps capped at $m$. These consequences require no assumed rate of decay. Ruling out the simultaneous behavior would prove the desired growth bound and remains open.
+
+The [threshold comparison](notes/2026-12-23/the-width-of-every-threshold-for-binary-and-determinant-counts.md) locates the first binary and determinant crossings of every small level within a factor $2+o(1)$ in width. The [simultaneous index formula](notes/2026-12-23/the-integer-index-of-simultaneous-trinomial-tests.md) controls the classes surviving several three-position tests. The [Gibbs estimate for minors](notes/2026-12-23/the-gibbs-moments-of-trinomial-minors.md) recovers the angular density of the shift determinant and bounds its fluctuations.
+
 **A lower bound in every band of rates.** Take a binary subset-sum partition with the fewest classes $`D_n`$ at length $n=2^i$ over $n^3$-bit primes with order at least $n^3$. Set $`s_i=(\ln D_n)/n`$. In $\mathbb Z^n$ take the integer span of all within-part differences and adjoin the fitting translates of $`e_0+e_m+e_N`$. Let $`J_i`$ be the resulting index. The [band theorem](notes/2026-12-23/two-sided-control-of-the-abel-sum-by-integer-indices.md#a-test-using-one-specified-triple-at-each-width) specifies $N$ and allows any one of the stated middle positions $m$. If exponential growth fails, **every** sufficiently small $t>0$ satisfies
 
 ~~~math
