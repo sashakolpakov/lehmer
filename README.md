@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Poisson integral and the Abel sum.** At a length-$`n`$ binary minimum let $A$ be the distinct sums, $`s=n^{-1}\ln|A|`$ and $`B=(A-A)\setminus\{0\}`$. Give each multiplicative character probability $`\mu(\chi)=|\sum_{b\in B}\chi(b)|^2/((p-1)|B|)`$. Write $`\chi(x)=e^{i\theta_\chi}`$. The [two statistics](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#the-two-estimates) are
+
+~~~math
+ \begin{aligned}
+ E&=(p-1)\sum_\chi\mu(\chi)^2,
+ \\ Q_h&=e^{sh}\sum_\chi\mu(\chi)\cos(h\theta_\chi)
+            \frac{1-e^{-2s}}{|1-e^{-s+i\theta_\chi}|^2}.
+ \end{aligned}
+~~~
+
+The [Poisson expansion](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#the-poisson-kernel-and-the-short-interval) makes $`Q_h`$ a positive weighted sum of intersection counts at all powers of $x$. On the specified subdivision of each doubling interval the sum of $\ln(n E)/((n+h)s)$ is finite even with an extra weight $s^{-\gamma}$ for some $\gamma>0$. With $`\ln Q_h`$ in the numerator the unweighted sum [recovers the log drop in the minimum rate](notes/2026-12-23/a-poisson-integral-of-the-multiplicative-spectrum-and-the-abel-sum.md#the-boundary-value-and-its-converse) up to an absolutely summable error. The remaining angular bound $`Q_h\le(n E)^{C s^{-\gamma}}`$ would suffice for uniform growth. The global estimate alone leaves this open.
+
+**Directions at the original bit length.** For every $n$-bit prime and multiplier of order at least $n$, put $`S=\ln|A|`$, $s=S/n$ and $`Z=2S-\ln|A+x^n A|`$. For sufficiently small $s$, [one field chosen before the dilates](notes/2026-12-23/simultaneous-height-bounds-for-modular-dilates-at-the-original-bit-length.md#one-field-for-every-small-dilate) lifts all $y$ with $`\ln|A+yA|<2S-CZ/\ln(1/s)`$. The proof combines [a cost for two readings](notes/2026-12-23/the-weighted-cost-of-two-modular-readings.md), [iteration of a linear relation](notes/2026-12-23/heights-under-iteration-of-a-linear-relation.md) and a simultaneous rank drop modulo $p$. The bound on [directions containing a rich line](notes/2026-12-23/multiplicative-energy-and-rich-lines-at-every-prime.md) includes every digit range. There are further gains from the [discriminant of the power order](notes/2026-12-23/directions-and-the-discriminant-of-the-power-order.md) and from [restricting directions to a projective image of the differences](notes/2026-12-23/how-many-denominators-can-occur-in-one-binary-sumset.md#arbitrary-projective-families).
+
+**The overlap at a minimum.** The new estimates cover [every dilate of the overlap](notes/2026-12-23/every-dilate-of-the-two-block-overlap.md), [the cost of a short deletion](notes/2026-12-23/localizing-the-gap-cost-for-short-delays.md), [simultaneous growth at exceptional lengths](notes/2026-12-23/what-can-happen-to-a-greedy-code-at-an-exceptional-length.md) and [many disjoint realizations of the same zero paths](notes/2026-12-23/many-disjoint-realizations-of-the-same-zero-paths.md). Each note specifies which estimates require information on later minima.
+
 **A greedy code and the zero paths.** Insert $h$ bits between two unknown blocks of $n$ bits. Keep a middle word whenever its possible outputs miss all those kept so far. Let $`K_h`$ count the retained words and $`J_h`$ the final states of paths with all labels zero. At a length-$`n`$ minimum let $S$ be the log binary count, $s=S/n$ and $`b=\ln|J_0|`$. Unless the minimum rate falls by a fixed fraction within three doublings, [the first crossing](notes/2026-12-23/a-greedy-code-and-the-zero-paths-at-one-cut.md#where-the-code-overtakes-the-zero-paths) satisfies
 
 ~~~math
