@@ -4,7 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
-**A constant to beat in the Abel test.** At bit length $n=2^j$, let $`s_j`$ be the minimum log count of ordinary subset sums per bit over eligible primes and multipliers. Select a prime stride $q$ near $\sqrt n$ by comparing two row counts. For a fixed $A>1$, count the nonzero steps modulo $q$ whose first $t$ rows admit a nonempty mask with log count per position at most $`\min(\lambda,A s_j)`$, allowing translations. Here $\lambda>0$ is a sufficiently small fixed cap. Maximize the count divided by $t$ over the pairs and prefix lengths to obtain $`C_j(A)`$.
+**A sharp progression bound and its Abel limit.** Take the first prime $q>n$. For each eligible pair $(p,x)$ of bit length $n$, count the nonzero steps modulo $q$ for which some translate of the first $t$ terms contains a nonempty set $I$ of positions with at most $`\exp(w|I|)`$ distinct binary sums of the $x^i$. All erasures are allowed. Let $h(n)$ be the least positive log Mahler measure through degree $n$ among algebraic units.
+
+The [progression estimate](notes/2026-12-22/the-sharp-abel-constant-for-progressions-after-arbitrary-erasures.md) bounds that count by $(2+o(1))t w/h(n)$ as $n\to\infty$ and $w\to0$. The constant improves to $1+o(1)$ when $w/h(n)$ stays bounded. A slow mask forces concentration of one measure on position differences. Counting triples controls the shortest intervals. For long rows the same proof selects one prime in $(\sqrt n,4\sqrt n)$ from a larger list than the two primes used below.
+
+At fixed small $w$ the [unconditional count and Abel bound](notes/2026-12-22/the-sharp-abel-constant-for-progressions-after-arbitrary-erasures.md#an-unconditional-bound-in-terms-of-the-prefix-length) give $O(wt(\ln t/\ln\ln t)^3)$ steps for large $t$, uniformly in the bit length. A bound $O(t)$ for one fixed positive rate would prove uniform exponential growth.
+
+At $n=2^j$, write $`s_j`$ for the least log count per bit of the full word and set $`w=\min(\lambda,A s_j)`$ for fixed $A>1$ and small fixed $\lambda>0$. Let $`C_j`$ be the maximum of the count divided by $t$ over inputs and lengths. If uniform exponential growth fails, the ordinary Cesàro and Abel means satisfy
+
+~~~math
+  \lim_{L\to\infty}\left(\frac{1}{L}\sum_{4\le j\le L}C_j^{1/3}\right)^3
+  =\lim_{z\uparrow1}\left((1-z)\sum_{j\ge4} C_j^{1/3}z^j\right)^3=A .
+~~~
+
+If uniform growth holds, the limits vanish for all sufficiently small caps. A strict bound below $A$ would settle the question and remains open. The [shuffle estimate](notes/2026-12-22/the-sharp-abel-constant-after-shuffling-and-erasing.md) gives the same limits for random permutations with adaptive erasures, and proves the summability estimate that removes the logarithmic averaging weight.
+
+For two subsets of the original sumset that retain nearly its full log size $S$, the [count of dilates](notes/2026-12-22/all-dilates-of-two-large-subsets-at-the-same-prime.md) gives the log size of their sum at every nonzero scalar under the stated lift hypotheses. For example, the ratio of two independent nonzero differences gives log size at most $(1+\delta)S$ with probability $\exp(-(1-\delta)S+o(S))$ for fixed $`0<\delta<1`$.
+
+**The two-prime rule for long rows.** At bit length $n=2^j$, let $`s_j`$ be the minimum log count of ordinary subset sums per bit over eligible primes and multipliers. Select a prime stride $q$ near $\sqrt n$ by comparing two row counts. For a fixed $A>1$, count the nonzero steps modulo $q$ whose first $t$ rows admit a nonempty mask with log count per position at most $`\min(\lambda,A s_j)`$, allowing translations. Here $\lambda>0$ is a sufficiently small fixed cap. Maximize the count divided by $t$ over the pairs and prefix lengths to obtain $`C_j(A)`$.
 
 The [single-width Abel test](notes/2026-12-22/the-critical-constant-in-a-single-width-abel-test.md) gives
 
