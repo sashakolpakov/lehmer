@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much is lost when joining two blocks?** At $B=2^n$ write $`t=T_n`$ for the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts), and $`S_m`$ for the log number of ordinary binary sums on the first $m$ powers. Set $J=1+\lfloor t/n\rfloor$. Among inputs passing at $t-J$ take the largest relative loss $`P_n(J)=(2S_B-S_{2B})/S_B`$, using the same input at both lengths. If uniform exponential growth fails, then [on a set of indices of density one](notes/2026-12-23/the-two-block-loss-up-to-logarithmic-factors.md#the-scale-of-the-loss),
+
+~~~math
+           (1-o(1))\frac J{t^2}\le P_n(J)
+                  \ll\frac J{t^2}(\ln t)^{2100}.
+~~~
+
+The upper bound also holds at the exact maximum. The lower bound uses the shorter list. A [conditional entropy argument](notes/2026-12-23/compressing-nonfull-fibers-before-averaging-prime-powers.md) handles coinciding powered roots, and [counting repeated Fourier frequencies](notes/2026-12-23/overlapping-fourier-projections-at-two-full-primes.md) handles full substitutions. There are separate [lower bounds at changes of the exact maximum](notes/2026-12-23/how-exact-maxima-control-changes-of-stride.md) and [bounds for overlapping progressions on the same bits](notes/2026-12-23/the-two-block-loss-on-arbitrary-selections-of-stride-rows.md). It remains open whether the indicated decay can occur.
+
 **A two-block Abel criterion.** For each $B=2^n$ take the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts) $`t=T_n`$. Write $`S_m`$ for the log number of ordinary binary sums of the first $m$ powers of the same multiplier. Let $`D_n`$ be the largest value of $`t^2(2S_B-S_{2B})/B`$ over the inputs passing at $t$, using one if $t=0$. The [Abel and Cesàro limits](notes/2026-12-23/an-abel-limit-for-the-loss-from-joining-two-ordinary-blocks.md#the-limit-and-a-positive-lower-bound) of $`\sqrt{D_n}`$ exist and agree. Proving their common value positive is equivalent to uniform exponential growth. The same test works with a specified smaller number of strides, where a relative loss of at least $(1-o(1))t^{-1.52}$ can be forced on a set of density one if $t$ tends to infinity.
 
 **Ordinary sums through the shortest row.** At $B=2^n$ let $`t=T_n`$ be the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts), and let $`A_m(x)`$ be the ordinary subset sums of $1,x,\ldots,x^{m-1}$ in the input prime field. If uniform exponential growth fails, then on a set of indices of natural density one, [every maximizing input](notes/2026-12-23/two-prime-factors-and-the-ordinary-count-at-the-last-stride.md) satisfies
