@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A fixed radius and a finite ratio.** Use one random permutation of the positions other than the middle one. For each size $b$, split it into disjoint blocks of that size. Let $B$ be the first size where a single eligible prime and multiplier of bit length $N$ permit [restricted matchings](notes/2026-12-23/matching-with-a-small-binary-space-of-allowed-changes.md#one-probability-at-a-prescribed-dimension) on at least half the blocks, with default $N$. The input may be chosen after seeing the permutation. If $`m_*(N)`$ is the minimum over inputs of the largest number of positions with distinct binary sums, the [block estimates](notes/2026-12-23/a-fixed-radius-test-with-one-permutation-for-all-primes-of-a-given-length.md#one-integer-from-a-permutation) give
+
+~~~math
+       \Pr(B\le b)\le(Cb/m_*(N))^{cN},\qquad
+       a_N=\mathbb E\,2^{-B},\qquad -\ln a_N\asymp m_*(N).
+~~~
+
+The series $`\sum_N a_N w^N`$ has [all derivatives finite at one](notes/2026-12-23/a-fixed-radius-test-with-one-permutation-for-all-primes-of-a-given-length.md#one-adjacent-ratio-along-an-arbitrary-subsequence). The [shortest test here](notes/2026-12-23/a-fixed-radius-test-with-one-permutation-for-all-primes-of-a-given-length.md#a-linear-cutoff-and-a-finite-inequality-for-the-mean) uses only $j\le N\le2j$. Weight each length by $`W_{j,N}=4^{-j}\binom{2j}{N-j}a_N`$ and take the mean fractional distance from $2j$,
+
+~~~math
+          G_j=\frac{\sum_{N=j}^{2j}(2j-N)W_{j,N}}
+                          {j\sum_{N=j}^{2j}W_{j,N}} .
+~~~
+
+The [unconditional lower bound](notes/2026-12-23/a-fixed-radius-test-with-one-permutation-for-all-primes-of-a-given-length.md#a-positive-lower-bound-and-the-exact-radius) for the average through $J$ is a constant times $(\ln\ln J/\ln J)^3$. Uniform exponential growth forces the running averages of $`G_j`$ to stay bounded away from zero. Under failure $`G_j\to0`$. Thus **a fixed positive margin at infinitely many indices would suffice**. Establishing it remains open.
+
+**What small growth forces.** At the [original prime](notes/2026-12-23/large-prime-strides-at-the-original-multiplier.md#a-constraint-on-all-short-relations-in-one-prime-cycle), all short primitive relations have support gcds equal to one common integer times divisors of a [universal integer depending only on the cost](notes/2026-12-23/a-universal-divisor-for-the-gcd-of-a-primitive-return.md#one-common-multiplier-at-the-original-prime). A [single prime exponent polynomial in the cost](notes/2026-12-23/one-prime-power-to-remove-short-relations.md#a-polynomial-bound-for-the-exponent) removes all such relations for units with no torsion quotients of distinct conjugates. The [simultaneous matching estimate](notes/2026-12-23/every-coset-and-many-targets-with-simultaneous-hasse-readings.md#a-growing-depth-on-the-original-prime) gives a common domain for many targets and prescribed cosets even with higher derivative congruences. On sufficiently long reductions under failure, the [fourth moment bound](notes/2026-12-23/a-fourth-moment-for-angular-merges-of-primitive-returns.md#at-a-sample-size-just-above-the-logarithm-of-the-count) shows how small the angular weights of all the available primitive returns through those targets would have to be.
+
 **A positive integral for the remaining tail.** At an $N$-bit prime take $x$ of order at least $N$ and reserve the middle site $i$. Keep each other site independently with probability $q$. A set succeeds if at least half its subsets can be paired injectively to subsets of the same set across a difference $x^i$. Let $`F(q)=\sum_j c_jq^j`$ be its success probability. For an absolute $\alpha>0$ let $E(q)$ be the probability that the sample succeeds but **every** subset of at most $q^{-\alpha}$ sites fails. The [uniform expansion and positive integral](notes/2026-12-23/how-often-a-sparse-sample-contains-a-minimal-half-matching.md#a-uniform-expansion-with-one-positive-remainder) give
 
 ~~~math
