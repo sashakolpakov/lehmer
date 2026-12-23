@@ -35,30 +35,16 @@ we have, for every fixed real $\alpha\ge1$,
 
 The crossing exists and $N\le d^{O(1)}$. This uses the full list of expanding roots, including arbitrarily many roots very close to the unit circle.
 
-For example, normalize $`|R_n|^2`$ on $1\le n\le N$ to a probability measure. If a fixed positive fraction $\rho$ of this probability lies on indices with $\omega(n)\le bL$, then
+**Scope and correction.** The [quadratic bound from radial slits](../../research/lehmer-mahler-measure/a-quadratic-lehmer-bound-from-the-capacity-of-a-disk-and-radial-slits.md) gives $(6+10Y)H\ge1$. In particular a proposed application with $H\le D^{-3+o(1)}$ and $Y\le D^{o(1)}$ has empty hypotheses. In fact the total crossing energy is $O(1/H)=O(Y)$ by the recurrence below, so (1) alone imposes no further restriction. We retain the proof to isolate its local estimate. For every integer $1\le K\le N$, writing $`\mathcal E_N=\sum_{n\le N}|s_n|^2/n`$, we have
 
 ~~~math
-           H\gg_{\alpha,\rho}
-            \frac{1}{Y L^2 D^{\alpha+b\ln(1+1/\alpha)}} .             \tag{2}
+ \sum_{n\le N}\frac{|R_n|^2}{(1+1/\alpha)^{\omega(n)}}
+     \ll_\alpha L^2\left(\sum_{n\le K}|R_n|^2+
+                              \frac{D^{\alpha-1}}K\mathcal E_N\right).
+                                                                    \tag{2}
 ~~~
 
-At $\alpha=b=1$ the exponent on $D$ is $1+\ln2$. The same estimate holds if the mean of $\omega$ in this measure is at most $bL$, by Jensen's inequality.
-
-Conversely, suppose along a sequence
-
-~~~math
-                H\le D^{-3+o(1)},\qquad Y\le D^{o(1)}.
-~~~
-
-For every fixed $`b<(5/3)/\ln(7/4)`$ we get
-
-~~~math
-   \boxed{\displaystyle
-       \sum_{\substack{n\le N\\\omega(n)\le b\ln\ln d}} |R_n|^2
-                    =o\left(\sum_{n\le N}|R_n|^2\right).}           \tag{3}
-~~~
-
-Indeed take $\alpha=4/3$ in (1). In particular (3) holds with $b=2.97$. Thus almost all the squared error must lie on a set of $O(N/D^{5/4})$ indices. Indeed (9) below gives $`\sum_{n\le N}3^{\omega(n)}\ll ND^2`$, while $2.97\ln3>2+5/4$. It leaves open both whether the required concentration can occur and whether $Y$ can grow too fast for the restriction to apply.
+This follows by using $K$ in place of $M$ in the last two sections of the proof of (1), before invoking the global bounds (7). The [iteration using a smooth divisor sum](the-energy-of-the-folded-traces-at-the-first-crossing.md) removes the weights and gives a lower bound for $`\mathcal E_N`$ even after arbitrary cyclotomic corrections.
 
 The proof uses the [first crossing for normalized traces](separating-rational-functions-modulo-cyclotomic-factors.md#a-finite-distance-bound). We need a new estimate on the **divisors** of each index to make Möbius inversion preserve the small size of the error at that crossing.
 

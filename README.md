@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One word evaluated twice.** For a prime $r\ge17$ let $m=\lfloor\sqrt r\rfloor$ and $Y=2^{8mr^2}$. Take primes $`Y<p\le Y^{10m}`$ and residues $x$ of order at least $`\lceil\log_2p\rceil`$. Let $`B_r`$ be the minimum of $`\sum_{i=0}^m|a_i|`$ over these inputs and integer words with $`a_0\ne0`$ satisfying
+
+~~~math
+              \sum_{i=0}^m a_i x^i=\sum_{i=0}^m a_i x^{ri}=0\bmod p .
+~~~
+
+For $`h_s`$ the least positive log measure of an algebraic unit through degree $s$,
+
+~~~math
+       0\le\frac{\ln B_r}{r+1}-h_{\lfloor m/2\rfloor}
+                         \le\frac{m\ln2}{r+1}.
+~~~
+
+The [same threshold from one integer gcd](notes/2026-12-22/two-readings-of-one-integer-word.md) uses the prescribed base $Y^2$. The [rank of the relations](notes/2026-12-22/two-readings-of-one-integer-word.md#all-degree-cutoffs-in-one-finite-test) recovers the smaller degree cutoffs as well. Every derivative at one of $`\sum_{r\ {\rm prime},\,r\ge17}z^r/B_r`$ is finite. The [exact limit for their growth](notes/2026-12-22/two-readings-of-one-integer-word.md#what-the-derivatives-at-one-detect) gives a finite sum $`C_n`$ over primes from $n$ to $n(\ln n)^4$. What remains is to prove $`C_n\le A^n`$ for one absolute $A$ along any unbounded sequence of indices, or equivalently $`B_r\ge e^{cr}`$ for some $c>0$ along any unbounded sequence of prime strides.
+
+**First collisions at prime period.** In a [sufficiently large cyclic quotient](notes/2026-12-22/one-source-for-all-colliding-generators-of-a-long-cycle.md), only $O(m)$ generators up to sign have even one repeated binary sum through $m$. A small log count at one generator gives a stronger bound at every shorter length. At a fixed record unit the [series of first collision times](notes/2026-12-22/the-rational-series-of-first-collisions-in-a-prime-cycle.md) agrees through order $q/\ln q$ with a rational function, giving its Abel limit with bounded error in the cumulative count. The [joint coverage theorem](notes/2026-12-22/simultaneous-coverage-at-rational-trace-steps.md) lets one subset prescribe several readings simultaneously.
+
+**Trace energy.** A [restricted estimate for smooth divisor sums](notes/2026-12-22/a-restricted-bound-for-a-smooth-divisor-sum.md) gives a [lower bound at the first crossing](notes/2026-12-22/the-energy-of-the-folded-traces-at-the-first-crossing.md) after arbitrary cyclotomic corrections. It also [bounds the energy that a sparse set of frequencies can carry](notes/2026-12-22/the-long-multiples-of-sparse-angular-frequencies.md) by the energy on their larger multiples outside the set. The [scope correction to the earlier weighted estimate](notes/2026-12-22/the-number-of-prime-divisors-at-the-first-trace-crossing.md#a-bound-on-the-distribution-of-the-error) explains why the radial bound already excludes its proposed application.
+
 **Two averages in one cyclic group.** Use the prime-period recurrence below. Let $`Y_m`$ be the number of distinct binary sums through index $m$, including $`Y_0=1`$. Set $\ell=\ln p$, $z=e^{-1/\ell}$, and form
 
 ~~~math
@@ -20,7 +39,7 @@ If uniform growth fails, then for arbitrarily small fixed $H>0$ and **every suff
 
 recovers the number of pairs of conjugates on the unit circle of the fixed source. At these inputs the [first width covering every residue](notes/2026-12-22/exact-coverage-by-a-fixed-number-of-traces.md) is $`(\ell-u\ln\ell)/H+O_\alpha(1)`$, with $u$ the recovered integer. The [Abelian calculation and test (9)](notes/2026-12-22/the-binary-trace-count-through-saturation.md#recovering-an-integer-from-two-averages-at-the-same-radius) reduce the open problem to bounding $J$ away from zero for inputs passing a finite test of proximity to an integer.
 
-A [second finite test](notes/2026-12-22/the-exceptional-traces-in-one-cyclic-quotient.md#a-finite-consequence) counts generators with nearly minimal support in one cyclic quotient, identifying opposite generators. At rank $j=\lfloor\sqrt m\rfloor$, a [test using only the sorted integer counts](notes/2026-12-22/the-exceptional-traces-in-one-cyclic-quotient.md#a-test-using-only-the-order-of-integer-counts) restricts attention to inputs where the generators through rank $j$, including ties, contain every inverse $1/k$ through $k=0.99j$ and lie among those through $k=1.01j$. The proof classifies the small supports by rational fractions and gives a count through lengths proportional to the period at a fixed source. A separate [weighted estimate for integer traces](notes/2026-12-22/the-number-of-prime-divisors-at-the-first-trace-crossing.md) restricts where the error from moving the expanding roots inside the circle can concentrate.
+A [second finite test](notes/2026-12-22/the-exceptional-traces-in-one-cyclic-quotient.md#a-finite-consequence) counts generators with nearly minimal support in one cyclic quotient, identifying opposite generators. At rank $j=\lfloor\sqrt m\rfloor$, a [test using only the sorted integer counts](notes/2026-12-22/the-exceptional-traces-in-one-cyclic-quotient.md#a-test-using-only-the-order-of-integer-counts) restricts attention to inputs where the generators through rank $j$, including ties, contain every inverse $1/k$ through $k=0.99j$ and lie among those through $k=1.01j$. The proof classifies the small supports by rational fractions and gives a count through lengths proportional to the period at a fixed source.
 
 **From counts to generating functions and back.** For a Salem number $\beta$ of degree $d$ let $`Y_n`$ count binary sums of its first $n$ powers. The [two estimates and the Tauberian converse](notes/2026-12-22/binary-sums-in-every-neutral-direction.md#abelian-and-tauberian-estimates) hold for all $`1<\beta\le 2-\sigma`$ at each fixed $\sigma>0$,
 
