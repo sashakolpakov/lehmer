@@ -4,6 +4,44 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test using only binary equalities.** At $n=2^i$ take a partition of binary words attaining the fewest subset sums $`D_n`$ at $n^3$-bit primes with order at least $n^3$. The [three-position test](notes/2026-12-23/three-position-relations-on-the-binary-partition.md#a-question-about-equal-subset-sums) first takes all integer consequences in the rational span of translated word differences. Then it adds the integer relations $`e_j+e_{j+m}+e_{j+N}=0`$. Let $`C_i`$ be the largest surviving count over the specified offset pairs. The [trinomial estimate](notes/2026-12-23/a-trinomial-at-comparable-length.md#a-test-on-the-original-words) gives an equivalence. Uniform exponential growth holds exactly when the following series is bounded as $z\uparrow1$, for any sufficiently small fixed $\tau>0$.
+
+~~~math
+        \sum_{i:\,\ln D_n\le \tau n}
+                   \frac{\ln(D_n/C_i)}{\ln D_n}\,z^i .
+~~~
+
+The boundedness remains open. The test works for every choice among ties.
+
+**Abel averages at the original prime size.** Put $`n_i=2^i`$. Let $`b_i`$ be the least binary log count per position at any chosen bit length $`m_i\ge n_i`$ and $`s_i`$ the rate at bit length $`n_i^3`$. For a fixed sufficiently large cutoff $A$, set $`F_b(z)=(1-z)\sum_i(1/b_i-A)_+z^i`$, with $`F_s`$ defined likewise. For some absolute $\epsilon>0$ the [comparison of the two Abel means](notes/2026-12-23/a-power-error-in-the-abel-mean-at-the-original-prime-size.md#the-reciprocal-rate) gives
+
+~~~math
+     |F_b(z)-F_s(z)|\ll (1-z)^\epsilon
+                         \qquad(z\uparrow1).
+~~~
+
+The reference series $`F_s`$ has nonnegative coefficients after starting sufficiently late. If $`F_b(e^{-1/t})`$ tends to infinity and is regularly varying of index $\theta\ge0$, the [Tauberian converse](notes/2026-12-23/a-power-error-in-the-abel-mean-at-the-original-prime-size.md#a-converse-from-the-abel-mean-to-the-individual-rates) gives $`b_i\sim s_i\sim\Gamma(1+\theta)/F_b(e^{-1/i})`$ at every late index. Proving boundedness of $`F_b`$ on the real radius remains open.
+
+**When the original prime size gives exactly the same minimizers.** In $n$ positions, use $m$-bit primes and multipliers of order at least $m$. Write $`D_n`$ for the least number of binary subset sums at $m=n^3$, and $`r(n)=\ln(D_n)/n`$. At a minimizing input, equality of sums partitions the words on each alphabet. Fix $B\ge1$. When $s=r(n)$ is sufficiently small and
+
+~~~math
+    \frac{s^\rho\ln n}{\ln(1/s)}\big(r(n)-r(2n)\big)\le c_B ,
+~~~
+
+the [minimum and the entire collection of minimizing partitions](notes/2026-12-23/the-original-prime-size-and-the-same-minimizing-partitions.md#a-finite-comparison-valid-at-every-larger-bit-length) through digit $\lfloor n^B\rfloor$ are identical for **all** $m\ge n$ and for nontorsion algebraic units. Here $\rho>0$ is absolute. For $n=2^i$ with small rate, the exceptional indices have finite harmonic sum. At any small-rate input the [number of different algebraic readings over each residue](notes/2026-12-23/the-original-prime-size-and-the-same-minimizing-partitions.md#one-algebraic-reading-at-a-given-multiplier) has a uniform bound. The proof uses [Thorner and Zaman, Theorem 1.1](https://arxiv.org/pdf/1803.02823#page=2) to realize a unit at a prescribed prime size.
+
+**Which terms are summable.** At $n=2^i$, set $`s_i=r(n)`$ and take any winning set $`A_i`$ at $m=n^3$. On the small-rate indices, for some absolute $\delta>0$, the [alphabet bound](notes/2026-12-23/a-summable-doubling-bound-at-every-ordinary-minimum.md#the-finite-counts) gives
+
+~~~math
+    \sum_i \frac{\ln(1/s_i)}{2^i s_i^{1+\eta}}\,
+          \sup_{b\ge2}\frac{\ln(|bA_i|/|A_i|)}{\ln b}
+                    <\infty\qquad(0\le\eta<\delta).
+~~~
+
+Here $`bA_i`$ is the sum of $b$ copies. The proof uses a [single projected cube](notes/2026-12-23/one-volume-formula-for-all-images-of-an-ordinary-binary-word.md) for all alphabets and additive images. A [common metric](notes/2026-12-23/one-metric-for-all-alphabets-and-all-images.md) and a [submodular determinant formula](notes/2026-12-23/a-submodular-formula-for-all-alphabets.md) give a nested chain of divisors for the counts. A [signed cycle count](notes/2026-12-23/a-summable-error-for-signed-cycles.md#the-series) recovers the excess above the fitted linear term with a summable error. The series of relative decreases $`1-s_{i+1}/s_i`$ is still open. Its bounded Abel limit would prove uniform growth.
+
+Related estimates give the [half logarithm with constant loss](notes/2026-12-23/the-half-logarithm-with-constant-loss-for-every-dimension.md), [bounds on missing pairs by changing bits](notes/2026-12-23/overwriting-bits-to-count-missing-pairs-of-ordinary-readings.md) and [reconstruction from finite quotients under the leading-rate hypothesis](notes/2026-12-23/prime-power-reconstruction-of-ordinary-and-higher-readings.md).
+
 **Where the relative drops occur.** For $m^3$-bit primes and multipliers of order at least $m^3$, let $`D_m`$ be the minimum number of distinct binary subset sums of the first $m$ powers. Set $`r(m)=\ln(D_m)/m`$, $`N_j=2^{j^2}`$ and $`a_j=(1-r(N_{j+1})/r(N_j))_+`$. At a pair of multipliers in one prime cycle, count the pairs of sums obtained using the same binary word. Measure the log shortfall from the product of the marginal counts in units of $`\ln D_m`$, taking the worst of the four choices of signs on the multipliers.
 
 If uniform growth fails, every sufficiently late [relative drop](notes/2026-12-23/the-relative-drops-carried-by-two-ordinary-readings.md#counts-in-prime-cycles) $`a_j\ge j^{-2}`$ has a width $`N_{j-1}\le m\le N_{j+1}`$ with one exact minimizer and another count at most $`\sqrt2 D_m`$, no short common powers, and shortfall $O(r(m)^\gamma)$ for an absolute $\gamma>0$. The proof uses [a growing lattice penalty for every integral recurrence](notes/2026-12-23/a-growing-lattice-penalty-paid-by-every-ordinary-binary-count.md#a-bound-for-one-recurrence) and a [degree bound at a change of minimizer](notes/2026-12-23/one-residue-class-after-disclosing-the-other-reading.md#no-full-substitution-near-the-minimum).
