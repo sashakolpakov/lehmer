@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A word problem in a prime cycle.** At $`n=\lceil\log_2p\rceil`$ take a multiplier $x$ of order at least $n$. Allow states $y$ formed from the first $`\lceil\log_2\log_2(4n)\rceil`$ powers of $x$ with integer coefficients of absolute value at most $n^3$. Given a binary input $u$, ask for a binary output $b$ supported on multiples of $q$ and states satisfying
+
+~~~math
+               u_j-b_j=y_j-x y_{j+1}\pmod p \quad(0\le j\lt n).
+~~~
+
+[Uniform exponential growth is equivalent](notes/2026-12-23/one-sparse-binary-word-for-all-prefixes-in-a-prime-cycle.md) to the existence of one fixed $q$ for which every eligible multiplier at every sufficiently large prime fails on some input. Under failure of growth, at arbitrarily large primes one output can even serve independent input arrays along several coordinate directions. The proof uses [sparse torus coding](notes/2026-12-23/sparse-torus-coding-with-nearly-independent-binary-solutions.md), which also gives solutions within $O(aH)$ of fair independent bits in per-site mismatch probability, and complements the [conditional estimates for prescribed bits](notes/2026-12-23/prescribing-bits-and-controlling-conditional-bias-in-torus-lifts.md).
+
+**The delay between two finite tests.** Write $`t=T_n`$ for the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts). If $`T_n`$ is unbounded, the [limsup of the delay in dyadic widths](notes/2026-12-23/the-delay-between-the-first-ordinary-and-array-passes.md#a-logarithmic-delay-and-an-abel-criterion) between the ordinary and array tests at stride $r$, divided by $`\log_2 r`$, equals one. The proof supplies a nonnegative series for which boundedness of the Abel sums would suffice.
+
+**Larger stride changes.** Put $`K=1+T_{n+\lceil10\log_2(n+2)\rceil}-t`$. Under failure, outside a set of indices of density zero, the largest relative two-block loss among inputs passing at $t-K$ is [of order](notes/2026-12-23/a-quadratic-comparison-through-larger-stride-changes.md#finite-consequences) $K/t^2$ whenever $t\le n^{3-\gamma}$ for any fixed $\gamma>0$. The proof uses [compression of coincident powers](notes/2026-12-23/compressing-nonfull-fibers-without-a-measure-floor.md) in two ranges of primes. The fastest scale $t=n^{3+o(1)}$ remains outside this conclusion.
+
 **An Abel average and a tail of actual losses.** For any monic integral recurrence $F$ with unit constant coefficient and sufficiently small $`H_F=\ln M(F)`$, write $`S_F(m)`$ for the log number of distinct binary remainders of length $m$ and $`E_F(m)=S_F(m)-mH_F`$. At every $L\ge1$, putting $z=e^{-1/L}$ gives
 
 ~~~math
