@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting the first slow sample.** Shuffle the first $n$ powers of a multiplier of order at least $n$ modulo an $n$-bit prime. Let $J$ be the first sample size $j$ at which the first $j$ shuffled positions have at most $e^{\lambda j}$ distinct binary sums. Put $J=\infty$ if this never happens. For sufficiently small fixed $\lambda>0$, uniformly in the prime and multiplier, the [counting estimates](notes/2026-12-22/an-abel-bound-for-the-first-slow-progression-of-rows.md) give
+
+~~~math
+     n\Pr(J\le t)\ll t\left(\frac{\ln t}{\ln\ln t}\right)^3,\qquad
+     n\,\mathbb E z^J\ll X\left(\frac{\ln X}{\ln\ln X}\right)^3,\qquad
+     X=(1-z)^{-1},
+~~~
+
+for large $t,X$, with $z^\infty=0$. A uniform linear bound along any unbounded sequence of cutoffs or radii tending to one, for some fixed $\lambda>0$, is equivalent to uniform exponential growth. **Removing the logarithmic factor remains open.**
+
+A second test groups positions into $q$ rows for a selected prime $q$ between $\sqrt n$ and $4\sqrt n$. Order the rows by a nonzero step modulo $q$. The number of steps with a slow prefix by row $t$ is $O(\lambda^2t)$ in the [early range](notes/2026-12-22/a-linear-count-of-early-slow-steps.md) through a constant times $\sqrt q(\ln\ln n/\ln n)^3$. The [prime multiple argument](notes/2026-12-22/prime-multiples-of-a-slow-step-and-the-abel-bound.md) bounds the count at every large $t$ by $O(t(\ln t)^4/(\ln\ln t)^3)$.
+
+For a multiplier with small full growth rate, the [ordinary row estimate](notes/2026-12-22/arithmetic-progressions-of-residue-classes-at-every-slow-multiplier.md) bounds collisions between rows at every sufficiently large prime stride $q$. For each fixed length and fixed allowed loss per bit, only a bounded number of steps can violate the bound, even after arbitrary translations and deletions. The [block version](notes/2026-12-22/whole-blocks-at-every-stride-on-one-prime-cycle.md) controls binary multiplicities at all sufficiently large integer strides. At a multiplier minimizing the lattice cost at the given prime the blocks are single positions.
+
+The proof uses a [Mahler bound in one variable](notes/2026-12-22/a-mahler-bound-in-one-variable-with-unrestricted-coefficients.md), [elimination of a random residue](notes/2026-12-22/eliminating-one-random-residue-from-a-polynomial-relation.md), [a bound on the number of exceptions](notes/2026-12-22/a-bounded-number-of-exceptions-at-polynomial-powered-measure.md) and [a common divisor for the short relations](notes/2026-12-22/inverse-structure-for-two-exceptional-tuples.md). A [two-row determinant estimate](notes/2026-12-22/a-rational-relation-between-two-rows-at-a-large-prime-stride.md) and [the extension to several rows](notes/2026-12-22/near-full-entropy-on-a-fixed-number-of-random-residue-classes.md) allow unrestricted row lengths in the integral quotient. The [full index bound](notes/2026-12-22/a-full-index-lower-bound-for-the-integer-prefix-ratio.md) also strengthens the fixed-prefix test below.
+
 **A prefix test with integer coefficients.** Let $`Y_m(x)`$ count distinct ordinary subset sums on $1,x,\ldots,x^{m-1}$ modulo a prime, with $`Y_0=1`$. At each bit length $n\ge3$ and fixed integer $q\ge136$ form
 
 ~~~math

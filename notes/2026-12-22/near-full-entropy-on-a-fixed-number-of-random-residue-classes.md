@@ -1,0 +1,120 @@
+# Near-full entropy on a fixed number of random residue classes
+
+## A growing box of residues
+
+Take a monic integer polynomial $F$ with unit constant term. Write $H=\ln M(F)>0$ and fix an integer $q\ge2$. Write $E$ for the largest number of distinct expanding roots with the same $`q`$th power. Put $b=qH/E$ and suppose $1\le b\le q$. Choose $k$ independent uniform residues $`a_1,\ldots,a_k`$ modulo $q$.
+
+**Theorem.** For every fixed $k\ge1$ and $`0<\epsilon<1`$ there is $\gamma=\gamma(k,\epsilon)>0$ with the following property. For all sufficiently large $b$, outside probability $`O_{k,\epsilon}(q^{-1+\epsilon})`$, the residue map
+
+~~~math
+          e\longmapsto e\cdot a\pmod q,
+              \qquad e\in\{0,\ldots,\lfloor b^\gamma\rfloor\}^k       \tag{1}
+~~~
+
+is injective. Let $A$ be its image. Simultaneously for every translate $u+A$, every nonempty finite set $I$ of positions in these classes, and every positive-rank sublattice $L$ of the relations on $I$ modulo $F$,
+
+~~~math
+          \boxed{\displaystyle
+          \frac{\ln\det L}{\mathop{\mathrm{rank}}L}\ge b^\gamma .}       \tag{2}
+~~~
+
+Here a relation means that $F$ divides $`\sum_{i\in I} c_i X^i`$ over the Laurent ring with integral coefficients, with Euclidean covolume in the span. Thus there is no nonzero integral relation of coefficient norm below $\exp(b^\gamma)$ on **any** such set. The width and any erasures can be chosen after seeing all the residues.
+
+In particular $k=1$ gives one arithmetic progression of growing length with a random step. Taking just $0$ and the $k$ unit vectors in (1) gives $k+1$ rows. Translating by an independent uniform residue gives $k+1$ independent uniform rows, with the same bound even conditional on distinctness up to an absolute factor for sufficiently large $q$.
+
+We give the consequence in actual minimizing prime cycles below. It bounds the log of the largest binary multiplicity divided by the number of bits by $\exp(-b^\gamma)$ after decreasing $\gamma$. The scale in (2) concerns sparse sets of residues. The log count of the entire orbit can have much smaller growth per position.
+
+## From a relation lattice to one polynomial
+
+Here is the deterministic step. Let $e$ run over any $m$ distinct exponent vectors in $`\{0,\ldots,D\}^k`$ giving distinct residues $e\cdot a$. Suppose on these rows there is a nonzero relation lattice of slope (log determinant divided by rank) below $v$. We claim there is a nonzero integer polynomial
+
+~~~math
+       P(T,Z)=\sum_e R_e(T) Z^e,\qquad
+       F(X)\mid P(X^q,X^{a_1},\ldots,X^{a_k}),\qquad m(P)\le mv ,    \tag{3}
+~~~
+
+where $m(P)$ means logarithmic Mahler measure in all variables.
+
+Translate the positions to write them as $e\cdot a+qj$ with $`0\le j<N`$ for some finite $N$. This only multiplies readings by a unit modulo $F$. Allow all positions in this rectangle, and choose a nonzero lattice $\Gamma$ of minimum slope $`\lambda<v`$ among its relations. The minimum exists since squared covolumes are positive integers and ranks are bounded. Write the coefficient vectors as $m$ polynomials in $T$. The [shift inequality (2)](a-rational-relation-between-two-rows-at-a-large-prime-stride.md#a-determinant-bound-for-formal-relations) gives
+
+~~~math
+       \Gamma_J=\sum_{i=0}^{J-1}T^i\Gamma,\qquad
+           \ln\det\Gamma_J\le\lambda\mathop{\mathrm{rank}}\Gamma_J .
+~~~
+
+Indeed each shifted lattice has every orthogonal quotient of log covolume at most $\lambda$ times its rank, by minimality applied to the kernel. Further projection off the earlier span contracts the quotient, and enlarging the earlier lattice in its own span can only decrease covolume.
+
+Let $W$ be the span of $\Gamma$ over $\mathbb Q(T)$, of dimension $r$. By shifting $r$ independent vectors, and projecting injectively to $r$ coordinates,
+
+~~~math
+              rJ\le\mathop{\mathrm{rank}}\Gamma_J\le r(N+J-1).
+~~~
+
+Choose a minimal nonempty support of a nonzero vector of $W$. The subspace on it has dimension one, since otherwise a further coordinate could be eliminated. Let $`\Lambda_J`$ be the part of $`\Gamma_J`$ supported there. Its projection to the complementary coordinates is zero and the image of $`\Gamma_J`$ on those coordinates has polynomial rank $r-1$, hence rational rank at most $(r-1)(N+J-1)$. Therefore
+
+~~~math
+             \mathop{\mathrm{rank}}\Lambda_J\ge J-O(1),\qquad
+             \ln\det\Lambda_J\le\ln\det\Gamma_J ,
+~~~
+
+the latter since the complementary projection has integral image. The bounded term here may depend on the fixed initial lattice.
+
+Write $`A_e(T)`$ for the entries of a primitive integral vector spanning that line, with zeros off the support. The gcd of the entries over $\mathbb Z[T]$ is one. Every integral polynomial vector on the line is $`(Z_0 A_e)_e`$ with $`Z_0\in\mathbb Z[T]`$ by Gauss's lemma. The rational polynomials $`Z_0`$ for which
+
+~~~math
+          F(X)\mid Z_0(X^q)\sum_e A_e(X^q)X^{e\cdot a}
+~~~
+
+form an ideal generated by a monic integer polynomial $C$. In fact the ideal contains the monic integer polynomial of the $`q`$th powers of the roots of $F$ with multiplicities, so its monic generator is integral. Thus every vector of $`\Lambda_J`$ is an integral polynomial multiple of the single vector $`R_e=C A_e`$.
+
+Echelon these scalar multipliers by increasing degree. Every orthogonal residual is the vector $R$ times a real polynomial with nonzero integer leading coefficient. By Parseval and Jensen its log norm is at least
+
+~~~math
+           \int_{\mathbb T}\ln\Big(\sum_e|R_e(T)|^2\Big)^{1/2}
+                       \ \ge\ m\Big(\sum_e R_e(T)Z^e\Big).
+~~~
+
+The last step uses the same inequalities in the $Z$ variables. Summing over a basis, dividing by $J$ and taking the limit gives $`m(P)\le r\lambda<mv`$, as claimed.
+
+## The random residues
+
+Use [the elimination theorem (1)](eliminating-one-random-residue-from-a-polynomial-relation.md#a-uniform-estimate-with-no-degree-cost-in-the-time-variable) with $\rho=1$, exponent $\epsilon/2$, $D=\lfloor b^\gamma\rfloor$ and $V=(1+D)^k b^\gamma$. For sufficiently small $\gamma$ its parameter $B$ satisfies $B^A\le b^{\epsilon/2}\le q^{\epsilon/2}$ once $b$ is sufficiently large. Outside the stated exceptional probability, a relation as in (3) is impossible. This includes a collision $e\cdot a-e'\cdot a=cq$ in (1), since $Z^e-T^c Z^{e'}$ then gives a nonzero Laurent polynomial of measure zero. Thus the residues are distinct. Any violation of (2), after translating all positions by the same amount, gives (3) with $m\le(1+D)^k$ and $v=b^\gamma$, also impossible.
+
+The exponent $-1+\epsilon$ of the exceptional probability is close to the exponent forced by coincidence of two sampled rows. For example, one zero step already spoils (1).
+
+## Ordinary binary sums in one prime cycle
+
+Apply this to the [high-penalty polynomial](one-binary-word-at-every-reciprocal-rate-stride.md#a-high-penalty-on-the-same-orbit). At dyadic length $n=2^j$ minimize the normalized lattice cost at penalty $\ln\sqrt2$ over $10n^2$-bit primes and multipliers of order at least $10n^2$. Use any minimizing pair $p,x$, the minimum $`t=t_j`$, and $`G,D_0=\deg G,h=\ln M(G)`$ from that proof. Suppose $`t_j\to0`$ and restrict to
+
+~~~math
+    t_{j+K}>3t_j/4,\qquad q\le c n/D_0\text{ prime},\qquad
+                         b=qh\longrightarrow\infty .
+~~~
+
+Here $K,c$ are the fixed constants in [the estimate beyond the reciprocal rate](one-binary-word-at-every-reciprocal-rate-stride.md#beyond-the-reciprocal-rate), with $c\le1$. As shown there only $O(\ln J)$ indices through $J$ are excluded by the condition on the rates. The stride can be chosen before sampling the residues.
+
+For $A$ in (1) set
+
+~~~math
+ \mathcal D(A)=\max_{u,I}\frac{\ln B_I}{|I|},\qquad
+ B_I=\max_{y\in\mathbb F_p}
+     \#\left\{z\in\{0,1\}^{I}:\sum_{i\in I}z_i x^i=y\right\},
+~~~
+
+taking nonempty $I\subseteq[0,n)$ in $u+A$ modulo $q$. After decreasing $\gamma$ if necessary, we obtain
+
+~~~math
+      \boxed{\Pr\{\mathcal D(A)>e^{-b^\gamma}\}
+                               \ll_{k,\epsilon}q^{-1+\epsilon}.}       \tag{4}
+~~~
+
+Indeed the proof at the high penalty $`s=nt/D_0`$ gives a greatest-rank optimizer $M'$ at a width $w\ge n$ consisting of all fitting multiples of a monic $F\mid G$ with $`H_F=h`$. Its expanding roots remain distinct under powering by [the prime injectivity theorem](no-prime-collisions-up-to-and-beyond-the-reciprocal-rate.md#a-uniform-statement-about-the-minimizing-polynomials). Every projected rank-$`l`$ sublattice of the prime kernel off $M'$ has determinant at least $e^{sl}$, with $s\ge b$. To a lattice of relations on $I$ apply this to its projected image and (2) to its kernel under projection, which consists of multiples of $F$. The product of the two lower bounds gives slope at least $b^\gamma$ on the whole lattice.
+
+For clarity, if every nonzero relation sublattice on an $m$-point mask has slope at least $v\ge1$, the scaled lattice $e^{-v}\Lambda$ has all subdeterminants at least one. Subtract a word in a largest fiber. The differences lie in $\Lambda$ in the ball of radius $\sqrt m$. The [Gaussian bound (2)](../2026-12-18/the-largest-binary-atom-and-the-size-of-the-support-in-any-abelian-group.md#a-gaussian-bound-relative-to-the-integer-lattice) gives
+
+~~~math
+    \frac{\ln B_I}{m}
+       \le e^{-v}-\ln(1-e^{-c_1 e^v})\ll e^{-v}
+~~~
+
+by using the weight $`\exp(-e^{-v}\|y\|^2)`$ on the original lattice. This proves (4) and also the analogous bound in the integral quotient for arbitrary finite widths. The log support on each surviving mask is at least $`|I|(\ln2-e^{-b^\gamma})`$.
