@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**From counts to generating functions and back.** For a Salem number $\beta$ of degree $d$ let $`Y_n`$ count binary sums of its first $n$ powers. The [two estimates and the Tauberian converse](notes/2026-12-22/binary-sums-in-every-neutral-direction.md#abelian-and-tauberian-estimates) hold for all $`1<\beta\le 2-\sigma`$ at each fixed $\sigma>0$,
+
+~~~math
+ \begin{aligned}
+       \ln Y_n &=n\ln\beta+(d-2)\ln n+O_\sigma(d\ln(2d)) &&(n\ge1),
+       \\ \ln\sum_{n\ge0}Y_n(t/\beta)^n
+               &=(d-1)\ln\frac1{1-t}+O_\sigma(d\ln(2d)) &&(0\le t<1).
+ \end{aligned}
+~~~
+
+The proof changes the expected digits while preserving the distribution of a real remainder. Each conjugate on the unit circle has its own time scale for correcting errors. The converse uses $`Y_{n+j}\ge\beta^jY_n/2`$.
+
+For fixed $`\beta<\sqrt 2`$ put $H=\ln\beta$ and call a nonempty set of positions slow if its log count per position is at most $H+\epsilon$. The [minimum span](notes/2026-12-22/the-least-slow-span-at-a-salem-number.md) is $`(d-2)(A+\ln A+O_\beta(1))/\epsilon`$ with $A=\ln(1/\epsilon)$. The [transition near a full cycle](notes/2026-12-22/the-transition-in-the-salem-progression-count.md) and [Abelian and Tauberian limits](notes/2026-12-22/abelian-limits-for-the-salem-progression-count.md) give a difference between the typical missing fraction and its mean. In units of $\epsilon/(H+\epsilon)$ the fraction tends to one in probability, while the mean tends to $1+6H/(\pi^2(d-2))$.
+
+**A finite question at prime periods.** For prime $q\ge5$ take primes $p\le2^q$ with $p\equiv\pm1\bmod q$. In the additive group modulo $p$ use $`C_0=2`$, $`C_1=y`$ and $`C_{i+1}=yC_i-C_{i-1}`$ of exact period $q$. The [prime-period reduction](notes/2026-12-22/a-binary-trace-at-prime-order.md) shows it suffices to prove that for some $c>0$ and infinitely many prime $q$, **every** such test gives at least $\exp(cm)$ different binary sums of $`C_1,\ldots,C_m`$ at $`m=\lfloor\log_2 q\rfloor`$. This bound remains open.
+
+At the original prime a [rank correction](notes/2026-12-22/a-rank-term-above-the-measure-on-every-slow-mask.md) adds at least $\ln(1/w)-O(1)$ per independent direction to the measure term on every set minimal at small rate $w$. The [stride estimate](notes/2026-12-22/all-short-slow-strides-from-one-power.md) controls every collinear subset of a progression outside a small set of steps and extends the range of the generating function test below.
+
 **Two ways to detect a bounded first span.** Let $n$ be the bit length of a prime $p$, and let $x$ have order at least $n$ modulo $p$. Fix a small rate $w>0$. A nonempty set of positions $I$ is slow if the powers at those positions have at most $`\exp(w|I|)`$ distinct binary sums. For each nonzero step $a$ modulo an auxiliary prime $`n<q<2n`$, let $`J_a`$ be the first length at which a translate of the progression contains a slow set from the first $n$ positions. Put $`B_n(z)=\sum_a z^{J_a-1}`$, omitting infinite lengths.
 
 The [finite classification](notes/2026-12-22/the-first-slow-progressions-at-almost-every-auxiliary-prime.md) determines the coefficients of $`B_n`$ through degree $\lfloor n^{1/1000}\rfloor-1$ for all but a vanishing proportion of the auxiliary primes. Let $`L_r`$ be the least span of a slow set at $x^r$. The steps in this range are exactly $\pm r/s$ in lowest terms with $r,s\ge1$, $`rL_r<n`$ and $`sL_r<\lfloor n^{1/1000}\rfloor`$, at first length $`1+sL_r`$.
