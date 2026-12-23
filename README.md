@@ -4,6 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One positive Abel average and its Tauberian converse.** At length $n$ let $r(n)$ be the least log number of binary sums per site among $n^3$-bit primes and multipliers of order at least $n^3$. Write $`s_i=r(2^i)`$. At each of several lengths in a doubling interval we shorten a winning word and count again at the **same** input. The [resulting nonnegative losses](notes/2026-12-23/summing-the-loss-on-shortening-a-minimizing-word.md#the-finite-counts) satisfy, for sufficiently large $I$ with $`s_I`$ sufficiently small,
+
+~~~math
+       \sum_{i\ge I}\left|W_i-\ln(s_i/s_{i+1})\right|\ll s_I^\beta
+~~~
+
+for an absolute $\beta>0$, uniformly over ties. There is also an [explicit binary version](notes/2026-12-23/summing-the-loss-on-shortening-a-minimizing-word.md#what-still-has-to-be-controlled) with a logarithmic error bound. The proof uses [one supporting line per winner](notes/2026-12-23/a-supporting-line-at-every-ordinary-minimum.md#one-slope-for-all-lengths-and-alphabets). With $`D(x)=\sum_{i\ge I}W_i e^{-i/x}`$ and $`R(x)=s_{\lfloor x\rfloor+1}`$, the [two directions of the limit theorem](notes/2026-12-23/the-constant-term-in-the-abel-sum-of-ordinary-losses.md#one-window-and-the-individual-rates) give
+
+~~~math
+       D(2x)+D(3x)-2D(x)\to\alpha\ln6
+        \quad\Longleftrightarrow\quad
+       R(tx)/R(x)\to t^{-\alpha}\quad\text{for every }t>0.
+~~~
+
+Either condition recovers the constant term in $D(x)$ as well. The [test at powers of two](notes/2026-12-23/the-constant-term-in-the-abel-sum-of-ordinary-losses.md#exact-rational-summands) uses a series of nonnegative rationals obtained by integer comparisons on finite cyclic groups. Unconditionally $`D(x)\le3\ln x-3\ln\ln x+O_I(1)`$. **Boundedness on the small-rate tail remains open.** Even a zero limit in the display would allow slower divergence.
+
+**The same losses from intersections in a prime cycle.** At a winning input let $A$ be its binary support, $`S=\ln|A|=ns`$ and $s=r(n)$. Enlarging the digits to $\lfloor\exp(s^{-\beta})\rfloor$ allows a set $B$ of at least $`|A|`$ distinct sums using only
+
+~~~math
+          O\left(s^\eta S+\frac{n(s-r(2n))}{\ln(1/s)}\right)
+~~~
+
+positions for some $\eta>0$. A [single intersection with a translate of a dilate](notes/2026-12-23/sparse-intersections-that-recover-the-drop-in-the-minimum.md#a-count-at-one-multiplicative-shift) recovers the losses with the same summable error bound. The construction combines [a progression at the marked unit](notes/2026-12-23/a-sparse-progression-at-an-ordinary-minimum.md#keeping-the-linear-term-on-every-prefix), [progressions for products and repeated factors](notes/2026-12-23/injectivity-at-strides-longer-than-the-inverse-rate.md#a-union-of-progressions-without-a-small-excess-assumption) and [an elementary reduction of the remaining positions](notes/2026-12-23/sparse-intersections-that-recover-the-drop-in-the-minimum.md#an-elementary-way-to-reduce-the-number-of-positions). Related estimates give [injectivity at large prime strides](notes/2026-12-23/injectivity-at-strides-longer-than-the-inverse-rate.md#a-range-determined-by-the-fitted-degree), [one common recurrence on long prefixes](notes/2026-12-23/prefix-rank-at-an-ordinary-minimum.md#one-bound-for-every-longer-prefix-of-the-same-word) and [small intersections at every nonzero slope between two distinct near-minimizers](notes/2026-12-23/all-slope-fibers-at-a-change-of-ordinary-minimizer.md#the-prime-and-the-two-counts) at selected changes of minimizer.
+
 **An Abel average and a Tauberian converse for ordinary subset sums.** Let $`S_j`$ be the log number of subset sums of the first $j$ powers of $x$, starting with one, modulo an $N$-bit prime $p$ with $`\mathop{\mathrm{ord}}_p x\ge N`$. Put $`s=S_N/N`$. At sufficiently small $s$, [one average controls every earlier prefix](notes/2026-12-23/an-abel-mean-that-detects-the-number-of-neutral-roots.md#a-tauberian-comparison-up-to-the-full-length) for all sufficiently large $m\le N$,
 
 ~~~math
