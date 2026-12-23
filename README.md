@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test at the ordinary binary minimum.** At $n=2^j$, take $n$-bit primes and elements of order at least $n$. Let $A$ consist of the distinct sums of subsets of their first $n$ powers, and let $`C_j`$ be the smallest $`|A|`$. Put $`b=\lceil\log_2 j\rceil`$. Keep just those $j$ where $`i^3\,2^{-i}\ln C_i\ge j^3\,2^{-j}\ln C_j`$ for $`j<i\le 2j`$. It would suffice to find **one** input at each sufficiently large retained $j$ with
+
+~~~math
+            |A|^{jb}\le C_j^{jb+1},\qquad
+            |A+A|^{j^5}\le 2^{19 n b^3}|A|^{j^5}.
+~~~
+
+The [proof and the open inequality](notes/2026-12-23/doubling-near-the-smallest-ordinary-binary-count.md#a-question-with-integer-comparisons) use a [shorter width for the binary doubling estimate](notes/2026-12-23/binary-doubling-before-the-fifth-logarithmic-power.md). If growth fails, infinitely many retained lengths force **every** input passing the first comparison to violate the second.
+
+**A pole test from two binary counts.** A different minimum lets the word length vary and charges for doubling. The [positive series](notes/2026-12-23/a-pole-test-with-one-binary-set-and-its-double.md#two-counts-per-input) built from a single winner at each index is entire under growth. Under failure it differs from $1/(1-z)$ by an entire function. The [restricted series](notes/2026-12-23/when-binary-doubling-forces-a-second-decrease.md#two-tests-on-restricted-indices) still tests growth by convergence at one. The [log doubling bound](notes/2026-12-23/a-binary-doubling-bound-at-all-small-measures.md) is $O(d(1+H\ln d))$ for small log measure $H$ and degree $d$. At the [retained winners](notes/2026-12-23/when-binary-doubling-forces-a-second-decrease.md#an-estimate-on-the-retained-winners) the loss $H\ln d$ can be replaced by $`H^3\ln d\,\ln(1/H)`$ under failure.
+
+**Shared factors at a change of minimizer.** In the integer jump test below, exchanges with substantial [common factors modulo auxiliary primes](notes/2026-12-23/shared-reductions-at-an-exchange-of-minimizers.md#the-estimate) carry finite total normalized weight. The exchanges with little overlap remain to be bounded.
+
 **Can a single pole be ruled out?** Three consecutive minimum counts in prime cycles determine each interval of a set $U\subset(0,1]$. The [jump construction and its Mellin integral](notes/2026-12-23/the-integer-jumps-of-one-minimum-in-prime-cycles.md#a-generating-function-with-only-one-possible-pole) give two alternatives for $`F(z)=\int_U x^{-z}\,dx`$. With uniform exponential growth, $F$ is entire. Under failure, $F(z)-1/(1-z)$ is entire and
 
 ~~~math
