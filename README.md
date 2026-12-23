@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An Abel average and a tail of actual losses.** For any monic integral recurrence $F$ with unit constant coefficient and sufficiently small $`H_F=\ln M(F)`$, write $`S_F(m)`$ for the log number of distinct binary remainders of length $m$ and $`E_F(m)=S_F(m)-mH_F`$. At every $L\ge1$, putting $z=e^{-1/L}$ gives
+
+~~~math
+   E_F(L)\asymp (1-z)\sum_{m\ge1}E_F(m)z^m
+       \asymp L\sum_{m\ge L}\frac{2S_F(m)-S_F(2m)}{m^2}.
+~~~
+
+These quantities also have a [determinant description with absolute constants](notes/2026-12-23/the-exact-scale-of-the-excess-for-every-integral-recurrence.md#a-comparison-with-absolute-constants). They allow repeated roots and cyclotomic factors.
+
+**When the passing stride changes slowly.** In the [fixed cutoff test](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts) put $`t=T_n`$, $`K=1+T_{n+\lceil10\log_2(n+2)\rceil}-t`$. For fixed $`0<\eta<1/2`$ and large $t$ with $K\le t^{1/2-\eta}$, the largest relative two-block loss among inputs passing at $t-K$ has [matching bounds of order](notes/2026-12-23/a-quadratic-comparison-between-the-joint-and-ordinary-excess.md#the-individual-input) $K/t^2$. At each such input the [loss for the whole array](notes/2026-12-23/a-quadratic-comparison-between-the-joint-and-ordinary-excess.md#a-comparison-using-only-counts-at-the-same-prime) is comparable to $t^2$ times the ordinary loss at $B$, throughout all but a bounded number of dyadic intervals between $B$ and $tB$. For much shorter stride lists there are [inputs with nearly complete overlap](notes/2026-12-23/near-total-overlap-below-the-square-root-of-the-last-stride.md#the-estimates) in the fastest growth regime. Neither bound precludes unbounded growth of the maximum.
+
+**One binary array for prescribed torus data.** A [finite system of integer equations on a box](notes/2026-12-23/one-binary-array-lifting-arbitrary-torus-data-on-every-coordinate-line.md#the-integer-equations) asks for common binary digits on every coordinate line. For a nontorsion irreducible unit polynomial, dimension $r$ works for every target if $rH\le1/50$ and requires $rH\le\ln2$. Extra dimensions force [unbiased solutions with entropy on every subset](notes/2026-12-23/one-binary-array-lifting-arbitrary-torus-data-on-every-coordinate-line.md#unbiased-binary-solutions-on-every-finite-box). A uniform upper bound on the admissible dimensions would prove the conjecture.
+
 **How much is lost when joining two blocks?** At $B=2^n$ write $`t=T_n`$ for the [largest passing stride](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts), and $`S_m`$ for the log number of ordinary binary sums on the first $m$ powers. Set $J=1+\lfloor t/n\rfloor$. Among inputs passing at $t-J$ take the largest relative loss $`P_n(J)=(2S_B-S_{2B})/S_B`$, using the same input at both lengths. If uniform exponential growth fails, then [on a set of indices of density one](notes/2026-12-23/the-two-block-loss-up-to-logarithmic-factors.md#the-scale-of-the-loss),
 
 ~~~math
