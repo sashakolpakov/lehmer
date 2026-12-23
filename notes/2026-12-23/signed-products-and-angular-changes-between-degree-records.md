@@ -41,6 +41,8 @@ The second line concerns the Dirichlet energy of the first $N$ positive Fourier 
 
 ## The signed recurrence
 
+We recall the [recurrence with both signs](../2026-12-22/separating-rational-functions-modulo-cyclotomic-factors.md#the-recurrence-with-both-signs). Below we use the distinct roots to bound the required cutoff and control the contribution of the low modes.
+
 For $n\ge1$ let
 
 ~~~math

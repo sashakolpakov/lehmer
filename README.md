@@ -4,6 +4,33 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A zero count for ordinary subset sums.** For each $2\le Q\le L$ take $m=L^3$. In the two-row problem below let $`b_Q`$ be the largest ratio $`|B|/|B+xB|`$ for $`m/200\le S<m/100`$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$, using zero for an empty maximum. Write $`N_L`$ for the number of zeros of $`1+\sum_{Q=2}^L b_Q z^{Q-1}`$ in $`|z|<2^L`$, with multiplicity. The [finite and Abel limits](notes/2026-12-23/counting-zeros-of-a-polynomial-of-two-row-ratios.md#a-zero-count-with-an-integer-limit) give
+
+~~~math
+ \lim_{L\to\infty}N_L=\#\{Q\ge2:QH_*<1/100\},\qquad
+ N_L\le(1/225+o(1))\left(\frac{\ln L}{\ln\ln L}\right)^3 ,
+~~~
+
+where $Q$ runs over integers and $`H_*`$ is the infimum of log measures of nontorsion units. The same limit holds if the coefficients are Abel averages over word lengths at $r=1-2^{-L^3}$. A bounded subsequence of $`N_L`$ would prove the conjecture. This is open.
+
+**A bound at every stride.** At a $2Qm$-bit prime take $x$ of order above $\sqrt p$, and put
+
+~~~math
+ B=\sum_{j=0}^{m-1}\{0,x^{Qj}\},\qquad S=\ln|B|,\qquad T=\ln(|B+xB|/|B|).
+~~~
+
+For $m/200\le S\le m/90$ the [two-row estimate](notes/2026-12-23/two-adjacent-binary-rows-at-arbitrary-stride.md#lower-bounds-in-the-prime-cycle) gives
+
+~~~math
+       T\ge c\min\{m,\exp(c Q^{1/3}\ln Q)\}
+~~~
+
+for every sufficiently large $Q$, uniformly in $m$. The [fixed-stride question](notes/2026-12-21/one-dilate-of-the-binary-sums-on-a-single-row.md#the-test) is still open. It would suffice to make the minimum of $T$ unbounded in $m$ at **one fixed** $Q$. When $T^2\ln(8m)=o(S)$ a [residue estimate](notes/2026-12-23/the-residue-contribution-to-two-adjacent-rows.md) shows that $`|B+xB|\le1.9\cdot2^d|B|`$ forces the two orders $\mathbb Z[\alpha]$ and $\mathbb Z[\alpha^Q]$ to agree, for the degree-$`d`$ lift $\alpha$ at $x$.
+
+For ordinary sums at the full bit length, a [single collision](notes/2026-12-23/a-uniform-lower-bound-for-every-dilate-of-ordinary-binary-sums.md#in-one-prime-cycle) gives a lower bound for each dilate under a small doubling hypothesis. The [Gaussian estimate](notes/2026-12-23/averaging-gaussian-scales-for-the-growth-of-every-dilate.md#in-the-prime-cycle) makes the relative error $`O(d\ln n/\ln|A|)`$. In particular, [among dilates close to the dimension bound](notes/2026-12-23/a-uniform-lower-bound-for-every-dilate-of-ordinary-binary-sums.md#a-restriction-on-sums-of-small-dilates), each nonzero sum determines its unordered pair.
+
+Further results give a [Gaussian approximation for expanding powers](notes/2026-12-23/a-gaussian-local-limit-and-phase-stability-on-expanding-powers.md) and lower bounds on angular energy after arbitrary cyclotomic corrections. For log measure $H$ sufficiently small the energy is at least a constant times $H^{-2}\ln(1/H)$ [in every signature](notes/2026-12-23/a-full-logarithm-from-one-cluster-of-the-angular-traces.md#the-estimate) through a specified cutoff. For [Salem polynomials](notes/2026-12-23/simultaneous-frobenius-differences-of-the-angular-traces.md#a-larger-exponent-for-an-isolated-outer-root) the logarithm has exponent $7/4-\epsilon$ through $\tfrac54 H^{-1}\ln(1/H)$.
+
 **Two consecutive powers suffice.** Set $m=t^{12}$, $n=m^5$. At any $n$-bit prime take a multiplier $x$ of order at least $n$ and **any** subset $C$ of the prime cycle with $`2^{m-1}\le |C|\le 2^m`$. Put $`g_i=\ln(|C-x^i C|/|C|)`$. The [two-power theorem](notes/2026-12-23/two-consecutive-powers-in-a-prime-cycle.md#the-finite-test-and-its-sharp-comparison) gives
 
 ~~~math
