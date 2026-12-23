@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test using only ordinary addition.** Let $p$ be an $N$-bit prime and $x$ of order at least $N$. For $n=2^i\le N/2$ write $`A_n`$ for the distinct subset sums of $1,x,\ldots,x^{n-1}$ and put
+
+~~~math
+  S_n=\ln |A_n|,\quad C=A_n-A_n,\quad D=C\cap x^{-n}C,\quad b_i=\ln |D|.
+~~~
+
+The set $D$ records differences that can cancel between two adjacent blocks. At small rates $`S_n/n\le\tau`$, give this length weight $`b_i/S_n`$. [The total weight](notes/2026-12-23/a-finite-list-of-tests-for-the-middle-state-at-every-prime.md#a-bound-on-the-states-that-survive) is comparable to $`L=\ln(N/S_N)`$ for large $L$.
+
+At all these lengths outside a set of bounded total weight, [every nonempty subset](notes/2026-12-23/a-finite-list-of-tests-for-the-middle-state-at-every-prime.md#expansion-against-every-subset) $B\subseteq D$ satisfies
+
+~~~math
+                  |B+D|\ge |B|\, |D|^{(2\log_2(3)/3-\epsilon)/i}
+~~~
+
+for each fixed $\epsilon>0$, with a bound depending on $\epsilon$ and $\tau$. The constant before $\epsilon$ exceeds one. It would suffice to find a subset with $`|B+D|\le |B|\,|D|^{1/i}`$ at lengths carrying a fixed positive fraction of the weight whenever $L$ is large. This is open. The proof combines a [matrix height bound](notes/2026-12-23/the-height-of-a-matrix-on-a-common-intersection.md#a-bound-for-all-linear-readings) with an estimate on the fibers of a sequence of additions. There is also a [simultaneous lower bound](notes/2026-12-23/a-finite-list-of-tests-for-the-middle-state-at-every-prime.md#a-simultaneous-lower-bound-by-packing-blocks) for the states that pass short signed polynomial tests.
+
+**Abel means and finite sums.** [One word and its reversal](notes/2026-12-23/reversal-products-and-folded-binary-sums-at-every-prime.md#all-scales-inside-one-prime-cycle) give two counts in the original prime cycle. The sum of the positive log ratios of their logarithms, with the indicated cutoff, equals $`L+O_\tau(\ln(2+L))`$. At minimizing inputs, [two fixed signed polynomials](notes/2026-12-23/two-explicit-polynomials-for-the-abel-sum-of-binary-counts.md#recovering-the-abel-sum) or [independent fair bits at sparse sites](notes/2026-12-23/fair-binary-perturbations-on-a-sparse-list-of-sites.md#the-comparison-over-all-lengths) recover the logarithmic rate drop in the Abel mean with summable errors. Positivity supplies the Tauberian implication once boundedness is known. A [Hankel determinant bound](notes/2026-12-23/a-hankel-determinant-on-the-common-dual-set.md#a-determinant-bound-on-average) supplies another necessary condition on the additive frequencies.
+
 **What adding one binary word does to a slope.** At a minimum over $n^3$-bit primes and $x$ of order at least $n^3$, let $A$ be the distinct subset sums of $1,x,\ldots,x^{n-1}$, $`S=\ln|A|`$, $s=S/n$, and
 
 ~~~math
