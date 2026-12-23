@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Where the relative drops occur.** For $m^3$-bit primes and multipliers of order at least $m^3$, let $`D_m`$ be the minimum number of distinct binary subset sums of the first $m$ powers. Set $`r(m)=\ln(D_m)/m`$, $`N_j=2^{j^2}`$ and $`a_j=(1-r(N_{j+1})/r(N_j))_+`$. At a pair of multipliers in one prime cycle, count the pairs of sums obtained using the same binary word. Measure the log shortfall from the product of the marginal counts in units of $`\ln D_m`$, taking the worst of the four choices of signs on the multipliers.
+
+If uniform growth fails, every sufficiently late [relative drop](notes/2026-12-23/the-relative-drops-carried-by-two-ordinary-readings.md#counts-in-prime-cycles) $`a_j\ge j^{-2}`$ has a width $`N_{j-1}\le m\le N_{j+1}`$ with one exact minimizer and another count at most $`\sqrt2 D_m`$, no short common powers, and shortfall $O(r(m)^\gamma)$ for an absolute $\gamma>0$. The proof uses [a growing lattice penalty for every integral recurrence](notes/2026-12-23/a-growing-lattice-penalty-paid-by-every-ordinary-binary-count.md#a-bound-for-one-recurrence) and a [degree bound at a change of minimizer](notes/2026-12-23/one-residue-class-after-disclosing-the-other-reading.md#no-full-substitution-near-the-minimum).
+
+Let $`b_j`$ be the least normalized shortfall in that finite search. Cap it at one and use one for an empty search. The [Abel estimate](notes/2026-12-23/the-relative-drops-carried-by-two-ordinary-readings.md#summation-and-the-endpoint) holds unconditionally.
+
+~~~math
+                    \sum_{j\ge2}a_j b_j^q=O(1+1/q)
+                             \qquad (0\lt q\le1).
+~~~
+
+Uniform boundedness as $q\downarrow0$ is equivalent to the growth conjecture and remains open. A [Tauberian converse](notes/2026-12-23/the-relative-drops-carried-by-two-ordinary-readings.md#what-a-pole-would-force) describes the distribution of the drops if the sum has a pole at zero. A separate [optimization over powers and rotations](notes/2026-12-23/the-limit-of-frobenius-weights-on-powers-and-rotations.md#allowing-semidefinite-combinations) identifies the limit of the specified Frobenius congruence bounds, including semidefinite combinations.
+
 **A narrower window for actual counts.** Take an $m^3$-bit prime and a set $I$ of positions made from intervals of length $m$ and $m+1$. Write $`A_I(x)`$ for the set of ordinary subset sums of $x^i$ on $I$ and $D(I)$ for the least cardinality over these primes and multipliers of order at least $m^3$. Let $`Y_I(x,y)`$ count pairs obtained by using the same subset of $I$.
 
 If uniform exponential growth fails, then for arbitrarily large $m$ one of the [explicit sets of positions](notes/2026-12-23/a-narrow-window-for-two-ordinary-counts-on-the-same-positions.md#a-finite-question) admits two multipliers at the same prime with
