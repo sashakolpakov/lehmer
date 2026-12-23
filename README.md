@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Which irreducible factors can cause a loss at one distance?** Let $S$ be the log number of subset sums of the first $`n=\lceil\log_2p\rceil`$ powers of $x$ of order at least $n$ modulo $p$. Write $R$ for the maximum number of positions with distinct subset sums. In the small-rate case take the lifted unit, remove any pure substitution in its polynomial and write $\gamma$ for the resulting unit. At one regular prefix of length comparable to $R$, let $h$ count only the distinct irreducible factors of the reduced minimizing polynomial having a root $z$ with $z^a=\gamma^b$ for some positive integers $a,b$. If no two distinct conjugates of $\gamma$ differ by a root of unity, [branching over disjoint lists of primes](notes/2026-12-22/branching-over-disjoint-lists-of-prime-strides.md#two-logarithms-in-the-number-of-related-factors) gives
+
+~~~math
+             S\ll R\big(1+\ln\ln(2+h)\big).
+~~~
+
+At $k\asymp u=o(n)$ in the flip experiment below, [both exponents](notes/2026-12-22/branching-over-disjoint-lists-of-prime-strides.md#consequence-for-an-exact-number-of-changed-bits) are at least a constant times $u/(1+\ln\ln(2+h))$, even for the best center and target. With no conjugacy restriction, [one exceptional set](notes/2026-12-22/coprime-prime-strides-for-every-small-lift-on-a-density-one-set.md) of proportion $O(1/(Y\ln^2Y))+2^{-n+o(n)}$ among the $n$-bit primes gives the [same comparisons with loss](notes/2026-12-22/branching-over-disjoint-lists-of-prime-strides.md#a-uniform-exceptional-set-of-primes) $\ln(2+Y+\ln(2+h))$ for any $Y\ge2$. The general bound on $h$ still allows the loss of three iterated logarithms in $n$.
+
+**Where a loss can occur.** At every eligible prime the [sum of prefix codimensions](notes/2026-12-22/a-triple-logarithm-in-the-number-of-independent-positions.md#a-comparison-over-all-widths-with-one-error-budget) with weights $1/w$ determines the lattice cost to leading order if $R=o(S)$. In that case [almost all the weighted count](notes/2026-12-22/angular-separation-in-the-persistent-relations-of-an-orbit.md#how-long-each-root-survives) must come from simple roots near the circle with a quantitative angular separation. [Packing independent positions](notes/2026-12-22/packing-independent-positions-by-splitting-the-powered-layers.md#the-mahler-term-at-every-mask) already pays for the full log measure term. A [separate estimate at global minima](notes/2026-12-22/the-cost-increment-at-any-prefix-of-the-original-orbit.md#how-many-global-minima-can-have-few-independent-positions) bounds the number of exceptional dyadic lengths.
+
+Without restrictions on the lift, a [bounded number of noncyclotomic factors](notes/2026-12-22/a-bounded-number-of-nontorsion-factors-at-one-short-prefix.md#the-criterion) at one short prefix gives $S\ll R$. One can also [bound removable factors by their circle norms](notes/2026-12-22/the-norm-of-the-cyclotomic-part-at-regular-widths.md#a-restriction-on-every-removable-divisor) or [use a single multiple at the short prefix](notes/2026-12-22/completing-the-cyclotomic-part-once-at-a-short-prefix.md#the-estimate) to cover many of them at once. The unconditional estimates $R\gg S$ and $S\gg n$ remain open.
+
 **Recovering the coefficient at an exact distance.** Take the first $`n=\lceil\log_2p\rceil`$ powers of $x$ of order at least $n$ modulo the prime $p$. For a fair binary word let $`d_j`$ be the probability that flipping a uniform $j$-set preserves the sum. Put
 
 ~~~math
