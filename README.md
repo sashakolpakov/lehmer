@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One target and one sample size.** At an $N$-bit prime take a multiplier $x$ of order at least $N$. Reserve $i=\lfloor N/2\rfloor$. Among the other positions sample exactly $b=\lfloor N/K\rfloor$ uniformly. Write $`r_J(y)`$ for the number of subsets of this sample $J$ whose powers sum to $y$. Uniform exponential growth is equivalent to finding **one** integer $K\ge2$ such that for every sufficiently large eligible input
+
+~~~math
+              \Pr_J\left(2\sum_y\min\{r_J(y),r_J(y-x^i)\}
+                               <2^b\right)\ge1/2 .
+~~~
+
+This [open inequality](notes/2026-12-23/one-random-order-and-a-half-matching-of-ordinary-subsets.md#a-single-prescribed-sample-size) would give at least $\exp(N/(32K))$ ordinary sums. There is also a [greedy test](notes/2026-12-23/one-random-order-and-a-half-matching-of-ordinary-subsets.md#fixing-just-the-middle-position) on a single random ordering. An [estimate at every position](notes/2026-12-23/one-random-order-and-a-half-matching-of-ordinary-subsets.md#recovering-the-full-support-at-one-target-up-to-logarithms) recovers the normalized log support from the mean failure probability up to logarithmic factors in the middle.
+
+**Disjoint representations of repeated requests.** A [permutation argument](notes/2026-12-23/matching-by-moving-the-initial-blocks-of-a-permutation.md#one-cost-for-a-family-of-subsets) gives a sufficient condition for disjoint representatives of different families, including after arbitrary deletions. At distinct algebraic powers [equality is allowed](notes/2026-12-23/strictness-of-the-permutation-bound-for-targets-at-distinct-powers.md#a-closed-endpoint-for-disjoint-requests). If growth fails, [almost all signings](notes/2026-12-23/disjoint-representations-at-the-reciprocal-entropy-scale.md#a-sufficient-test-on-exactly-the-original-positions) at the resulting prime cycles must satisfy arbitrary lists of nearly $k$ signed requests from almost all middle positions in the size range below. Each request has its own disjoint subset of the signed powers. A [separate bound for deletions](notes/2026-12-23/deleting-positions-after-seeing-the-signs.md#a-sharp-comparison-using-all-integer-multiples-of-a-character) optimizes a Gaussian estimate over all integer multiples of the phase.
+
+For a single missing power, [revealing additional positions](notes/2026-12-23/how-revealing-one-more-position-controls-the-change-in-a-prediction.md#a-lower-bound-for-retention-after-independent-flips) bounds retention after random flips. The [finite-state dichotomy](notes/2026-12-23/when-the-probability-of-a-forced-bit-goes-to-zero.md#a-dichotomy-for-exits-from-the-missing-set) identifies when a forced bit becomes exponentially rare at a hyperbolic unit, with an exact calculation at the golden ratio.
+
 **A constant probability test in the prime cycle.** Fix one $k\ge256$ and an $N$-bit prime. Take $x$ of order at least $N$ whose first $N$ powers have between $2^{N/k}$ and $4^{N/k}$ distinct subset sums. Omit a position $i$ in the middle half. Sign the other powers uniformly subject to $x^i$ being absent from their subset sums. Flip each sign independently with probability $1/k$. It would suffice to prove for some $i$ that
 
 ~~~math
