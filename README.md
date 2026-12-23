@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A constant probability test in the prime cycle.** Fix one $k\ge256$ and an $N$-bit prime. Take $x$ of order at least $N$ whose first $N$ powers have between $2^{N/k}$ and $4^{N/k}$ distinct subset sums. Omit a position $i$ in the middle half. Sign the other powers uniformly subject to $x^i$ being absent from their subset sums. Flip each sign independently with probability $1/k$. It would suffice to prove for some $i$ that
+
+~~~math
+       \Pr(x^i\text{ is still absent after the flips})\ge 1/10 .
+~~~
+
+The [signed subset theorem](notes/2026-12-23/when-a-subset-sum-still-forces-a-bit-after-random-flips.md#a-finite-question-about-signed-powers-in-a-prime-cycle) gives the precise quantifiers. An alternative is to bound the mean number of single sign flips making the missing power attainable by $18k/5$. Both estimates remain open.
+
+**From an Abel mean to a cutoff in degree.** Choose a random subset and then a second subset uniformly among those with the same sum. The [finite Abel inequality](notes/2026-12-23/an-abel-inequality-for-the-degrees-of-the-predictions.md#the-finite-inequality) bounds the gain in entropy on adding extra bits by squared correlations between one sign in the second subset and products of signs in the first. At a fixed unit with $H=\ln M(\alpha)$ the [Tauberian estimate](notes/2026-12-23/an-abel-inequality-for-the-degrees-of-the-predictions.md#a-cutoff-at-the-reciprocal-of-the-log-measure) shows that an entropy deficit comparable to $H\exp(-\pi^2/(2\mathrm e H))$ forces a fixed share of the prediction energy into degrees $O(1/H)$. The deficit hypothesis is unproved.
+
+The [first entropy gain](notes/2026-12-23/how-the-first-word-controls-the-entropy-of-all-its-copies.md#a-quantitative-inverse-estimate) is controlled by the original variance and a fourth moment of the bit predictions. The [Walsh formula](notes/2026-12-23/variance-and-the-information-in-several-superposed-words.md#the-exact-walsh-formula-at-an-interior-site) isolates the pair contribution. For two or more copies, [a comparison at equal generators](notes/2026-12-23/translation-cost-and-the-entropy-deficit.md#bounds-for-one-or-more-independent-copies) gives a dimension-independent variance lower bound in terms of the deficit. A separate [interval bound](notes/2026-12-23/upper-bounds-for-matching-an-entire-interval.md#an-obstruction-in-a-single-prime-cycle) limits the number of consecutive positions on which all assignments can occur at the same sum.
+
 **When the variance per bit vanishes.** Let $\alpha$ be any nontorsion algebraic unit. Evaluate a uniform binary word of length $n$ at $\alpha$ and let $r$ count all words with that value. Write $h$ for the Shannon entropy rate of the sums in nats and $H=\ln M(\alpha)$. The [zero-variance theorem](notes/2026-12-23/when-the-information-variance-per-bit-vanishes.md#an-exact-alternative-at-every-algebraic-unit) proves
 
 ~~~math
