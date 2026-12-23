@@ -4,6 +4,14 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**When the number of independent positions is small.** For a prime $p$ of bit length $n$ and a multiplier of order at least $n$, let $S$ be the log number of subset sums of the first $n$ powers and $R$ the largest number of positions on which all subset sums are distinct. In the short prefix test below let $\gamma$ be the unit after removing pure substitutions and $`h_0`$ the number of distinct factors related by equality of positive powers. For $Y\ge2$ and fixed $`0<\xi<1`$ the [new branching estimate](notes/2026-12-22/branching-unless-the-prime-degree-loss-is-nearly-full.md#the-cost-of-an-exceptional-interval) gives
+
+~~~math
+               S\ll_\xi R\ln(2+Y+\ln(2+h_0))
+~~~
+
+simultaneously for all such multipliers admitting the test, outside a proportion $`O_\xi(e^{-(3-\xi)Y})+2^{-n+o(n)}`$ of the primes. Even among these exceptions a violation forces a root of unity twist in the same field with both degree and log measure smaller by a factor of at least $e^{(3-\xi)Y}$. The proof [rules out intermediate fiber sizes](notes/2026-12-22/branching-unless-the-prime-degree-loss-is-nearly-full.md#intermediate-fibres-would-give-a-large-resultant) by counting the missing rotations of all the roots together. The estimates still allow $`h_0`$ to grow.
+
 **A signed Abel test with one word length per change.** For the minimizing polynomials at consecutive lengths $n=2^j$ and $2n$, use the earlier minimum lattice cost per bit $`t_j`$. Read the same binary word of length $`\lceil n/t_j\rceil`$ modulo both polynomials. In the resulting set of pairs let $`c_j`$ be the log ratio of the largest fiber sizes in the two directions divided by $n$. If uniform exponential growth of ordinary subset sums fails, [both the signed partial sums and the Abel averages](notes/2026-12-22/a-signed-abel-test-on-one-word-length-per-switch.md#the-signed-tauberian-step) satisfy
 
 ~~~math
