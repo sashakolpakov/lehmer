@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two ordinary counts at strides one and two.** For an $N$-bit prime $p$ and a multiplier $y$ of order at least $N$, let $`C_t`$ count the distinct subset sums of $1,y^t,\ldots,y^{(N-1)t}$ for $t\ge1$. The following [fixed-stride inequality](notes/2026-12-23/equal-steps-in-the-ordinary-counts-at-one-prime.md#keeping-just-the-first-two-strides) is equivalent to uniform exponential growth. Find integers $q\ge68$ and $b\ge1$ such that at infinitely many bit lengths, every eligible pair satisfies
+
+~~~math
+                 C_1^q\le p\quad\Longrightarrow\quad
+                         C_2^{qb}\le p^{2b-1}.
+~~~
+
+Splitting the even powers into two blocks gives the exponent $2b$. The saving of one remains open. Under failure of uniform growth, for **each fixed** $q\ge68$ the maximum of $`q\ln C_2/\ln p`$ under the hypothesis tends to two through all bit lengths. The [finite Abel mean](notes/2026-12-23/equal-steps-in-the-ordinary-counts-at-one-prime.md#a-finite-abel-mean-and-a-pointwise-converse) controls earlier strides individually. Choosing [a multiple of the first several integers](notes/2026-12-23/equal-steps-in-the-ordinary-counts-at-one-prime.md#forcing-a-whole-initial-interval-with-one-measurement) makes that control uniform on a growing interval.
+
+**A stopping test on ordinary subset sums.** Stop at the first $t\ge2$ for which
+
+~~~math
+       C_t^2\lt C_1 C_{t-1}^2\qquad\text{or}\qquad C_t^2>C_1^3 C_{t-1}^2 .
+~~~
+
+A uniform bound on this stopping time would prove uniform exponential growth. [The converse and the size of each step](notes/2026-12-23/equal-steps-in-the-ordinary-counts-at-one-prime.md#a-stopping-test-using-consecutive-powers) make the obstruction quantitative. Under failure, on all dyadic bands outside a set of finite harmonic sum, take any prime attaining the minimum fair entropy per site $u$. There is a multiplier at that prime for which each increment of $`N^{-1}\ln C_t`$ through $1/(50u)$ equals $H+O(u^{4/3}\ln(1/u))$ with $H\sim u$. The uniform bound remains open.
+
+**From Abel means back to integer counts.** At the minimizing multiplier itself the [distribution of slow powers](notes/2026-12-23/how-many-powers-of-an-entropy-minimizer-can-still-be-slow.md#the-number-of-slow-powers-at-moving-thresholds) has an arithmetic leading constant. A [single prime exponent calibrates the counts](notes/2026-12-23/an-exact-rounding-law-and-the-abel-means-of-power-counts.md#one-calibrating-prime-for-the-entire-interval) so that rounding recovers the exact field indices throughout the interval. The resulting polynomial has [matching sharp and Abel averages](notes/2026-12-23/an-exact-rounding-law-and-the-abel-means-of-power-counts.md#the-sharp-count-and-the-abel-mean-in-progressions) in growing moduli. Its [unlabeled histogram determines the ordered indices](notes/2026-12-23/an-exact-rounding-law-and-the-abel-means-of-power-counts.md#exact-inversion-from-the-finite-histogram).
+
+**Three further bounds.** A [short recurrence](notes/2026-12-23/one-short-recurrence-comparing-the-largest-atom-with-the-full-count.md#the-comparison-in-every-additive-image) compares the largest atom after random deletions with the full count in every additive image. One [positive Fourier vector](notes/2026-12-23/positive-fourier-vectors-at-the-last-entropy-increment.md#a-single-family-of-translations) controls all the translations in a word with small entropy increments. A [finite forest test](notes/2026-12-23/many-primitive-partitions-of-one-random-signing.md#a-finite-obstruction-using-forests) gives an equivalent growth criterion through primitive partitions of a single signing.
+
 **One series at the original prime sizes.** For each $n$ take the minimum Shannon entropy of a binary subset sum over $n$-bit primes and multipliers of order at least $n$, capped at $\tau n$ with $\tau=10^{-5}$. Call it $`f_n`$. At a winning input take the last entropy increment $`a_n`$ using that same prime and multiplier, or $\tau$ for the cap. The [single series and its adjacent Taylor coefficients](notes/2026-12-23/one-series-with-an-exact-adjacent-ratio-and-an-abel-limit.md#the-coefficients-at-the-original-primes) satisfy
 
 ~~~math
