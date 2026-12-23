@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A narrower window for actual counts.** Take an $m^3$-bit prime and a set $I$ of positions made from intervals of length $m$ and $m+1$. Write $`A_I(x)`$ for the set of ordinary subset sums of $x^i$ on $I$ and $D(I)$ for the least cardinality over these primes and multipliers of order at least $m^3$. Let $`Y_I(x,y)`$ count pairs obtained by using the same subset of $I$.
+
+If uniform exponential growth fails, then for arbitrarily large $m$ one of the [explicit sets of positions](notes/2026-12-23/a-narrow-window-for-two-ordinary-counts-on-the-same-positions.md#a-finite-question) admits two multipliers at the same prime with
+
+~~~math
+      |A_I(x)|=D(I),\qquad
+      |A_I(y)|/D(I)\le 1+m^{-2+o(1)},\qquad
+      Y_I(x,y)=D(I)^{2+o(1)},\qquad
+      x^u\ne y^v\quad(1\le|u|,|v|\le m^{24}).
+~~~
+
+The proof [rules out cheaper counts from collisions between intervals](notes/2026-12-23/a-narrow-window-for-two-ordinary-counts-on-the-same-positions.md#when-do-all-the-intervals-separate). For this family, a fixed saving in the joint exponent two for pairs within a factor $1+1/m$ of the minimum at small rates would suffice. This remains open. The sharper window uses gaps between intervals.
+
+**What can two readings share?** For a single consecutive word, a [Shannon entropy comparison](notes/2026-12-23/a-change-of-minimizer-for-the-shannon-entropy-of-one-binary-word.md#the-finite-experiment) gives a gap tending to zero in nats and an exact tie if one bit can be biased. On random subsets of a longer word the [mutual information](notes/2026-12-23/the-information-shared-by-two-readings-on-a-random-subset.md#a-test-in-the-same-prime) first increases and then decreases. There are also [uniform constraints on rotations and prime exponents](notes/2026-12-23/rotations-and-prime-exponents-at-the-leading-rate.md#uniform-estimates) for polynomials attaining the leading measure bound.
+
 **Two nearly smallest readings at the same prime.** For words of length $m$, let $`D_m`$ be the minimum number of distinct subset sums of the first $m$ powers over all $m^3$-bit primes and multipliers of order at least $m^3$. If uniform exponential growth fails, then for arbitrarily large $m$ there are two multipliers $x,y$ at the **same** prime with
 
 ~~~math

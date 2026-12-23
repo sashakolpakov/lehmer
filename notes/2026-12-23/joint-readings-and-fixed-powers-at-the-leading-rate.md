@@ -37,7 +37,7 @@ Write $S$ for log support size, $\mathcal H$ for Shannon entropy in nats, $b$ fo
 
 In particular for two readings of degrees $d,f$ at $k=1$, the mutual information is $o((d+f)J)$. Two [ordinary minima at the leading rate](mixed-resultants-of-ordinary-minima-at-the-leading-rate.md#actual-minima-at-nearby-binary-lengths) at the same length with distinct reduced lifts satisfy (1) at $k=1$. Indeed (12)–(13) there give $`H_i\sim h`$ and $`d_i J=o(nh)`$, with equality of the binary partitions before and after lifting. The two primes may differ. Distinctness at power $k$ is essential since a sign change disappears at an even power.
 
-**Fixed powers.** For a single reduced $P$ of degree $d\to\infty$ and log measure $H$, we obtain
+**Fixed powers.** For a single reduced $P$ of degree $d\to\infty$ and log measure $H$, the density test recovers the [earlier fixed-power discriminant bound](../2026-12-21/a-simultaneous-inequality-for-all-rational-power-ratios-and-rotations.md#transfer-to-the-original-prime-and-to-fixed-powers)
 
 ~~~math
     \boxed{\displaystyle
