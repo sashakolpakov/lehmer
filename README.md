@@ -4,6 +4,38 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test at the first derivative order where one term carries half the mass.** At width $m$ use $`n=m\lceil\log_2(2m)\rceil^4`$, an $n$-bit prime $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Put $`d(m)=\lfloor\sqrt{\log_2m}\rfloor`$. For $m\ge16$ take the maximum of
+
+~~~math
+          \frac{1}{|C|}\left|\bigcap_{i=0}^m x^{-i}(C-a_i)\right|
+~~~
+
+over these primes, multipliers, arbitrary shifts and symmetric $C$ containing zero with $`2^{m-1}\le |C|\le2^m`$ and $`|C+C|\le(2^{d(m)}+1/2)|C|`$. Call the result $`b_m`$, using $(999999/10^6)^m$ as a lower cutoff and as the initial coefficients. For $T=2^{(D+1)^2}$ put
+
+~~~math
+          U_j=\sum_{m=j}^T\binom mj b_m,\qquad
+          \pi_j=\binom Tj b_T/U_j .
+~~~
+
+Take the first $i$ with $`\pi_i\ge1/2`$. Put $`W_D=(1-\pi_{i-1}/\pi_i)^2`$ if $1\le i\le T/4$ and zero otherwise. The [two-derivative criterion](notes/2026-12-23/reading-degree-minima-and-their-drops-from-three-abel-derivatives.md#a-bounded-test-using-just-two-derivatives) gives
+
+~~~math
+         \text{uniform exponential growth}\quad\Longleftrightarrow\quad
+         \sum_{D\ge4} W_D<\infty,\qquad
+         \sum_{4\le D\le L} W_D\ll 1+\ln\ln L.
+~~~
+
+Uniform boundedness of the sums remains open. The [Abelian estimate and the converse at a drop](notes/2026-12-23/reading-degree-minima-and-their-drops-from-three-abel-derivatives.md) use the classical range of the prime estimate. If growth fails, [no choice of signs](notes/2026-12-23/why-changing-the-signs-cannot-hide-a-drop.md) permits analytic continuation of $`\sum_m\pm b_m z^m`$ across even one point of the unit circle. For a [second statistic using additive test sets](notes/2026-12-23/the-cost-of-expansion-against-every-additive-test-set.md) it suffices to bound one finite alternating sum per degree.
+
+**The finite cyclic count behind the coefficients.** For $`K=|C+C|/|C|\le m`$ the fraction of starting points that survive **any one fixed word** of $m$ affine instructions is at most
+
+~~~math
+         \exp\left(-(9/4-o(1))m
+                   \left(\frac{\ln\ln\ln m}{\ln\ln m}\right)^3\right).
+~~~
+
+The [proof and matching degree comparison](notes/2026-12-23/many-starts-for-one-word-and-a-single-translate-intersection.md) use a [polynomial forced by two paths](notes/2026-12-23/low-degree-from-many-affine-paths-in-a-set-of-small-doubling.md) and a [lift of the entire set](notes/2026-12-23/lifting-the-whole-set-and-every-affine-edge.md). There is a [repeated sumset estimate](notes/2026-12-23/the-degree-forces-growth-of-every-repeated-sumset.md) for larger doubling constants. For the earlier orbit coefficients below, a [separate comparison of derivative ratios](notes/2026-12-23/controlling-the-abel-derivative-ratios-by-two-nearby-degrees.md) distinguishes its unconditional bounds from the stronger estimate using an additional zero-free region.
+
 **One orbit intersection and one repeated sumset.** Take $`n=m\lceil\log_2(2m)\rceil^4`$, an $n$-bit prime $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. For any symmetric set $C$ of at most $2^m$ residues containing zero, count $`J_m(C)=\{z\ne0:z,xz,\ldots,x^mz\in C\}`$. Here $rC$ means the sum of $r$ copies. [Uniform exponential growth is equivalent](notes/2026-12-23/one-orbit-intersection-versus-one-repeated-sumset.md) to an absolute $\eta>0$ such that for all sufficiently large $m$,
 
 ~~~math
