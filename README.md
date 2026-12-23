@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A signed Abel test with one word length per change.** For the minimizing polynomials at consecutive lengths $n=2^j$ and $2n$, use the earlier minimum lattice cost per bit $`t_j`$. Read the same binary word of length $`\lceil n/t_j\rceil`$ modulo both polynomials. In the resulting set of pairs let $`c_j`$ be the log ratio of the largest fiber sizes in the two directions divided by $n$. If uniform exponential growth of ordinary subset sums fails, [both the signed partial sums and the Abel averages](notes/2026-12-22/a-signed-abel-test-on-one-word-length-per-switch.md#the-signed-tauberian-step) satisfy
+
+~~~math
+      \sum_{j\le J}c_j\longrightarrow+\infty,\qquad
+      \lim_{r\uparrow1}\sum_j c_j r^j=+\infty .
+~~~
+
+Thus even an upper bound along one sequence approaching one suffices. For an equivalence, replace the set of pairs by the sum of 63 copies of itself. Then uniform growth implies absolute convergence. The upper bound is open.
+
+**Where the coefficients of the Abel series must occur.** For primes of bit length $n$ and multipliers of order at least $n$, suppose the log number of subset sums of the first $n$ powers divided by $n$ tends to zero. Taking the product of conjugates in one class modulo roots of unity in the lift gives nontorsion units of degree $d$ with log Mahler measure $H\to0$ and no torsion quotients between distinct conjugates. Let $`s_j`$ be the sum of the $`j`$th powers of the conjugates after replacing each exterior root $z$ by $1/\bar z$. Write $Z=H^{-1/3}$. For each fixed $`0<\eta<1`$ and $`C_\eta d/Z\le K\le d`$, [inversion of the Abel estimates](notes/2026-12-22/which-multiples-must-carry-the-angular-energy.md#deletion-at-every-cutoff-down-to-the-first-angular-scale) gives
+
+~~~math
+ \sum_{\substack{j\le K\\j\notin I}}\frac{|s_j|^2}j
+      \gg_\eta\sum_{j\le K}\frac{|s_j|^2}j
+      \gg dZ\ln(KZ/d)\qquad\left(\sum_{j\in I}j\le d^{1-\eta}\right).
+~~~
+
+The indices may be chosen after seeing the coefficients. This extends the [square root cutoff](notes/2026-12-22/removing-frequencies-up-to-the-square-root-of-the-degree.md) to scattered sets and shorter sums. If $KZ/d\to\infty$ and $I$ carries a fixed fraction of the energy, then [large multiples of indices in that same set](notes/2026-12-22/which-multiples-must-carry-the-angular-energy.md#restricting-the-quotients) outside $I$ must also carry a fixed fraction. Their quotients can be restricted to products of distinct primes exceeding a fixed power of $d$. The upper bound needed to rule out such a sequence is open.
+
+**Testing only changes of minimizer.** At two consecutive dyadic minima write $n=2^j$ and $t$ for the earlier minimum rate. Read the same word modulo the two minimizing polynomials. The [largest fibers in the two directions](notes/2026-12-22/comparing-the-two-directions-of-a-change-of-minimizer.md#a-test-on-the-same-binary-words) give a series criterion for positive growth. With [partial assignments between the two sets of readings](notes/2026-12-22/assigning-the-same-binary-words-across-a-short-change-of-width.md#a-test-using-partial-assignments), the comparison uses just lengths $2n$ and $2n+\lceil nt^\gamma\rceil$ for some absolute $\gamma>0$. The error in recovering the actual determinant increments is summable after normalization. Convergence of the main series for binary words would suffice and remains open.
+
 **Which irreducible factors can cause a loss at one distance?** Let $S$ be the log number of subset sums of the first $`n=\lceil\log_2p\rceil`$ powers of $x$ of order at least $n$ modulo $p$. Write $R$ for the maximum number of positions with distinct subset sums. In the small-rate case take the lifted unit, remove any pure substitution in its polynomial and write $\gamma$ for the resulting unit. At one regular prefix of length comparable to $R$, let $h$ count only the distinct irreducible factors of the reduced minimizing polynomial having a root $z$ with $z^a=\gamma^b$ for some positive integers $a,b$. If no two distinct conjugates of $\gamma$ differ by a root of unity, [branching over disjoint lists of primes](notes/2026-12-22/branching-over-disjoint-lists-of-prime-strides.md#two-logarithms-in-the-number-of-related-factors) gives
 
 ~~~math
