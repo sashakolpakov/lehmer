@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An integer counting test for a positive gap.** Fix one $k\ge256$. At an $N$-bit prime, let $A$ be the subset sums of the first $N$ powers of a multiplier of order at least $N$, and let $r(y)$ count representations of $y$. Test only $`2^N\le |A|^k\le4^N`$. For two independent uniform subsets with sums $Y,Y'$, it would suffice to prove
+
+~~~math
+         \Pr\!\left(r(Y)\ge 2^{\lceil\sqrt N/2^k\rceil}r(Y')\right)
+                                    \ge 2^{-3^k}.
+~~~
+
+The [multiplicity comparison](notes/2026-12-23/comparing-the-multiplicities-of-two-uniformly-chosen-subsets.md#one-open-counting-inequality) proves the implication, including an explicit log measure gap $(\ln2)/(100k)$. The probability lower bound remains open.
+
+**A variance test using just the original bits.** For a prime $p$ with $N$ bits and $x$ of order at least $N$ modulo $p$, choose a subset of $1,x,\ldots,x^{N-1}$ uniformly and call its sum $Z$. Let $r(y)$ count the subsets with sum $y$ and put $a=\mathrm H(Z)/N$ in nats. Uniform exponential growth is equivalent to the following open inequality in arbitrarily small fixed bands $b\le a\le 2b$, for all eligible multipliers on a density-one set of primes,
+
+~~~math
+                 \mathrm{Var}(\ln r(Z))\ge Na\,e^{-1/a}.
+~~~
+
+The [variance theorem](notes/2026-12-23/the-variance-from-a-power-of-the-abel-difference.md#a-sharp-interval-and-a-comparison-using-only-the-prime-cycle) shows how the entropy differences in one short interval about $(\ln p)/a$ recover this normalized variance at reductions of each fixed small-measure unit, off a sparse set of primes. It also evaluates a [finite combination of Abel means](notes/2026-12-23/the-variance-from-a-power-of-the-abel-difference.md#a-finite-statistic-at-one-measured-rate). The [unmodified Abel defect](notes/2026-12-23/exponential-precision-at-the-abel-maximum.md#a-test-at-a-measured-rate) is $`O_b((\ln N)/N)`$ on the inputs forced by failure. Its [late part](notes/2026-12-23/the-local-abel-defect-in-a-logarithmic-prime-interval.md#a-test-on-the-full-late-part-of-the-sum) is $`O_b(1/N)`$ on a set of positive logarithmic density.
+
+**Random and consecutive choices of positions.** If uniform growth fails, some prime cycles have only $p^{o(1)}$ sums on any $O(N)$ consecutive positions. Write $s$ for the log count per position at length $N$. Among the first $\lceil(1+\epsilon)(\ln p)/s\rceil$ positions, [a uniform random sample](notes/2026-12-23/the-sharp-number-of-random-positions-for-mixing-in-the-prime-cycle.md#two-ways-of-choosing-the-same-number-of-bits) of $\lceil(1+\epsilon)N\rceil$ positions reaches all but a power-saving fraction of residues with high probability. At $\lceil(2+\epsilon)N\rceil$ it reaches every residue. Both estimates survive deleting a small fixed fraction of the sampled positions after seeing them. For the earlier profiles at fixed strides, the [loss on passing to a prime multiple](notes/2026-12-23/a-finite-reciprocal-sum-for-exceptional-prime-strides.md#a-summable-loss-on-compact-intervals) is summable with reciprocal prime weights by a [count for unrestricted prime lists](notes/2026-12-23/directional-counts-without-restrictions-on-the-primes.md#two-estimates-for-an-arbitrary-prime-list).
+
 **A strict Abel inequality equivalent to exponential growth.** Let $p$ have $N$ bits and $x$ have order at least $N$ modulo $p$. Write $`Z_j`$ for the sum of the first $j$ powers of $x$ with independent fair binary coefficients $`\epsilon_i`$, and $`L_j`$ for its Shannon entropy in nats. Put
 
 ~~~math
