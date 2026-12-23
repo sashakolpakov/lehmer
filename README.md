@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A rank cost at every successful input.** For the simultaneous stride count below put $\lambda=(\ln2)/150$. At any success with $t\ge2$ let $B=2^n$ be the number of bits, $d$ the degree of the ordinary lifted unit and $H$ its log measure. Put $D=dt(t+1)/2$. The [rank estimate](notes/2026-12-23/partitioning-binary-positions-for-an-arbitrary-recurrence.md#back-to-every-successful-input) gives
+
+~~~math
+             \ln Y_t\ge BtH+\frac{\ln2-1/400}{12}D .
+~~~
+
+Here $`Y_t`$ counts distinct arrays with the same bits in every stride. The proof uses a Kadison–Singer partition for all translates of a recurrence, followed by triangular rounding. It applies even if powering the unit lowers its degree. The [first successful width](notes/2026-12-23/partitioning-binary-positions-for-an-arbitrary-recurrence.md#locating-the-first-success-from-the-degree-records) is within a logarithmic factor of the minimum of $`dt(t+1)/(2(\lambda-t h_d))`$ over degrees with $`t h_d<\lambda`$, where $`h_d`$ is the least positive log measure through degree $d$.
+
+**Where cancellation is possible.** If distinct conjugates have no root of unity as quotient, at most $1/\sqrt8+o(1)$ of the [diagonal angular energy](notes/2026-12-23/a-bound-for-cancellation-across-all-strides.md) can cancel across the required substitutions. The loss tends to zero at the critical degree bound. A success with $B=o(dt^2H^{-1/3})$ requires [additional nontorsion factors](notes/2026-12-23/the-cost-of-all-substitutions-at-a-first-success.md#removing-arbitrary-cyclotomic-corrections). The [prime-power constraint](notes/2026-12-23/prime-powers-forced-in-a-short-common-collision.md#the-restriction) forces coincidences among powered roots of those factors and quantifies their cost in degrees and log measures.
+
+**A direct finite-group bound.** On a successful word partition the bits by the array through stride $r$. The [conditional entropies of the odd strides at the squared multiplier](notes/2026-12-23/predicting-powered-readings-inside-a-common-stride-fiber.md) sum to at most $2\lambda B$ over dyadic $r\le t/2$. This uses only interlacing and counting. Separately, [a Fourier concentration argument](notes/2026-12-23/deleting-many-periods-by-fourier-concentration.md) preserves the trace discrepancy bound after deleting many periods or a set with controlled repeated differences.
+
 **One multiplier and a fixed cutoff.** Take $B=2^n$ bits. For stride $i$, split a word into its $i$ residue classes and evaluate each separately at the same multiplier, restarting with weight one. Let $`T_n`$ be the largest $t$ for which the array of readings at **all** strides through $t$ has at most $2^{B/150}$ distinct values for some [admissible prime and multiplier](notes/2026-12-23/one-multiplier-and-a-fixed-cutoff-for-every-stride.md#the-finite-counts). Use zero if the test never passes at that width. Concatenation shows that each success persists at every larger width in the test. Thus $`T_n`$ is nondecreasing, and the following statement is equivalent to uniform growth. It remains open.
 
 > For every sufficiently large $N$ there is an $n$ in $[N,2N)$ with $`T_{2n+1}=T_n`$.
