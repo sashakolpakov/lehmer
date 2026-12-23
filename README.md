@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A greedy code and the zero paths.** Insert $h$ bits between two unknown blocks of $n$ bits. Keep a middle word whenever its possible outputs miss all those kept so far. Let $`K_h`$ count the retained words and $`J_h`$ the final states of paths with all labels zero. At a length-$`n`$ minimum let $S$ be the log binary count, $s=S/n$ and $`b=\ln|J_0|`$. Unless the minimum rate falls by a fixed fraction within three doublings, [the first crossing](notes/2026-12-23/a-greedy-code-and-the-zero-paths-at-one-cut.md#where-the-code-overtakes-the-zero-paths) satisfies
+
+~~~math
+                 \min\{h:K_h>|J_h|\}\sim\frac{nb}{S-b}
+                       \qquad(s\to0).
+~~~
+
+Writing $\lambda=(S-b)/n$, we also have [the two counts separately](notes/2026-12-23/a-sharp-cutoff-for-zero-paths-and-greedy-codes.md#the-two-counts-separately), uniformly over all greedy orders and $0\le h\le n$ under the same hypothesis,
+
+~~~math
+      \ln|J_h|=(b-h\lambda)_++O\left(\frac{b}{\ln(1/s)}\right),\qquad
+      \ln K_h=(h\lambda-b)_++O\left(\frac{b}{\ln(1/s)}\right).
+~~~
+
+The proof uses [a recurrence on two blocks](notes/2026-12-23/the-two-projections-of-a-pair-recurrence.md#the-graph-on-a-quotient) and [a volume inequality for its projections](notes/2026-12-23/volume-growth-in-a-pair-of-projections.md#the-normalized-projection). The same cutoff controls [all intermediate shifts at once](notes/2026-12-23/a-sharp-cutoff-for-zero-paths-and-greedy-codes.md#all-intermediate-shifts-at-once) and [sums with many delays](notes/2026-12-23/a-sharp-cutoff-for-zero-paths-and-greedy-codes.md#an-arbitrary-list-of-delays).
+
+The [bound for two separated blocks](notes/2026-12-23/a-sharp-cutoff-for-zero-paths-and-greedy-codes.md#a-bound-at-every-separation-without-minimizing-over-units) holds at every nontorsion unit with small rate, for every separation.
+
+The [Abel sum](notes/2026-12-23/a-greedy-code-and-the-zero-paths-at-one-cut.md#the-abel-sum-from-one-graph-at-each-length) recovers the log rate drop with summable error. For boundedness, [one greedy code at each dyadic length](notes/2026-12-23/a-greedy-code-and-the-zero-paths-at-one-cut.md#one-sparse-block-per-dyadic-length-suffices-for-boundedness) suffices, with no exceptional lengths and no zero-path count. After choosing the winner, the code can use just [one list](notes/2026-12-23/two-successive-selections-of-binary-sites.md#trading-a-fraction-of-the-loss-for-fewer-sites) of $O(n s^{1/2+\xi})$ sites for an absolute $\xi>0$. A [separate estimate](notes/2026-12-23/the-size-of-a-sparse-subset-in-terms-of-the-two-block-loss.md#a-bound-linear-in-the-log-count-at-small-losses) gives $O(S)$ sites when the two-block loss is small enough. Bounding the sum of the relative losses in the greedy codes remains open.
+
+**What moving a cut can gain.** In the original product comparison below, [any fixed positive percentage gain](notes/2026-12-23/the-volume-of-the-projected-cube-from-the-radial-lengths.md#disappearance-forces-a-fixed-drop-in-two-doublings) at small rates forces a fixed fractional drop in the minimum within two doublings. There are only $O(\ln j)$ such dyadic indices through $j$. The proof uses [both bounds on the volume of the projected cube](notes/2026-12-23/the-volume-of-the-projected-cube-from-the-radial-lengths.md#the-radial-term-with-both-inequalities). A [shorter range of cuts with a different baseline](notes/2026-12-23/moving-a-short-distance-between-products-of-long-overlaps.md#a-sufficient-percentage-tending-to-zero) makes $1/(2q)$ sufficient, where $q$ tends to infinity under failure. Establishing the gain remains open.
+
 **Two products of overlaps in one prime cycle.** At a minimizing input of length $n$ write $`A_v`$ for the binary subset sums of the first $v$ powers of $x$. Define $D(a,b)$ as the nonzero elements in $`x^{-a}(A_a-A_a)\cap(A_b-A_b)`$. For $h\mid n$, compare two products in the multiplicative group,
 
 ~~~math
