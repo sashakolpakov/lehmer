@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One prescribed width per index.** Let $`b=\lceil\log_2 k\rceil`$, $`c=\lceil\log_2 b\rceil`$ and $n=kb^8$. At each $n$-bit prime $p$ take $x$ of order at least $n$. Form the set $A$ of distinct sums of subsets of $1,x,\ldots,x^{n-1}$. Let $m$ be the $`|A|`$-th largest number of ordered representations of a residue as $a+a'$ with $a,a'\in A$. Keep the maximum of $`m^n/|A|^{n+k}`$ at each prime. Among the best $2^{n-kb^2}$ primes, can one maximizing input satisfy either of
+
+~~~math
+       2^{\lceil14kc^3/b^4\rceil}m\ge |A|,
+       \qquad |A+A|\le 2^{\lceil67kc^3/b^4\rceil}|A|
+~~~
+
+for every sufficiently large integer $k$? The [one-width theorem](notes/2026-12-23/one-prescribed-width-for-the-tauberian-rank-test.md#the-finite-inequality) proves this would give uniform exponential growth. The inequality that holds may vary with $k$. The question remains open.
+
+**A lower bound for the representation count.** At arbitrary growing bit lengths $n$ put $`K=|A+A|/|A|`$. If $`\ln |A|=o(n/\ln n)`$ and $n/(\ln n)^{13}\le\ln K\le n/(\ln n)^7$, then the [prime-cycle estimate](notes/2026-12-23/finite-width-moments-and-the-ranked-representation-count.md#a-lower-bound-in-prime-cycles-from-the-doubling-alone) gives
+
+~~~math
+              m/|A|=K^{-\ln(4/3)/(2\ln2)+o(1)}.
+~~~
+
+The [finite width theorem](notes/2026-12-23/finite-width-moments-and-the-ranked-representation-count.md) determines all fixed positive moments while the degree and width grow together. The proof uses a [multiple with few extra roots](notes/2026-12-23/a-stable-recurrence-with-few-extra-roots.md), [entropy of biased bits](notes/2026-12-23/near-full-volume-for-binary-readings-of-a-stable-recurrence.md), [fourth moments on finite windows](notes/2026-12-23/fourth-moments-in-finite-windows-of-powers.md) and [transfer through a projection](notes/2026-12-23/transferring-moments-from-a-zonotope-to-lattice-subsets.md).
+
 **How often does a sum repeat?** For an $n$-bit prime $p$ and $x$ of order at least $n$, let $A$ be the set of distinct binary subset sums on $1,x,\ldots,x^{n-1}$. Rank the residues by their number of ordered representations as $a+b$ with $a,b\in A$, largest first. Let $m(A)$ be the count at rank $`|A|`$ and $`R(A)=m(A)/|A|`$. For each positive integer $k$ choose $p,x$ in this window maximizing
 
 ~~~math
