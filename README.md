@@ -4,6 +4,34 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two nearly smallest readings at the same prime.** For words of length $m$, let $`D_m`$ be the minimum number of distinct subset sums of the first $m$ powers over all $m^3$-bit primes and multipliers of order at least $m^3$. If uniform exponential growth fails, then for arbitrarily large $m$ there are two multipliers $x,y$ at the **same** prime with
+
+~~~math
+       |A_m(x)|=D_m,\quad |A_m(y)|^2\le 2D_m^2,\qquad
+       Y_m(x,y)=D_m^{2+o(1)},\qquad
+       x^a\ne y^b\quad(1\le |a|,|b|\le m^{24}).
+~~~
+
+Here $`Y_m`$ counts pairs obtained from the **same binary word**. The [proof at a change of minimizer](notes/2026-12-23/two-nearly-smallest-ordinary-readings-in-one-prime-cycle.md#a-test-using-only-ordinary-subset-sums) applies even with arbitrarily slow decay. The [joint count](notes/2026-12-23/removing-one-factor-from-a-joint-binary-reading.md#the-product-estimate) reaches the full product to leading order in its logarithm. Proving any fixed saving in the exponent two for all such pairs at small rates would prove growth. That saving remains open.
+
+**How large can doubling be near the ordinary minimum?** Let $`s_n`$ be the smallest $`\ln|A|/n`$ for ordinary subset sums $A$ at $n$-bit primes and multipliers of order at least $n$. With $`a=\lceil\log_2 n\rceil`$ and $`b=\lceil\log_2 a\rceil`$, keep all inputs with $`\ln|A|\le (1+1/(ab))n s_n`$. Write
+
+~~~math
+       K=\ln\frac{|A+A|}{|A|},\qquad
+       L_n=\left(\frac{\ln\ln n}{\ln n}\right)^3,\qquad
+       B_n=\frac{n L_n}{(\ln n)^2}.
+~~~
+
+Under failure, put $`c=\liminf s_n/L_n\ge9/4`$. If $c$ is finite, the [local growth theorem](notes/2026-12-23/the-local-growth-profile-at-minima-of-ordinary-subset-sums.md#the-two-bounds) gives lengths tending to infinity where **every** kept input satisfies
+
+~~~math
+       6c\ln2-o(1)\le K/B_n\le 6c\ln2\,(4c/9)^{1/3}+o(1).
+~~~
+
+At $c=9/4$ the bounds agree. For $c=\infty$ even the minimum $`K/B_n`$ is unbounded. Proving a strict upper limit below $(27/2)\ln2$ for one kept input per [retained length](notes/2026-12-23/the-local-growth-profile-at-minima-of-ordinary-subset-sums.md#a-finite-choice-of-lengths-and-inputs) would prove growth. This strict bound remains open.
+
+If one kept input at **every** length has $`K=O(B_n)`$, the [transfer theorem](notes/2026-12-23/from-one-small-doubling-to-every-near-minimizer.md#the-bound) gives the same order for all kept inputs under failure. Equality at the threshold forces [families of distinct fields of comparable degrees](notes/2026-12-23/from-one-small-doubling-to-every-near-minimizer.md#equality-forces-many-different-lifts) and [restrictions on their mixed resultants](notes/2026-12-23/mixed-resultants-of-ordinary-minima-at-the-leading-rate.md#the-required-mixed-resultants). The [consecutive comparison at the original bit length](notes/2026-12-23/from-one-small-doubling-to-every-near-minimizer.md#two-almost-equal-counts-at-one-original-bit-length) uses [joint readings at fixed powers](notes/2026-12-23/joint-readings-and-fixed-powers-at-the-leading-rate.md#the-two-conclusions). The estimates use [an upper bound at retained lengths](notes/2026-12-23/an-upper-bound-on-doubling-at-the-retained-lengths.md#the-bounds). The [two-sided comparison](notes/2026-12-23/the-loss-on-both-sides-of-a-retained-length.md#two-counts-from-the-same-multiplier) also bounds doubling by the loss when joining two consecutive words.
+
 **A test at the ordinary binary minimum.** At $n=2^j$, take $n$-bit primes and elements of order at least $n$. Let $A$ consist of the distinct sums of subsets of their first $n$ powers, and let $`C_j`$ be the smallest $`|A|`$. Put $`b=\lceil\log_2 j\rceil`$. Keep just those $j$ where $`i^3\,2^{-i}\ln C_i\ge j^3\,2^{-j}\ln C_j`$ for $`j<i\le 2j`$. It would suffice to find **one** input at each sufficiently large retained $j$ with
 
 ~~~math
