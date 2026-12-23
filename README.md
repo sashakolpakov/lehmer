@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Recovering the coefficient at an exact distance.** Take the first $`n=\lceil\log_2p\rceil`$ powers of $x$ of order at least $n$ modulo the prime $p$. For a fair binary word let $`d_j`$ be the probability that flipping a uniform $j$-set preserves the sum. Put
+
+~~~math
+ F(s)=\sum_{j=0}^n \binom nj s^j(1-s)^{n-j}d_j,\qquad
+                  A_k=-\ln F(k/n).
+~~~
+
+For even $k\to\infty$, $k=o(n)$, [the Tauberian estimate](notes/2026-12-22/inverting-the-average-over-bit-flips-at-the-prescribed-distance.md#a-tauberian-statement-for-ordinary-words) gives $`-\ln d_k\sim A_k`$ whenever $`A_k=o(k)`$. The same exponent works for the best center and target, and for almost every center even if the flips must preserve the number of ones. The hypothesis is [equivalent](notes/2026-12-22/inverting-the-average-over-bit-flips-at-the-prescribed-distance.md#the-range-of-the-inversion-in-terms-of-distinct-sums) to $R=o(k)$, where $R$ is the largest number of positions with distinct subset sums. With $u=-\ln F(1/2)$, $L=\ln(n/u)\to\infty$ and $k\asymp u$, the unconditional lower bound on both $`A_k`$ and $`-\ln d_k`$ is $(1-o(1))u\ln L/L$. A constant fraction at this scale would be equivalent to $R\gg u$. Uniform growth requires $R\gg n$.
+
+**A bound from the number of terms.** For any integral Laurent polynomial in finitely many variables with $k\ge2$ nonzero terms, coefficient length $`\ell=\sum|a_i|`$ and positive log measure, [the trace and sector argument](notes/2026-12-22/an-inverse-square-bound-in-the-number-of-terms.md#the-result) gives
+
+~~~math
+      \ln M\ge\max\left\{\frac{3}{1024(k-1)^2},
+                         \frac{1}{4096(k-1)\ln\ell}\right\}.
+~~~
+
+There is also a bound for quotients of sparse polynomials. [Longer trace intervals](notes/2026-12-22/trace-intervals-with-several-expanding-conjugates.md#a-logarithmic-obstruction-to-cyclotomic-corrections) give an additional logarithmic factor in one variable when a single root carries a fixed fraction of the log measure.
+
 **One distance, with no conditioning.** Let $`n=\lceil\log_2 p\rceil`$ and take $x$ of order greater than $p^{1/3}$, $q\ge16$ and $n/2\le qL\le n$. Put $j=\lfloor q/8\rfloor$. For a binary word $X$ of length $qL$, count other words with the same sum of powers modulo $p$ that differ from $X$ on exactly $j$ of the rows $a+q[0,L)$. Uniform exponential growth is [equivalent to this statement](notes/2026-12-22/exact-distances-in-rows-of-an-individual-binary-word.md#a-test-without-a-random-mask) for all such inputs with sufficiently large $L$,
 
 ~~~math
@@ -11,9 +29,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
                       \qquad (X\text{ uniform}).
 ~~~
 
-For all sufficiently large primes the [unconditional bound](notes/2026-12-22/what-one-center-at-one-row-distance-forces-at-the-same-prime.md#an-unconditional-range-of-the-one-distance-test) holds for **every** word and target once $L\ge1.34(\ln n/\ln\ln n)^3$. The open step is to replace this growing threshold by a constant for the stated test. Under failure of growth, at every sufficiently large bit length there would be inputs where almost every word exceeds the bound by a factor $e^{\Omega(q)}$. The [formula for individual words](notes/2026-12-22/exact-distances-in-rows-of-an-individual-binary-word.md#the-count-to-exponential-precision) holds even inside any sufficiently large family giving one sum. Confining all changes to any consecutive half of the rows costs at most a factor $\exp(O(qe^{-cL}))$. There is also an [exact-distance estimate for ordinary single bits](notes/2026-12-22/exact-hamming-distances-inside-every-large-set-of-equal-words.md#the-profile-in-each-large-family), with the number of ones preserved.
+The [new bound for all masks](notes/2026-12-22/encoding-low-cost-row-masks-at-every-prime.md#consequences-for-an-individual-word) gives the inequality for **every** word and target as soon as
 
-**The transition is exponentially narrow.** For the two probabilities below one may [replace the half-width by](notes/2026-12-22/random-partitions-of-the-same-binary-words.md#an-exponentially-short-interval-in-the-original-finite-test) $\exp(-L/\ln L)$. Under failure the conditional variance must reach $q\exp(cL)$ for an absolute $c>0$ on the constructed inputs. The [disagreement identity and translation estimates](notes/2026-12-22/translation-of-the-sums-after-erasing-rows.md#the-disagreement-patterns-before-discarding-the-words) connect the conditional experiment to the actual words. One can [recover the active rows](notes/2026-12-22/label-entropy-at-the-collision-transition.md#statement) from a vanishing fraction of the selected rows.
+~~~math
+         L\ge (4\ln 2/9+\epsilon)(\ln q/\ln\ln q)^3
+~~~
+
+for any fixed $\epsilon>0$ and all sufficiently large $L$. It only needs $qL\le n$ and order at least $qL$. The open step is to replace this growing threshold by a constant for the stated test. Near the threshold, [overlaps of successful changes](notes/2026-12-22/overlaps-of-the-changed-rows-at-the-threshold.md#statement) are constrained when some fixed last fraction of the word contributes a positive fraction of the collision cost.
+
+For $j=\lfloor q/2\rfloor$ instead, [one word locates the transition](notes/2026-12-22/the-sharp-threshold-at-half-the-rows.md#one-word-locates-the-transition). Use $q=\lfloor n/L\rfloor$ and the first $qL$ bits of a single random word. If $g=u/n\to0$, the largest $L\le n/16$ at which the count exceeds $2^{Lj}$ is asymptotic to $(\ln2)/g$ in probability.
+
+For the original eighth of the rows, the [earlier estimate](notes/2026-12-22/what-one-center-at-one-row-distance-forces-at-the-same-prime.md#an-unconditional-range-of-the-one-distance-test) used the bit length. Under failure of growth, at every sufficiently large bit length there would be inputs where almost every word exceeds the bound by a factor $e^{\Omega(q)}$. The [formula for individual words](notes/2026-12-22/exact-distances-in-rows-of-an-individual-binary-word.md#the-count-to-exponential-precision) holds even inside any sufficiently large family giving one sum. Confining all changes to any consecutive half of the rows costs at most a factor $\exp(O(qe^{-cL}))$. There is also an [exact-distance estimate for ordinary single bits](notes/2026-12-22/exact-hamming-distances-inside-every-large-set-of-equal-words.md#the-profile-in-each-large-family), with the number of ones preserved.
+
+**The transition is exponentially narrow.** For the two probabilities below one may [replace the half-width by](notes/2026-12-22/random-partitions-of-the-same-binary-words.md#an-exponentially-short-interval-in-the-original-finite-test) $\exp(-L/\ln L)$. Under failure the conditional variance must reach $q\exp(cL)$ for an absolute $c>0$ on the constructed inputs. The [disagreement identity and translation estimates](notes/2026-12-22/translation-of-the-sums-after-erasing-rows.md#the-disagreement-patterns-before-discarding-the-words) connect the conditional experiment to the actual words. One can [recover the active rows](notes/2026-12-22/label-entropy-at-the-collision-transition.md#statement) from a vanishing fraction of the selected rows, even at [exponentially small sampling rates](notes/2026-12-22/exponentially-sparse-observations-of-the-active-rows.md#the-experiment).
 
 **Two finite probabilities at the collision transition.** For an $n$-bit prime and $x$ of order greater than $p^{1/3}$ use $q$ rows $a+q[0,L)$, $`0\le a<q`$, with $n/2\le qL\le n$. Let $C$ be the probability that two independent fair binary words on all $qL$ powers give the same sum. Set
 
