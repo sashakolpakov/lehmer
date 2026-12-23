@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two consecutive powers suffice.** Set $m=t^{12}$, $n=m^5$. At any $n$-bit prime take a multiplier $x$ of order at least $n$ and **any** subset $C$ of the prime cycle with $`2^{m-1}\le |C|\le 2^m`$. Put $`g_i=\ln(|C-x^i C|/|C|)`$. The [two-power theorem](notes/2026-12-23/two-consecutive-powers-in-a-prime-cycle.md#the-finite-test-and-its-sharp-comparison) gives
+
+~~~math
+   \min_{p,x,C}\max(g_t,g_{t+1})
+       =\min_{\alpha}\sum_{\sigma}\ln(1+|\sigma\alpha|^{t+1})
+                       +O(1/t).
+~~~
+
+Here $\alpha$ ranges over all nontorsion algebraic units, and $\sigma$ over their embeddings. After dividing by $t$ the left side tends to the infimum of their log Mahler measures. The proved lower bound before division is $(9/4-o(1))t(\ln\ln t/\ln t)^3$. A lower bound $ct$ with absolute $c>0$ would settle the conjecture and remains open. The [local volume argument](notes/2026-12-23/a-local-volume-bound-for-dilates-in-a-prime-cycle.md) controls all powers up to $t^2$ at the same input.
+
+There is also a [one-step criterion](notes/2026-12-23/two-consecutive-powers-in-a-prime-cycle.md#restricting-the-test-sets-to-one-orbit). If $`|C-C|\le(2^D+1/2)|C|`$ and $2\le D\le t/10$, the least possible $`\max_{0\le i<t^2}(g_{i+1}-g_i)`$ equals the least log measure through degree $D$ up to $O(D/t^2)$. Further bounds concern [addition to ordinary binary sums](notes/2026-12-23/expansion-of-ordinary-binary-sums-against-an-arbitrary-addend.md), [entropy and Gaussian collision probabilities](notes/2026-12-23/entropy-and-gaussian-tests-for-additive-expansion.md), and [the angular separation of consecutive degree records](notes/2026-12-23/signed-products-and-angular-changes-between-degree-records.md#energy-paid-across-record-drops).
+
 **A test at the first derivative order where one term carries half the mass.** At width $m$ use $`n=m\lceil\log_2(2m)\rceil^4`$, an $n$-bit prime $p$ and $`\sqrt p<\mathop{\mathrm{ord}}_p(x)\le(p-1)/2`$. Put $`d(m)=\lfloor\sqrt{\log_2m}\rfloor`$. For $m\ge16$ take the maximum of
 
 ~~~math
