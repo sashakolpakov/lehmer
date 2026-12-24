@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much of a collision consists of identical positions?** Let $x$ have order at least $n$ modulo an $n$-bit prime, let $S$ be the natural log of the number of ordinary subset sums of the first $n$ powers, and put $s=S/n$. Take a uniform pair of ordered lists of $r$ positions with equal sums, allowing repetitions. Let $`M_r`$ count these pairs and $L$ be the maximum number of disjoint pairs of slots matched at identical positions.
+
+If uniform growth fails, [one sequence of inputs](notes/2026-12-24/where-the-gaussian-moments-must-break-down.md#an-order-specified-by-the-ordinary-subset-count) has $s\to0$ and satisfies these inequalities at $r=\lfloor S^2/n\rfloor$
+
+~~~math
+     \liminf\left(\frac{M_r}{r!\,n^r}\right)^{1/r}\ge4e^{-3/4},
+                  \qquad \limsup\frac{\mathbb E L}r\le\frac14 .
+~~~
+
+The [quarter bound](notes/2026-12-24/where-the-gaussian-moments-must-break-down.md#even-allowing-many-short-relations) persists if the matching can use arbitrary disjoint primitive zero sums of length at most $s^{-a}$ for an absolute $a>0$. It would suffice to improve the lower bound for the mean fraction to any fixed number above $1/4$ on all large inputs with $s$ small. This remains open.
+
+At $r=\lfloor K S^2/n\rfloor$ for sufficiently small fixed $K>0$ on those long reductions, the mean matched fraction tends to one by a [quadratic exponential moment estimate](notes/2026-12-24/quadratic-exponential-moments-by-reinserting-pairs.md#the-leading-coefficient-on-a-fixed-fraction-of-the-interval). If one expanding root or conjugate pair accounts for asymptotically all the log measure, the [limiting fraction](notes/2026-12-24/where-the-gaussian-moments-must-break-down.md#an-exact-transition-when-one-root-or-pair-carries-the-measure) for every fixed $K>0$ is $\min(1,1/(4K))$. This uses a [factorial bound for equations with arbitrary complex coefficients](notes/2026-12-24/primitive-returns-at-a-nonreal-expanding-conjugate.md#the-factorial-count-with-unrestricted-complex-coefficients).
+
+On sparse recovery, [a partition by radial displacement](notes/2026-12-24/recovering-sparse-counts-on-grids-of-arbitrarily-thin-roots.md#how-many-scales-an-obstruction-requires) shows that an obstruction in the angular grid below must spread its selected mass over at least a constant times $H^{-0.01}/\ln^4(1/H)$ scales, where $H$ is log Mahler measure.
+
 **Gaussian moments through a growing range.** Take $x$ of order at least $n$ in an $n$-bit prime field. Among the first $n$ powers, take any set of $m$ positions $J$ containing no opposite pair. With $h$ uniform modulo $p$, there is an absolute $\delta>0$ such that uniformly as $m\to\infty$,
 
 ~~~math
