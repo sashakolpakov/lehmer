@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting exceptions in one coset.** At an $n$-bit prime call $x$ of order at least $n$ exceptional if no integer coefficients $`|h_i|\le\lceil e^{\sqrt n}\rceil`$ give
+
+~~~math
+              0<\left|\sum_{i=1}^n h_i(x^i-x^{-i})\right|_p
+                                                      \lt p e^{-\tau n}.
+~~~
+
+Let $`N_n(\tau)`$ be the most exceptions in one multiplicative coset of order at most $\sqrt n$, over all such primes. For $0\le\tau\le0.17$ the ratio $`N_n(\tau)/\sqrt n`$ has a [continuous limit](notes/2026-12-24/the-largest-number-of-exceptions-in-a-multiplicative-coset.md#a-limit-in-prime-cycles) $C(\tau)$. It exceeds $0.0028$ at $0.17$ and decays faster than any power at zero. We give a [finite cutoff for approximating it](notes/2026-12-24/the-largest-number-of-exceptions-in-a-multiplicative-coset.md#an-explicit-finite-approximation) and a [determinant estimate](notes/2026-12-24/a-determinant-of-sines-for-the-shortest-signed-sum.md#an-inverse-estimate-above-the-degree-ten-example) valid above the degree-ten example. Proving that $C(\tau)=0$ at **some** positive $\tau$ would settle uniform exponential binary growth. This remains open.
+
+The [inverse moments of the finite counts](notes/2026-12-24/inverse-moments-of-the-ordered-coset-exceptions.md#a-series-determined-by-cyclic-groups) give a series whose radius is exactly the infimum of positive log Mahler measures of units. The [bounded moments](notes/2026-12-24/inverse-moments-of-the-ordered-coset-exceptions.md#a-recurrence-on-bounded-powers-with-exponentially-small-error) give another equivalent test. A single polynomial-coefficient linear recurrence for that limiting sequence, even with exponentially small error, would force the gap. No such recurrence is known here.
+
+A second equivalent test uses [two binary words of linear length](notes/2026-12-24/one-binary-collision-that-changes-across-a-coset.md#a-test-with-two-ordinary-words) that agree at one root of $Z^r=b$ and disagree at another. For larger digits the longest delay has an asymptotic formula. The [prime count for simultaneous roots](notes/2026-12-24/a-smaller-conductor-for-the-prime-coset-count.md#degree-one-primes-for-a-cyclotomic-extension-and-a-radical) gives at least $2^n/n^{O(1)}$ primes when the starting field is fixed and $r\le\sqrt n$ is an odd prime.
+
 **Signed binary digits and two prime orders.** Let $n$ be the bit length of $p$ and take $x$ of order at least $n$. For the binary set $`E=\sum_{i=1}^n\{0,x^i-x^{-i}\}`$, its log size is [asymptotic to half the ordinary log count at twice the width](notes/2026-12-24/half-the-log-count-at-twice-the-width.md#a-bound-down-to-signed-binary-digits) when that count has vanishing rate. In particular some nonzero difference of two elements of $E$ has circular distance to zero at most
 
 ~~~math
