@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The first binary collision that changes across a coset.** Take an $n$-bit prime, a prescribed odd order $r\asymp n\sqrt{\ln\ln n}/\ln n$ and $D=n/r$. Consider full cosets $`C=\{x:x^r=b\}`$ of squares with $`\mathop{\mathrm{ord}}_p b>\sqrt p/n^2`$. We can restrict to those with two properties.
+
+* At $b$ two different binary words of width $\lfloor\sqrt D\rfloor$ already agree.
+* All members of $C$ give the same partition of binary words through width $150n$.
+
+Fix $a=\lceil\ln n\rceil$ members of such a coset. Let $w$ be the first width at which two binary words agree on those $a$ members and disagree somewhere else on $C$. At [every prime, for every choice of the members](notes/2026-12-24/the-first-change-and-the-growth-rate-in-one-binary-coset.md#prescribing-several-agreements-removes-the-exceptional-primes), we obtain
+
+~~~math
+       \frac{w}{an}\cdot\frac1n
+             \ln\left|\sum_{i=0}^{n-1}\{0,x^i\}\right|
+                =\ln2+o(1)\qquad(x\in C).
+~~~
+
+One prescribed member suffices outside a set of $O(2^n/n^4)$ primes. A uniform bound $w=O(an)$ on the [restricted family](notes/2026-12-24/the-first-change-and-the-growth-rate-in-one-binary-coset.md#restricting-the-test) would settle the conjecture. The [unconditional bound for one member](notes/2026-12-24/a-binary-collision-test-on-larger-composite-cosets.md#one-prescribed-order-and-a-bound-for-binary-words) still has a growing factor of order $(\ln\ln n/\ln\ln\ln n)^3$.
+
+Other estimates cover [summability of the degrees at binary maxima](notes/2026-12-24/summability-of-degrees-at-binary-coset-extremizers.md#one-binary-experiment-at-each-bit-length), [separation of the partitions in the graph below](notes/2026-12-24/separation-of-binary-partitions-by-joint-entropy.md#a-rational-test-for-exceptional-vertices), and [the number of positions in a short signed relation](notes/2026-12-24/a-mean-square-cost-for-short-multiples-at-prime-powers.md#integer-coefficients-and-signed-collisions). At bounded width relative to the degree, the last lower bound grows as $H^{-5/4}/(\ln(1/H))^{1/4}$ for log Mahler measure $H\to0$.
+
 **Connected components of exceptional multipliers.** Fix an $n$-bit prime. Take $x$ of order at least $n$ for which
 
 ~~~math
