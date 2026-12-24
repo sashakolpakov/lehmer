@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One short nonzero sum.** Put $`n=\lceil\log_2 p\rceil`$. Uniform exponential binary growth is [equivalent to the following question](notes/2026-12-24/one-short-nonzero-sum-of-forward-and-reverse-powers.md#a-problem-on-a-prime-cycle). Is there an absolute $\eta>0$ such that along infinitely many bit lengths, at a proportion tending to one of their primes, every multiplier of order between $\sqrt p$ (excluded) and $(p-1)/2$ (included) admits signs $`\epsilon_i\in\{-1,0,1\}`$ with
+
+~~~math
+        0<\left|\sum_{i=1}^n\epsilon_i(x^i-x^{-i})\right|_p
+                                           \le p^{1-\eta}\ ?
+~~~
+
+Here $`|u|_p`$ is distance to zero in the cycle. Balancing the signs is optional. One may even allow digits up to $\exp(\sqrt n)$ and [a fixed number of exceptional multipliers per prime](notes/2026-12-24/one-short-nonzero-sum-of-forward-and-reverse-powers.md#allowing-larger-digits-more-positions-and-exceptions). At [almost all primes admitting a retained minimum](notes/2026-12-24/one-short-nonzero-sum-of-forward-and-reverse-powers.md#the-same-measurement-at-a-retained-minimum) of vanishing rate the shortest such distance is $`p/|A|^{1+o(1)}`$, where $A$ is the ordinary binary set. The uniform inequality remains open.
+
+There is a [pointwise degree cutoff](notes/2026-12-24/a-degree-cutoff-from-one-missing-short-sum.md#an-explicit-finite-cutoff-and-a-lower-bound-for-the-exponent). Allow integer digits of modulus at most $R=\lceil e^{\sqrt n}\rceil$ and write $D$ for minus the log of the shortest nonzero distance divided by $p$, with the division taken inside the logarithm. If $D\le(\ln p)/100$, the multiplier lifts to a reciprocal unit of degree $d$ and log measure $H$ with
+
+~~~math
+                     nH+d\left(\tfrac12\ln R-\ln n-1\right)\le D
+~~~
+
+for all sufficiently large $n$. The minimum exponent over the inputs [recovers the minimum with a degree penalty](notes/2026-12-24/a-degree-cutoff-from-one-missing-short-sum.md#recovering-the-minimum-with-a-degree-penalty) to relative error $O(\ln n/\sqrt n)$ in the small-measure range. It also suffices to [find one successful multiplier per prescribed multiplicative coset](notes/2026-12-24/a-degree-cutoff-from-one-missing-short-sum.md#it-suffices-to-find-one-multiplier-in-a-growing-coset) of size $\lfloor\sqrt n/\ln n\rfloor$.
+
+**Choosing weights after seeing the entries.** Write $`B=A\setminus\{0\}`$ and $`N=|B|`$. At the same typical primes the [number of triples](notes/2026-12-24/choosing-the-integer-weights-after-seeing-the-denominators.md#an-estimate-for-triples-and-longer-lists) in $B^3$ admitting $`\sum h_i/y_i=0\bmod p`$ with nonzero integer weights satisfying $`|h_1 h_2 h_3|\le p/N^2`$ is $N^{1+o(1)}$, even when each triple gets to choose its weights. [One triple entering between two coefficient boxes](notes/2026-12-24/choosing-the-integer-weights-after-seeing-the-denominators.md#one-triple-with-a-gap-between-two-boxes) at the indicated inputs would suffice for growth.
+
+At every retained input of vanishing rate [grouping pairs](notes/2026-12-24/one-third-for-reciprocal-relations-with-arbitrary-coefficients.md#a-bound-uniform-over-all-choices-of-weights) gives at most $N^{k/3+o(1)}$ tuples without a canceling pair for any fixed $k$ and [any coefficients, center and target](notes/2026-12-24/weighted-reciprocal-sums-with-a-free-center-and-target.md#a-simultaneous-choice-of-all-parameters). Further tests use [four-term collisions after arbitrary translation](notes/2026-12-24/a-sharp-fourth-moment-for-every-translated-reciprocal-set.md#a-sharper-finite-condition), [intersection with an affine image of a fixed number of words](notes/2026-12-24/reciprocals-in-affine-images-of-binary-words.md#a-fixed-number-of-words) or [a one-percent excess over the contribution from triples](notes/2026-12-24/the-leading-triple-count-in-an-integer-interval.md#a-relative-excess-test).
+
 **Integer patterns in each reciprocal interval.** At the retained dyadic near-minima of vanishing rate put $`N=|A|-1`$ and $`g=\ln p/\ln |A|`$. A [three-factor Fourier estimate](notes/2026-12-24/three-factors-inside-the-ordinary-binary-sums.md#a-fourier-bound-at-every-retained-input) gives [pairwise disjoint affine copies](notes/2026-12-24/equal-integer-sums-in-every-reciprocal-interval.md#the-counts) of every fixed finite lattice pattern in the integer set $D$ below, for **every** nonzero $t$. There are $N^{1-o(1)}$ copies, even after deleting $N^{1-\epsilon}$ entries for fixed $\epsilon>0$. The number of distinct-entry solutions to $a+b=c+d$ is $N^{1+o(1)}$. The threshold below is attained for a growing $h\sim g$. Whether it can be forced at some fixed $h$ remains open, even allowing a [free translation before inversion](notes/2026-12-24/ordinary-integer-relations-at-every-translated-center.md#an-integer-test-allowing-families-of-centers).
 
 **An integer test with distinct entries.** At each dyadic bit length $n=2^j$ choose an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$ minimizing $`|A|`$ for $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$. Write $`B=A\setminus\{0\}`$. Choose $t\ne0$ maximizing the size of
