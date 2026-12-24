@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Prescribing the odd coefficients of a relation.** For an $n$-bit prime and a multiplier of order at least $n^2$, choose a random subset of $0,\ldots,An-1$. Can we find integers $`a_i`$, odd exactly on the chosen subset, with
+
+~~~math
+              \sum_{i\lt An} a_i x^i=0\bmod p,\qquad
+                    \sum_{i\lt An} a_i^2\le B^2 An ?
+~~~
+
+[Success with fixed positive probability](notes/2026-12-24/the-cost-of-random-coefficient-parities-at-one-prime.md#a-question-about-finite-cyclic-groups) for absolute $A,B$ is equivalent to uniform exponential growth. At a slow multiplier the probability tends to zero. The [quantitative estimate](notes/2026-12-24/the-cost-of-random-coefficient-parities-at-one-prime.md#the-number-of-missing-parity-bits) counts the missing bits even for norm budgets growing faster than any power of $n$ in a specified range of rates.
+
+A [separate correction at each prime](notes/2026-12-24/separating-the-cyclotomic-part-with-an-individual-correction-at-each-prime.md#large-digits-at-one-multiplier) enlarges the range of the large-digit bound. One [determinant scale](notes/2026-12-24/the-common-scale-for-a-binary-translation-and-mixing.md#a-threshold-measured-at-the-original-width) controls both matching and mixing. A [Gaussian comparison](notes/2026-12-24/one-biased-collision-ratio-by-comparison-with-a-discrete-gaussian.md#the-single-target) gives a single-target collision bound for biased bits, and [one algebraic unit](notes/2026-12-24/one-lift-through-both-saturation-thresholds-and-both-signs-of-a-folded-word.md#ordinary-sums-and-the-same-digits-read-in-reverse) describes both the ordinary and reversed readings for all digit sizes.
+
 **One matching forces exponential growth.** At an $n$-bit prime, let $x$ have order at least $n$. Make two copies of the binary words on the first $n$ positions. Join $b$ to $b'$ when
 
 ~~~math
