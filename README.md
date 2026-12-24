@@ -4,6 +4,37 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A return count that needs no choice of centers.** At an odd prime of bit length $n$ let $x$ have order at least $n$, $`A_m`$ the binary sums on the first $m$ powers and $`A=A_n`$. For a set of positions $J$, let $`R_J(u)`$ be the number of ordered pairs of subsets whose sums differ by $u$, divided by the number whose sums agree. Use the parts at the first $b$ binary splits described below, including the full list. Put
+
+~~~math
+            C_b(m)=\sum_{z\in\mathbb F_p}
+              \min_{J,\ y\in n(A_m-A_m)}R_J(zy).
+~~~
+
+Here $`n(A_m-A_m)`$ is the sum of $n$ copies. If fewer than $b$ splits exist put $`C_b(m)=1`$. At $n=2^j$ select the pair minimizing $`|A|`$, breaking ties by prime and then multiplier. The [remaining inequality](notes/2026-12-24/a-sum-of-binary-return-probabilities-at-all-prefix-lengths.md#a-single-inequality-still-to-prove) is to find **one fixed depth** $b$ for which
+
+~~~math
+                           C_b(n/2)^3\lt |A|
+~~~
+
+holds on a set of indices $j$ with divergent reciprocal sum. This is equivalent to uniform exponential growth and remains open. Under failure [the entire prefix profile](notes/2026-12-24/a-sum-of-binary-return-probabilities-at-all-prefix-lengths.md) satisfies $`\ln C_b(m)/\ln|A|=1-m/n+o(1)`$ uniformly for $1\le m\le n$ at fixed depth, outside bands whose indices have summable reciprocals.
+
+**One set of multipliers for every binary split.** At an odd prime $p$ with $n$ bits take $x$ of order at least $n$. Write $A$ for the binary subset sums of the first $n$ powers and put $`s=\ln|A|/n`$. To choose the splits, at step $i$ set $z=x^{2^i}$ and let $B$ be the binary sums of the first $\lfloor n/2^{i+1}\rfloor$ powers of $z^2$. Mark digit $i$ when $`|B+zB|\lt |B|^2`$. The first $b$ marked digits of each exponent partition the sites into $2^b$ sets.
+
+Fix any depth $b$. [If uniform growth fails](notes/2026-12-24/one-multiplier-set-for-all-the-binary-splits-at-a-minimum.md), outside bands $2^j\le n\lt2^{j+1}$ whose indices have summable reciprocals, every minimizing pair at every sufficiently large length has one set $E$ of nonzero multipliers with $`|E|^3\ge |A|`$ for the following task. On every set of sites $J$ through depth $b$ there is a center $`y_J`$ such that for every independent choice of $`u_i`$ from the sum of $n$ copies of $`\{0\}\cup E\cup(-E)`$,
+
+~~~math
+    \#\left\{B\subseteq J:\sum_{j\in B}x^j
+       = y_J+\sum_{i=0}^{\lfloor n/2\rfloor-1}u_i x^i\right\}
+          \ge 2^{|J|}|A|^{-1-s^{1/300}} .
+~~~
+
+The [remaining finite test](notes/2026-12-24/one-multiplier-set-for-all-the-binary-splits-at-a-minimum.md#an-equivalent-finite-exclusion-at-the-minima) is to prove that for some fixed depth the construction fails on a set of bands with divergent reciprocal sum. This remains open.
+
+At the original prime let $`k=\log_2(|A+A|/|A|)`$. As $s\to0$, [the extra positions required](notes/2026-12-24/disjoint-binary-outputs-from-collisions-at-successive-squares.md) to give two disjoint outputs with independent signed choices and at least $\exp(ws/2)$ multipliers have order $w\asymp k\ln(2k)/s$ below the stated cap. The lower bound allows arbitrary disjoint sets and needs only one representation per target. The construction gives exponentially many.
+
+The proofs use [finite entropy rounding](notes/2026-12-24/finite-entropy-rounding-from-the-gram-determinants-of-a-word.md), [successive polynomial quotients](notes/2026-12-24/one-alphabet-for-many-lengths-at-the-minimizing-prime.md), [packing for disjoint masks](notes/2026-12-24/packing-independent-multipliers-on-disjoint-masks.md) and an [upper bound on every binary fiber](notes/2026-12-24/a-cubic-error-for-the-largest-binary-fiber.md).
+
 **Requiring many representations for every sum.** At an odd prime $p$ set $`n=\lceil\log_2 p\rceil`$, $w=\lceil\sqrt n\rceil$, $m=n-w$ and take $x$ of order at least $n$. Let $`A_m(x)`$ denote binary sums of the first $m$ powers. For a fixed stride $2\le r\le n$ let $`J_a`$ consist of the sites of residue $a$ modulo $r$ among the first $n$ positions. Put $`q=\ln|A_m(x)|/\lfloor n/r\rfloor`$.
 
 Uniform exponential growth of ordinary binary sums is [equivalent to the following exclusion](notes/2026-12-24/how-many-multipliers-retain-exponentially-many-binary-representations.md#one-test-involving-only-finite-counts). For some fixed $r$, on a density-one set of primes, eventually for every eligible $x$ there are **no** $c\ne0$ and centers $`y_a`$ such that for all $a$ and all sign choices $`\epsilon_i\in\{-1,0,1\}`$,
