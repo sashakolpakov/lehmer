@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many positions must be deleted from a random sample?** At an odd prime of bit length $n$, take $x$ of order at least $n$. Let $d$ be the largest number of positions among the first $n$ powers with distinct binary sums. Write $\delta=d/n$, $R=\ln(1/\delta)$, and let $L(I)$ be the fewest deletions that make all binary sums on a set $I$ distinct.
+
+For sufficiently small $\delta$ and an absolute $C$, a uniform sample of size $b=\lfloor d\exp(-C\sqrt{R\ln R})\rfloor$ satisfies
+
+~~~math
+                        \ln\mathbb E e^{L(I)}\le d\delta^5 .
+~~~
+
+The [all-prime estimate](notes/2026-12-24/a-growing-exponent-for-signed-returns-at-every-prime.md#ordinary-subsets-at-every-prime) follows from [character estimates on random subsets](notes/2026-12-24/character-means-on-all-submasks-at-a-prescribed-word-distance.md) with explicit dependence on the number of terms. After first hitting all relations shorter than $\lfloor(\ln R)^{1/4}\rfloor$, the [extra deletions](notes/2026-12-24/a-growing-exponent-for-signed-returns-at-every-prime.md#counting-only-the-extra-deletions) cost less than any fixed power of $\delta$ as a fraction of the sample at size $\lfloor d\exp(-\sqrt R\ln R)\rfloor$.
+
+A [single digit of the exponents](notes/2026-12-24/one-base-digit-common-to-all-short-relations.md#at-the-same-prime-and-the-same-length) gives a power of a slow multiplier with no short relations at the same prime and length. This yields an [equivalent lower bound still to prove](notes/2026-12-24/a-growing-exponent-for-signed-returns-at-every-prime.md#a-power-of-the-original-multiplier) at that second sample size. For some fixed $A>0$ we need $\mathbb E L(I)\ge b\delta^A$ whenever $\delta$ is sufficiently small, with $b$ now denoting the second size.
+
+For the common dilations below, the [last prefix with a nonzero dilation](notes/2026-12-24/the-last-prefix-with-a-nonzero-common-dilation.md#the-endpoint-of-the-positive-support) has a loss of order $D\ln n/H$ at the retained minima, where $D$ and $H$ are the degree and log measure of the lift.
+
 **A return count that needs no choice of centers.** At an odd prime of bit length $n$ let $x$ have order at least $n$, $`A_m`$ the binary sums on the first $m$ powers and $`A=A_n`$. For a set of positions $J$, let $`R_J(u)`$ be the number of ordered pairs of subsets whose sums differ by $u$, divided by the number whose sums agree. Use the parts at the first $b$ binary splits described below, including the full list. Put
 
 ~~~math
