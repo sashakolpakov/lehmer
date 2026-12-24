@@ -4,6 +4,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Longer words at the same prime.** Put $L=\ln\ln n$ and $l=\ln L$. For every sufficiently large $n$-bit prime and every $x$ of order at least $n$, some stride $t\le n^{O(l^3/L^2)}$ gives at least $\exp(cnl/L)$ [ordinary binary sums](notes/2026-12-23/a-longer-binary-word-at-subpolynomial-strides-for-every-prime.md#two-bounds-at-the-original-prime) on the first $n$ powers of $x^t$. At $N=\lfloor n/L\rfloor$ positions we get $\exp(cN)$ sums with $t\le n^{O(l/L)}$. Both statements use an absolute $c>0$. The [simultaneous recurrence comparison](notes/2026-12-23/coherent-recurrences-and-local-multiplicities-along-a-chain.md) needs only an algebraic ancestor of the last root. If every early stride in the full-length test misses the stated bound, the [degree formula for powers at two primes](notes/2026-12-23/two-prime-powers-and-the-degree-of-an-algebraic-power.md#the-exact-degree-formula) gives at least $\exp(n/200)$ sums with $t=n^{o(1)}$. It remains to obtain an absolute positive rate at stride one.
+
 **One lift for all lengths.** Outside an $O(n^{-2})$ fraction of the $n$-bit primes, for every nonzero multiplier $x$ we can [choose compatible lifts at every depth](notes/2026-12-23/all-binary-collisions-before-coverage-at-almost-every-prime.md#a-single-compatible-choice-for-all-lengths) with the following property. For all $m\ge K n$ at once, where $K$ is a sufficiently large absolute constant, either **every binary collision persists to every depth**, or
 
 ~~~math
