@@ -4,6 +4,27 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Which equal sums force the largest classes?** For an $n$-bit prime and a multiplier of order at least $n$, let $S$ be the natural log of the number of ordinary binary sums of the first $n$ powers. Put $r=\lfloor S^2/n\rfloor$, $N=\binom nr$ and rank the sizes $`b_i`$ of the classes of equal-sum $r$-subsets in decreasing order. If uniform exponential growth fails, [one sequence of inputs](notes/2026-12-24/the-largest-classes-at-every-exponential-rank.md#a-test-at-one-explicit-rank-in-the-prime-cycle) with $S/n\to0$ and $r\to\infty$ satisfies
+
+~~~math
+                \frac{i b_i^2}{N}\ge(4/e-o(1))^r,
+                           \qquad i=\lceil e^{2r}\rceil .
+~~~
+
+A uniform upper bound $(7/5)^r$ here at sufficiently small $S/n$ would settle the question. It remains open. The [bound at every exponential rank](notes/2026-12-24/the-largest-classes-at-every-exponential-rank.md) needs no condition on the roots for its lower bound. A single expanding root carrying any fixed positive share of the log measure suffices for equality through the second term along these reductions.
+
+**Sharp signed count from one expanding root.** Let $H$ be the log Mahler measure of a nontorsion algebraic unit. Let $`Z_n(u)`$ count zero sums with coefficients $0,\pm1$ on its first $n$ powers, giving weight $u$ to each nonzero coefficient. For small $H$, if one root has log modulus at least $\eta H$ for fixed $\eta>0$, then for each fixed $`0<\lambda<1`$ we have the [following bound](notes/2026-12-24/sharp-subcritical-pressure-with-one-root-of-positive-share.md)
+
+~~~math
+                 0\le\ln Z_n(\lambda H/2)\ll_{\lambda,\eta} n H^5 .
+~~~
+
+More generally, [after removing short returns](notes/2026-12-24/sharp-subcritical-pressure-with-one-root-of-positive-share.md#removing-all-short-returns-to-any-fixed-order), the log count of words with no nonempty returning part of length below $R$ is $`O_{R,\lambda,\eta}(nH^R)`$ for every fixed integer $R\ge5$.
+
+The proof uses [random blocks](notes/2026-12-24/a-power-saving-below-the-transition-from-random-blocks.md), [a count using Vinogradov’s mean value theorem](notes/2026-12-24/large-drops-between-blocks-and-the-vinogradov-mean-value-theorem.md) and a small positive coupling outside those blocks. This extends the [range from a direct count on selected roots](notes/2026-12-24/how-far-a-fixed-share-of-the-expanding-roots-controls-signed-returns.md). When every root’s share tends to zero, the general estimate remains open. A [separate criterion using projection coefficients](notes/2026-12-24/deleting-exceptional-coefficients-before-the-contour-shift.md#restoring-the-intermediate-coefficients-in-decreasing-order) gives $o(nH^2)$ when a normalized fourth moment is sufficiently small.
+
+Two related estimates treat [sampling a fixed number of positions per block](notes/2026-12-24/block-sampling-at-the-critical-rank-of-colliding-subsets.md) for a real expanding root carrying all the log measure and [recovering binary messages after erasing some signed readings](notes/2026-12-24/independent-signs-and-a-common-transversal-after-row-erasures.md) for arbitrary small-measure units.
+
 **Where unequal pairs become frequent.** Let $x$ have order at least $n$ modulo an $n$-bit prime, and write $S$ for the natural log of the number of binary sums of its first $n$ powers. Select any $m$ of these powers, put $h=S/m$, and set
 
 ~~~math
