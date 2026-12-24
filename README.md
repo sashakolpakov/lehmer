@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A bound after arbitrary deletions from a random sample.** Take any $n$-bit prime and any multiplier $x$ of order at least $n$. Select $\lfloor n/(\ln n)^3\rfloor$ positions uniformly from the first $n$ powers. With probability tending to one, every nonempty subset $J$ of these positions satisfies
+
+~~~math
+       \ln\left|\sum_{i\in J}\{0,x^i\}\right|
+          \ge\left(\frac12-o(1)\right)
+                 \frac{(\ln\ln n)^2}{\ln n}|J|.
+~~~
+
+The [all-prime proof and other sample sizes](notes/2026-12-24/a-lower-bound-on-every-subset-of-an-almost-linear-random-sample.md) use a single nonzero integer minor. The conclusion also holds in every window of that length in one random permutation. For a [sample of residue classes](notes/2026-12-24/keeping-every-random-row-at-powers-arbitrarily-close-to-one.md), at all but a bounded number of prime strides $q$ in a polynomial range, one can take $q^\theta$ classes at any fixed $`0<\theta<1`$ and obtain a positive rate depending only on $\theta$ on **every** nonempty subset.
+
+At the minimizing inputs that would occur under failure of uniform growth, put $s$ equal to the full log count divided by $n$. For fixed $`0<\gamma<1`$, sampling a fraction $s^\gamma$ of the classes at [specified strides](notes/2026-12-24/the-sharp-rate-on-every-nonempty-subset-of-random-rows.md) gives a minimum rate over nonempty subsets asymptotic to $s^{1-\gamma}$ with high probability. A constant rate on the full word remains open.
+
+Further results bound [the number of rows on which digits can change](notes/2026-12-24/a-sharp-tail-for-all-active-rows-in-random-digit-fibers.md), [the count on the products of a list](notes/2026-12-24/binary-sums-on-all-products-of-a-list-by-symmetric-powers.md) and [minors of a growing matrix of counts](notes/2026-12-24/total-positivity-of-binary-counts-at-orders-proportional-to-the-reciprocal-rate.md). The translation test below now has a [lower construction using holes in an interval](notes/2026-12-24/admissible-binary-masks-with-holes-throughout-an-interval.md) and an [entropy version with no remainder term](notes/2026-12-24/charging-the-walsh-coefficients-of-one-bit-to-the-drop-at-twice-the-width.md).
+
 **How different can a set be from every translate?** At an $n$-bit prime take a multiplier $x$ of order at least $n$, minimizing the log number of distinct binary sums per position $s$ over all such pairs. Let $m=\lfloor n/2\rfloor$. Look for $m$ positions among the first $n$ with at most as many sums as the initial $m$ positions. Require the set to differ from each of its positive integer translates on at least
 
 ~~~math
