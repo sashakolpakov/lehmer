@@ -4,6 +4,52 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A lower bound from a containment in the prime cycle.** Write $A$ for the subset sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime with $x$ of order at least $n$. Let $K$ be the largest $k$ such that some $c$ and $w\ne0$ satisfy
+
+~~~math
+   c+w\left\{\sum_{i=0}^{n} e_i x^i:e_i\in\mathbb Z,\ \sum_i |e_i|\le k\right\}\subseteq A .
+~~~
+
+At [retained near-minima](notes/2026-12-23/an-upper-bound-on-doubling-at-the-retained-lengths.md#the-bounds) with $`\ln|A|/n\to0`$, [the progression bound (11)](notes/2026-12-24/long-progressions-in-many-directions-in-the-original-binary-sums.md#a-lower-bound-for-the-binary-count-from-one-containment) gives $K\to\infty$ and
+
+~~~math
+      \ln|A|\ge(9/32-o(1))\,n\left(\frac{\ln\ln K}{\ln K}\right)^3 .
+~~~
+
+An absolute bound on this $K$ for a minimizing input at each sufficiently large retained length of sufficiently small rate would imply uniform exponential growth. This remains open.
+
+**Two blocks of ordinary powers.** Let $`A_m`$ be the subset sums of the first $m$ powers and $`S_m=\ln|A_m|`$. At a retained near-minimum with $`s=S_n/n\to0`$, delete any middle interval of $h$ positions, leaving blocks of lengths $a,b\ge n/4$. The [count with a missing interval](notes/2026-12-24/deleting-an-interval-from-the-ordinary-subset-sums.md#one-missing-interval) satisfies
+
+~~~math
+ \ln|A_a+x^{a+h}A_b|=\min(S_n,S_a+S_b)
+       +O\left(\frac{S_n s^{1/3}}{\ln n\ln(1/s)}\right).
+~~~
+
+This bounds the loss at the transition as well as on either side.
+
+Write $`\mathcal D_{k,h}`$ for the steps $w$ such that each $x^i w$, $0\le i\le h$, occurs as the step of a progression of $k+1$ terms inside $`A_n`$. The starts may differ. If $q$ is the first number of summands with $`|qA_n|\ge|A_n|^2`$, the [direction count](notes/2026-12-24/long-progressions-in-many-directions-in-the-original-binary-sums.md#a-formula-using-only-counts-in-the-prime-cycle) obeys
+
+~~~math
+       \frac{\ln|\mathcal D_{k,h}|}{S_n}
+                =\left(1-\frac hn-\frac{\ln k}{\ln q}\right)_+
+                         +O(1/\ln n).
+~~~
+
+The same law holds when one requires common starts and allows all signed sums of up to $k$ of the shifted directions. The longest progression has $q^{1+o(1)}$ terms. These are necessary conditions under failure of uniform exponential growth.
+
+The [full shift range](notes/2026-12-24/long-progressions-in-many-directions-in-the-original-binary-sums.md#what-survives-a-full-word-of-shifts) has a sharper formula. Put $`B=2S_{n/2}-S_n`$ and $`\lambda=(S_n-B)/n`$. For every integer $h\ge0$,
+
+~~~math
+       \ln\left|\bigcap_{i=0}^h x^{-i}(A_n-A_n)\right|
+                  =(S_n-h\lambda)_++o(B).
+~~~
+
+At $h=n$ this still gives $\exp((1+o(1))B)$ directions. All shifts of a set of this log size can be added or subtracted at the same starting point in $`A_n`$.
+
+If $s\sim(9/4)(\ln\ln n/\ln n)^3$, a [signed matrix bound](notes/2026-12-24/long-progressions-in-many-directions-in-the-original-binary-sums.md#ruling-out-a-last-nonzero-direction) locates the last nonzero direction. For fixed $t,\beta\ge0$, take $h=n+\lfloor tB/\lambda\rfloor$ and $k=n^{\beta+o(1)}$. Below $t+2\beta=1$ the log count is $(1-t-2\beta+o(1))B$. Above it only zero remains.
+
+At the shorter width $\lceil d\ln d\rceil$ near the leading degree bound, [simultaneous prime tests](notes/2026-12-24/simultaneous-prime-tests-for-the-small-height-factors.md#a-restriction-on-a-slow-binary-prefix) give exponential growth if the fitted multiple has log Mahler measure $O((\ln\ln d)^{-3})$. A hypothetical slow prefix forces almost all of its nontorsion degree above an explicit height threshold. The larger heights remain open.
+
 **One binary choice per position.** For an $n$-bit prime and a multiplier of order at least $n$, let $A$ be the binary sums, $`S=\ln|A|`$, $s=S/n$, and $`\Delta=\ln|nA|-S`$. For sufficiently small $s$, the [same list of blocks](notes/2026-12-24/one-binary-word-for-every-alphabet-and-every-budget-of-changed-positions.md#the-increase-available-from-changing-a-few-positions) works for every digit range and every budget of changed positions. In particular, by reweighting at most $\lceil\Delta/\ln2\rceil$ consecutive positions in cyclic order by inverse powers of two through $`2^{-\lfloor\log_2 n\rfloor}`$, a single binary word gains at least $(1-O(1/\ln(1/s)))\Delta$ in log support. We also [bound this gain below by losses when joining two binary words](notes/2026-12-24/one-binary-word-for-every-alphabet-and-every-budget-of-changed-positions.md#bounding-the-gain-below-by-losses-at-binary-cuts). For uniform exponential growth, the [needed increase at a binary winner](notes/2026-12-24/one-binary-word-for-every-alphabet-and-every-budget-of-changed-positions.md#a-sufficient-increase) remains open.
 
 For the same inputs, start at one and multiply by $x$ at each step except for [widely separated steps](notes/2026-12-24/one-binary-word-for-every-alphabet-and-every-budget-of-changed-positions.md#rare-changes-of-multiplier-give-small-fibers) using $x/2$. When $s\to0$, some such schedule gives $2^{n-o(n)}$ distinct subset sums. At retained binary minima, [equally spaced changes](notes/2026-12-24/one-binary-word-for-every-alphabet-and-every-budget-of-changed-positions.md#equally-spaced-changes-at-a-retained-minimum) give exact injectivity through $n-(1+o(1))S/\ln2$ positions.
