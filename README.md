@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many multipliers can have small binary sumsets at one prime?** Write $`A_n(x)=\sum_{i=0}^{n-1}\{0,x^i\}`$ in the additive group of an $n$-bit prime field. If uniform exponential growth fails, then for every fixed $`0<s<1/10`$ and every large $n$, a positive proportion of these primes have $`k\gg_s n/\ln n`$ multipliers $`x_i`$ of order at least $n$ satisfying
+
+~~~math
+    |A_n(x_i)|\le e^{sn},\qquad
+    \left|A_n\left(\prod_{i=1}^k x_i^{c_i}\right)\right|
+                          \ge 2^n e^{-sn}
+~~~
+
+for **every** integer exponent vector with $`|c_i|\le\sqrt n`$ and at least two nonzero entries. Counting all the products gives $k=O(n/\ln n)$. A [little-oh improvement at any one fixed threshold](notes/2026-12-24/slow-generators-with-fast-products-throughout-a-multiplicative-box.md#a-rank-test-on-a-single-prime-cycle) would settle the conjecture.
+
+For generators with $`x_i^{q_i}=b`$ at distinct primes $`q_i`$ and an early collision at $b$, the [limiting normalized count](notes/2026-12-24/the-exact-rank-at-a-common-base-for-slow-binary-generators.md#an-experiment-at-the-original-bit-length) is continuous and [locally piecewise affine wherever positive](notes/2026-12-24/the-exact-rank-at-a-common-base-for-slow-binary-generators.md#regularity-of-the-limiting-count). It decays faster than every power of $s$. Vanishing for some positive $s$ remains open.
+
+A separate [sharp count by class size](notes/2026-12-24/the-sharp-prime-count-for-large-classes-of-binary-partitions.md#counting-by-class-size-in-the-prime-field) gives a test at the $\lceil 2^n/n^3\rceil$-th largest prime count. The [lower construction under failure](notes/2026-12-24/many-large-binary-classes-at-one-prime.md#a-lower-bound-at-every-sufficiently-large-bit-length) can require [near-maximal growth at quotients from different classes](notes/2026-12-24/growth-at-quotients-of-multipliers-with-delayed-collisions.md#large-families-with-fast-quotients). For short binary collisions, a [block estimate](notes/2026-12-24/a-stronger-distance-bound-for-binary-collisions-by-blocks.md#how-many-positions-have-to-change) raises the exponent in the minimum distance bound below from $5/4$ to $5/3$.
+
 **The first binary collision that changes across a coset.** Take an $n$-bit prime, a prescribed odd order $r\asymp n\sqrt{\ln\ln n}/\ln n$ and $D=n/r$. Consider full cosets $`C=\{x:x^r=b\}`$ of squares with $`\mathop{\mathrm{ord}}_p b>\sqrt p/n^2`$. We can restrict to those with two properties.
 
 * At $b$ two different binary words of width $\lfloor\sqrt D\rfloor$ already agree.
