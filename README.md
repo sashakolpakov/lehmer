@@ -4,6 +4,14 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Measuring the increase over binary.** For any prime and any nonzero multiplier let $S,U$ be the log counts with digits through $1,n$ respectively at length $n$. Write $R$ for minus the log largest probability with independent uniform digits through $n$, and $F$ for the affine minimum in logarithms below. The [independent block argument](notes/2026-12-24/the-increase-over-binary-for-the-affine-count-and-the-largest-atom.md#short-independent-blocks-inside-an-almost-invariant-set) gives, for every fixed $C\ge1$,
+
+~~~math
+       |F-U|+(U-R)\ll_C (U-S)\frac{\ln\ln n}{\ln n}+\frac{n}{(\ln n)^C}.
+~~~
+
+This measures the error relative to the increase even when it is as small as $n$ divided by a fixed power of $\ln n$. The [upper bound on the largest fiber](notes/2026-12-24/the-increase-over-binary-for-the-affine-count-and-the-largest-atom.md#a-test-using-the-largest-fiber) that would force the required increase is open.
+
 **The affine graph and larger digits.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$ modulo $p$. Write $S$ for the log number of binary subset sums of $1,x,\ldots,x^{n-1}$ and $U$ for the log count with digits $0,\ldots,n$. Write $F$ for the log of the smallest size of a nonempty set losing at most a $1/n$ fraction under each of $y\mapsto xy$ and $y\mapsto xy+1$. Whenever $S/n\to0$, we have $F/U\to1$ by the [comparison at one multiplier](notes/2026-12-24/the-affine-and-digit-counts-at-every-slow-multiplier.md#a-comparison-in-the-original-prime-group). The [comparison for separate minima](notes/2026-12-24/the-affine-and-digit-counts-at-every-slow-multiplier.md#comparing-the-two-independently-minimized-costs) gives finer control. To prove uniform exponential binary growth, it suffices to show that at each sufficiently late retained length with $s=S/n$ sufficiently small, some input minimizing $S$ satisfies
 
 ~~~math
