@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One Abel limit for roots of a common base.** For an $n$-bit prime, take roots of a common multiplier of order at least $n$. Require distinct subset products and a binary subset sum bound on the rows of powers for each root. The [count](notes/2026-12-24/one-abel-limit-without-excluding-ratios-of-root-degrees.md#the-count-in-the-prime-field) $`I_n(s)`$ uses all root degrees through $n$, with no restriction on their ratios. For each sufficiently small fixed $s>0$ the real limit
+
+~~~math
+          \lim_{N\to\infty}\frac{\sum_{n\ge2} I_n(s)e^{-n/N}}{N M_*(N)}
+~~~
+
+exists [exactly when no nontorsion algebraic unit has log Mahler measure below the level](notes/2026-12-24/one-abel-limit-without-excluding-ratios-of-root-degrees.md#the-abel-criterion). Here $`M_*`$ is defined below. The proof uses [differentiable limiting functions for dissociated reciprocals](notes/2026-12-24/a-differentiable-limit-for-unrestricted-dissociated-reciprocals.md#no-forbidden-ratios). The oscillation in that argument depends on this specific normalization. Convergence at a single sufficiently small positive level remains open.
+
+The [pair product test](notes/2026-12-24/oscillation-for-fast-pair-products-at-one-base.md#a-test-using-only-binary-counts-and-distinct-products) quantifies the oscillation under an extra growth requirement. Related necessary conditions concern [the degree when a minimizing unit changes algebraic line](notes/2026-12-24/the-critical-degree-on-changing-algebraic-lines.md#a-threshold-at-entries-alone) and [the cofactor in a polynomial relation at the cubic threshold](notes/2026-12-24/the-cofactor-at-fixed-powers-and-most-prime-tests.md#a-quadratic-restriction-on-every-mixed-product).
+
 **An oscillation test for binary growth.** Fix a sufficiently large integer $D$. From the integers through $T$, choose as many denominators as possible so that all subset sums of their reciprocals are distinct and no two denominators have ratio $a/b$ with $1\le a,b\le D$. Write $`\ln_j`$ for $j$ iterations of the natural logarithm and set
 
 ~~~math
