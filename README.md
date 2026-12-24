@@ -4,6 +4,22 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A uniform power saving for signed returns.** On any $n$ powers of a nontorsion algebraic unit with log Mahler measure $H$, let $Z(u)$ count zero sums with letters $0,\pm1$ and weight $u$ per nonzero letter. For every fixed $`0<\lambda<1`$ and $`0<\delta<\min(1/2,1-\lambda)`$, [the new bound](notes/2026-12-24/a-power-saving-and-local-ratios-for-equal-subset-sums.md) is
+
+~~~math
+                   \ln Z(\lambda H/2)\le n H^{1+\delta}
+~~~
+
+for all sufficiently small $H$. The proof finds [many shifts that move the same root angles very little](notes/2026-12-24/a-large-progression-of-angular-shifts-from-additive-energy.md). The [Gaussian comparison](notes/2026-12-24/a-power-saving-from-several-angular-shifts.md) uses the product of the numbers of choices across the shifts. There is no assumption on the distribution of the roots.
+
+**What slow growth would force at one prime.** At bit length $n=2^j$ minimize the log binary count $S$ over all primes of that bit length and all multipliers of order at least $n$. Put $s=S/n$ and $r=\lfloor S s^{1/3}\rfloor$. Let $`P_l`$ count ordered pairs of $l$-subsets of the first $n$ positions with equal sums. If uniform growth fails, then along infinitely many widths with $s\to0$, [every minimizer satisfies](notes/2026-12-24/a-power-saving-and-local-ratios-for-equal-subset-sums.md#a-consequence-stated-in-the-prime-cycle)
+
+~~~math
+       (1-o(1))s^2/9\le q=P_{r-1}/P_r\le(1+o(1))s^2/4 .
+~~~
+
+For a uniformly chosen pair at size $r$, the common positions in any $\lfloor1/q\rfloor$ prescribed sites have asymptotically Poisson count of mean one. The [calculation at higher moments](notes/2026-12-24/independence-inside-one-class-sampled-by-a-real-power.md) gives a separate test using the covariance between class size on a logarithmic scale and overlap. Excluding these behaviors remains open.
+
 **A Poisson law forced by slow growth.** Among all $n$-bit primes and multipliers of order at least $n$, minimize the log count $S$ of ordinary binary sums of the first $n$ powers. Put $s=S/n$, $L=\ln(1/s)$ and $r=\lfloor S\exp(-\sqrt L)\rfloor$. Choose an ordered pair of $r$-subsets uniformly among pairs with equal sums. If uniform exponential growth fails, then at infinitely many dyadic widths with $s\to0$, [every minimizer has the following property](notes/2026-12-24/a-poisson-law-for-shared-positions-at-the-minimum-in-the-prime-cycle.md). In any prescribed $\lfloor 4/s^2\rfloor$ positions the number shared by the pair converges to a Poisson law of mean one. The probability of sharing none must approach $1/e$.
 
 The proof gives a relative estimate for [the ratio of counts at consecutive subset sizes](notes/2026-12-24/a-poisson-law-for-shared-positions-at-the-minimum-in-the-prime-cycle.md#consecutive-sizes-and-prescribed-positions) and [the sizes of the largest classes](notes/2026-12-24/a-poisson-law-for-shared-positions-at-the-minimum-in-the-prime-cycle.md#sizes-of-the-large-classes-on-the-same-inputs). Ruling out this behavior at the minimum remains open.
