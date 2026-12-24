@@ -4,6 +4,28 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A count from testing two multipliers at a time.** Take an $n$-bit prime $p$. Call a multiplier $x$ slow if its order is at least $n$ and the first $n$ powers have at most $e^{sn}$ distinct binary subset sums. Fix a sufficiently small $s>0$. In a list of slow multipliers join $`x_i,x_j`$ when $`x_i^u=x_j^v`$ for some $`1\le |u|,|v|\le n^8`$. Require a connected graph and impose the pair tests
+
+~~~math
+            \mathop{\rm ord}_p(x_i^a/x_j^b)\ge n
+             \quad(i\ne j,\quad 1\le |a|,|b|\le B).
+~~~
+
+At each prime maximize the list size, then take the $\lceil2^n/n^2\rceil$-th largest maximum. For $B\to\infty$ with $B=o(n)$, the [resulting count](notes/2026-12-24/the-buchstab-factor-in-counting-slow-multipliers.md#a-test-with-only-two-indices) equals
+
+~~~math
+              \lambda(s)\frac{n}{\ln B}
+                 \omega\left(\frac{\ln n}{\ln B}\right)
+~~~
+
+up to an additive error of $o(n/\ln B)$, where $\omega$ is Buchstab's function.
+
+Replacing the pair tests by the requirement that all products $`\prod_i x_i^{c_i}`$ with $`0\le c_i\le B`$ be distinct gives [a second count](notes/2026-12-24/the-buchstab-factor-in-counting-slow-multipliers.md#the-square-root-and-all-mixed-products) with leading term $\lambda(s)n/\ln n$ whenever $B=o(n)$ and $B\ln B/\ln n\to\infty$. The same formula holds if every mixed product must have near-maximal binary growth. Both counts agree to leading order at $B=\lfloor\sqrt n\rfloor$. At $B=\lfloor n^{1/3}\rfloor$ the [order tests on pairs and triples](notes/2026-12-24/three-and-four-multipliers-at-the-cube-root-cutoff.md#the-change-between-three-and-four-tests) give coefficient $(1+\ln 2)\lambda(s)$. Including four indices gives $\lambda(s)$. Equality of these coefficients for some small $s>0$ would settle the conjecture.
+
+At $B=1$ every mixed product uses only exponents $-1,0,1$. The [count with near-maximal binary growth and an injective prefix at every mixed product](notes/2026-12-24/counting-slow-multipliers-at-logarithmic-exponent-bounds.md#a-criterion-with-just-three-exponent-choices) is $O(n\ln\ln n/\ln n)$. Failure of uniform growth would force at least a positive constant times $n\ln\ln\ln n/\ln n$ at every small fixed $s$. Closing this gap remains open.
+
+The [largest admissible row parameter](notes/2026-12-24/the-decrease-of-the-inverse-rank-at-adjacent-scales.md#a-bound-for-two-consecutive-decreases) shows $\lambda(s)=(1+o(1))\kappa(s)$ as $s\downarrow0$, with $\kappa$ the single-unit count below. Independently, a [finite test using rational subspaces](notes/2026-12-24/reading-the-sparse-injectivity-widths-from-the-prime-cycle.md#the-test) recovers the widths for which we can bound the number of bit changes in a binary collision.
+
 **How many multipliers can have small binary sumsets at one prime?** Write $`A_n(x)=\sum_{i=0}^{n-1}\{0,x^i\}`$ in the additive group of an $n$-bit prime field. If uniform exponential growth fails, then for every fixed $`0<s<1/10`$ and every large $n$, a positive proportion of these primes have $`k\gg_s n/\ln n`$ multipliers $`x_i`$ of order at least $n$ satisfying
 
 ~~~math
