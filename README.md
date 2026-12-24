@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Long progressions inside the common differences.** At width $n$ choose an $n$-bit prime $p$ and an element $x$ of order at least $n$ minimizing the log count $`S=\ln|A|`$ of binary subset sums of the first $n$ powers. Put $s=S/n$, $D=(A-A)\cap x^n(A-A)$ and $`b=\ln|D|`$. If uniform exponential growth fails, then for every sufficiently large width outside a set of dyadic bands whose indices have finite sum of reciprocals, [every minimizer has a set of directions](notes/2026-12-24/many-disjoint-binary-sets-retaining-the-two-block-loss.md) $Y\subseteq D$ with $`\ln|Y|\sim b`$ and, for some absolute $\gamma>0$,
+
+~~~math
+         k x^{-j}y\in D\qquad
+         (y\in Y,\quad 0\le j\le b/\sqrt s,\quad
+                     0\le k<2^{\lfloor s^{-\gamma}\rfloor}).
+~~~
+
+The proof uses [degree estimates at intermediate widths](notes/2026-12-24/iterating-residue-class-projections-inside-the-optimizing-lattice.md) to find many disjoint sets of positions, each retaining almost the full log count. A [sufficient bound involving only the first few multiples](notes/2026-12-24/many-disjoint-binary-sets-retaining-the-two-block-loss.md#a-test-using-only-integer-multiples-and-orbit-segments) remains open.
+
+**A fractional moment bound for sparse sums.** For units of small log measure $H$ satisfying the stated fourth moment assumption, [separating the entropy costs of starts and offsets](notes/2026-12-24/separating-the-entropy-costs-of-starts-and-offsets.md) controls the moment of order $1+\min(b,1/2)$ of the sizes of equal-sum classes of $r$-subsets, where $r=nH^{1+b+o(1)}$, $`0<b\le1`$, and the degree is at most $nH$.
+
 **How many positions preserve the binary count?** At width $n$, choose a prime of $n$ bits and a multiplier of order at least $n$ minimizing the log binary count $S$ of the first $n$ powers. Put $s=S/n$. Let $Q$ be twice $S$ minus the log binary count of the first $2n$ powers at this same input. If uniform exponential growth fails, then for [every width throughout almost every dyadic band](notes/2026-12-24/linear-masks-throughout-almost-every-dyadic-band.md), every minimizer has a set $I$ of at most $CS$ positions with
 
 ~~~math
