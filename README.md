@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Requiring many representations for every sum.** At an odd prime $p$ set $`n=\lceil\log_2 p\rceil`$, $w=\lceil\sqrt n\rceil$, $m=n-w$ and take $x$ of order at least $n$. Let $`A_m(x)`$ denote binary sums of the first $m$ powers. For a fixed stride $2\le r\le n$ let $`J_a`$ consist of the sites of residue $a$ modulo $r$ among the first $n$ positions. Put $`q=\ln|A_m(x)|/\lfloor n/r\rfloor`$.
+
+Uniform exponential growth of ordinary binary sums is [equivalent to the following exclusion](notes/2026-12-24/how-many-multipliers-retain-exponentially-many-binary-representations.md#one-test-involving-only-finite-counts). For some fixed $r$, on a density-one set of primes, eventually for every eligible $x$ there are **no** $c\ne0$ and centers $`y_a`$ such that for all $a$ and all sign choices $`\epsilon_i\in\{-1,0,1\}`$,
+
+~~~math
+  \#\left\{B\subseteq J_a:\sum_{j\in B}x^j
+        =y_a+c\sum_{i=0}^{m-1}\epsilon_i x^i\right\}
+             \ge 2^{|J_a|}\exp\big(-|J_a|(q+q^{3/2})\big).
+~~~
+
+The exclusion remains open. Counting disjoint sets of representations already forces a loss of at least $q$ per output bit. At reductions of a fixed unit of sufficiently small positive log measure $H$ whose $`r`$th power preserves degree, write $h=rH$. Then $q\to h$, and [the construction achieves](notes/2026-12-24/how-many-multipliers-retain-exponentially-many-binary-representations.md#the-transition-at-a-fixed-algebraic-source) a loss of $h+O(h^2\ln^3(1/h))$ even with independent choices from $\exp(wH+O(1))$ multipliers at every input site. The starting length depends on the unit.
+
+The proof uses [a stationary walk for high multiplicity](notes/2026-12-24/high-entropy-rounding-by-a-stationary-walk.md). Related bounds measure [directional width near binary capacity](notes/2026-12-24/neutral-width-at-the-binary-capacity.md) and [the volume available for independent multipliers](notes/2026-12-24/volume-of-a-common-multiplier-alphabet.md).
+
 **How many multipliers can be chosen independently at each position?** At an odd prime $p$ set $`n=\lceil\log_2 p\rceil`$, $w=\lceil\sqrt n\rceil$ and take $x$ of order at least $n$. Write $`A_j`$ for binary sums on the first $j$ powers. Take $2\le r\le n$. Let $D$ be the largest size of $`C\subseteq\mathbb F_p^\times`$ such that for each residue class $a$ modulo $r$ there is a center $`y_a`$ with
 
 ~~~math
