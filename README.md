@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One lift for all lengths.** Outside an $O(n^{-2})$ fraction of the $n$-bit primes, for every nonzero multiplier $x$ we can [choose compatible lifts at every depth](notes/2026-12-23/all-binary-collisions-before-coverage-at-almost-every-prime.md#a-single-compatible-choice-for-all-lengths) with the following property. For all $m\ge K n$ at once, where $K$ is a sufficiently large absolute constant, either **every binary collision persists to every depth**, or
+
+~~~math
+       \ln |A_m(x;p)|\ge\ln p-O\left(n/\ln(m/n)+\ln n\right).
+~~~
+
+Here $`A_m(x;p)`$ is the set of subset sums of the first $m$ powers of $x$ modulo $p$. If a pair collides in the first $\lfloor 3n/5\rfloor$ positions, [any such pair selects the lift](notes/2026-12-23/all-binary-collisions-before-coverage-at-almost-every-prime.md#selecting-the-lift-by-one-short-collision). At $Kn$ positions one split at the chosen lift forces at least $p^{1/(2K)}$ readings at the original $n$ positions. This works at every order. A [weaker growth bound from splits](notes/2026-12-23/all-binary-collisions-before-coverage-at-almost-every-prime.md#a-lower-bound-from-a-split-at-every-prime) holds at every sufficiently large prime for orders above $p^{1/3}$. Whether a split must occur by a uniform linear length at large orders remains open.
+
+**When the first split forces coverage.** At an $n$-bit prime take $x$ of order above $p^{1/3}$ and assume the small-frequency test below holds with a sufficiently large absolute constant in place of $128$. Use the compatible lifts preserving the initial collisions. We prove that only $o(n)$ positions separate the [first split at the second digit and full coverage at the first digit](notes/2026-12-23/binary-coverage-from-the-number-of-distinct-algebraic-sums.md#consequence-stated-in-finite-cyclic-groups). At **any** word length, if one residue is missed modulo $p^a$, all later digits together add at most $O(\sqrt n)$ to the log count. The proof gives [coverage of every residue](notes/2026-12-23/binary-coverage-from-the-number-of-distinct-algebraic-sums.md#a-threshold-for-the-ordinary-digits) once the algebraic log count exceeds the log modulus by a sufficiently large constant times $d$ at long widths in degree $d$. A [separate ideal lattice bound](notes/2026-12-23/ideal-lattices-and-the-first-split-at-the-smallest-measures.md#the-count-and-the-first-split) gives a second term for the split time conditional on the log measure approaching the indicated lower bound. A uniform linear bound on the first split is still open.
+
+**Changing the stride at the same prime.** For every $x$ of order at least $n$, some [stride](notes/2026-12-23/ordinary-growth-at-a-subpolynomial-stride.md#two-lengths) of size $t=n^{o(1)}$ gives at least $\exp(c n(\ln\ln\ln n/\ln\ln n)^2)$ binary sums of the first $n$ powers of $x^t$. A [bound for exact multiplicative orders](notes/2026-12-23/ordinary-doubling-at-rotations-of-arbitrary-prescribed-orders.md#a-bound-at-each-order) gives a sufficient condition for exponential growth at stride one using overlaps of $A$ and translates of $yA$ for the original set $A$ of binary sums.
+
 **The one lift left to test.** At an $n$-bit prime $p$ consider $x$ of order greater than $p^{1/3}$ for which some nonzero frequency $t$ satisfies
 
 ~~~math
