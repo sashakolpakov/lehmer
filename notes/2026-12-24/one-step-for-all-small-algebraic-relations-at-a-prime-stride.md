@@ -1,0 +1,151 @@
+# One step for all small algebraic relations at a prime stride
+
+## A common progression
+
+Let $\alpha$ be a nontorsion algebraic unit. Take a prime $q$, put $\beta=\alpha^q$ and write $b=\ln M(\beta)$. Fix an integer $D\ge1$ and $W\ge0$ such that
+
+~~~math
+          q>D,\qquad b> 2D W\sqrt q+D^2\ln2.                       \tag{1}
+~~~
+
+Let $A$ consist of the residues $a$ modulo $q$ for which some integral Laurent polynomial in $T$ and ordinary polynomial in $S$ satisfies
+
+~~~math
+    F(\beta,\alpha^a)=0,\qquad
+    1\le\deg_S F\le D,\qquad m(F)\le W ,
+~~~
+
+where $m$ is logarithmic Mahler measure on the two circles. We require $F$ primitive and irreducible over $\mathbb Q(T)$ in the sense that its coefficients are relatively prime over $\mathbb Z[T^{\pm1}]$ and it is irreducible over the field. Replacing $a$ by $a+qj$ changes only a monomial substitution $S\mapsto T^{-j}S$, preserving all requirements.
+
+**Theorem.** Put $`J_D=D\,\mathrm{lcm}(1,\ldots,2D^2)`$. There is a single nonzero step $t$ modulo $q$ with
+
+~~~math
+       \boxed{\displaystyle
+         A\subseteq\{m t\bmod q:m\in\mathbb Z,\quad
+                   |m|\le 18J_D^2 W/\ln2\}.}                        \tag{2}
+~~~
+
+For $D=1$ one can take $`J_1=1`$ in the bound. The number of occupied positions has a much smaller dependence on $D$. Write
+
+~~~math
+             R=D W\left(\frac{\ln(3D)}{\ln\ln(3D)}\right)^3.
+~~~
+
+For every two nonzero members $a,a'$ there are nonzero integers $u,v$ such that
+
+~~~math
+            ua\equiv va'\pmod q,\qquad
+                 \max(|u|,|v|)\ll R,\qquad |A|-1\ll R .             \tag{3}
+~~~
+
+At the same $\alpha,q$, (2) therefore works for the differences within the groups in the [prescribed input estimate](how-many-powers-can-be-expressed-from-prescribed-inputs-at-one-stride.md#the-cost-of-a-product-within-one-group), simultaneously for **all** choices of input values. Use its hypotheses and constants, taking $W=B+D(2V+\ln2)$ in (1). Indeed its (6) and (7) provide the required polynomial for each difference. The output labels for any one list then lie in at most $\binom{2d-2}{d-1}$ translates of this same progression.
+
+## Simultaneous choices of roots
+
+Put $K=\mathbb Q(T)$. For each nonzero member choose one witness $`F_a`$ and representative $a$. We can choose roots $`c_a`$ in one algebraic closure of $K$ and a sequence of embeddings of that closure into $\mathbb C$ under which
+
+~~~math
+                     T\to\beta,\qquad c_a\to\alpha^a .
+~~~
+
+Indeed take transcendental complex numbers tending to $\beta$ as the images of $T$ and extend each embedding to the algebraic closure. Since $`F_a(\beta,S)`$ is nonzero by primitivity, there are roots of the nearby polynomials tending to $\alpha^a$ by continuity of roots in a small disk around this value. Under each embedding they come from roots of $`F_a`$ in the algebraic closure. Pass to a common subsequence on which each of these finitely many choices is fixed. Thus every identity on the chosen roots passes to the indicated limits whenever the expressions there are defined.
+
+For $w$ algebraic and nonzero over $K$ write $`P_w`$ for its primitive integral minimal polynomial and $`g(w)=m(P_w)/\deg_S P_w`$. By the [power and product formulas (2)](../2026-12-22/a-mahler-bound-in-one-variable-with-unrestricted-coefficients.md#powers-and-products), $`g(w^u)=|u|g(w)`$ for integers $u$. Also $g(T^j w)=g(w)$ for integers $j$. The [lower bound (1)](../2026-12-22/a-mahler-bound-in-one-variable-with-unrestricted-coefficients.md) gives
+
+~~~math
+       g(w)\ge\frac{\ln2}{18[K(w):K]^2}
+       \quad\text{unless some positive power of } w
+                       \text{ is an integral power of } T .          \tag{4}
+~~~
+
+## Every two roots give a relation
+
+For any two nonzero labels choose integers $u,v$ of absolute value at most $\lfloor\sqrt q\rfloor$, both nonzero, with $ua-va'=qz$. Indeed $(\lfloor\sqrt q\rfloor+1)^2>q$, so two pairs in the corresponding square have equal readings modulo $q$. Primality rules out just one nonzero difference.
+
+For $`w=c_a^u c_{a'}^{-v}`$ the same product formulas give
+
+~~~math
+             \deg_S P_w\le D^2,\qquad
+             m(P_w)\le D(|u|+|v|)W .
+~~~
+
+Take reversed polynomials for inverses, then the powered polynomials and the resultant of the two lists of roots. The primitive minimal polynomial divides the resultant and the complementary integral factors have nonnegative measure. By the simultaneous specialization $`P_w(\beta,\beta^z)=0`$. If $`P_w(T,T^z)`$ were nonzero, we would have
+
+~~~math
+          b\le m(P_w(T,T^z))\le m(P_w)+D^2\ln2\lt b,
+~~~
+
+where the middle estimate follows by factoring in $S$ and bounding $`|T^z-\lambda|`$ by $`2\max(1,|\lambda|)`$ on the circle. Thus $`P_w(T,T^z)=0`$ identically, and irreducibility gives
+
+~~~math
+                         c_a^u c_{a'}^{-v}=T^z .                       \tag{5}
+~~~
+
+## The generator and its degree
+
+In the multiplicative group of the common field $`E=K((c_a)_a)`$ take the subgroup generated by all the $`c_a`$ and $T$, and quotient by the subgroup of integral powers of $T$. This quotient is torsion free. To see this, let $w$ be a word in the generators with $w^l=T^j$, $l>0$. Its limit under the embeddings is $\alpha^f$ for an integer $f$, so $lf=qj$ by nontorsion. Taking field norms to $K$ and then the order at $T=0$ gives $l\mid j[E:K]$. Thus $q\mid f[E:K]$. Since the degree $[E:K]$ is a product of integers at most $D$, (1) gives $q\mid f$. Now $w T^{-f/q}$ is a root of unity whose images tend to one. The images range over a finite set, so $w=T^{f/q}$.
+
+By (5) this finitely generated torsion-free quotient has rank at most one. Assume there is a nonzero label, since otherwise the claim is immediate. Each root for a nonzero label has nontrivial class by its limit. Choose a generator represented by $w$ and write
+
+~~~math
+             c_a=T^{j_a}w^{m_a},\qquad
+                  \gcd_a |m_a|=1,\qquad m_a\ne0 .
+~~~
+
+The limit of $w$ is $\alpha^t$ for some integer $t$, so $`a=qj_a+m_a t`$ and $t$ is nonzero modulo $q$.
+
+Take $L$ the least common multiple of the $`|m_a|`$. The field $K(w^L)$ has degree at most $D$, as it lies in each $`K(c_a)`$. Any conjugate $w'$ of $w$ over this field has $w'/w=\zeta$ an $L$-th root of unity. For each $a$ the root $`\zeta^{m_a}`$ is a ratio of two conjugates of $`c_a`$ over $K$ and so has degree at most $D^2$ over $K$. This equals its degree over $\mathbb Q$ by transcendence of $T$. Hence its order is at most $2D^4$ by $n\le2\varphi(n)^2$. More precisely each prime power $p^j$ dividing its order satisfies $p^j\le2D^2$ since $\varphi(p^j)\ge p^j/2$. For every prime dividing the order of $\zeta$ some $`m_a`$ is coprime to that prime. Thus **all** prime powers dividing the order of $\zeta$ are at most $2D^2$, and $`[K(w):K]\le J_D`$. For $D=1$ already $E=K$.
+
+Apply (4) to $w$. We obtain $`|m_a|g(w)=g(c_a)\le W`$, proving (2).
+
+## Counting the occupied positions
+
+For any two nonzero labels let $`l=\gcd(|m_a|,|m_{a'}|)`$ and $y=w^l$. By Bézout's identity $`K(y)=K(c_a,c_{a'})`$. In particular its degree $e$ is at most $D^2$, and its relative degree over either single-root field is at most $D$. Put $`e_a=[K(c_a):K]`$. By the power formula,
+
+~~~math
+       W\ge m(P_{c_a})=e_a g(c_a)
+            =\frac{|m_a|}l\,\frac{e_a}e\,m(P_y) .
+~~~
+
+The [second lower bound (1)](../2026-12-22/a-mahler-bound-in-one-variable-with-unrestricted-coefficients.md) gives
+
+~~~math
+      m(P_y)\gg
+          \left(\frac{\ln\ln(3D)}{\ln(3D)}\right)^3 ,
+~~~
+
+using $e\le D^2$ and adjusting the constant for bounded degrees. The exceptional case is excluded by the infinite order of the generator class. Thus both $`|m_a|/l`$ and $`|m_{a'}|/l`$ are at most $C R$ for an absolute $C$. Take $`u=m_{a'}/l`$ and $`v=m_a/l`$.
+
+If there are any nonzero labels then $CR\ge1$ by pairing a label with itself. Take a prime $p$ larger than $2CR$ and of order $O(R)$ by Bertrand's postulate. All $`m_a`$ have the same $p$-adic valuation, since otherwise a reduced index for a pair would be at least $p$. The common valuation is zero by their gcd. If two indices agree modulo $p$, then their reduced indices agree modulo $p$ and thus as integers, since the difference is strictly below $p$ in absolute value. Hence the indices are equal and so are the labels. This proves $`|A|-1\le p-1`$, completing (3).
+
+## When a single column explains all the labels
+
+Now suppose $\alpha$ is conjugate to its inverse. Let $I$ contain $N\ge2$ distinct labels in $[0,q)$, and let an integral Laurent column $`(R_i)_{i\in I}`$ at $T=\beta$ be proportional by a nonzero scalar to $`(\alpha^i)_{i\in I}`$. Write
+
+~~~math
+             h=\int_{\mathbb T}\ln\sqrt{\sum_{i\in I}|R_i(T)|^2}.
+~~~
+
+If $b>2h\sqrt q+\ln2$, then with $\theta$ the real root of $X^3-X-1$ we have
+
+~~~math
+          \boxed{\displaystyle
+                    h\ge \tfrac12\ln N+(N-1)\ln\theta .}              \tag{6}
+~~~
+
+Indeed for every pair the two rational functions $`R_i/R_j`$ at $\beta$ and $\beta^{-1}$ give inverse values, by conjugacy. Thus
+
+~~~math
+                  R_i(T)R_i(T^{-1})=R_j(T)R_j(T^{-1})
+~~~
+
+identically. Otherwise the difference has measure at most $2h$ and vanishes at $\beta$. Consequently $`m(R_i)=h-\tfrac12\ln N`$ for all $i$. Fix one anchor $j$. The ratios $`R_i/R_j`$ for $i\ne j$ meet (1) with $D=1$ and $W=h$, since by Jensen and cancellation $`g(R_i/R_j)\le m(R_i)`$. Apply the proof with just these chosen ratios, using representatives $i-j$. With exponent zero for the anchor, the resulting integers $`m_i`$ are distinct. Among them some two differ by at least $N-1$.
+
+The generator $w$ is rational and $w(T)w(T^{-1})=1$ since it is a product of such functions and powers of $T$. In a coprime integral presentation $w=U/V$, a nonconstant irreducible factor other than $T$ of $U$ must be nonreciprocal, by $`U U^*=V V^*`$ with $`U^*(T)=U(T^{-1})`$ and likewise for $V$. Such a factor exists since otherwise $w$ is a signed monomial, excluded by the nontrivial class and torsion freeness. Its log measure is at least $\ln\theta$ by [Smyth's bound (15)](https://webhomes.maths.ed.ac.uk/~chris/papers/Smyth240707.pdf#page=7) for monic factors, and by the leading coefficient bound for the others, normalizing signs. Since $`|U|=|V|`$ on the circle, $g(w)=m(U)\ge\ln\theta$. The extreme pair $i,l$ therefore gives
+
+~~~math
+       h-\tfrac12\ln N\ \ge\ g(R_i/R_l)
+                       =|m_i-m_l|g(w)\ \ge\ (N-1)\ln\theta ,
+~~~
+
+as asserted. In particular at price $`u<\ln\theta`$ no [admissible relation space](paying-only-for-the-remaining-dimension-when-translating-row-relations.md#how-many-labels-have-an-equation-of-bounded-height) of codimension one on $N$ labels has height at most $(N-1)u$ when $b>2(N-1)u\sqrt q+\ln2$. Its primitive complementary column has the same height and specializes to the required line. The argument leaves higher codimensions open.

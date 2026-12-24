@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A lower bound for every choice of residue classes.** Take an $n$-bit prime $p$ and $x$ of order at least $n$. Fix $\eta>0$ and $(\ln n)^{3+\eta}\le Q\le n/2$. Apart from $O(\ln n/\ln Q)$ primes $q$ in $[Q,2Q]$, choose **any** $m$ classes modulo $q$ and any set $J$ of positions in those classes among the first $n$ powers. Then
+
+~~~math
+           \ln\left|\sum_{i\in J}\{0,x^i\}\right|
+                        \ge c_\eta\frac{\ln^2(2m)}m\,|J|.
+~~~
+
+The [proof for arbitrary classes](notes/2026-12-24/a-squared-logarithm-for-every-choice-of-residue-classes.md) uses the direct and inverse powers together. It bounds [how many powers admit expressions from the same inputs](notes/2026-12-24/how-many-powers-can-be-expressed-from-prescribed-inputs-at-one-stride.md), with no bound on the degrees in the stride variable. In a stronger range [one arithmetic progression](notes/2026-12-24/one-step-for-all-small-algebraic-relations-at-a-prime-stride.md) controls the differences for all input lists. Taking $m=q$ still gives a rate tending to zero.
+
+**What a random sample keeps at the critical size.** At a minimizing pair on the retained bands under failure of uniform exponential growth, write $s$ for the full log count divided by $n$. For $n s^{33/100}\le q\le n$, sample the nearest integer to $qs/\ln 2$ residue classes. With probability tending to one, after discarding a vanishing fraction of the sampled classes, [every subset of the remaining positions](notes/2026-12-24/the-critical-binary-count-on-random-rows-with-a-fixed-number-of-periods.md#a-statement-in-the-original-prime-cycle) has $`2^{(1-o(1))|J|}`$ sums, with $J$ denoting the subset.
+
+The [packing bound for sets of low entropy](notes/2026-12-24/packing-near-minimal-masks-by-the-cost-of-gaps.md#an-entropy-version-directly-at-every-prime) gives a smaller sufficient family size for uniform exponential growth. It remains open to construct such a family.
+
 **A bound after arbitrary deletions from a random sample.** Take any $n$-bit prime and any multiplier $x$ of order at least $n$. Select $\lfloor n/(\ln n)^3\rfloor$ positions uniformly from the first $n$ powers. With probability tending to one, every nonempty subset $J$ of these positions satisfies
 
 ~~~math
