@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many positions preserve the binary count?** At width $n$, choose a prime of $n$ bits and a multiplier of order at least $n$ minimizing the log binary count $S$ of the first $n$ powers. Put $s=S/n$. Let $Q$ be twice $S$ minus the log binary count of the first $2n$ powers at this same input. If uniform exponential growth fails, then for [every width throughout almost every dyadic band](notes/2026-12-24/linear-masks-throughout-almost-every-dyadic-band.md), every minimizer has a set $I$ of at most $CS$ positions with
+
+~~~math
+             S-S_I+|Q-Q_I|\ll s^\delta Q .
+~~~
+
+Here $`S_I`$ uses only those positions, and $`Q_I`$ uses the same positions in each block. The constants $C,\delta>0$ are absolute. The exceptional band indices have finite sum of reciprocals. The [construction at selected widths](notes/2026-12-24/keeping-the-two-block-loss-on-a-linear-number-of-binary-sites.md) also produces a large family of differences represented in both blocks. At least $cS$ positions can be chosen with all subset sums distinct. A bound proportional to $n$ remains open.
+
+**How much does a sparse sum determine?** Under a [fourth moment condition on the contracting roots](notes/2026-12-24/recovering-sparse-subsets-from-many-angular-shifts.md), a uniform subset of size $r=nH^{1+b+o(1)}$ at a unit with small log measure $H$ and degree at most $nH$ loses only $o(r\ln(1/H))$ nats of information when replaced by its sum, for each fixed $b>0$. An inequality for arbitrary input distributions gives [bounds on the size of a class after requiring many shared positions](notes/2026-12-24/forced-intersections-from-sparse-random-starts.md).
+
 **A uniform power saving for signed returns.** On any $n$ powers of a nontorsion algebraic unit with log Mahler measure $H$, let $Z(u)$ count zero sums with letters $0,\pm1$ and weight $u$ per nonzero letter. For every fixed $`0<\lambda<1`$ and $`0<\delta<\min(1/2,1-\lambda)`$, [the new bound](notes/2026-12-24/a-power-saving-and-local-ratios-for-equal-subset-sums.md) is
 
 ~~~math
