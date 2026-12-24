@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Pairwise independent bits.** At every odd prime, for every nonzero $x$ and length $n$, let $S$ be the log number of distinct binary sums of $1,x,\ldots,x^{n-1}$. Choose a word uniformly from an affine binary space of dimension $m$ with fair, pairwise independent bits. Its [ordinary sum has Shannon entropy](notes/2026-12-24/pairwise-independent-bits-in-ordinary-subset-sums.md#an-entropy-bound-at-every-odd-prime) at least
+
+~~~math
+                       c(m/n)^3 S
+~~~
+
+for an absolute $c>0$. The proof selects independent coordinate forms by taking a [signed average over translates of the word](notes/2026-12-24/pairwise-independent-bits-in-ordinary-subset-sums.md#selecting-linear-forms-with-one-character-average). At retained near-minimizers of vanishing rate, prescribing parities separately on disjoint groups of at least three sites [keeps the whole leading term](notes/2026-12-24/pairwise-independent-bits-in-ordinary-subset-sums.md#when-the-entire-leading-term-survives) even for minus the log largest probability. At half dimension a family losing almost all the entropy must have [nearly all positions paired at restricted distances](notes/2026-12-24/pairwise-independent-bits-in-ordinary-subset-sums.md#what-failure-at-half-dimension-would-force).
+
+At those near-minimizers, [simultaneous prescriptions](notes/2026-12-24/simultaneous-periods-in-one-binary-reading.md) allow exact counts at every period through $n^{1/1000}$ with compatible moment data. [Interwoven progressions](notes/2026-12-24/interwoven-binary-rows-at-one-multiplier.md) give a rank formula for the loss when several readings are added. A [bound on simultaneous forward and inverse intersections](notes/2026-12-24/simultaneous-forward-and-inverse-intersections.md#consequences-for-products-and-concentration) gives a sufficient condition for uniform exponential growth in terms of how often lists of multipliers have common witnesses. That condition and the absolute lower bound on $S/n$ remain open.
+
 **How much do prescribed counts cost?** Let $f$ be the first length at which ordinary binary sums of powers of $x$ cover $`\mathbb F_p`$. Let $`f_k`$ be the first length at which they still cover it when exactly half the positions in each class modulo $k$ must be used, rounding down separately. At retained near-minimizers of vanishing rate, for every sufficiently small fixed $\theta>0$ and $k=\lfloor\theta f\rfloor$, the [delay in full coverage](notes/2026-12-24/full-coverage-with-prescribed-counts-in-every-position-class.md#the-cost-of-fixing-the-counts) is
 
 ~~~math
