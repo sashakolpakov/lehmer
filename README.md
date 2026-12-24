@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A convergent series of ranks.** In the two-evaluation experiment below, sample the coefficient vectors obtained by powering the roots of the selected polynomial. The [rank series](notes/2026-12-23/how-often-powered-relations-can-satisfy-a-polynomial-equation-at-the-original-prime.md#a-convergent-rank-series-and-its-missing-mass) always converges. Uniform exponential growth is equivalent to the following deficit at arbitrarily large $A$,
+
+~~~math
+          -\ln(1-\widehat W_A)-\sum_{j=A}^\infty b_j/j
+                                            \ge \frac{\ln A}{A}.
+~~~
+
+Here $`\widehat W_A`$ is the clipped exponent of the probability of a relation and $`b_j`$ is a bounded average computed from ranks over the original prime fields. The left side has an error estimate $O(1/A)$ from its limit. Proving the displayed inequality is open.
+
+**Growth in three classes.** Let $A$ now denote the ordinary subset sums on the first $n$ powers at an $n$-bit prime with the multiplier of order at least $n$. For fixed positive integers $q>J$, [an affine cover](notes/2026-12-23/random-masks-of-distinct-sums-and-affine-covers-by-progressions.md#two-estimates-at-every-prime) gives $`|A|\ge \exp(cn)`$ if $qa\in JA+P$ for all but at most $`|A|^{1-\nu}`$ elements $a\in A$, with a progression $P$ of bounded rank and size at most $p^{1-\delta}$, for fixed $\nu,\delta>0$. The two-evaluation test also gives exponential growth for [sufficiently many relations of bounded rank](notes/2026-12-23/rank-of-a-family-of-two-evaluation-digit-relations.md#exponential-growth-from-overlapping-relations) and for [frequent solutions of one polynomial equation](notes/2026-12-23/how-often-powered-relations-can-satisfy-a-polynomial-equation-at-the-original-prime.md#a-finite-condition-for-exponential-growth) on the powered coefficients.
+
+A [spectral estimate for Frobenius](notes/2026-12-23/a-spectral-bound-for-frobenius-on-the-individual-conjugates.md#the-matrices-and-the-bound) gives mean-square contraction by $3/8+o(1)$ on the complement of the constants at the leading degree bound. For large reciprocal degree records, [pointwise contraction](notes/2026-12-23/a-spectral-bound-for-frobenius-on-the-individual-conjugates.md#a-pointwise-estimate-away-from-a-small-subspace) tends to zero outside a common subspace of polylogarithmic dimension as the log measure tends to zero.
+
 **From two short digit strings to one pair of binary differences.** Let $p$ be an $n$-bit prime and $x$ of order at least $n$. Set $s=\lfloor\ln\ln n\rfloor$, $`b=\lceil(\log_2 n)/s\rceil`$, $q=2^b$ and take the first prime $r\ge10^7 b$. Suppose two different digit strings with $2s+1$ positions and digits $0,\ldots,q$ agree on evaluation both at $x$ and at $x^r$. Write $`D_m`$ for the signed sums of the first $m$ powers of $x$, starting at one. The [remaining question](notes/2026-12-23/one-pair-of-binary-differences-for-every-prime-root-of-a-digit-relation.md#two-evaluations-of-the-same-short-word) is whether an absolute $C$ suffices for
 
 ~~~math
