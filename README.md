@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Exponential growth from one sparse relation.** At an $n$-bit prime let $x$ have order at least $n$. For example, fix $A,C,K>0$. Take $u\ge1$, $w>3u$ and any nonzero integer polynomial $U$ with coefficient one-norm at most $K$, $\deg U\le Cw$ and $w+2u+\deg U\le An$. A single equality
+
+~~~math
+          x^w(1+x^u-x^{2u})U(x)+1+x^u-x^{3u}=0
+                     \quad\text{in }\mathbb F_p
+~~~
+
+forces at least $e^{cn}$ distinct binary sums of the first $n$ powers, with $c>0$ depending only on $A,C,K$. The [general theorem](notes/2026-12-24/a-polynomial-divisibility-test-for-one-sparse-relation.md#exponential-growth-on-the-original-positions) gives three tests after polynomial gcd cancellation. There is also a [quantitative bound for dense upper blocks](notes/2026-12-24/a-polynomial-divisibility-test-for-one-sparse-relation.md#no-lower-gap-and-an-arbitrary-dense-upper-polynomial). A [separate cluster argument](notes/2026-12-24/a-four-site-relation-with-a-nonintegral-middle-ratio.md#growth-from-one-relation) covers reciprocal four-term equations with a nonintegral middle ratio above a logarithmic threshold.
+
+For all eligible multipliers the [finite maximum over prime weights](notes/2026-12-24/the-degree-correction-in-the-finite-prime-bound.md#a-lower-bound-at-every-multiplier) now accounts for the degree of the unit giving the binary partition near the lower bound. [Charging close reciprocal pairs](notes/2026-12-24/the-unit-circle-at-the-finite-prime-bound.md#the-bound-for-an-ordinary-binary-word) forces almost all conjugates onto the unit circle within a specified error of this bound. [Comparing Taylor rows at nearby powers](notes/2026-12-24/a-strict-loss-in-the-confluent-vandermonde-bound.md#a-positive-distance-from-the-trace-field-bound) gives a further strict improvement. The resulting lower bound for the log count per bit still tends to zero. At the shorter length of order $d\ln d$ for a degree $d$ unit at the critical rate, [cyclotomic factors alone cannot supply the necessary cancellation](notes/2026-12-24/removing-all-cyclotomic-pairings-at-the-critical-rate.md#resultants-and-the-short-optimizer).
+
 **One Abel limit for roots of a common base.** For an $n$-bit prime, take roots of a common multiplier of order at least $n$. Require distinct subset products and a binary subset sum bound on the rows of powers for each root. The [count](notes/2026-12-24/one-abel-limit-without-excluding-ratios-of-root-degrees.md#the-count-in-the-prime-field) $`I_n(s)`$ uses all root degrees through $n$, with no restriction on their ratios. For each sufficiently small fixed $s>0$ the real limit
 
 ~~~math
