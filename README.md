@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The affine graph and larger digits.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$ modulo $p$. Write $S$ for the log number of binary subset sums of $1,x,\ldots,x^{n-1}$ and $U$ for the log count with digits $0,\ldots,n$. Write $F$ for the log of the smallest size of a nonempty set losing at most a $1/n$ fraction under each of $y\mapsto xy$ and $y\mapsto xy+1$. Whenever $S/n\to0$, we have $F/U\to1$ by the [comparison at one multiplier](notes/2026-12-24/the-affine-and-digit-counts-at-every-slow-multiplier.md#a-comparison-in-the-original-prime-group). The [comparison for separate minima](notes/2026-12-24/the-affine-and-digit-counts-at-every-slow-multiplier.md#comparing-the-two-independently-minimized-costs) gives finer control. To prove uniform exponential binary growth, it suffices to show that at each sufficiently late retained length with $s=S/n$ sufficiently small, some input minimizing $S$ satisfies
+
+~~~math
+                 \max(F,U)\ge S\left(1+\frac{s^{1/3}}{\sqrt{\ln(1/s)}}\right).
+~~~
+
+This increase remains open. The proof of the comparison uses [independent digits at a basis of positions](notes/2026-12-24/the-affine-and-digit-counts-at-every-slow-multiplier.md#independent-digits-on-a-small-set-of-positions) along a binary path in the affine graph.
+
+The [squared multiplicity estimate](notes/2026-12-24/squared-multiplicities-at-one-height-and-binary-derivatives.md#binary-derivatives) gives a binary concentration bound for simultaneous derivatives at a unit. At the leading rate the [full asymptotic](notes/2026-12-24/the-full-leading-excess-at-the-cubic-threshold.md#binary-readings-at-bounded-powers) now holds at shorter lengths, including bounded powers that lower the degree. The [prime version](notes/2026-12-24/the-full-leading-excess-at-the-cubic-threshold.md#at-a-prime) gives the precise norm condition for transferring these readings.
+
 **Binary prefixes and the total degree.** For a nonconstant monic integer polynomial with unit constant term and degree at most $W/2$, let $X$ be the log volume of its fitting shifts in $W$ coefficient positions. With $s=X/W$ sufficiently small, the [number of nontorsion roots counted with multiplicity](notes/2026-12-24/the-total-nontorsion-degree-without-counting-heights.md#a-bound-for-the-entire-nontorsion-part) is $O(Xs^{1/3}/\ln(1/s))$. There is no restriction on the number of heights. This gives a [bound at every prime for the entire nontorsion part of the common lift](notes/2026-12-24/a-three-sevenths-bound-for-binary-prefixes.md#two-consequences-for-subset-sums).
 
 For a nontorsion unit $\alpha$ of degree $d$ with $\ln M(\alpha)\ll(\ln\ln d/\ln d)^3$, put $\ell=\ln\ln d$ and $v=\lceil d\ln d\rceil$. The [binary prefix estimate](notes/2026-12-24/a-three-sevenths-bound-for-binary-prefixes.md#applying-the-prime-tests-at-the-least-height) improves the previous exponent $1/2$ to $3/7$,
