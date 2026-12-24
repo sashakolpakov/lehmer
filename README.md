@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One sample size for almost every stride.** Write $`S_m(x)`$ for the log number of binary sums on the first $m$ powers modulo $p$, $`s=S_n(x)/n`$ and $`Q=2S_n(x)-S_{2n}(x)`$. For a uniform $b$-set $I$ of the $n$ positions, let $`L_y(I)`$ be the fewest deletions needed to make its binary sums at $y$ distinct. A [lower bound at every prime](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#the-counts-at-the-original-multiplier) uses the [number of possible prefixes](notes/2026-12-24/disjoint-sets-of-sites-for-correcting-arbitrary-sparse-words.md) and [two independent subsets in a block](notes/2026-12-24/a-lower-bound-from-two-independent-subsets-in-one-block.md).
+
+Suppose uniform growth fails. Outside bands whose indices have finite reciprocal sum, at any minimizing pair for bit length $n$ put $W=\tfrac12\ln(1/s)$, $T=\sqrt W\ln W$ and $b=\lfloor n\sqrt{s}\exp(-T)\rfloor$. For [every integer stride](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) $s^{-1/2}\le r\le 2s^{-1/2}$ outside an exceptional fraction of at most $\exp(-c'\sqrt W)$,
+
+~~~math
+       cW\ln W\le \ln\frac{b}{\mathbb E L_{x^r}(I)}
+                   \le Q\left(1+(2+o(1))T/W\right).
+~~~
+
+The [remaining lower bound](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#the-remaining-inequality) asks for $`\mathbb E L_{x^r}(I)\ge bs^A`$ for some fixed $A$ at even one of the retained strides at a minimizer on sufficiently many dyadic widths. The [overlap and entropy bounds](notes/2026-12-24/overlap-and-entropy-lower-bounds-for-random-deletions.md) give two ways to test distributions supported on sets that force deletions.
+
 **How many positions must be deleted from a random sample?** At an odd prime of bit length $n$, take $x$ of order at least $n$. Let $d$ be the largest number of positions among the first $n$ powers with distinct binary sums. Write $\delta=d/n$, $R=\ln(1/\delta)$, and let $L(I)$ be the fewest deletions that make all binary sums on a set $I$ distinct.
 
 For sufficiently small $\delta$ and an absolute $C$, a uniform sample of size $b=\lfloor d\exp(-C\sqrt{R\ln R})\rfloor$ satisfies
