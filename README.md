@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One ordinary integer increment.** Take a $k^2$-bit prime $p$ and a multiplier $x\ne2$ of order at least $k^2$. Write $`F_x(B)`$ for the binary digits of the integer $B$ evaluated at $x$ modulo $p$. Add one fixed integer $s$ to a uniform $k^2$-bit word $B$, keeping the overflow. Put
+
+~~~math
+     s=\sum_{j\lt k}2^{jk},\qquad
+     A=-\ln\max_z\Pr(F_x(B+s)-F_x(B)=z).
+~~~
+
+Uniform exponential growth of ordinary subset sums is equivalent to $A\ge ck$ for some absolute $c>0$ at all sufficiently large inputs. The [square array estimate](notes/2026-12-24/one-sparse-integer-increment-in-the-original-prime-cycle.md#a-square-array-at-a-single-bit-length) gives
+
+~~~math
+     A\ge\left(\frac{27}{4\ln2}-o(1)\right)
+               k\frac{(\ln\ln k)^4}{(\ln k)^3}.
+~~~
+
+If growth fails, write $h(k)$ for the least positive log Mahler measure through degree $k$ among units. On a density-one set of dyadic indices $j$ with $k=2^j$, the minimum of $A/k$ is then asymptotic to $`h(k)\log_2(1/h(k))`$. The fixed positive exponent remains open. A [comparison for arbitrary carries](notes/2026-12-24/the-largest-atom-of-a-binary-carry-sum.md#a-comparison-with-independently-sampled-positions) replaces the dependent bits by independently sampled positions. There is also a [different test using a whole progression of shifts](notes/2026-12-24/the-largest-common-fiber-of-equally-spaced-binary-translations.md#one-arithmetic-progression-of-ordinary-shifts).
+
+**Rows and rational functions.** For an algebraic unit of log measure $H$ whose $q$-th power has the same degree, at most $48mu/H$ [additional labels](notes/2026-12-24/paying-only-for-the-remaining-dimension-when-translating-row-relations.md#how-many-labels-have-an-equation-of-bounded-height) admit the specified relations of cost at most $u$ per dimension against $m$ given labels. This removes the last logarithmic loss in the estimate for sampled rows. Separately, if uniform growth fails, one can select $2^{n-o(n)}$ [subsets of positions](notes/2026-12-24/disjoint-poles-of-the-binary-ratios-on-many-subsets.md#a-test-using-reduced-rational-functions) whose rational functions have pairwise disjoint sets of simple poles with the same asymptotic count. The weights preserve the ordinary binary ratio at $1/2$.
+
 **How many binary checksums have a large fiber?** Let $p$ be an $n$-bit prime, $x$ of order at least $n$ and $L=\lfloor n/2\rfloor$. Let $T$ be the largest multiplicity of an $x$-reading among $L$-bit words. Sort the $2L$-bit words by their ordinary value $s$ modulo $2^L-1$. In each bin let $`N_s`$ be the largest multiplicity of an $x$-reading, and set
 
 ~~~math
