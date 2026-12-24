@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Square root growth through nearly the fourth power of the logarithm.** At any $n$-bit prime $p$ take $x$ of order at least $n$ minimizing the [lattice cost at price one eighth](notes/2026-12-24/arbitrary-rows-at-every-large-integer-stride.md#all-strides-on-a-minimizing-multiplier). Fix $`0<\eta,\epsilon<1`$. For **every integer** $n^\eta\le q\le n$, take any $1\le m\le q$ classes and any subset $J$ of the first $n$ positions in those classes. For independent fair bits,
+
+~~~math
+  -\ln\max_{y\bmod p}\Pr\left(\sum_{i\in J} B_i x^i=y\bmod p\right)
+     \gg_{\eta,\epsilon}|J|\frac{\ln(2m)}m
+                         \min\big(\sqrt m,(\ln n)^{2-\epsilon}\big).
+~~~
+
+Thus for $m\le(\ln n)^{4-\epsilon}$ each full period contributes at least $`c_{\eta,\epsilon}\sqrt m\ln(2m)`$ to the lower bound for the log number of sums, by using $\epsilon/2$ in the display. The [proof](notes/2026-12-24/two-positions-in-a-random-additive-relation.md) finds two positions in a random zero-sum relation and controls the likelihood of revealing one without the other. This strengthens the [sampling and elimination argument](notes/2026-12-24/sampling-additive-relations-between-labels.md). There is also a version on blocks for arbitrary multipliers. The estimate still allows vanishing growth per position on the full interval.
+
+**Almost all the log count on a vanishing fraction of classes.** Suppose uniform growth fails. At any minimizing prime and multiplier on the [retained bands](notes/2026-12-24/linear-masks-throughout-almost-every-dyadic-band.md#statement-at-the-original-bit-length), let $S=ns$ be the full log count. Take any odd prime power $q\to\infty$ with $qs=o(\ln q\sqrt{\ln\ln q})$. Keep **any** $m\ge q\exp(-(\ln q)^{1-\epsilon})$ classes modulo $q$, for fixed $`0<\epsilon<1`$. The [log count and negative log largest atom](notes/2026-12-24/nearly-full-binary-counts-from-arbitrary-sets-of-residue-classes.md) on the retained positions are both $(1+o(1))S$. The [height estimate behind this](notes/2026-12-24/the-height-of-a-space-containing-many-powers-at-one-specialization.md) compares translates of a space on their overlaps and counts equal products of eigenvalues.
+
+At the same minima a [bound for independent digits with different laws at each site](notes/2026-12-24/entropy-for-site-dependent-digits-at-every-position.md) gives the limiting entropy profile for rare bits. On retained dyadic widths a [restriction on Fourier coefficients of low-entropy masks](notes/2026-12-24/one-factor-from-many-thin-sets-of-positions.md) forces a common polynomial factor when a large coefficient occurs outside the low frequencies.
+
 **Every large integer stride.** At each $n$-bit prime take a multiplier $x$ of order at least $n$ minimizing the [lattice cost at price one eighth](notes/2026-12-24/arbitrary-rows-at-every-large-integer-stride.md#all-strides-on-a-minimizing-multiplier). The cost is within absolute factors of the log number of ordinary binary sums. Fix $`0<\eta<1`$. For **every integer** $n^\eta\le q\le n$, take any $m$ classes modulo $q$ and any subset $J$ of the first $n$ positions in those classes. Set $Z=\ln n/\ln\ln n$. For independent fair bits,
 
 ~~~math
