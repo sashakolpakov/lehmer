@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**From two short digit strings to one pair of binary differences.** Let $p$ be an $n$-bit prime and $x$ of order at least $n$. Set $s=\lfloor\ln\ln n\rfloor$, $`b=\lceil(\log_2 n)/s\rceil`$, $q=2^b$ and take the first prime $r\ge10^7 b$. Suppose two different digit strings with $2s+1$ positions and digits $0,\ldots,q$ agree on evaluation both at $x$ and at $x^r$. Write $`D_m`$ for the signed sums of the first $m$ powers of $x$, starting at one. The [remaining question](notes/2026-12-23/one-pair-of-binary-differences-for-every-prime-root-of-a-digit-relation.md#two-evaluations-of-the-same-short-word) is whether an absolute $C$ suffices for
+
+~~~math
+            u,\ qu\in D_{\lceil C\ln n\rceil}\qquad\text{for some }u\ne0.
+~~~
+
+This is equivalent to uniform exponential growth when required at every such input for arbitrarily large $n$. The [proved length](notes/2026-12-23/one-pair-of-binary-differences-for-every-prime-root-of-a-digit-relation.md#the-first-length-including-all-multiplicities) is $`O(\ln n\,(\ln s/\ln\ln s)^3)`$. The same two signed words work at every eligible prime root of the digit relation. The [integer test](notes/2026-12-23/one-pair-of-binary-differences-for-every-prime-root-of-a-digit-relation.md#size-of-the-remaining-finite-search) uses a polynomial-size search at each fixed $C$ and bit length. The uniform bound remains open.
+
+**Counting relations and averaging the required lengths.** At index $j=s$ choose the first prime $r\ge10^7j^4$, set $b=\lceil r/10^7\rceil$ and $n=2^{jb}$. Let $`p_j`$ be the probability that a vector drawn uniformly in $`[-q,q]_{\mathbb Z}^{2j+1}`$ gives a nonzero relation as above at some eligible prime and multiplier. A power saving $`p_j\le n^{-\epsilon}`$ at arbitrarily large indices is equivalent to uniform exponential growth. The [average of the lengths](notes/2026-12-23/counting-the-two-evaluation-relations-and-an-abel-test-for-their-lengths.md#the-finite-coefficients) gives nonnegative coefficients $`a_j`$ such that convergence of $`\sum a_j/j`$ is also equivalent to growth. We prove $`\sum_{j=2}^J a_j/j\le 3\ln\ln J+O(1)`$. A [corrected average](notes/2026-12-23/counting-the-two-evaluation-relations-and-an-abel-test-for-their-lengths.md#a-correction-with-a-uniform-tail-estimate) recovers the logarithmic change of the truncated probability exponent between any two cutoffs $A$ and $B+1$ with error $O(1/A)$. A bound independent of $B$ for the sum itself remains open.
+
+For the even powers in the next test, a [single collision at a stride](notes/2026-12-23/the-first-integer-ratio-after-one-collision-at-a-stride.md#the-leading-constant) locates the first occurrence of the ratio $n$ up to relative error $O(\ln\ln n/\ln n)$. At the shorter proposed length there is also a [bound for middle positions](notes/2026-12-23/middle-coefficients-at-the-short-ratio-test.md#the-bound-in-a-prime-cycle) and a [necessary size for a numerator](notes/2026-12-23/middle-coefficients-at-the-short-ratio-test.md#the-necessary-size-of-a-numerator-at-the-short-width).
+
 **A ratio of two differences.** For an $n$-bit prime $p$ and $x$ of order at least $n$, let $A$ be the subset sums of the first $n$ powers starting at one. Put $`S=\ln|A|`$ and $`k=\log_2(|A+A|/|A|)`$. Let $`D_m`$ consist of all differences of subset sums on $1,x^2,\ldots,x^{2m-2}$, and let $`U_m`$ be the ratios of two members of $`D_m`$ with nonzero denominator. For $S\le10^{-7}n$ and $\sqrt n/2\le k\le2\sqrt n$, the [remaining finite question](notes/2026-12-23/from-a-ratio-of-differences-to-an-entire-digit-alphabet-at-the-square.md#a-finite-implication) is
 
 ~~~math
