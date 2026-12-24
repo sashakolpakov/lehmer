@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Weighted sums and rational approximation.** At an $n$-bit prime take $x$ of order at least $n$, write $`A=\sum_{i<n}\{0,x^i\}`$ and $`S=\ln|A|`$. Suppose
+
+~~~math
+                 S=o\left(n(\ln\ln n/\ln n)^{3/4}\right).
+~~~
+
+Then at [every such input](notes/2026-12-24/large-digit-boxes-from-a-fixed-number-of-signed-sums.md#a-range-at-every-prime-without-minimizing), for any $a\ne0$ and fixed $C>0$, only $`|A|^{o(1)}`$ nonzero members of $aA$ are fractions $u/v$ with $`|uv|\le |A|^C`$. If $I$ is any arithmetic progression with $M$ nonzero terms, the [product set and mixing estimates](notes/2026-12-24/mixing-by-a-random-integer-from-a-translated-interval.md#a-uniform-estimate-without-the-minimizing-hypothesis) give
+
+~~~math
+                \ln |IA|=\min(\ln p,\ln M+S)+o(S).
+~~~
+
+Independent uniform nonzero choices from $I$ and $A$ give a product within $\exp(-\delta S/2+o(S))$ in total variation of uniform when $M\ge p\exp(-(1-\delta)S)$, for fixed $`0<\delta<1`$.
+
+At retained near-minimizers of vanishing rate, [a single ordinary sum](notes/2026-12-24/large-digit-boxes-from-a-fixed-number-of-signed-sums.md#almost-the-full-prime-cycle) $z\in A$ can generate $p^{1-o(1)}$ distinct readings with any fixed number of consecutive powers of $z$ and growing digit ranges. A determinant over the conjugates [counts the exceptions](notes/2026-12-24/large-digit-boxes-from-a-fixed-number-of-signed-sums.md#counting-all-the-exceptional-inputs). Further bounds control [many short intervals at once](notes/2026-12-24/how-many-signed-sums-can-lie-in-one-arithmetic-progression.md#visits-with-no-prescribed-mask) and [the number of exceptional multipliers](notes/2026-12-24/how-many-multipliers-put-many-signed-sums-in-a-short-interval.md#counting-exceptional-multipliers).
+
+An [equivalent lower bound for multiplicative collisions](notes/2026-12-24/mixing-by-a-random-integer-from-a-translated-interval.md#an-equivalent-lower-bound-for-the-number-of-collisions) asks for a square-root factor beyond the identical pairs on some progression of length at most $p^{1-\epsilon}$. This remains open. A [second test](notes/2026-12-24/a-product-of-centered-residues-after-periodic-deletion.md#one-signed-sum-and-one-rational-number) asks for a single signed sum of odd powers admitting a nonzero rational representative with $`|uv|\le p^{1-\epsilon}`$, for some absolute $\epsilon>0$ at all eligible inputs at arbitrarily late bit lengths.
+
 **One multiplier and a short list of targets.** At an $n$-bit prime let $x$ have order at least $n$, and put $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$ and $`S=\ln|A|`$. Uniform exponential growth is equivalent to finding $m\gg n/\ln n$, one nonzero multiplier $a$ and ordinary sums $`z_j\in A`$ with
 
 ~~~math
