@@ -4,6 +4,10 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many residue classes can be used together?** Let $p$ be an $n$-bit prime and let $x$ have order at least $n$ modulo $p$. Group the first $n$ powers by their exponent modulo a prime $q$ between $\sqrt n$ and $2\sqrt n$. For all but a bounded number of such primes, sample $m=\lfloor q^{\eta/\ln\ln n}\rfloor$ classes uniformly without replacement, with $\eta>0$ fixed. With probability tending to one we can retain at least $(e^{-4\eta}-o(1))m$ classes so that every subset $J$ of their combined sites has at least $`2^{|J|/68}`$ distinct binary sums. The [symmetric power determinant](notes/2026-12-24/symmetric-powers-of-the-relations-between-residue-classes.md#many-rows-with-independent-choices) extends a [selection argument at smaller strides](notes/2026-12-24/simultaneous-binary-growth-on-many-residue-classes-of-one-stride.md#a-selection-in-the-original-word). The sampled fraction of all sites tends to zero. Uniform exponential growth on the full list remains open.
+
+If $S$ is the log number of distinct binary sums, the [largest set on which all choices are distinct](notes/2026-12-24/the-dissociated-rank-and-height-ratios-on-one-algebraic-line.md#the-bound-at-every-multiplier) has size $d\gg S/\ln\ln\ln n$. A [bound on sparse returns](notes/2026-12-24/a-finite-pressure-bound-at-every-stride-and-every-long-prefix.md#the-second-moment-of-the-reciprocal-roots) gives $O((n/d)\ln\ln n)$ for the mean squared modulus of the roots below. A [separate estimate for a single return](notes/2026-12-24/additive-relations-among-the-sites-of-one-signed-return.md#a-test-in-the-original-prime-cycle) forces a short additive relation among its exponents when the binary growth rate is small enough.
+
 **Counting each signable subset once.** Take the first $n$ powers of $x$ in an odd prime field. Let $d$ be the maximum number of positions with distinct binary subset sums. Form $`Q(z)=\sum_I z^{n-|I|}`$ over sets that split into two parts of equal size and equal sum, including the empty set. Its roots $`\xi_i`$ satisfy
 
 ~~~math
