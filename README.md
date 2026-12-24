@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One multiplier and a short list of targets.** At an $n$-bit prime let $x$ have order at least $n$, and put $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$ and $`S=\ln|A|`$. Uniform exponential growth is equivalent to finding $m\gg n/\ln n$, one nonzero multiplier $a$ and ordinary sums $`z_j\in A`$ with
+
+~~~math
+          \left\|\frac{a z_j}{p}-n^{-j}\right\|_{\mathbb R/\mathbb Z}
+                   \le \frac1{16 n^m}\qquad (1\le j\le m).
+~~~
+
+For signed sums from $A-A$, the [probability of hitting all targets](notes/2026-12-24/a-single-frequency-and-a-small-integer-minor.md#the-lower-bound-for-any-subset-of-the-prime-cycle) is at least $`1-32n^m/|A|`$ for a random $a$. The [binary version](notes/2026-12-24/a-single-frequency-and-a-small-integer-minor.md#using-binary-sums-themselves) works simultaneously on all translates with probability at least $`1-64n^m/\sqrt{|A|}`$. A weaker condition using a [single nonzero integer determinant](notes/2026-12-24/a-single-frequency-and-a-small-integer-minor.md#a-test-with-at-most-one-witness-per-row) is also equivalent. At retained near-minimizers of vanishing rate the largest attainable determinant size is asymptotic to $S/\ln n$. The required lower bound independent of $S$ remains open.
+
+**Counting distances with no choice of multiplier.** Take the absolute centered residues of nonzero differences of the binary sums. Count how many distinct bit lengths occur. [A linear lower bound for this count](notes/2026-12-24/a-single-frequency-and-a-small-integer-minor.md#counting-occupied-scales-at-a-fixed-multiplier) is also equivalent to uniform exponential growth. At retained near-minimizers of vanishing rate the count is $`(1+o(1))\log_2|A|`$ even after any nonzero dilation. The proof uses one difference per occupied bit length and allows all the words to overlap.
+
+**Two intersection sizes.** For $k$ fixed, prescribe separate losses $t,u$ in the log counts of common forward and inverse witnesses for a list of multipliers. At the same near-minimizers, [the log number of qualifying lists](notes/2026-12-24/the-number-of-lists-with-two-prescribed-intersection-sizes.md#two-separate-thresholds-in-the-prime-field) is
+
+~~~math
+                  \min\{t+u,(k+1)t,(k+1)u\}+o(S).
+~~~
+
+The [lower construction](notes/2026-12-24/the-number-of-lists-with-two-prescribed-intersection-sizes.md#the-two-factor-sizes) uses complementary products with two independently chosen factor sizes. A [cyclotomic construction](notes/2026-12-24/a-common-set-of-multipliers-from-cyclotomic-products.md#one-choice-working-in-both-directions-at-every-shift) gives a single family from which every list works simultaneously at every shift. There are also [simultaneous bounds for prescribed distances](notes/2026-12-24/distance-profiles-on-the-prime-cycle-without-a-logarithmic-loss.md#simultaneous-density-of-prescribed-distances) and a [count of the exceptional pairings](notes/2026-12-24/all-signs-on-a-random-pairing-of-the-original-powers.md#counting-the-exceptional-pairings). Almost every pairing retains $(1-o(1))S$ nats of min-entropy for every assignment of equal or complementary bits.
+
 **Arbitrary pairings.** Suppose $n=2^j$, $p$ has $n$ bits and $x$ has order at least $n$. Let $S$ be the log number of ordinary binary sums of $1,x,\ldots,x^{n-1}$ and $s=S/n$. At [retained near-minimizers](notes/2026-12-24/independent-binary-readings-at-many-powers-of-one-multiplier.md#a-cartesian-product-inside-the-joint-image) with $s\to0$, pair the positions arbitrarily and use an independent fair bit on each pair, equal or complementary as desired. The [negative log of the largest atom](notes/2026-12-24/aligning-two-copies-of-an-arbitrary-signed-matching.md#a-power-gain-without-a-hypothesis-on-the-distances) is at least
 
 ~~~math
