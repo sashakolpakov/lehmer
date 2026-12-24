@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Recovering a larger random sample.** Write $s$ for the log number of ordinary binary sums per site and $L=\ln(\mathrm e/s)$. Draw $j$ positions uniformly with replacement from the first $n$ powers and resample the count vector independently given its sum. If uniform growth fails, there are long prime reductions with $s\to0$ on which the expected fraction of occurrences replaced is $O(L^{-2})$ through
+
+~~~math
+                         j\asymp n s^{5/3}/L^{13/3}.
+~~~
+
+The [proof](notes/2026-12-24/sparse-recovery-by-recording-pairs-at-exceptional-distances.md#how-many-occurrences-the-sum-determines) charges the entropy of recording pairs at exceptional distances. A [uniform lower bound](notes/2026-12-24/sparse-recovery-by-recording-pairs-at-exceptional-distances.md#a-test-in-the-prime-cycle) of order $1/L$ for the replacement fraction at a suitable fixed multiple of this sample size would settle uniform growth. That lower bound remains open.
+
+**Binary increments and strides.** The [loss from an arbitrary integer increment](notes/2026-12-24/deterministic-windows-for-an-arbitrary-binary-increment.md#a-formula-in-ordinary-subset-counts) is comparable to a minimum over intervals starting at changes of bit. For the square array below, [successive additions to the same word](notes/2026-12-24/the-loss-from-repeating-one-integer-increment.md#two-changes-of-regime-on-a-square-array) have worst joint negative log peak asymptotic to $\tfrac12 k\ln m$ when $\ln m/\ln\ln k\to\infty$ and $m\le 2^{k/8}$. At one prime, [all strides with small growth](notes/2026-12-24/all-strides-of-small-ordinary-growth-at-one-prime.md) can be grouped by $`q/\gcd(q,s_0)`$ for one integer $`s_0`$. Within each such class the growth rates agree to vanishing relative error.
+
 **One ordinary integer increment.** Take a $k^2$-bit prime $p$ and a multiplier $x\ne2$ of order at least $k^2$. Write $`F_x(B)`$ for the binary digits of the integer $B$ evaluated at $x$ modulo $p$. Add one fixed integer $s$ to a uniform $k^2$-bit word $B$, keeping the overflow. Put
 
 ~~~math
