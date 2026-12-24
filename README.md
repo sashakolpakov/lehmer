@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A square root bound for arbitrary residue classes.** At an $n$-bit prime $p$ take $x$ of order at least $n$. Fix $`0<\eta<1`$. Apart from $`O_\eta(1)`$ prime strides $q\in[n^\eta,n]$, choose any $m$ classes modulo $q$ and any nonempty set $J$ of positions in them among the first $n$ powers. For independent fair bits $`B_i`$ and $m\to\infty$ with $\sqrt m\le(\eta/100)\ln n/\ln\ln n$,
+
+~~~math
+    -\ln\max_{y\bmod p}\Pr\left(\sum_{i\in J} B_i x^i=y\bmod p\right)
+              \ge\left(\frac1{2\sqrt2}-o(1)\right)
+                               \frac{\ln m}{\sqrt m}|J|.
+~~~
+
+Thus each complete period contributes at least $(1/(2\sqrt2)-o(1))\sqrt m\ln m$ to the lower bound for the log number of sums. The [proof and the bound for larger samples](notes/2026-12-24/a-square-root-bound-on-arbitrary-rows-at-a-large-stride.md) express the labels using [powers of one algebraic function](notes/2026-12-24/lifting-a-small-system-of-row-relations-to-powers-of-one-function.md). A [bound from the last coordinate](notes/2026-12-24/the-last-coordinate-of-a-relation-between-row-labels.md) and a [count of products of conjugates](notes/2026-12-24/products-of-conjugate-algebraic-functions-and-the-rank-of-a-list-of-powers.md) then force $d(d+1)/2\ge t$ when $d$ independent coordinates determine $t$ labels under the stated height and size hypotheses.
+
 **A lower bound for every choice of residue classes.** Take an $n$-bit prime $p$ and $x$ of order at least $n$. Fix $\eta>0$ and $(\ln n)^{3+\eta}\le Q\le n/2$. Apart from $O(\ln n/\ln Q)$ primes $q$ in $[Q,2Q]$, choose **any** $m$ classes modulo $q$ and any set $J$ of positions in those classes among the first $n$ powers. Then
 
 ~~~math
@@ -13,7 +23,7 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 The [proof for arbitrary classes](notes/2026-12-24/a-squared-logarithm-for-every-choice-of-residue-classes.md) uses the direct and inverse powers together. It bounds [how many powers admit expressions from the same inputs](notes/2026-12-24/how-many-powers-can-be-expressed-from-prescribed-inputs-at-one-stride.md), with no bound on the degrees in the stride variable. In a stronger range [one arithmetic progression](notes/2026-12-24/one-step-for-all-small-algebraic-relations-at-a-prime-stride.md) controls the differences for all input lists. Taking $m=q$ still gives a rate tending to zero.
 
-**What a random sample keeps at the critical size.** At a minimizing pair on the retained bands under failure of uniform exponential growth, write $s$ for the full log count divided by $n$. For $n s^{33/100}\le q\le n$, sample the nearest integer to $qs/\ln 2$ residue classes. With probability tending to one, after discarding a vanishing fraction of the sampled classes, [every subset of the remaining positions](notes/2026-12-24/the-critical-binary-count-on-random-rows-with-a-fixed-number-of-periods.md#a-statement-in-the-original-prime-cycle) has $`2^{(1-o(1))|J|}`$ sums, with $J$ denoting the subset.
+**What a random sample keeps at the critical size.** At a minimizing pair on the retained bands under failure of uniform exponential growth, write $s$ for the full log count divided by $n$. For $n s^{33/100}\le q\le n$, sample the nearest integer to $qs/\ln 2$ residue classes. With probability tending to one, after discarding a vanishing fraction of the sampled classes, [every subset of the remaining positions](notes/2026-12-24/the-critical-binary-count-on-random-rows-with-a-fixed-number-of-periods.md#a-statement-in-the-original-prime-cycle) has $`2^{(1-o(1))|J|}`$ sums, with $J$ denoting the subset. The same deletion works on every interval of a specified length $T\sim(\ln p)/s$. Using all surviving sites in any such interval gives largest atom $p^{-1+o(1)}$, even if we replace any of the $x^i$ by $x^i-x^{i+q}$.
 
 The [packing bound for sets of low entropy](notes/2026-12-24/packing-near-minimal-masks-by-the-cost-of-gaps.md#an-entropy-version-directly-at-every-prime) gives a smaller sufficient family size for uniform exponential growth. It remains open to construct such a family.
 
