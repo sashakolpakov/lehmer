@@ -4,20 +4,37 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
-**A signed-sum test at every prime.** Let $A$ be the subset sums of $1,x,\ldots,x^{n-1}$ modulo a prime $p>2^{n-1}$ with $x$ of order at least $n$. With $K$ defined by the containment below, for every fixed $\epsilon>0$ we have
+**The original powers at one center.** For any prime $p$ and nonzero multiplier $x$ modulo $p$, let $A$ consist of the binary sums on the first $n$ powers. Define $R$ by the containment below with the step fixed at $w=1$. At [every prime](notes/2026-12-24/the-original-powers-at-one-center-and-a-fourier-test-for-the-middle-positions.md#arbitrary-orders-and-simultaneous-readings) we have
 
 ~~~math
-        |A|\ge \exp\left(\frac{c_\epsilon n}{(1+K)^{2+\epsilon}}\right)
-              \qquad (c_\epsilon>0).
+                       \ln|A|\gg\frac n{1+R}.
 ~~~
 
-The [proof using all cuts of a word](notes/2026-12-24/simultaneous-signed-sums-at-every-prime-from-all-cuts-of-a-word.md#an-unweighted-lower-bound) recovers a collision from its partial sums. When the growth rate is small it gives many directions that work together at the same starting points. No minimization over primes or multipliers is needed. A separate [Fourier matching inequality](notes/2026-12-24/common-large-fourier-entries-of-the-signed-progression-matrices.md#a-sufficient-obstruction-at-arbitrary-retained-rates) gives a sufficient condition for bounding $K$ at retained minima. Proving that condition remains open.
+If $`s=(\ln|A|)/n`$ is small, one center works even when the total number of prescribed bits and signed additions is up to $c/s$. The middle positions allow more. If a single integer $r\ge1$ satisfies $r x^{\lfloor n/2\rfloor}\notin A-A$, the [middle-position bound](notes/2026-12-24/the-original-powers-at-one-center-and-a-fourier-test-for-the-middle-positions.md#a-test-with-one-specified-integer-at-the-middle) is $`\ln|A|\gg n\ln(2r)/r`$. A [Fourier estimate](notes/2026-12-24/the-original-powers-at-one-center-and-a-fourier-test-for-the-middle-positions.md#consecutive-runs-and-arithmetic-progressions) also treats entire arithmetic progressions of exponents. To prove uniform exponential growth it suffices to bound $R$ by an absolute constant at one minimizer per sufficiently late retained length of sufficiently small rate. This remains open.
+
+**Prescribing a binary remainder.** Take any odd prime and nonzero multiplier. Label each length-$`n`$ word by its polynomial remainder modulo an irreducible binary polynomial of degree $r\le c n$ whose variable has order at least $n$, with $c$ sufficiently small. If each prime residue misses even one label, the [simultaneous reading bound (19)](notes/2026-12-24/the-original-powers-at-one-center-and-a-fourier-test-for-the-middle-positions.md#one-binary-remainder-as-an-obstruction) gives
+
+~~~math
+                     \ln|A|\gg n\left(\frac r n\ln\frac{2n}r\right)^{3/4}.
+~~~
+
+At fixed positive relative degree this gives exponential growth under the missing-label hypothesis. Whether a suitable modulus must exist at the relevant minima is open.
+
+**How much a scaled copy adds.** Put $`D=\bigcap_{i=0}^n x^{-i}(A-A)`$, $`B=2\ln|A_{n/2}|-\ln|A|`$ with $`A_{n/2}`$ using the first half, and $`Z_a=\ln|A+aA|-\ln|A|`$. At retained near-minima of vanishing rate, the [affine overlap formula](notes/2026-12-24/the-affine-overlap-of-steps-from-the-growth-of-two-binary-words.md#the-slope-measured-in-the-original-prime-group) gives, uniformly in every nonzero scalar $a$,
+
+~~~math
+                  \ln|D+aD|=B+\min(B,Z_a)+o(B).
+~~~
+
+At the leading rate the [common Fourier matching](notes/2026-12-24/locating-the-common-fourier-matching-near-the-diagonal.md#the-location-and-the-number-of-matrices) for long progressions can be chosen within $n^{-1+o(1)}$ of $XY=1$ on every translated grid.
 
 **A lower bound from a containment in the prime cycle.** Write $A$ for the subset sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime with $x$ of order at least $n$. Let $K$ be the largest $k$ such that some $c$ and $w\ne0$ satisfy
 
 ~~~math
    c+w\left\{\sum_{i=0}^{n} e_i x^i:e_i\in\mathbb Z,\ \sum_i |e_i|\le k\right\}\subseteq A .
 ~~~
+
+Set $K=\infty$ if $A$ is the full group. The [proof using all cuts of a word](notes/2026-12-24/simultaneous-signed-sums-at-every-prime-from-all-cuts-of-a-word.md#an-unweighted-lower-bound) gives many directions that work together at the same starting points when the growth rate is small. A separate [Fourier matching inequality](notes/2026-12-24/common-large-fourier-entries-of-the-signed-progression-matrices.md#a-sufficient-obstruction-at-arbitrary-retained-rates) gives a sufficient condition for bounding $K$ at retained minima.
 
 At [retained near-minima](notes/2026-12-23/an-upper-bound-on-doubling-at-the-retained-lengths.md#the-bounds) with $`\ln|A|/n\to0`$, [the progression bound (11)](notes/2026-12-24/long-progressions-in-many-directions-in-the-original-binary-sums.md#a-lower-bound-for-the-binary-count-from-one-containment) gives $K\to\infty$ and
 
