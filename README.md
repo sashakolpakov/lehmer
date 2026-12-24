@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Splitting the powers at every prime.** At an odd prime $p$ set $`n=\lceil\log_2 p\rceil`$ and take $x$ of order at least $n$. Write $`A_j`$ for the binary sums on its first $j$ powers, $`S=\ln|A_n|`$, $s=S/n$ and $`Q=2S-\ln|A_{2n}|`$. For small $s$ and $2\le r\le c/s$, [one partition of the original positions](notes/2026-12-24/splitting-the-original-binary-count-at-every-slow-multiplier.md) into $r$ parts of size at most $\lceil n/r\rceil$ gives at least
+
+~~~math
+               \exp\left(S-CQ\frac{\ln r}{\ln(1/s)}\right)
+~~~
+
+distinct sums on **each** part. The [overlap at every slow multiplier](notes/2026-12-24/a-common-center-for-integer-combinations-in-the-overlap-at-every-prime.md) also contains integer combinations of many directions and their shifts, with a common center for both binary readings.
+
+A [test using the single lag](notes/2026-12-24/reading-finite-quotients-from-translates-of-binary-sums-in-a-prime-cycle.md#one-prescribed-lag) $\lfloor n/2\rfloor$ leads to an equivalent [question about polynomial gcds of binary tables](notes/2026-12-24/one-binary-table-for-all-blocks-of-a-prime-cycle.md). One table can be used on every block without overlapping output positions. The required uniform exclusion remains open.
+
+For [long lists at a fixed unit](notes/2026-12-24/partitioning-the-powers-up-to-the-reciprocal-log-measure.md), the sharp splitting formula extends to $r\le c/H$ and all digit choices simultaneously. A [second estimate for sparse sums](notes/2026-12-24/a-small-difference-set-for-a-new-reading-of-the-powers.md) uses a different linear reading to reduce the number of exceptional gaps.
+
 **How much does splitting the powers cost?** At an odd prime $p$, take $`n=\lceil\log_2 p\rceil`$ and a multiplier of order at least $n$. Let $`K_r`$ be the largest integer such that $r$ disjoint sets of positions among the first $n$ powers each give at least $`K_r`$ distinct binary subset sums. Uniform exponential growth is [equivalent to finding one fixed integer](notes/2026-12-24/the-sharp-cost-of-partitioning-the-powers-of-a-unit.md#two-finite-tests-in-a-prime-cycle) $r\ge2$ such that on a density-one set of primes every such multiplier satisfies
 
 ~~~math
