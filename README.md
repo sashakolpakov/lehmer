@@ -4,6 +4,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Largest probability at a short width.** For a unit of degree $d$ with $H=\ln M\sim(9/4)(\ln\ln d/\ln d)^3$, put $Z=(9/(4H))^{1/3}$. At any fixed $c>6$, use $\lceil c dZ\rceil$ positions and independent uniform digits from $0$ through $\lfloor\sqrt Z\rfloor-1$. The [log number of sums and minus the log largest probability](notes/2026-12-24/the-largest-atom-at-a-short-width-for-growing-digit-alphabets.md#how-many-positions-suffice) are both asymptotic to $d\ln d/2$. The proof also gives a length bound for every growing alphabet up to this size and [transfers to the cyclic group](notes/2026-12-24/the-largest-atom-at-a-short-width-for-growing-digit-alphabets.md#at-a-prime-multiplier) whenever the norm bound permits. The alphabet still grows with $d$.
+
 **Two choices at each length.** Take $n=2^j$ and $`b=\lceil\log_2 j\rceil`$. Minimize over $n$-bit primes $p$ and elements $x$ of order at least $n$ modulo $p$. The three minima may use different inputs.
 
 * $`C_j`$ is the least number of distinct subset sums of $1,x,\ldots,x^{n-1}$.
