@@ -4,6 +4,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Integer patterns in each reciprocal interval.** At the retained dyadic near-minima of vanishing rate put $`N=|A|-1`$ and $`g=\ln p/\ln |A|`$. A [three-factor Fourier estimate](notes/2026-12-24/three-factors-inside-the-ordinary-binary-sums.md#a-fourier-bound-at-every-retained-input) gives [pairwise disjoint affine copies](notes/2026-12-24/equal-integer-sums-in-every-reciprocal-interval.md#the-counts) of every fixed finite lattice pattern in the integer set $D$ below, for **every** nonzero $t$. There are $N^{1-o(1)}$ copies, even after deleting $N^{1-\epsilon}$ entries for fixed $\epsilon>0$. The number of distinct-entry solutions to $a+b=c+d$ is $N^{1+o(1)}$. The threshold below is attained for a growing $h\sim g$. Whether it can be forced at some fixed $h$ remains open, even allowing a [free translation before inversion](notes/2026-12-24/ordinary-integer-relations-at-every-translated-center.md#an-integer-test-allowing-families-of-centers).
+
 **An integer test with distinct entries.** At each dyadic bit length $n=2^j$ choose an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$ minimizing $`|A|`$ for $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$. Write $`B=A\setminus\{0\}`$. Choose $t\ne0$ maximizing the size of
 
 ~~~math
