@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Arbitrary pairings.** Suppose $n=2^j$, $p$ has $n$ bits and $x$ has order at least $n$. Let $S$ be the log number of ordinary binary sums of $1,x,\ldots,x^{n-1}$ and $s=S/n$. At [retained near-minimizers](notes/2026-12-24/independent-binary-readings-at-many-powers-of-one-multiplier.md#a-cartesian-product-inside-the-joint-image) with $s\to0$, pair the positions arbitrarily and use an independent fair bit on each pair, equal or complementary as desired. The [negative log of the largest atom](notes/2026-12-24/aligning-two-copies-of-an-arbitrary-signed-matching.md#a-power-gain-without-a-hypothesis-on-the-distances) is at least
+
+~~~math
+                   c S\,\frac{s^{8/17}}{\ln(1/s)^{4/17}} .
+~~~
+
+The proof counts [exceptional distances](notes/2026-12-24/the-exceptional-distances-of-a-signed-matching.md#counting-and-using-the-exceptional-distances), uses a collision between five distances to build a progression and [aligns two copies](notes/2026-12-24/aligning-two-copies-of-an-arbitrary-signed-matching.md#subtracting-the-aligned-columns) of the same matching. A fixed fraction of $S$ survives for [distances spread over multiples of one step](notes/2026-12-24/signed-pairs-with-distances-in-a-progression.md#growth-on-a-list-of-multiples) or when [one conjugate carries a fixed share of the log measure](notes/2026-12-24/the-largest-conjugate-and-binary-forms-used-at-most-twice.md#a-bound-for-arbitrary-signed-pairs). The latter gives a Shannon entropy bound even on [affine spaces above one third dimension](notes/2026-12-24/the-largest-conjugate-and-binary-forms-used-at-most-twice.md#from-pairs-to-affine-spaces-above-one-third).
+
+**Counting multipliers in the prime field.** For two sets of differences surviving prescribed shifts, let $T$ be the allowed total loss in log size when intersecting with $k$ dilates in one set and the inverse dilates in the other. The [log number of qualifying lists](notes/2026-12-24/counting-lists-by-the-loss-in-two-intersections.md#a-bound-at-every-intersection-size) is at most $T+O(k s^{1/3}\max(T,B))$, where $B$ is twice the first half's log count minus $S$. The proof combines [high moments of sums](notes/2026-12-24/valuation-profiles-from-high-moments-of-sums.md#a-profile-bound-for-an-arbitrary-finite-set) with a count of two ideals shared by the entire list. A complementary frequency lower bound in (2) of the list estimate would give uniform exponential growth. It remains open.
+
 **Pairwise independent bits.** At every odd prime, for every nonzero $x$ and length $n$, let $S$ be the log number of distinct binary sums of $1,x,\ldots,x^{n-1}$. Choose a word uniformly from an affine binary space of dimension $m$ with fair, pairwise independent bits. Its [ordinary sum has Shannon entropy](notes/2026-12-24/pairwise-independent-bits-in-ordinary-subset-sums.md#an-entropy-bound-at-every-odd-prime) at least
 
 ~~~math
