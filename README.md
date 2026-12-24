@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Connected components of exceptional multipliers.** Fix an $n$-bit prime. Take $x$ of order at least $n$ for which
+
+~~~math
+          \ln\left|\sum_{i=1}^n\{0,\ldots,\lceil e^{\sqrt n}\rceil\}
+                     (x^i-x^{-i})\right|\le\tau n .
+~~~
+
+Join two such residues when their ratio has order at most $\sqrt n$. At every sufficiently large prime all [components have size at most a constant times the square root of the bit length](notes/2026-12-24/the-component-graph-of-exceptional-multipliers.md#a-graph-at-one-prime) for $0\le\tau\le0.17$. At all sufficiently small thresholds **the components are cliques**. Restricting the edge orders to those without small prime factors gives [full multiplicative cosets](notes/2026-12-24/the-component-graph-of-exceptional-multipliers.md#exact-cosets-after-removing-small-prime-factors). Proving an $o(\sqrt n)$ bound at any fixed positive threshold would settle the conjecture.
+
+For the single-coset maximum below, a [uniform finite error bound](notes/2026-12-24/a-uniform-error-for-the-number-of-exceptions-in-one-coset.md#the-finite-bound) gives a recurrence test involving just [one integer per index](notes/2026-12-24/a-uniform-error-for-the-number-of-exceptions-in-one-coset.md#one-integer-at-each-index). Where the limit is positive the [logarithmic correction](notes/2026-12-24/the-logarithmic-correction-to-the-largest-exception-count.md#conjugates-on-the-unit-circle) detects conjugates on the unit circle. [Prime orders alone](notes/2026-12-24/what-prime-order-cosets-detect-in-the-inverse-moments.md#an-exact-comparison-of-moment-growth) capture the exponential rate of the inverse moments. At [sharp dyadic drops](notes/2026-12-24/equal-degrees-at-sharp-drops-in-the-coset-count.md#sharp-dyadic-drops) we obtain equal degrees and a [classification of the fields of minimum-degree twists](notes/2026-12-24/all-fields-of-minimal-degree-among-the-root-of-unity-twists.md#the-list-of-fields).
+
+There is a separate [summability test for two binary words](notes/2026-12-24/the-delay-from-restricting-a-coset-collision-to-binary-words.md#a-series-of-finite-comparisons). The partial sums of the extra logarithmic delay grow at most logarithmically in the number of tested lengths. Boundedness of those sums remains open.
+
 **Counting exceptions in one coset.** At an $n$-bit prime call $x$ of order at least $n$ exceptional if no integer coefficients $`|h_i|\le\lceil e^{\sqrt n}\rceil`$ give
 
 ~~~math
