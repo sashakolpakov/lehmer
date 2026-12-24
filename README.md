@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Binary prefixes and the total degree.** For a nonconstant monic integer polynomial with unit constant term and degree at most $W/2$, let $X$ be the log volume of its fitting shifts in $W$ coefficient positions. With $s=X/W$ sufficiently small, the [number of nontorsion roots counted with multiplicity](notes/2026-12-24/the-total-nontorsion-degree-without-counting-heights.md#a-bound-for-the-entire-nontorsion-part) is $O(Xs^{1/3}/\ln(1/s))$. There is no restriction on the number of heights. This gives a [bound at every prime for the entire nontorsion part of the common lift](notes/2026-12-24/a-three-sevenths-bound-for-binary-prefixes.md#two-consequences-for-subset-sums).
+
+For a nontorsion unit $\alpha$ of degree $d$ with $\ln M(\alpha)\ll(\ln\ln d/\ln d)^3$, put $\ell=\ln\ln d$ and $v=\lceil d\ln d\rceil$. The [binary prefix estimate](notes/2026-12-24/a-three-sevenths-bound-for-binary-prefixes.md#applying-the-prime-tests-at-the-least-height) improves the previous exponent $1/2$ to $3/7$,
+
+~~~math
+       \ln|A_v(\alpha)|\gg v\left(\frac{\ln\ell}{\ell}\right)^{3/7}.
+~~~
+
+Here $`A_v(\alpha)`$ consists of the subset sums of the first $v$ powers, starting at $1$. The factor still tends to zero. Uniform exponential growth at the full prime bit length remains open.
+
 **Largest probability at a short width.** For a unit of degree $d$ with $H=\ln M\sim(9/4)(\ln\ln d/\ln d)^3$, put $Z=(9/(4H))^{1/3}$. At any fixed $c>6$, use $\lceil c dZ\rceil$ positions and independent uniform digits from $0$ through $\lfloor\sqrt Z\rfloor-1$. The [log number of sums and minus the log largest probability](notes/2026-12-24/the-largest-atom-at-a-short-width-for-growing-digit-alphabets.md#how-many-positions-suffice) are both asymptotic to $d\ln d/2$. The proof also gives a length bound for every growing alphabet up to this size and [transfers to the cyclic group](notes/2026-12-24/the-largest-atom-at-a-short-width-for-growing-digit-alphabets.md#at-a-prime-multiplier) whenever the norm bound permits. The alphabet still grows with $d$.
 
 **Two choices at each length.** Take $n=2^j$ and $`b=\lceil\log_2 j\rceil`$. Minimize over $n$-bit primes $p$ and elements $x$ of order at least $n$ modulo $p$. The three minima may use different inputs.
