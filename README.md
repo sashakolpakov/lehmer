@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The one lift left to test.** At an $n$-bit prime $p$ consider $x$ of order greater than $p^{1/3}$ for which some nonzero frequency $t$ satisfies
+
+~~~math
+              \max_{0\le i<\lceil128\ln p\rceil}
+                    \left\|\frac{t x^i}{p}\right\|\le e^{-\sqrt n},
+~~~
+
+where the norm is distance to the nearest integer. At this length [exactly one lift](notes/2026-12-23/one-small-frequency-and-every-next-digit.md#the-ordinary-binary-counts-at-all-competing-lifts) modulo $p^2$ preserves the binary partition. At all $p-1$ competing lifts the log count grows by a factor $2+o(1)$. A binary collision of length at most $n^{2/3}$ identifies the exceptional lift $y$. To prove uniform growth it suffices to [separate one pair at this specified lift](notes/2026-12-23/one-small-frequency-and-every-next-digit.md#the-remaining-test-on-one-specified-lift) by length $Kn$ with $K$ absolute. This remains open.
+
+At each bit length we can [select a single prime, multiplier and lift](notes/2026-12-23/one-small-frequency-and-every-next-digit.md#a-single-prime-multiplier-and-lift-per-bit-length) using only short binary words. For each integer $K\ge2000$, separation there by length $Kn$ for infinitely many $n$ is equivalent to a log measure gap of at least $(\ln2)/K$. We count an empty or rejected short list as automatic success.
+
+The [frequency comparison](notes/2026-12-23/one-small-frequency-and-every-next-digit.md#an-exponent-with-a-uniform-finite-error) tracks the exponent to error $O(\ln n/n)$ even when representatives must be chosen at every higher prime power. A [Fourier bound for a section](notes/2026-12-23/forcing-a-split-by-the-fourier-mass-of-a-section.md) gives a sufficient condition for separation from integer relations. For a fixed algebraic source of sufficiently small log measure $H$ with $\nu$ neutral conjugates, [simultaneous separation at every lift](notes/2026-12-23/prescribing-values-and-derivatives-at-the-first-lift.md) first occurs at $`(\ln p-\nu\ln\ln p)/H+O_\alpha(1)`$.
+
+**Abel cancellation.** Comparing the ordinary counts at $x$ with joint counts at $x$ and $-x$ gives [two Abel integrals](notes/2026-12-23/abel-cancellation-for-the-two-signs-of-a-multiplier.md#two-profiles-from-finite-counts). With the exponential choice of penalty the corrected difference extends holomorphically to $\Re s>-1$. The uncorrected difference divided by $s$ contains a second moment whose boundedness is equivalent to uniform growth.
+
 **One new residue.** Let $p$ be an $n$-bit prime and $x$ of order greater than $p^{1/3}$ modulo $p$. Let $`A_m(y;M)`$ be the binary subset sums of the first $m$ powers of $y$ modulo $M$. Uniform growth is equivalent to finding a fixed positive integer $C$ such that for every sufficiently large prime and every lift $y$ of $x$,
 
 ~~~math
