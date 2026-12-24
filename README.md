@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much do prescribed counts cost?** Let $f$ be the first length at which ordinary binary sums of powers of $x$ cover $`\mathbb F_p`$. Let $`f_k`$ be the first length at which they still cover it when exactly half the positions in each class modulo $k$ must be used, rounding down separately. At retained near-minimizers of vanishing rate, for every sufficiently small fixed $\theta>0$ and $k=\lfloor\theta f\rfloor$, the [delay in full coverage](notes/2026-12-24/full-coverage-with-prescribed-counts-in-every-position-class.md#the-cost-of-fixing-the-counts) is
+
+~~~math
+                   f_k-f=k+O_\theta\left(\frac{X}{H\ln(1/H)}\right).
+~~~
+
+Here $H$ is the log measure of the lift, $S$ is the log number of ordinary sums at width $n$, and $X=S-nH\ll S/\ln n$. At width $n$, prescribing the counts for $k=\lfloor n/r\rfloor$ leaves $(1-1/r+o(1))S$ in log size for every sufficiently large fixed $r$. The proof [cancels the determinant contributed by the counts](notes/2026-12-24/full-coverage-with-prescribed-counts-in-every-position-class.md#keeping-the-dimension-small-after-fixing-the-counts) before applying the covering estimate.
+
+There are also three results about the original binary positions. [Splitting into even and odd rows](notes/2026-12-24/the-cumulative-index-gain-in-the-even-and-odd-rows.md) recovers the sum of the log indices over the entire splitting process with error $o(X)$. At exact minima, [repeating one short word](notes/2026-12-24/repeating-a-single-binary-word-on-disjoint-progressions.md) gives $\exp((1-o(1))S)$ distinguishable sums even when its own reading at $x$ is fixed. A [random choice of the shared positions](notes/2026-12-24/near-injective-binary-words-after-dropping-any-rows.md) gives a formula for the loss after removing arbitrary rows and columns. These bounds still leave open whether $S\gg n$.
+
 **Choose the values before choosing the powers.** For an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$, write $`Y_t(e)=\sum_{i=0}^{n-1}e_i x^{ti}`$ for a binary word $e$ and $`s=n^{-1}\ln|\{Y_1(e)\}|`$. At retained exact minima with $s\to0$, put $K=\lfloor c\sqrt{\ln(1/s)/s}\rfloor$. There are fixed sets $`D_t`$ retaining $(1-o(1))$ of each log support through $K$. Fix any $`y\in D_1`$. For [every selection of powers](notes/2026-12-24/common-choices-before-selecting-the-powers.md#a-finite-consequence-in-one-prime-group) $`I\subseteq\{2,\ldots,K\}`$ of size at most $c'K/\ln K$,
 
 ~~~math
