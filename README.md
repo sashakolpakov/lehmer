@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Gaussian moments through a growing range.** Take $x$ of order at least $n$ in an $n$-bit prime field. Among the first $n$ powers, take any set of $m$ positions $J$ containing no opposite pair. With $h$ uniform modulo $p$, there is an absolute $\delta>0$ such that uniformly as $m\to\infty$,
+
+~~~math
+     \mathbb E_h\left|\sum_{i\in J} e^{2\pi\mathrm i h x^i/p}\right|^{2r}
+         =(1+o(1))r!\,m^r\qquad(1\le r\le m^\delta).
+~~~
+
+The [proof](notes/2026-12-24/balanced-assignments-for-short-equations-and-half-matchings.md#how-far-the-gaussian-moment-count-goes-at-one-prime) bounds the number of nondegenerate solutions of a $k$-term equation in powers, up to translation, by $k^{O(k)}$ even with arbitrary nonzero coefficients. This also bounds [completions of a half matching](notes/2026-12-24/balanced-assignments-for-short-equations-and-half-matchings.md#completing-a-prescribed-set-to-a-half-matching). A [linear moment bound](notes/2026-12-24/balanced-assignments-for-short-equations-and-half-matchings.md#a-linear-moment-criterion) on one such $J$ of size at least $n/2$ would settle uniform growth. It remains open.
+
+**Two other tests.** An obstruction to the improved sparse recovery estimate at mean $H^{5/3-10^{-6}}$ forces [many light roots in each occupied grid cell](notes/2026-12-24/an-arithmetic-progression-for-obstructions-to-sparse-recovery.md#narrower-cells-and-many-roots-in-each), where $H$ is log Mahler measure. The proof uses [recovery from a partial grid](notes/2026-12-24/sparse-recovery-on-a-partial-angular-grid.md#reading-the-counts). In the repeated additions below, [setting the same bit to zero in every block](notes/2026-12-24/doubling-the-number-of-increments-on-the-same-word.md#an-extension-by-half-and-one-prescribed-bit) gives another equivalent criterion for uniform growth.
+
 **Recovering a larger random sample.** Write $s$ for the log number of ordinary binary sums per site and $L=\ln(\mathrm e/s)$. Draw $j$ positions uniformly with replacement from the first $n$ powers and resample the count vector independently given its sum. If uniform growth fails, there are long prime reductions with $s\to0$ on which the expected fraction of occurrences replaced is $O(L^{-2})$ through
 
 ~~~math
