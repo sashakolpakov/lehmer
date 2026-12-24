@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting all missing binary remainders together.** For an odd prime $p$ and a nonzero multiplier $x$, let $A$ be the binary sums on the first $n$ powers. Call a binary irreducible $f$ exceptional if for every $y\in A$ some polynomial remainder modulo $f$ is missing from the words giving $y$. Add the degrees of all exceptional $f$ with $\deg f\le cn$ and $T$ of order at least $n$ modulo $f$, for a sufficiently small absolute $c>0$. Divide by $n$ and truncate at one to get $a$. The [aggregate bound](notes/2026-12-24/one-polynomial-for-all-missing-binary-remainders.md#a-sum-over-every-exceptional-modulus) is
+
+~~~math
+                \ln|A|\gg n\big(a\ln(2/a)\big)^{3/4}
+                         \qquad(a>0).
+~~~
+
+One polynomial controls the tests, and the polynomials can be chosen to [divide each other as the length doubles](notes/2026-12-24/one-polynomial-for-all-missing-binary-remainders.md#divisibility-across-successive-lengths) at small rates. At retained near-minima the high-order exceptions are [exactly the factors of the lifted polynomial modulo two](notes/2026-12-24/one-polynomial-for-all-missing-binary-remainders.md#exact-determination-at-retained-minima). A uniform positive lower bound for $a$ on the required inputs would suffice and remains open.
+
+**Two tests on the original positions.** The [separated block estimates](notes/2026-12-24/ordinary-binary-words-on-many-separated-blocks.md#the-transition-at-the-leading-rate) give injectivity across sufficiently large gaps at the indicated leading rate. In that regime a vanishing fraction of the positions retains asymptotically all log support and min-entropy. At arbitrary rates, failure of uniform exponential growth forces [large sums along diagonals](notes/2026-12-24/the-diagonal-sums-of-the-signed-progression-matrices.md#a-test-in-the-original-prime-group) of signed endpoint words at a shorter length. The needed upper estimate on those sums is open.
+
 **The original powers at one center.** For any prime $p$ and nonzero multiplier $x$ modulo $p$, let $A$ consist of the binary sums on the first $n$ powers. Define $R$ by the containment below with the step fixed at $w=1$. At [every prime](notes/2026-12-24/the-original-powers-at-one-center-and-a-fourier-test-for-the-middle-positions.md#arbitrary-orders-and-simultaneous-readings) we have
 
 ~~~math
