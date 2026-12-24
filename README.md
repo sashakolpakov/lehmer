@@ -4,6 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Where unequal pairs become frequent.** Let $x$ have order at least $n$ modulo an $n$-bit prime, and write $S$ for the natural log of the number of binary sums of its first $n$ powers. Select any $m$ of these powers, put $h=S/m$, and set
+
+~~~math
+        \rho(h)=\frac{1-\sqrt{1-(e^h-1)^2}}2,\qquad
+        r=\lfloor m\rho(h)(1+h)\rfloor .
+~~~
+
+For each $r$-subset let $B$ count the $r$-subsets with its sum, including itself. If uniform exponential growth fails, [one sequence of inputs](notes/2026-12-24/a-finite-transition-for-colliding-subsets-on-every-dense-mask.md#the-prime-cycle-on-every-dense-mask) has $S/n\to0$ and forces, on every selection of fixed positive density,
+
+~~~math
+      \ln\mathbb E B\ge(1/2-o(1))r h^2,\qquad
+      \ln\Pr(|A\setminus A'|\le hr/2)\le-(1/8-o(1))r h^2 .
+~~~
+
+Here $rh^2\to\infty$. The expectation uses a uniform subset. The probability uses a uniform ordered pair of subsets with equal sums. It would suffice to find, on each sufficiently large input with $S/n$ small, a selection of positive density with $\ln\mathbb E B\le rh^2/4$. This remains open.
+
+For powers of units with small log measure $H$, [a higher moment calculation](notes/2026-12-24/several-subsets-with-the-same-sum-and-the-critical-rank.md) gives the fraction of sites outside the common intersection of $d$ subsets with equal sums at $r\sim K nH^d$. If boundedly many expanding conjugates capture each fixed fraction below one of the measure, this fraction converges to
+
+~~~math
+             \left(1-\frac{1}{K}\left(\frac{d-1}{d}\right)^d\right)_+ .
+~~~
+
+This uses sufficiently long lists and excludes subsets containing a positive zero sum of length at most $d$, an automatic condition for $2\le d\le5$ at small measure. Two related results describe [how much of one subset is predictable from a second](notes/2026-12-24/from-returning-lists-to-the-size-of-a-subset-fiber.md) and [how many members of a class survive a random restriction](notes/2026-12-24/common-positions-and-random-masks-in-one-equal-sum-class.md).
+
 **Ranking the equal-sum classes.** Let $x$ have order at least $n$ modulo an $n$-bit prime. Write $S$ for the natural log of the number of distinct binary sums of its first $n$ powers. Take $r=\lfloor S^2/n\rfloor$. Among the $N=\binom nr$ subsets of size $r$, group together those with equal sum and order the class sizes $`b_1\ge b_2\ge\cdots`$.
 
 If uniform exponential growth fails, [one sequence of inputs](notes/2026-12-24/the-ranked-sizes-of-equal-sum-classes.md#a-single-rank-in-a-prime-cycle) with $S/n\to0$ must satisfy
