@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting each signable subset once.** Take the first $n$ powers of $x$ in an odd prime field. Let $d$ be the maximum number of positions with distinct binary subset sums. Form $`Q(z)=\sum_I z^{n-|I|}`$ over sets that split into two parts of equal size and equal sum, including the empty set. Its roots $`\xi_i`$ satisfy
+
+~~~math
+             \frac1n\sum_i|\Im\xi_i|=\frac2\pi\ln(n/d)+O(1).
+~~~
+
+The [proof and annular counts](notes/2026-12-24/the-rank-from-the-roots-of-the-signable-set-polynomial.md#counting-each-support-once) also locate the change in signing probability at sampling densities of order $d/n$. For arbitrary lists in odd-order groups, [one fixed sampling density](notes/2026-12-24/dyadic-signing-losses-and-the-parity-of-two-relations.md#a-converse-at-one-fixed-sparse-scale) suffices to test exponential growth by allowing all signs.
+
+For an $n$-bit prime and $x$ of order at least $n$, a [dyadic product](notes/2026-12-24/a-dyadic-product-of-shortest-parity-weights.md#all-ordinary-alphabets-from-one-distribution) recovers the logarithm of the binary count to relative error tending to zero whenever the log count is $o(n)$. It uses only the distribution of the least squared length of a relation with prescribed coefficient parities. An [integral with a radius cutoff](notes/2026-12-24/the-integral-of-the-missing-parity-bits-at-one-multiplier.md#recovering-the-ordinary-count) gives a constant-factor comparison at every input. [Period and sparse mask bounds](notes/2026-12-24/sparse-masks-on-the-exceptional-coefficient-parities.md#conditioning-at-a-slow-multiplier) show how many parity constraints survive after imposing other conditions. A uniform positive growth rate remains open.
+
 **Prescribing the odd coefficients of a relation.** For an $n$-bit prime and a multiplier of order at least $n^2$, choose a random subset of $0,\ldots,An-1$. Can we find integers $`a_i`$, odd exactly on the chosen subset, with
 
 ~~~math
