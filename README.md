@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One matching forces exponential growth.** At an $n$-bit prime, let $x$ have order at least $n$. Make two copies of the binary words on the first $n$ positions. Join $b$ to $b'$ when
+
+~~~math
+                (1+2x)\sum_{i=0}^{n-1}(b_i-b'_i)x^i=1
+                            \quad\text{in }\mathbb F_p .
+~~~
+
+A [matching](notes/2026-12-24/one-translation-of-a-binary-word.md#a-matching-at-a-single-target) covering a fixed positive fraction of the words forces at least $e^{cn}$ distinct binary sums. The differences may be dense. There is also a [bound counting all pairs at many targets](notes/2026-12-24/many-dense-targets-at-one-binary-denominator.md#a-bound-for-every-interval-of-translations). Neither argument forces a large matching from small growth alone.
+
+A [four-block reciprocal relation](notes/2026-12-24/simultaneous-slopes-and-an-integral-test-for-four-reciprocal-blocks.md#a-family-with-arbitrary-middle-spacing) suffices with arbitrary middle spacing. For algebraic units the [relative height estimate](notes/2026-12-24/relative-height-over-radicals-and-independent-arrays-in-the-prime-cycle.md#the-cubic-estimate-over-a-larger-field) gains the intersection degree with the field of roots of unity and all rational radicals of any one fixed order. Its [prime-field application](notes/2026-12-24/relative-height-over-radicals-and-independent-arrays-in-the-prime-cycle.md#independent-arrays-at-every-slow-multiplier) uses additional multipliers.
+
 **Exponential growth from one sparse relation.** At an $n$-bit prime let $x$ have order at least $n$. For example, fix $A,C,K>0$. Take $u\ge1$, $w>3u$ and any nonzero integer polynomial $U$ with coefficient one-norm at most $K$, $\deg U\le Cw$ and $w+2u+\deg U\le An$. A single equality
 
 ~~~math
