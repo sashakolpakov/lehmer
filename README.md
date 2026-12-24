@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The probability of one sum having many representations.** Use the [retained strides](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) that would occur under failure of uniform growth. On a uniform $b$-set $I$ of the $n$ positions, let $M(I)$ be the largest number of subsets giving one sum. Let $D$ be the log in bits of the full binary count divided by $n$ at the chosen stride, and put $\Lambda=\ln(nD/b)$. For $v=j/b$ bounded away from one and $\ln(1/v)=o(\Lambda)$,
+
+~~~math
+   -\ln\Pr\{M(I)\ge2^j\}
+       = j(\Lambda+\ln\Lambda)
+           + b\big(v+(1-v)\ln(1-v)\big)+o(j).
+~~~
+
+The [largest-fiber proof](notes/2026-12-24/the-largest-binary-fiber-at-a-prescribed-loss-of-bits.md) counts positions where several words disagree. The [same rate](notes/2026-12-24/real-collision-moments-and-partial-binary-loss.md#the-cost-of-a-partial-loss-of-bits) holds for the event that there are at most $2^{b-j}$ distinct sums. For $j/b\to0$, a fixed gain in the $j$-th root over the segment construction would suffice for uniform growth. The gain remains open.
+
+The [transition window for collision moments](notes/2026-12-24/a-window-for-the-transition-in-growing-collision-moments.md) also gives a [local density of complex zeros](notes/2026-12-24/the-density-of-zeros-in-disks-about-the-collision-transition.md). Two other tests use [random powers added to an arbitrary starting set](notes/2026-12-24/the-cost-of-adding-random-powers-to-an-arbitrary-set.md) and [the same sample at two different strides](notes/2026-12-24/two-equally-rare-binary-counts-at-different-strides.md).
+
 **How many sets of positions have few binary sums?** Take the [retained strides](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) that would occur under failure of uniform growth. Let $h$ be the log number of binary sums per site at the chosen stride. Use the common sample size $b$ there and $L=\ln(nh/b)$. For a uniform $b$-set $I$ let $A(I)$ be its binary sums. For every fixed $\tau>0$,
 
 ~~~math
