@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many multipliers can be chosen independently at each position?** At an odd prime $p$ set $`n=\lceil\log_2 p\rceil`$, $w=\lceil\sqrt n\rceil$ and take $x$ of order at least $n$. Write $`A_j`$ for binary sums on the first $j$ powers. Take $2\le r\le n$. Let $D$ be the largest size of $`C\subseteq\mathbb F_p^\times`$ such that for each residue class $a$ modulo $r$ there is a center $`y_a`$ with
+
+~~~math
+       y_a+\sum_{i\lt n-w}x^i(\{0\}\cup C\cup(-C))
+         \ \subseteq\ \sum_{\substack{0\le j\lt n\\ j\equiv a\bmod r}}\{0,x^j\}.
+~~~
+
+The [all-prime bound and the remaining question](notes/2026-12-24/one-scalar-for-every-length-with-nearly-linear-padding.md#an-upper-bound-at-every-prime-and-the-loss-needed-for-growth) are about the difference
+
+~~~math
+                     \frac wn\ln|A_n|-\ln(1+D).
+~~~
+
+It is nonnegative for all sufficiently large primes, even for varying $r$. When $D>0$ and $r$ is large it is at least $\exp(c r^{1/3}\ln r)$ for an absolute $c>0$. Uniform exponential growth is equivalent to proving that for **one fixed stride** this difference tends to positive infinity uniformly on a density-one set of primes. Any fixed upper bound on the difference forces a lift from a finite list of polynomials. The required divergence remains open.
+
+The [construction in the reverse direction](notes/2026-12-24/one-scalar-for-every-length-with-nearly-linear-padding.md#the-uniform-padding-estimate) works at every length with a common multiplier and gives [one finite test per degree](notes/2026-12-24/one-scalar-for-every-length-with-nearly-linear-padding.md#a-test-at-one-length-per-degree) using $`2d\lceil\log_2(2d)\rceil^4`$ output positions. For the earlier table with a prescribed difference of powers, we bound [the period and density of possible lags](notes/2026-12-24/the-conductor-and-the-density-of-binary-table-lags.md), give a [first lag bound](notes/2026-12-24/an-explicit-degree-cutoff-for-a-binary-table-at-a-fixed-unit.md) of $d^{(1/4+o(1))d}$ under its small-measure and degree hypotheses, and prove a [lower bound on the Walsh energy at high degrees](notes/2026-12-24/expansion-on-every-translate-of-a-subcube-of-a-binary-table.md#walsh-mass-above-a-multiple-of-the-stride).
+
 **Splitting the powers at every prime.** At an odd prime $p$ set $`n=\lceil\log_2 p\rceil`$ and take $x$ of order at least $n$. Write $`A_j`$ for the binary sums on its first $j$ powers, $`S=\ln|A_n|`$, $s=S/n$ and $`Q=2S-\ln|A_{2n}|`$. For small $s$ and $2\le r\le c/s$, [one partition of the original positions](notes/2026-12-24/splitting-the-original-binary-count-at-every-slow-multiplier.md) into $r$ parts of size at most $\lceil n/r\rceil$ gives at least
 
 ~~~math
