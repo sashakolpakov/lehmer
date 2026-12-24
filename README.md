@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many sets of positions have few binary sums?** Take the [retained strides](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) that would occur under failure of uniform growth. Let $h$ be the log number of binary sums per site at the chosen stride. Use the common sample size $b$ there and $L=\ln(nh/b)$. For a uniform $b$-set $I$ let $A(I)$ be its binary sums. For every fixed $\tau>0$,
+
+~~~math
+ \frac1b\ln\Pr\{|A(I)|\le 2^{\tau b/L}\}
+     =-L-\ln L+\ln(\ln2)
+        +\begin{cases}\ln\tau&0<\tau\le1,\\ \tau-1&\tau\ge1\end{cases}
+        +o(1).
+~~~
+
+A [short interval and freely chosen outside sites](notes/2026-12-24/the-number-of-small-binary-sumsets-below-the-growth-scale.md#lower-bound-by-a-segment-and-outside-sites) attain this exponent. The matching upper bound uses a [relative estimate for growing collision moments](notes/2026-12-24/a-relative-error-for-growing-collision-moments-on-one-set.md) on a common set. At $\tau=1$, raising the $b$-th root of this probability by a [fixed factor greater than one](notes/2026-12-24/the-number-of-small-binary-sumsets-below-the-growth-scale.md#a-sufficient-inequality-entirely-in-the-prime-cycle) would prove uniform growth. Equivalently for the growth question, it suffices to construct a [large family of separated sets of positions](notes/2026-12-24/the-number-of-small-binary-sumsets-below-the-growth-scale.md#a-test-using-separated-sets-of-positions). Both lower bounds remain open.
+
+For deletion counts, a [reverse packing inequality](notes/2026-12-24/a-reverse-packing-bound-for-random-deletions-on-any-list.md) works on any finite list. On the retained powers we also bound the [entropy cost of many deletions](notes/2026-12-24/the-entropy-cost-of-forcing-many-deletions-at-one-stride.md) and find [one set of deletions for all strides and low-rank arrays](notes/2026-12-24/one-random-mask-excluding-low-rank-arrays-at-almost-every-stride.md).
+
 **One sample size for almost every stride.** Write $`S_m(x)`$ for the log number of binary sums on the first $m$ powers modulo $p$, $`s=S_n(x)/n`$ and $`Q=2S_n(x)-S_{2n}(x)`$. For a uniform $b$-set $I$ of the $n$ positions, let $`L_y(I)`$ be the fewest deletions needed to make its binary sums at $y$ distinct. A [lower bound at every prime](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#the-counts-at-the-original-multiplier) uses the [number of possible prefixes](notes/2026-12-24/disjoint-sets-of-sites-for-correcting-arbitrary-sparse-words.md) and [two independent subsets in a block](notes/2026-12-24/a-lower-bound-from-two-independent-subsets-in-one-block.md).
 
 Suppose uniform growth fails. Outside bands whose indices have finite reciprocal sum, at any minimizing pair for bit length $n$ put $W=\tfrac12\ln(1/s)$, $T=\sqrt W\ln W$ and $b=\lfloor n\sqrt{s}\exp(-T)\rfloor$. For [every integer stride](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) $s^{-1/2}\le r\le 2s^{-1/2}$ outside an exceptional fraction of at most $\exp(-c'\sqrt W)$,
