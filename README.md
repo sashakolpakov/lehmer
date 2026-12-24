@@ -4,6 +4,32 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One prime and the full row.** For an $n$-bit prime $p$ consider all multipliers of order at least $n$. Let $D$ be the number of ordinary subset sums of the first $n$ powers and $q$ the last length at which all the sums are distinct. Include the reference point $(q,D)=(0,2^n)$. At each $k=2^t$ take the smallest $`q<k`$ maximizing $(k-q)/\ln D$, denoted by $`q_t(p)`$. Fix any $T=T(n)$ tending to infinity with $2^T\le n$. Uniform exponential growth is equivalent to
+
+~~~math
+                 \sum_{t=1}^T q_t(p)/2^t=O(1)
+~~~
+
+even if this bound is only required on a fraction tending to one of the primes along a subsequence of bit lengths. There is a [choice of one prime per length](notes/2026-12-23/the-full-binary-row-at-one-prime-for-every-collision-test.md#one-prescribed-prime-at-each-bit-length) for which a bounded subsequence suffices. The [Abel integral and reverse implication](notes/2026-12-23/the-full-binary-row-at-one-prime-for-every-collision-test.md#an-exact-abel-integral-and-the-reverse-implication) allow any speed of approach to zero. The uniform bound remains open.
+
+**A series across bit lengths.** Write $`A_m`$ for the subset sums of $1,x,\ldots,x^{m-1}$ modulo a prime. At index $k$ use $k^8$-bit primes and multipliers of order at least $k^8$. Let $`q<k`$ be the last length with $`|A_q|=2^q`$, omitting inputs still injective at $k$. Maximize
+
+~~~math
+                     \frac{k-q}{\ln |A_{k^7}|}
+~~~
+
+and record the winning $`q_k`$. Set $`q_k=0`$ if the list is empty. Uniform exponential growth is equivalent to
+
+~~~math
+                       \sum_{t\ge1}\frac{q_{2^t}}{2^t}<\infty .
+~~~
+
+The [one-row proof](notes/2026-12-23/the-abel-test-from-the-first-collision-in-one-ordinary-binary-row.md) gives a full-length version using a prescribed number of primes and a [uniform error in the Abel sum](notes/2026-12-23/the-abel-test-from-the-first-collision-in-one-ordinary-binary-row.md#passing-to-the-abel-sum). Convergence remains open.
+
+**Full binary coverage.** Let $`h_n`$ denote the smallest positive log Mahler measure of a unit of degree at most $n$. At every $n$-bit prime $p$ with $`h_n`$ sufficiently small, and every multiplier of order at least $3n$, [ordinary bits cover every residue](notes/2026-12-23/full-binary-coverage-at-the-degree-threshold-for-every-multiplier.md) at length $`\lceil(\ln p)/h_n\rceil`$ even after arbitrarily prescribing up to $`c/h_n`$ bits for an absolute $c>0$. The proof gives a [length without an unknown minimum](notes/2026-12-23/full-binary-coverage-at-the-degree-threshold-for-every-multiplier.md#an-unconditional-length-through-the-full-range-of-orders) at every order at least $n$.
+
+For the rectangle test below, [ordinary resultants](notes/2026-12-23/resultants-of-neighboring-records-in-the-first-collision-series.md) give a convergent subseries where the adjacent degree records share enough roots after powering and reduction. At a single new prime, the [dimension covered by consecutive shifts](notes/2026-12-23/the-number-of-consecutive-shifts-covered-at-the-counting-limit.md#the-dimension-threshold) reads the partial sums of the dyadic test up to integer rounding.
+
 **The first collision and the last missing residue.** Set $n=k^8$ and take binary subset sums on the rectangle with entries $2^jx^i$, where $`0\le i<m`$ and $`0\le j<k^7`$. Among $n$-bit primes and multipliers of order at least $n$, maximize the last length $m\le n^2$ at which the readings still miss a residue. At the same input let $`r_k`$ be the last length at which all readings are distinct. For this last test a $k$ by $k$ square suffices at large $k$. Put $`U_k=m/(n\ln2)`$ and take $`c_k=r_k/(k-r_k)`$. The [two lengths](notes/2026-12-23/the-first-collision-and-the-last-missing-residue-in-one-prime-cycle.md#one-alphabet-and-two-lengths) satisfy, uniformly in $D\ge A$,
 
 ~~~math
