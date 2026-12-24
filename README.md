@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two independent minima in prime cycles.** For $n=2^j$ and $`b=\lceil\log_2 j\rceil`$, minimize over $n$-bit primes and multipliers $x$ of order at least $n$. Let $`C_j`$ be the smallest number of distinct subset sums of the first $n$ powers. Independently, let $`T_j`$ be the smallest size of a nonempty set $S$ losing at most $`|S|/n`$ elements under each of $y\mapsto xy$ and $y\mapsto xy+1$. At all sufficiently large $j$ with $`i^3 2^{-i}\ln C_i\ge j^3 2^{-j}\ln C_j`$ for $`j<i\le2j`$, it would suffice to show
+
+~~~math
+                 T_j^{j^5}\le C_j^{j^5}\,n^{9nb^3}.
+~~~
+
+The [reduction](notes/2026-12-23/symmetric-affine-levels-and-the-degree-at-retained-lengths.md#two-independent-minima-suffice) uses a [lower bound from short integer relations](notes/2026-12-23/the-extra-cost-of-almost-invariance-under-two-affine-maps.md#a-bound-using-only-short-relations). A [construction using the sizes of two sumsets](notes/2026-12-23/symmetric-affine-levels-and-the-degree-at-retained-lengths.md#the-finite-construction) gives the leading size in the small-rate regime. The displayed upper bound requires finer control and remains open.
+
+Two further results constrain a possible failure. At selected decreases, the [moment bound for ratios of products of affine forms](notes/2026-12-23/ratios-of-products-of-affine-forms-at-an-ordinary-decrease.md#a-restriction-on-concentration) limits the concentration of a cross-ratio in any translated and scaled three-block sumset. Under the leading-rate hypothesis, the [shorter length theorem](notes/2026-12-23/the-full-excess-at-shorter-lengths-at-the-leading-rate.md#the-range-of-lengths) recovers the full leading excess in support and entropy even where it dominates the measure term.
+
 **A cube root bound for enlarging the digit alphabet.** Let $A$ be the binary sums on the first $n$ powers of $x$ modulo a prime $p>2^{n-1}$, where $x$ has order at least $n$. Put $`s=(\ln|A|)/n`$, $L=\ln(1/s)$ and $`T=2\ln|A|-\ln|A+x^n A|`$. Whenever $s\ln\ln n\to0$, [the new estimate](notes/2026-12-23/one-later-minimum-and-a-cube-root-bound-for-binary-doubling.md#a-finite-inequality-at-the-original-multiplier) gives
 
 ~~~math
