@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**The first collision and the last missing residue.** Set $n=k^8$ and take binary subset sums on the rectangle with entries $2^jx^i$, where $`0\le i<m`$ and $`0\le j<k^7`$. Among $n$-bit primes and multipliers of order at least $n$, maximize the last length $m\le n^2$ at which the readings still miss a residue. At the same input let $`r_k`$ be the last length at which all readings are distinct. For this last test a $k$ by $k$ square suffices at large $k$. Put $`U_k=m/(n\ln2)`$ and take $`c_k=r_k/(k-r_k)`$. The [two lengths](notes/2026-12-23/the-first-collision-and-the-last-missing-residue-in-one-prime-cycle.md#one-alphabet-and-two-lengths) satisfy, uniformly in $D\ge A$,
+
+~~~math
+       \sum_{k=A}^D\frac{c_k}{k}
+             = \ln\frac{U_{D+1}}{U_A}+O\left(\frac{(\ln A)^3}{A U_A}\right).
+~~~
+
+Uniform exponential growth is equivalent to convergence of this nonnegative series, or just of the sum of $`r_k/k`$ over powers of two. At $k=2^t$ this convergence test still works with just $t$ rows after selection, [up to a factor of three](notes/2026-12-23/the-first-collision-and-the-last-missing-residue-in-one-prime-cycle.md#why-the-first-collision-recovers-the-rank-exactly). The [Abel estimate](notes/2026-12-23/the-first-collision-and-the-last-missing-residue-in-one-prime-cycle.md#abel-averaging-and-the-unresolved-estimate) gives an upper bound of $3\ln\ln(1/(1-z))+O(1)$. A bound independent of $z$ remains open.
+
+**A longer word on one side.** Let $A$ be the subset sums of the first $n$ powers at an $n$-bit prime, with multiplier order at least $n$. Write $`A_V`$ for the sums on an interval of sites $V$. Fix integers $q>J\ge1$, $\nu>0$ and $`0\le\kappa<q/J-1`$. Extend the interval by up to $\kappa n$ sites at either one end. If $`qa\in z+J A_V`$ for all but at most $`|A|^{1-\nu}`$ distinct $a\in A$, then [reversal and moving windows](notes/2026-12-23/a-linear-extension-from-reversal-and-moving-windows.md) give $`|A|\ge e^{cn}`$ for some $c>0$. The [weighted proof](notes/2026-12-23/the-covering-obstruction-for-a-contraction-of-a-binary-word.md#a-bound-up-to-the-last-price) compares a variable $q$ with the volume obstruction to covering. A [two-sided version](notes/2026-12-23/one-sided-extra-powers-in-an-affine-cover-of-binary-sums.md#growth-from-an-extension-at-one-end) restricts the possible root moduli.
+
+**Repeated sums and mixed sums.** A [finite list of recurrence polynomials](notes/2026-12-23/the-recurrences-controlling-all-digit-counts-and-coverage-at-one-prime.md#two-quantities-from-the-same-finite-list) controls the counts $`|jA|`$ for every $j$ and gives a number $Q$ estimating the strongest volume obstruction over all rational projections. The [least cap giving full coverage](notes/2026-12-23/full-coverage-at-the-scale-of-a-recurrence-projection.md#bounds-at-the-original-bit-length) is comparable to $Q$ whenever $Q\ge n^\epsilon$ for fixed $\epsilon>0$ at small binary rates. For several multipliers, a [common field for all dilates](notes/2026-12-23/one-field-for-linear-relations-between-many-dilates-of-the-power-sums.md#the-finite-statement) gives [near multiplicativity of counts](notes/2026-12-23/adding-independent-ordinary-readings-at-every-prime.md#the-mixed-sum-and-its-largest-fiber) on the log scale in the absence of short power relations.
+
+For the rank series below, [overlap of residual roots](notes/2026-12-23/residual-root-pools-and-the-tail-of-the-rank-series.md) bounds the contribution from records sharing a positive fraction of their roots with any prescribed list at each degree scale, subject to the stated rank cutoff.
+
 **A convergent series of ranks.** In the two-evaluation experiment below, sample the coefficient vectors obtained by powering the roots of the selected polynomial. The [rank series](notes/2026-12-23/how-often-powered-relations-can-satisfy-a-polynomial-equation-at-the-original-prime.md#a-convergent-rank-series-and-its-missing-mass) always converges. Uniform exponential growth is equivalent to the following deficit at arbitrarily large $A$,
 
 ~~~math
