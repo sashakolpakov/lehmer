@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Which positions can change without changing the sum?** Use the [retained strides](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) that would occur under failure of uniform growth. Let $h$ be the natural log of the full binary count per position, $L=\ln(nh/b)$ and $d=b/L$. Condition a uniform $b$-set $I$ on having at most $2^{2d}$ distinct binary sums. For $U\subseteq I$, let $`R_I(U)`$ be the largest number of marked positions in $U$ on which two words with equal sum can differ.
+
+With high conditional probability, there is a set $O\subset I$ of $\lfloor d\rfloor$ positions such that $`R_I(U)=|U\setminus O|+o(d)`$ simultaneously for all $`|U|=O(d)`$. Every two words giving one sum agree on almost all of $O$. The [proof and sharp exception rate](notes/2026-12-24/which-positions-can-change-without-changing-the-binary-sum.md) use [the number of sites needed to support a large fiber](notes/2026-12-24/the-number-of-positions-carrying-a-large-binary-fiber.md). For each fixed $`0<z<1`$,
+
+~~~math
+    \frac1b\ln\Pr\left\{\min_{|U|=\lfloor d\rfloor}R_I(U)\ge zd
+          \ \middle|\ |A(I)|\le 2^{2d}\right\}=\ln(1+z)-z+o(1),
+~~~
+
+where $A(I)$ is the set of sums. Within this exceptional family the same rule for changes holds with $\lfloor(1-z)d\rfloor$ outside sites. At $z=1/2$, a [fixed gain over the resulting probability](notes/2026-12-24/which-positions-can-change-without-changing-the-binary-sum.md#a-finite-test-by-signed-returns) in the $b$-th root would prove uniform growth. The gain is open.
+
+Two related bounds allow [a weighted family of words chosen after sampling](notes/2026-12-24/a-single-weighted-family-of-binary-words-at-an-arbitrary-starting-set.md#a-formulation-with-only-cardinalities) and give the [probability of low counts at two strides](notes/2026-12-24/a-transition-in-the-overlap-of-two-binary-counts.md) to additive error $o(1)$ in the log per position.
+
 **The probability of one sum having many representations.** Use the [retained strides](notes/2026-12-24/a-lower-bound-for-random-deletions-from-two-binary-counts.md#a-common-sample-size-for-almost-every-stride) that would occur under failure of uniform growth. On a uniform $b$-set $I$ of the $n$ positions, let $M(I)$ be the largest number of subsets giving one sum. Let $D$ be the log in bits of the full binary count divided by $n$ at the chosen stride, and put $\Lambda=\ln(nD/b)$. For $v=j/b$ bounded away from one and $\ln(1/v)=o(\Lambda)$,
 
 ~~~math
