@@ -4,13 +4,30 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
-**Two independent minima in prime cycles.** For $n=2^j$ and $`b=\lceil\log_2 j\rceil`$, minimize over $n$-bit primes and multipliers $x$ of order at least $n$. Let $`C_j`$ be the smallest number of distinct subset sums of the first $n$ powers. Independently, let $`T_j`$ be the smallest size of a nonempty set $S$ losing at most $`|S|/n`$ elements under each of $y\mapsto xy$ and $y\mapsto xy+1$. At all sufficiently large $j$ with $`i^3 2^{-i}\ln C_i\ge j^3 2^{-j}\ln C_j`$ for $`j<i\le2j`$, it would suffice to show
+**Two choices at each length.** Take $n=2^j$ and $`b=\lceil\log_2 j\rceil`$. Minimize over $n$-bit primes $p$ and elements $x$ of order at least $n$ modulo $p$. The three minima may use different inputs.
+
+* $`C_j`$ is the least number of distinct subset sums of $1,x,\ldots,x^{n-1}$.
+* $`U_j`$ is the least number of distinct sums on those positions with digits $0,\ldots,n$.
+* $`T_j`$ is the least size of a nonempty set $S$ losing at most $`|S|/n`$ elements under each of $y\mapsto xy$ and $y\mapsto xy+1$.
+
+Retain $j$ when $`i^3 2^{-i}\ln C_i\ge j^3 2^{-j}\ln C_j`$ for every $`j<i\le2j`$. To prove uniform exponential growth, [it suffices](notes/2026-12-24/the-affine-minimum-and-three-binary-counts.md#an-ordinary-digit-test-at-the-same-precision) to establish the following inequality for all sufficiently large retained $j$.
 
 ~~~math
-                 T_j^{j^5}\le C_j^{j^5}\,n^{9nb^3}.
+                   \min(T_j,U_j)^{j^5}\le C_j^{j^5}\,n^{14nb^3}
 ~~~
 
-The [reduction](notes/2026-12-23/symmetric-affine-levels-and-the-degree-at-retained-lengths.md#two-independent-minima-suffice) uses a [lower bound from short integer relations](notes/2026-12-23/the-extra-cost-of-almost-invariance-under-two-affine-maps.md#a-bound-using-only-short-relations). A [construction using the sizes of two sumsets](notes/2026-12-23/symmetric-affine-levels-and-the-degree-at-retained-lengths.md#the-finite-construction) gives the leading size in the small-rate regime. The displayed upper bound requires finer control and remains open.
+The inequality remains open. The [comparison with three shorter binary counts](notes/2026-12-24/the-affine-minimum-and-three-binary-counts.md#an-earlier-length-with-coefficient-three) strengthens the [earlier sufficient test](notes/2026-12-23/symmetric-affine-levels-and-the-degree-at-retained-lengths.md#two-independent-minima-suffice). Its proof combines a [lower bound from short integer relations](notes/2026-12-23/the-extra-cost-of-almost-invariance-under-two-affine-maps.md#a-bound-using-only-short-relations) and a [construction of almost invariant sets](notes/2026-12-23/symmetric-affine-levels-and-the-degree-at-retained-lengths.md#the-finite-construction).
+
+**Exponential growth on initial segments.** Let $`A_v(x)`$ be the distinct subset sums of $1,x,\ldots,x^{v-1}$. At a retained near-minimum with rate tending to zero, let $d$ and $H$ be the degree and log Mahler measure of its lift, $`s=(\ln|A_n(x)|)/n`$ and $X=ns-nH$. The [shorter-width estimate](notes/2026-12-24/linear-growth-through-a-shorter-width-from-the-powered-lists.md#at-the-original-prime-and-at-retained-minima) gives
+
+~~~math
+          |A_v(x)|\ge e^{c v}\quad
+          \left(1\le v\le c' d\ln(1/s)\sqrt{d/(sX)}\right)
+~~~
+
+for positive constants. At the leading rate $H\sim(9/4)(\ln\ln d/\ln d)^3$ the [algebraic estimate](notes/2026-12-24/linear-growth-through-a-shorter-width-from-the-powered-lists.md#the-length-bound) gives this growth through a constant times $d\ln d/\sqrt{\ln\ln d}$. Extending uniform exponential growth to the full bit length remains open.
+
+The [volume estimate at all later word lengths](notes/2026-12-24/the-affine-minimum-at-logarithmic-precision.md#the-uniform-estimate) uses only the original polynomial. The [count after reduction by any ideal](notes/2026-12-24/one-saturation-threshold-for-every-ideal-and-every-alphabet.md#counting-every-residue-including-the-largest-fiber) has a uniform logarithmic error through saturation. Under the leading-rate hypothesis, [ratios with a common center](notes/2026-12-24/one-common-center-and-the-ratios-of-a-shorter-binary-word.md#a-matching-lower-bound) attain the concentration exponent for targets formed from shorter words.
 
 Two further results constrain a possible failure. At selected decreases, the [moment bound for ratios of products of affine forms](notes/2026-12-23/ratios-of-products-of-affine-forms-at-an-ordinary-decrease.md#a-restriction-on-concentration) limits the concentration of a cross-ratio in any translated and scaled three-block sumset. Under the leading-rate hypothesis, the [shorter length theorem](notes/2026-12-23/the-full-excess-at-shorter-lengths-at-the-leading-rate.md#the-range-of-lengths) recovers the full leading excess in support and entropy even where it dominates the measure term.
 
