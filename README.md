@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**One new residue.** Let $p$ be an $n$-bit prime and $x$ of order greater than $p^{1/3}$ modulo $p$. Let $`A_m(y;M)`$ be the binary subset sums of the first $m$ powers of $y$ modulo $M$. Uniform growth is equivalent to finding a fixed positive integer $C$ such that for every sufficiently large prime and every lift $y$ of $x$,
+
+~~~math
+             |A_{Cn}(y;p^2)|>|A_{Cn}(x;p)|.
+~~~
+
+Even **one pair** of words that agree modulo $p$ and separate at this lift suffices. Equivalently, allowing a different $C$, [one zero-one polynomial](notes/2026-12-23/one-binary-polynomial-constant-on-the-lifts-of-a-residue.md) of degree below $Cn$ should take the value $p$ modulo $p^2$ simultaneously at every lift of $x$. The proved length is $O(n(\ln n/\ln\ln n)^3)$. The linear bound is open.
+
+We can also require [near injectivity on the first digit](notes/2026-12-23/full-binary-growth-from-the-first-digit-to-an-arbitrarily-slow-depth.md) at every stride through $n$. For any $a=a(n)\to\infty$ with $a\le n$ there is an equivalent test using [the gain from the last digit alone](notes/2026-12-23/the-last-digit-gain-at-arbitrarily-slow-depths.md) at modulus $p^a$. For $a/\ln n\to\infty$ a strict increase suffices. A [separate test fixing the first digit at two](notes/2026-12-23/one-binary-polynomial-constant-on-the-lifts-of-a-residue.md#fixing-the-first-digit-at-two) uses a depth determined by the order of two.
+
+**The Abel mean and the rank of a collision.** In the series of first collision lengths below, replace the first collision by the first length at which almost every colliding pair passes [simultaneous rank tests](notes/2026-12-23/first-collisions-of-full-rank-at-every-stride.md) on the sums in residue classes. The [change in the Abel mean](notes/2026-12-23/first-collisions-of-full-rank-at-every-stride.md#the-abel-comparison) of the two logarithmic envelopes with a common floor is $O(\sigma\ln^2(2/\sigma))$. A [comparison at a single prime](notes/2026-12-23/capturing-the-whole-abel-profile-at-one-prime.md) controls the original profile on a growing interval. The estimates preserve the convergence question, which remains open.
+
+The [matching argument](notes/2026-12-23/matching-every-short-relation-on-all-the-selected-decimations.md) realizes the changes of all the selected residue-class readings in one binary fiber. A [sparse construction](notes/2026-12-23/first-collisions-of-full-rank-at-every-stride.md#a-sparse-construction-at-the-original-winners) needs at most three classes at a dyadic stride. Separately, a [mean estimate for self-resultants](notes/2026-12-23/self-resultants-and-a-common-order-near-the-cube-of-the-degree.md#an-unconditional-estimate-with-one-power-fixed) controls the first extra binary collision in a finite quotient.
+
 **One prime and the full row.** For an $n$-bit prime $p$ consider all multipliers of order at least $n$. Let $D$ be the number of ordinary subset sums of the first $n$ powers and $q$ the last length at which all the sums are distinct. Include the reference point $(q,D)=(0,2^n)$. At each $k=2^t$ take the smallest $`q<k`$ maximizing $(k-q)/\ln D$, denoted by $`q_t(p)`$. Fix any $T=T(n)$ tending to infinity with $2^T\le n$. Uniform exponential growth is equivalent to
 
 ~~~math
