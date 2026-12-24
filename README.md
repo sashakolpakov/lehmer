@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An oscillation test for binary growth.** Fix a sufficiently large integer $D$. From the integers through $T$, choose as many denominators as possible so that all subset sums of their reciprocals are distinct and no two denominators have ratio $a/b$ with $1\le a,b\le D$. Write $`\ln_j`$ for $j$ iterations of the natural logarithm and set
+
+~~~math
+          M_*(T)=\frac T{\ln T}U(\ln_3 T),\qquad
+          U(x)=\begin{cases}1,&x\le1,\\ xU(\ln x),&x>1.\end{cases}
+~~~
+
+The [maximum divided by this scale does not converge](notes/2026-12-24/oscillations-in-the-number-of-dissociated-reciprocals.md#an-integer-problem-and-a-prime-field-consequence). The ratio of its upper limit to its lower limit is asymptotic to $\ln\ln D$ as $D\to\infty$. In the prime field version the labels are root degrees of one common multiplier, with a binary subset sum bound on the rows. Even after [Abel averaging the two prime-field counts](notes/2026-12-24/oscillations-in-the-number-of-dissociated-reciprocals.md#a-ratio-of-two-ordinary-generating-functions), one with the ratio restriction and one without, convergence of their ratio at one sufficiently small positive threshold would prove uniform exponential growth. Whether this happens remains open.
+
+For roots with a [common base and a row budget](notes/2026-12-24/a-slow-product-in-every-large-list-of-roots-at-one-base.md#two-counts-at-one-multiplier), the count with distinct subset products is comparable to $`\kappa(s) M_*(n)`$ with absolute constants. Under failure of uniform growth, requiring the binary log count at each pair product to exceed $`\sqrt{s}\,n`$ makes the relative count tend to zero as $s$ decreases after the limit in $n$. The proof uses the common base.
+
+Using [Shannon entropy for each generator](notes/2026-12-24/the-convex-entropy-rank-of-connected-lists.md#changing-the-individual-test) gives a convex limiting count and a necessary degree bound at changes of the minimizing algebraic line. Separately, the [Gram volume estimate](notes/2026-12-24/the-full-gram-excess-at-half-the-prime-weight.md#the-width-where-the-leading-term-is-already-present) gives the full leading excess at shift width $d\ln d/(2\ln\ln d)$ under the leading-rate hypothesis.
+
 **A count from testing two multipliers at a time.** Take an $n$-bit prime $p$. Call a multiplier $x$ slow if its order is at least $n$ and the first $n$ powers have at most $e^{sn}$ distinct binary subset sums. Fix a sufficiently small $s>0$. In a list of slow multipliers join $`x_i,x_j`$ when $`x_i^u=x_j^v`$ for some $`1\le |u|,|v|\le n^8`$. Require a connected graph and impose the pair tests
 
 ~~~math
@@ -22,7 +35,7 @@ up to an additive error of $o(n/\ln B)$, where $\omega$ is Buchstab's function.
 
 Replacing the pair tests by the requirement that all products $`\prod_i x_i^{c_i}`$ with $`0\le c_i\le B`$ be distinct gives [a second count](notes/2026-12-24/the-buchstab-factor-in-counting-slow-multipliers.md#the-square-root-and-all-mixed-products) with leading term $\lambda(s)n/\ln n$ whenever $B=o(n)$ and $B\ln B/\ln n\to\infty$. The same formula holds if every mixed product must have near-maximal binary growth. Both counts agree to leading order at $B=\lfloor\sqrt n\rfloor$. At $B=\lfloor n^{1/3}\rfloor$ the [order tests on pairs and triples](notes/2026-12-24/three-and-four-multipliers-at-the-cube-root-cutoff.md#the-change-between-three-and-four-tests) give coefficient $(1+\ln 2)\lambda(s)$. Including four indices gives $\lambda(s)$. Equality of these coefficients for some small $s>0$ would settle the conjecture.
 
-At $B=1$ every mixed product uses only exponents $-1,0,1$. The [count with near-maximal binary growth and an injective prefix at every mixed product](notes/2026-12-24/counting-slow-multipliers-at-logarithmic-exponent-bounds.md#a-criterion-with-just-three-exponent-choices) is $O(n\ln\ln n/\ln n)$. Failure of uniform growth would force at least a positive constant times $n\ln\ln\ln n/\ln n$ at every small fixed $s$. Closing this gap remains open.
+At $B=1$ every mixed product uses only exponents $-1,0,1$. The [fixed exponent counts](notes/2026-12-24/the-iterated-logarithm-count-at-fixed-exponent-bounds.md#the-count-for-both-tests) are $`O(M_*(n))`$. Failure of uniform growth would force the matching order at every small fixed $s$, even with an injective prefix and near-maximal binary growth at every mixed product. The [logarithmic range](notes/2026-12-24/counting-slow-multipliers-at-logarithmic-exponent-bounds.md#a-criterion-with-just-three-exponent-choices) gives a different formula when $B$ grows as a power of $\ln n$.
 
 The [largest admissible row parameter](notes/2026-12-24/the-decrease-of-the-inverse-rank-at-adjacent-scales.md#a-bound-for-two-consecutive-decreases) shows $\lambda(s)=(1+o(1))\kappa(s)$ as $s\downarrow0$, with $\kappa$ the single-unit count below. Independently, a [finite test using rational subspaces](notes/2026-12-24/reading-the-sparse-injectivity-widths-from-the-prime-cycle.md#the-test) recovers the widths for which we can bound the number of bit changes in a binary collision.
 
