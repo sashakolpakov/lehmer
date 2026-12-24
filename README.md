@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much does splitting the powers cost?** At an odd prime $p$, take $`n=\lceil\log_2 p\rceil`$ and a multiplier of order at least $n$. Let $`K_r`$ be the largest integer such that $r$ disjoint sets of positions among the first $n$ powers each give at least $`K_r`$ distinct binary subset sums. Uniform exponential growth is [equivalent to finding one fixed integer](notes/2026-12-24/the-sharp-cost-of-partitioning-the-powers-of-a-unit.md#two-finite-tests-in-a-prime-cycle) $r\ge2$ such that on a density-one set of primes every such multiplier satisfies
+
+~~~math
+                         K_r^3\lt K_1 K_{r^2}^2 .
+~~~
+
+The inequality remains open. At a fixed degree-$`d`$ algebraic unit of sufficiently small positive log Mahler measure $H$, the [cost of a split](notes/2026-12-24/the-sharp-cost-of-partitioning-the-powers-of-a-unit.md#the-partition-theorem) satisfies $`\ln(K_1/K_r)=d\ln r+O(dH^{1/40})`$ for $2\le r\le H^{-1/200}$ once the length is sufficiently large for the unit. The proof combines [a bound on all disjoint readings](notes/2026-12-24/the-cost-of-splitting-a-binary-sumset-at-every-prime.md), [volume estimates with prescribed positions](notes/2026-12-24/keeping-the-volume-in-many-colors-with-prescribed-sites.md) and [rounding on periodic sets](notes/2026-12-24/covering-the-relations-on-a-periodic-set-of-sites.md).
+
+Related results give [a sparse mask for every minimizing unit](notes/2026-12-24/a-linear-mask-above-the-half-power-without-a-degree-hypothesis.md) and control the information lost in a sparse sum using [large coefficients](notes/2026-12-24/charging-one-endpoint-in-sparse-entropy-recovery.md) or [comparable counts at two thresholds](notes/2026-12-24/sparse-entropy-from-matching-counts-of-large-and-near-one-coefficients.md).
+
 **Long progressions inside the common differences.** At width $n$ choose an $n$-bit prime $p$ and an element $x$ of order at least $n$ minimizing the log count $`S=\ln|A|`$ of binary subset sums of the first $n$ powers. Put $s=S/n$, $D=(A-A)\cap x^n(A-A)$ and $`b=\ln|D|`$. If uniform exponential growth fails, then for every sufficiently large width outside a set of dyadic bands whose indices have finite sum of reciprocals, [every minimizer has a set of directions](notes/2026-12-24/many-disjoint-binary-sets-retaining-the-two-block-loss.md) $Y\subseteq D$ with $`\ln|Y|\sim b`$ and, for some absolute $\gamma>0$,
 
 ~~~math
