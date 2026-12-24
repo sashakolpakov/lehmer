@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A signed-sum test at every prime.** Let $A$ be the subset sums of $1,x,\ldots,x^{n-1}$ modulo a prime $p>2^{n-1}$ with $x$ of order at least $n$. With $K$ defined by the containment below, for every fixed $\epsilon>0$ we have
+
+~~~math
+        |A|\ge \exp\left(\frac{c_\epsilon n}{(1+K)^{2+\epsilon}}\right)
+              \qquad (c_\epsilon>0).
+~~~
+
+The [proof using all cuts of a word](notes/2026-12-24/simultaneous-signed-sums-at-every-prime-from-all-cuts-of-a-word.md#an-unweighted-lower-bound) recovers a collision from its partial sums. When the growth rate is small it gives many directions that work together at the same starting points. No minimization over primes or multipliers is needed. A separate [Fourier matching inequality](notes/2026-12-24/common-large-fourier-entries-of-the-signed-progression-matrices.md#a-sufficient-obstruction-at-arbitrary-retained-rates) gives a sufficient condition for bounding $K$ at retained minima. Proving that condition remains open.
+
 **A lower bound from a containment in the prime cycle.** Write $A$ for the subset sums of $1,x,\ldots,x^{n-1}$ at an $n$-bit prime with $x$ of order at least $n$. Let $K$ be the largest $k$ such that some $c$ and $w\ne0$ satisfy
 
 ~~~math
