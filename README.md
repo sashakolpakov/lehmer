@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A cube root bound for enlarging the digit alphabet.** Let $A$ be the binary sums on the first $n$ powers of $x$ modulo a prime $p>2^{n-1}$, where $x$ has order at least $n$. Put $`s=(\ln|A|)/n`$, $L=\ln(1/s)$ and $`T=2\ln|A|-\ln|A+x^n A|`$. Whenever $s\ln\ln n\to0$, [the new estimate](notes/2026-12-23/one-later-minimum-and-a-cube-root-bound-for-binary-doubling.md#a-finite-inequality-at-the-original-multiplier) gives
+
+~~~math
+          \sup_{h\ge1,\ k\ge2}
+               \frac{\ln(|khA|/|hA|)}{\ln k}
+                              =o(T/L)
+~~~
+
+for integer $h,k$. Throughout $s\le(\ln\ln\ln n/\ln\ln n)^2$ the left side is $O(Ts^{1/6}/L)$. The [general inequality](notes/2026-12-23/one-later-minimum-and-a-cube-root-bound-for-binary-doubling.md#an-exponentially-small-later-rate-forced-by-one-violation) improves the exponent in the necessary drop at a later length by a factor of six. The proof counts [many prime divisors of a single resultant](notes/2026-12-23/a-single-resultant-at-many-primes-and-the-entropy-of-the-heights.md#simultaneous-valuations) and uses [Hall’s theorem in disjoint groups of primes](notes/2026-12-23/matching-the-heights-in-disjoint-groups-of-primes.md#a-matching-with-separate-outputs-in-each-group).
+
 **Binary doubling for every fixed inverse power of the logarithm.** Let $`S_m(z)`$ be the log count of binary sums of the first $m$ powers of $z$. Take $p>2^{n-1}$ prime and $x$ of order at least $n$ modulo $p$. Write $A$ for those sums at $m=n$, $`s=S_n(x)/n`$ and $L=\ln(1/s)$. For every fixed $\epsilon>0$, throughout $s\le(\ln n)^{-\epsilon}$ and sufficiently large $n$, we have
 
 ~~~math
