@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Poisson counts of products.** At an $n$-bit prime take $x$ of order at least $n$. Put $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$, $`B=A\setminus\{0\}`$, $`N=|B|`$ and $`I_M=\{1,\ldots,M\}`$. Suppose $`\ln|A|=o(n(\ln\ln n/\ln n)^{3/4})`$, or take retained near-minima with $`\ln|A|/n\to0`$ at any speed. For $MN/p\to t\in(0,\infty)$,
+
+~~~math
+                         \frac{|I_M B|}{p}\longrightarrow 1-e^{-t}.
+~~~
+
+In fact the number of representations of a uniform residue as $iy$ with $`i\in I_M`$ and $y\in B$ [converges to a Poisson variable](notes/2026-12-24/poisson-counts-of-products-at-the-transition.md#the-fraction-of-the-prime-cycle-reached) of mean $t$. The proof gives an [equivalent test for uniform exponential growth](notes/2026-12-24/poisson-counts-of-products-at-the-transition.md#a-finite-relation-count). For some fixed $k$, count at least $N^k$ solutions
+
+~~~math
+                   \sum_{j=1}^k h_j/y_j=0\bmod p,\qquad
+           0<\|h\|_\infty\le N,\quad y_j\in B,\quad y_i\ne\pm y_j
+                                  \quad(i\ne j)
+~~~
+
+at one minimizing input at every sufficiently large dyadic length. Here $h$ is an integer vector. This lower bound remains open.
+
+The [second moment with an explicit error](notes/2026-12-24/a-projective-bound-for-small-rational-slopes.md#two-terms-in-the-collision-count) separates equalities in the number field from the uniform contribution. It uses a [count of distinct ratios](notes/2026-12-24/a-projective-bound-for-small-rational-slopes.md#how-many-different-slopes-can-occur) and [bounds on common integer multiples](notes/2026-12-24/off-diagonal-products-from-common-integer-multiples.md#counting-native-products). Another [equivalent test](notes/2026-12-24/the-diagonal-collision-count-and-a-poisson-kernel-for-integer-dilations.md#two-tests-with-only-a-fixed-loss) asks whether deleting 1% from each factor can leave an injective multiplication map. For retained near-minima, [consecutive powers of almost every ordinary sum](notes/2026-12-24/large-digit-boxes-through-the-reciprocal-rate-of-the-powers.md#consecutive-powers-of-one-ordinary-sum) give $p^{1/4-o(1)}$ distinct readings with digits from $0$ through $N$.
+
 **Weighted sums and rational approximation.** At an $n$-bit prime take $x$ of order at least $n$, write $`A=\sum_{i<n}\{0,x^i\}`$ and $`S=\ln|A|`$. Suppose
 
 ~~~math
