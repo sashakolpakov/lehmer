@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How many binary checksums have a large fiber?** Let $p$ be an $n$-bit prime, $x$ of order at least $n$ and $L=\lfloor n/2\rfloor$. Let $T$ be the largest multiplicity of an $x$-reading among $L$-bit words. Sort the $2L$-bit words by their ordinary value $s$ modulo $2^L-1$. In each bin let $`N_s`$ be the largest multiplicity of an $x$-reading, and set
+
+~~~math
+                V_r=\#\{s:2^L N_s^r\ge T^{r+1}\}.
+~~~
+
+Uniform exponential growth is equivalent to proving **$`V_r^r\ge 4^L`$ for one fixed integer $r\ge3$** at every such input for all sufficiently large $n$. Under failure a [single sequence of inputs](notes/2026-12-24/the-number-of-binary-checksums-with-a-large-fiber.md#a-lower-bound-using-three-integer-counts) has $`V_r^r=2^{L+o(L)}`$ for every fixed $r\ge3$. The proof uses two local changes of the carries and separates their contributions by an algebraic norm. A [finite lower bound](notes/2026-12-24/the-number-of-binary-checksums-with-a-large-fiber.md#a-finite-lower-bound-at-every-input) gives $`\ln V_r\gg_r L(\ln\ln L)^4/(\ln L)^3`$. The fixed exponential improvement is open.
+
+Three other estimates concern the same ordinary sums.
+
+* [Three lists of weights from bounded-order recurrences](notes/2026-12-24/the-frequency-of-large-ratios-under-a-second-linear-reading.md#a-uniform-formula) give a median collision ratio with an exponentially accurate formula for every subset of positions and every auxiliary prime between $2^{n/2}$ and $2^n$.
+* [Two translated systems of relations](notes/2026-12-24/the-leading-coordinates-of-two-translated-systems-of-row-relations.md#a-smaller-loss-for-random-rows) save a factor $\sqrt{\ln\ln n}$ in the expected fraction of sampled residue classes discarded at the fixed growth rate.
+* Under failure, [many distinct orders above the square root](notes/2026-12-24/how-many-exact-orders-share-one-endpoint-ratio.md#orders-above-the-square-root) must each carry $\gg n$ generators sharing the same rational function of the digit weight. At each of the indicated primes there are at least $\exp(0.38\ln n/\ln\ln n)$ such orders.
+
 **An ordinary subset-pair test with a second binary reading.** For an $n$-bit prime $p$, read the same word first in base $x$ modulo $p$ and then in base two modulo $2^L-1$, with $`L=\lceil n/2+\log_2 n\rceil`$. At length $j$, divide the number of ordered pairs whose difference equals the next power in both readings by the number agreeing on both. Denote the result by $`Q_j`$. Outside a vanishing fraction of primes we get [a bound through the full length](notes/2026-12-24/a-second-binary-reading-at-the-full-prime-width.md#two-counts-of-ordinary-pairs) at every order at least $n$,
 
 ~~~math
