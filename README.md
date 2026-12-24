@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An ordinary subset-pair test with a second binary reading.** For an $n$-bit prime $p$, read the same word first in base $x$ modulo $p$ and then in base two modulo $2^L-1$, with $`L=\lceil n/2+\log_2 n\rceil`$. At length $j$, divide the number of ordered pairs whose difference equals the next power in both readings by the number agreeing on both. Denote the result by $`Q_j`$. Outside a vanishing fraction of primes we get [a bound through the full length](notes/2026-12-24/a-second-binary-reading-at-the-full-prime-width.md#two-counts-of-ordinary-pairs) at every order at least $n$,
+
+~~~math
+               1-Q_j\ge(9/4-o(1))(\ln\ln n/\ln n)^3
+                         \qquad (L\le j\le n).
+~~~
+
+For orders in $(\sqrt p,(p-1)/2]$, a fixed positive lower bound for just the **median** deficit over $`L\le j<n`$ on most primes would settle uniform exponential growth. That bound is open. At $L=\lceil4n/5\rceil$, [three possible carries](notes/2026-12-24/a-second-binary-reading-at-the-full-prime-width.md#when-the-entire-partition-lifts-at-full-width) show that the entire partition by both readings lifts exactly to one algebraic unit whenever there is a collision, outside an exponentially small fraction of primes. A [single-length version](notes/2026-12-24/a-second-binary-reading-at-the-full-prime-width.md#two-integer-checks-alone-at-exactly-half-the-width) at $\lfloor n/2\rfloor$ uses the cardinality and sum of the indices instead of a second modulus.
+
+**Almost all sampled rows.** For most prime strides $q$ of polynomial size, choose $m$ of the $q$ residue classes uniformly. One can [discard an expected fraction](notes/2026-12-24/expressing-one-more-residue-class-by-several-translated-relations.md#random-sets-of-rows-almost-as-large-as-the-stride) $O(m(\ln n)^3/(q(\ln\ln n)^2))$ of the chosen classes so that **every** subset of the remaining positions has exponential growth. At $m=\lfloor q^\theta\rfloor$ this loss vanishes for every fixed $`0<\theta<1`$.
+
+**Signed counts without extra readings.** In the zero-color test below, the [new bound for the next power](notes/2026-12-24/the-missing-fraction-of-one-exterior-power-at-every-prime.md#a-bound-proportional-to-the-deficit) excludes ratios above one half for $B\ge(4/9+\epsilon)(\ln n/\ln\ln n)^3$. For each fixed $B\ge5$ it gives a constant gap below one at orders $`n\le r<3n`$. On the [graph joining generators with a common small power](notes/2026-12-24/the-multiplicity-of-one-endpoint-ratio-on-a-connected-set-of-generators.md#from-one-occurrence-to-a-positive-fraction-of-primes), any ratio occurring at a prescribed positive fraction of $n$ generators of one subgroup in a component must come from an explicitly bounded row length. The bound grows as that fraction decreases.
+
 **Many generators with the same ratio.** At an $n$-bit prime $p$ choose a generator $x$ of a subgroup of order in $(\sqrt p,(p-1)/2]$. Use the first $n$ powers, starting at one. At each site allow a plus, a minus, or an empty position with $B$ possible colors. Divide the number of words with sum $x^n$ by the number with sum zero. At $B=2$ this uses ordinary pairs of subsets, grouped by the difference of their sums.
 
 For some fixed $B\ge2$, can we show that any one rational ratio above $1/2$ occurs for only $o(n)$ generators of the same subgroup at most primes? The [precise inequality](notes/2026-12-24/one-ratio-of-three-digit-counts-shared-by-many-generators.md#an-integer-test-at-the-next-power) is equivalent to uniform exponential growth and remains open. Under failure, for every fixed $B$ there would be a **single rational value** above $1/2$ attained by $\gg n$ generators of one subgroup per prime at a positive fraction of the primes at every sufficiently large bit length. The same value would work over a whole interval of word lengths.
