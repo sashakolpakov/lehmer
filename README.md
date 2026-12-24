@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Signed binary digits and two prime orders.** Let $n$ be the bit length of $p$ and take $x$ of order at least $n$. For the binary set $`E=\sum_{i=1}^n\{0,x^i-x^{-i}\}`$, its log size is [asymptotic to half the ordinary log count at twice the width](notes/2026-12-24/half-the-log-count-at-twice-the-width.md#a-bound-down-to-signed-binary-digits) when that count has vanishing rate. In particular some nonzero difference of two elements of $E$ has circular distance to zero at most
+
+~~~math
+             p\exp\left(-(9/4-o(1))n
+                        \left(\frac{\ln\ln n}{\ln n}\right)^3\right).
+~~~
+
+With signed digits of modulus at most $\lceil\exp(\sqrt n)\rceil$, call a multiplier exceptional if no nonzero sum has distance strictly below $p^{99/100}$. In any coset of order $rs$ for distinct primes $r,s$ between $\sqrt n/(2\ln n)$ and $\sqrt n$, at most $\max(r,s)$ eligible multipliers [are exceptional](notes/2026-12-24/two-exceptions-in-a-coset-of-prime-order.md#exceptions-in-a-product-of-two-prime-cycles). Two exceptions with the same $r$-th power force a common polynomial $Q(T^r)$ with $\deg Q=O(\ln n)$. The [single prime order question](notes/2026-12-24/two-exceptions-in-a-coset-of-prime-order.md#the-fixed-exponent-question) remains open.
+
 **One short nonzero sum.** Put $`n=\lceil\log_2 p\rceil`$. Uniform exponential binary growth is [equivalent to the following question](notes/2026-12-24/one-short-nonzero-sum-of-forward-and-reverse-powers.md#a-problem-on-a-prime-cycle). Is there an absolute $\eta>0$ such that along infinitely many bit lengths, at a proportion tending to one of their primes, every multiplier of order between $\sqrt p$ (excluded) and $(p-1)/2$ (included) admits signs $`\epsilon_i\in\{-1,0,1\}`$ with
 
 ~~~math
