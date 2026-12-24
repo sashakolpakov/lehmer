@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Ranking the equal-sum classes.** Let $x$ have order at least $n$ modulo an $n$-bit prime. Write $S$ for the natural log of the number of distinct binary sums of its first $n$ powers. Take $r=\lfloor S^2/n\rfloor$. Among the $N=\binom nr$ subsets of size $r$, group together those with equal sum and order the class sizes $`b_1\ge b_2\ge\cdots`$.
+
+If uniform exponential growth fails, [one sequence of inputs](notes/2026-12-24/the-ranked-sizes-of-equal-sum-classes.md#a-single-rank-in-a-prime-cycle) with $S/n\to0$ must satisfy
+
+~~~math
+        \ln b_i=\tfrac12\ln(N/i)+O(r)
+                  \qquad\text{at every nonempty rank}.
+~~~
+
+The estimate persists on **every** subset of positions of fixed positive density, adjusting $N$ to count its $r$-subsets. At rank $\lceil\sqrt N\rceil$ the size is $N^{1/4+o(1)}$. Finding even one such dense selection with size at most $N^{1/5}$ at that rank for every sufficiently large input with $S/n$ small would settle the problem. This saving remains open.
+
+On the full list, at least $N^{-1/4}\exp((\tfrac12(\ln8-1)+o(1))r)$ of the uniform subsets must belong to classes of size at least $N^{1/4}$ along that sequence, by the [two-interval lower bound](notes/2026-12-24/the-ranked-sizes-of-equal-sum-classes.md#the-next-term-at-the-matching-size). The [law under sampling equal-sum pairs](notes/2026-12-24/the-size-of-a-fiber-seen-from-a-collision.md) determines the next term in the ranks if a bounded number of expanding roots can account for each fixed fraction less than one of the log measure.
+
+The estimates use [signed returns after removing short relations](notes/2026-12-24/all-fixed-orders-at-a-positive-fraction-of-the-log-measure.md) and [primitive returns at several expanding conjugates](notes/2026-12-24/primitive-returns-at-several-expanding-conjugates.md). A separate [bound on fractional moments](notes/2026-12-24/recovering-a-subset-under-fractional-powers-of-its-fiber-size.md) controls the frequency of large classes under uniform subset sampling without a restriction on the roots.
+
 **How much of a collision consists of identical positions?** Let $x$ have order at least $n$ modulo an $n$-bit prime, let $S$ be the natural log of the number of ordinary subset sums of the first $n$ powers, and put $s=S/n$. Take a uniform pair of ordered lists of $r$ positions with equal sums, allowing repetitions. Let $`M_r`$ count these pairs and $L$ be the maximum number of disjoint pairs of slots matched at identical positions.
 
 If uniform growth fails, [one sequence of inputs](notes/2026-12-24/where-the-gaussian-moments-must-break-down.md#an-order-specified-by-the-ordinary-subset-count) has $s\to0$ and satisfies these inequalities at $r=\lfloor S^2/n\rfloor$
