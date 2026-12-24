@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Every large integer stride.** At each $n$-bit prime take a multiplier $x$ of order at least $n$ minimizing the [lattice cost at price one eighth](notes/2026-12-24/arbitrary-rows-at-every-large-integer-stride.md#all-strides-on-a-minimizing-multiplier). The cost is within absolute factors of the log number of ordinary binary sums. Fix $`0<\eta<1`$. For **every integer** $n^\eta\le q\le n$, take any $m$ classes modulo $q$ and any subset $J$ of the first $n$ positions in those classes. Set $Z=\ln n/\ln\ln n$. For independent fair bits,
+
+~~~math
+  -\ln\max_{y\bmod p}\Pr\left(\sum_{i\in J}B_i x^i=y\bmod p\right)
+     \ge c_\eta |J|\frac{\ln(2m)}m
+         \min\left(\sqrt m,\ Z\ln(2+m/Z^2),\ \ln n\right).
+~~~
+
+For example, at $m=\lceil(\ln n)^3\rceil$ each complete period contributes at least $`c_\eta\ln n\ln\ln n`$ to the lower bound for the log count. The [proof](notes/2026-12-24/arbitrary-rows-at-every-large-integer-stride.md#a-larger-gain-above-the-square-root-range) combines a [Fourier calculation for repeated exponents](notes/2026-12-24/repeated-exponents-in-a-column-of-algebraic-powers.md) with a [rank estimate from projective sections](notes/2026-12-24/low-dimensional-sections-and-a-logarithmic-rank-bound.md). For arbitrary multipliers the theorem also gives a version on blocks. The rate at $m=q$ still tends to zero.
+
+**Entropy on a random sample.** At the minimizing pairs on retained bands under failure of uniform growth, let $S=ns$ be the full log count. Choose $m$ positions uniformly with $S/m\to\rho>0$. With probability tending to one, independent scalar digits of the same bounded integer law $\mu$ on those positions give Shannon entropy $m\min(\rho,\mathsf H(\mu))+o(m)$. The [formula at every fixed Rényi order](notes/2026-12-24/shannon-entropy-on-critical-samples.md) also covers [simultaneous vector readings](notes/2026-12-24/critical-samples-with-several-simultaneous-linear-images.md). These samples have vanishing density.
+
+A separate [Fourier estimate on the positions](notes/2026-12-24/fourier-bias-and-entropy-on-arcs-of-positions.md) shows that one large coefficient of a low-entropy set forces low entropy excess on every arc at that frequency.
+
 **A square root bound for arbitrary residue classes.** At an $n$-bit prime $p$ take $x$ of order at least $n$. Fix $`0<\eta<1`$. Apart from $`O_\eta(1)`$ prime strides $q\in[n^\eta,n]$, choose any $m$ classes modulo $q$ and any nonempty set $J$ of positions in them among the first $n$ powers. For independent fair bits $`B_i`$ and $m\to\infty$ with $\sqrt m\le(\eta/100)\ln n/\ln\ln n$,
 
 ~~~math
