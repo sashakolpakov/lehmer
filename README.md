@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A Poisson law forced by slow growth.** Among all $n$-bit primes and multipliers of order at least $n$, minimize the log count $S$ of ordinary binary sums of the first $n$ powers. Put $s=S/n$, $L=\ln(1/s)$ and $r=\lfloor S\exp(-\sqrt L)\rfloor$. Choose an ordered pair of $r$-subsets uniformly among pairs with equal sums. If uniform exponential growth fails, then at infinitely many dyadic widths with $s\to0$, [every minimizer has the following property](notes/2026-12-24/a-poisson-law-for-shared-positions-at-the-minimum-in-the-prime-cycle.md). In any prescribed $\lfloor 4/s^2\rfloor$ positions the number shared by the pair converges to a Poisson law of mean one. The probability of sharing none must approach $1/e$.
+
+The proof gives a relative estimate for [the ratio of counts at consecutive subset sizes](notes/2026-12-24/a-poisson-law-for-shared-positions-at-the-minimum-in-the-prime-cycle.md#consecutive-sizes-and-prescribed-positions) and [the sizes of the largest classes](notes/2026-12-24/a-poisson-law-for-shared-positions-at-the-minimum-in-the-prime-cycle.md#sizes-of-the-large-classes-on-the-same-inputs). Ruling out this behavior at the minimum remains open.
+
+**A uniform rate below the transition.** Let $H$ be the log Mahler measure of a nontorsion algebraic unit and $L=\ln(1/H)$. Count zero sums on $n$ consecutive powers with coefficients $0,\pm1$, giving weight $\lambda H/2$ to each nonzero coefficient. For every fixed $`0<\lambda<1`$ and sufficiently small $H$, [the total weight](notes/2026-12-24/a-uniform-rate-below-the-transition-by-additive-energy.md) satisfies
+
+~~~math
+                \ln Z_n(\lambda H/2)
+                    \le n H\exp(-c_\lambda L/\ln L).
+~~~
+
+The estimate holds for every distribution of the roots. It combines a [moving covariance for occupied positions](notes/2026-12-24/a-power-saving-from-any-positive-mass-on-an-angular-grid.md) with [a reduction to logarithmic dimension](notes/2026-12-24/a-uniform-rate-below-the-transition-by-additive-energy.md#finding-a-piece-of-logarithmic-dimension). A [separate deletion argument](notes/2026-12-24/adaptive-deletion-for-a-return-at-the-first-position.md) compares the probability of returning to a specified label at two weights.
+
+For roots accurately approximating a common progression, [scalar prediction](notes/2026-12-24/predicting-returns-on-nearly-complete-angular-grids.md) and [partial Fourier measurements](notes/2026-12-24/partial-grid-prediction-by-fourier-integration.md) give a [bound smaller than the quadratic term](notes/2026-12-24/sparse-columns-in-a-partial-fourier-prediction.md) even with any fixed positive fraction of the angles available. A separate [binary construction](notes/2026-12-24/a-bounded-number-of-readings-per-position-near-binary-capacity.md) retains nearly the whole log count using only $O(nH)$ individual positions at sufficiently long widths.
+
 **Which equal sums force the largest classes?** For an $n$-bit prime and a multiplier of order at least $n$, let $S$ be the natural log of the number of ordinary binary sums of the first $n$ powers. Put $r=\lfloor S^2/n\rfloor$, $N=\binom nr$ and rank the sizes $`b_i`$ of the classes of equal-sum $r$-subsets in decreasing order. If uniform exponential growth fails, [one sequence of inputs](notes/2026-12-24/the-largest-classes-at-every-exponential-rank.md#a-test-at-one-explicit-rank-in-the-prime-cycle) with $S/n\to0$ and $r\to\infty$ satisfies
 
 ~~~math
