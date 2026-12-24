@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An integer test with distinct entries.** At each dyadic bit length $n=2^j$ choose an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$ minimizing $`|A|`$ for $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$. Write $`B=A\setminus\{0\}`$. Choose $t\ne0$ maximizing the size of
+
+~~~math
+           D=\{a\in\mathbb Z:p/3\lt a\lt p/2,\quad t\in aB\bmod p\}.
+~~~
+
+Uniform exponential binary growth is [equivalent to finding a fixed integer](notes/2026-12-24/a-uniform-saving-for-reciprocal-relations-without-short-subsum-zeros.md#a-test-with-ordinary-integer-addition) $h\ge2$ for which at every sufficiently late length there are at least $`|D|^{2h/3}`$ ordered solutions in **distinct** entries of $D$ to the integer equation
+
+~~~math
+                       a_1+\cdots+a_h=a_{h+1}+\cdots+a_{2h}.
+~~~
+
+The proof uses [a bound for reciprocal relations without canceling pairs](notes/2026-12-24/the-third-power-saving-for-unpaired-reciprocal-relations.md#counting-relations-without-canceling-pairs), [constructions and sharp counts for three and four terms](notes/2026-12-24/constructing-reciprocal-relations-in-the-binary-set.md#the-exponents-for-three-and-four-entries), and a [uniform improvement when no short subsum vanishes](notes/2026-12-24/a-uniform-saving-for-reciprocal-relations-without-short-subsum-zeros.md#an-exponent-strictly-below-one-third). The required lower bound is open.
+
+If uniform growth fails, take retained minimizing lengths and let $`g=\ln p/\ln|A|`$. At all but a vanishing fraction of the primes admitting a minimizer, [sums of reciprocals alone](notes/2026-12-24/covering-the-prime-cycle-by-reciprocals-alone.md#a-transition-between-one-and-two-times-the-counting-bound) reach almost every residue in $(1+o(1))g$ terms and every residue in $(2+o(1))g$ terms, even with distinct denominators. The argument combines [high moments](notes/2026-12-24/high-moments-of-reciprocals-of-ordinary-sums.md#the-count-and-its-main-term) with a multiplication table inside $B$. At every retained minimizer, [sums of ratios with ordinary binary numerators](notes/2026-12-24/full-coverage-by-sums-with-ordinary-denominators.md#the-transition-for-a-prescribed-list) reach every residue in $(1+o(1))g$ terms.
+
+A separate [doubling test](notes/2026-12-24/a-logarithmic-count-of-exceptions-to-the-doubling-test.md#only-dyadic-indices) allows logarithmically many exceptional dyadic scales. A [sufficient bound on successive samples](notes/2026-12-24/a-logarithmic-count-of-exceptions-to-the-doubling-test.md#a-test-on-any-increasing-sequence) also permits arbitrarily large gaps between indices.
+
 **Poisson counts of products.** At an $n$-bit prime take $x$ of order at least $n$. Put $`A=\sum_{i=0}^{n-1}\{0,x^i\}`$, $`B=A\setminus\{0\}`$, $`N=|B|`$ and $`I_M=\{1,\ldots,M\}`$. Suppose $`\ln|A|=o(n(\ln\ln n/\ln n)^{3/4})`$, or take retained near-minima with $`\ln|A|/n\to0`$ at any speed. For $MN/p\to t\in(0,\infty)$,
 
 ~~~math
