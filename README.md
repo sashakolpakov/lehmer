@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Choose the values before choosing the powers.** For an $n$-bit prime $p$ and a multiplier $x$ of order at least $n$, write $`Y_t(e)=\sum_{i=0}^{n-1}e_i x^{ti}`$ for a binary word $e$ and $`s=n^{-1}\ln|\{Y_1(e)\}|`$. At retained exact minima with $s\to0$, put $K=\lfloor c\sqrt{\ln(1/s)/s}\rfloor$. There are fixed sets $`D_t`$ retaining $(1-o(1))$ of each log support through $K$. Fix any $`y\in D_1`$. For [every selection of powers](notes/2026-12-24/common-choices-before-selecting-the-powers.md#a-finite-consequence-in-one-prime-group) $`I\subseteq\{2,\ldots,K\}`$ of size at most $c'K/\ln K$,
+
+~~~math
+          \prod_{t\in I} D_t\subseteq
+               \{(Y_t(e))_{t\in I}: e\in\{0,1\}^n,\ Y_1(e)=y\}.
+~~~
+
+For at least $K/8$ of the powers, $`\ln|D_t|\gg n\ln K/K`$, so the number of simultaneous choices has the right order by counting words. The proof combines a [quotient lattice bound](notes/2026-12-24/common-choices-before-selecting-the-powers.md#a-quotient-of-two-recurrence-lattices) with the [Cartesian product for a fixed list](notes/2026-12-24/independent-binary-readings-at-many-powers-of-one-multiplier.md#a-cartesian-product-inside-the-joint-image). The [least passing length](notes/2026-12-24/common-choices-before-selecting-the-powers.md#a-lower-bound-stated-only-with-binary-words) in the finite test has order $\sqrt{\ln(1/s)/s}$ on such sequences. Bounding that length uniformly remains open.
+
+The same result gives a [single weighted sum](notes/2026-12-24/common-choices-before-selecting-the-powers.md#one-weighted-sum-in-the-same-prime-group) whose log count at fixed $`Y_1`$ grows from order $Kns$ to order $n$ as the shift runs from zero to $Kn$. For the original weights, the [index gain from adding rows](notes/2026-12-24/the-index-gain-from-several-rows-of-a-sparse-progression.md#the-row-counts-and-the-suborders) is uniform in the number of rows. A [sparse subset](notes/2026-12-24/the-index-gain-from-several-rows-of-a-sparse-progression.md#a-sparse-mask-also-controlling-the-largest-atom) of $(1+o(1))ns/\ln2$ positions retains asymptotically all log support and min-entropy.
+
 **Counting all missing binary remainders together.** For an odd prime $p$ and a nonzero multiplier $x$, let $A$ be the binary sums on the first $n$ powers. Call a binary irreducible $f$ exceptional if for every $y\in A$ some polynomial remainder modulo $f$ is missing from the words giving $y$. Add the degrees of all exceptional $f$ with $\deg f\le cn$ and $T$ of order at least $n$ modulo $f$, for a sufficiently small absolute $c>0$. Divide by $n$ and truncate at one to get $a$. The [aggregate bound](notes/2026-12-24/one-polynomial-for-all-missing-binary-remainders.md#a-sum-over-every-exceptional-modulus) is
 
 ~~~math
