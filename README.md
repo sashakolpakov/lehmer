@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Many generators with the same ratio.** At an $n$-bit prime $p$ choose a generator $x$ of a subgroup of order in $(\sqrt p,(p-1)/2]$. Use the first $n$ powers, starting at one. At each site allow a plus, a minus, or an empty position with $B$ possible colors. Divide the number of words with sum $x^n$ by the number with sum zero. At $B=2$ this uses ordinary pairs of subsets, grouped by the difference of their sums.
+
+For some fixed $B\ge2$, can we show that any one rational ratio above $1/2$ occurs for only $o(n)$ generators of the same subgroup at most primes? The [precise inequality](notes/2026-12-24/one-ratio-of-three-digit-counts-shared-by-many-generators.md#an-integer-test-at-the-next-power) is equivalent to uniform exponential growth and remains open. Under failure, for every fixed $B$ there would be a **single rational value** above $1/2$ attained by $\gg n$ generators of one subgroup per prime at a positive fraction of the primes at every sufficiently large bit length. The same value would work over a whole interval of word lengths.
+
+At **every** prime the ratio [tends uniformly to zero](notes/2026-12-24/one-ratio-of-three-digit-counts-shared-by-many-generators.md#what-one-large-ratio-forces-at-any-prime) when $B\ge(8/9+\epsilon)(\ln n/\ln\ln n)^3$ for any fixed $\epsilon>0$. This holds at every order at least $n$, for any subset of positions and any nonzero target. As $B\to\infty$, a ratio bounded below forces a reciprocal nontorsion unit of log Mahler measure at most $(2+o(1))/B$ reducing to $x$.
+
+**How many draws can the sum recover?** Draw $j$ positions independently with replacement and resample conditionally on their sum. Write $s$ for the log number of ordinary subset sums divided by $n$. On long reductions with $s\to0$, the sum [recovers all but a vanishing fraction of the occurrences](notes/2026-12-24/counting-possible-replacements-of-one-sparse-digit-at-once.md#recovery-from-the-sum) through $j\asymp n s^{15/8}/\ln^4(\mathrm e/s)$. The proof controls the mean squared error at every site.
+
+Two other consequences of failure are a [sharp transition at the middle power](notes/2026-12-24/a-sharp-transition-for-the-weighted-middle-power.md#a-test-using-only-the-slope-in-a-fixed-range-of-correlations) and a [limiting distribution on two tangent circles](notes/2026-12-24/the-two-circles-for-balanced-signed-returns.md#the-limiting-measure-and-its-moments) for the scaled reciprocal roots of the balanced signed return polynomial. A [phase perturbation](notes/2026-12-24/continuing-the-walsh-bound-across-the-first-moment.md#a-phase-perturbation-at-fixed-magnitude) would make a Walsh norm that equals one at the first moment grow exponentially at almost every fixed imaginary displacement from it.
+
 **One weighted count at the middle power.** For an $n$-bit prime $p$ let $x$ have order at least $n$. Omit $x^h$ with $h=\lfloor n/2\rfloor$ from $1,x,\ldots,x^{n-1}$. At every other site give the digit $`a\in\{0,\ldots,p-1\}`$ weight $t^a+t^{p-a}$. Let $`C_t(y)`$ be the sum of the word weights at residue $y$, multiplying weights within a word. Then
 
 ~~~math
