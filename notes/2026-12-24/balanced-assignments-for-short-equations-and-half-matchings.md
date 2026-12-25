@@ -284,3 +284,177 @@ For each integer $`|l|<N`$ the set $`A_l=(D+l)\cap J`$ also has distinct binary 
 ~~~
 
 Use $r!\ge(r/\mathrm e)^r$ to obtain the bound in (10) at every order with some fixed $B$, then choose $c$ sufficiently small. The estimate (9) reaches a power of $m$. The linear order in (10) remains open.
+
+## The walk using the omitted powers
+
+Take an odd prime $p>2^{n-1}$ and $x$ of order at least $n$ in the prime field. Put $F=[0,n)\cap\mathbb Z$. For a set $I\subseteq F$ put
+
+~~~math
+ V_I=\sum_{i\in I}\{0,x^i\},\qquad
+ d(I)=\max\{|D|:D\subseteq I,\ |V_D|=2^{|D|}\},\qquad d=d(F).
+~~~
+
+Use the elements of $V_I$ as vertices. Pick a position **outside** $I$ uniformly, add or subtract its power with equal probabilities, and kill the walk if it leaves $V_I$. Write $K_I$ for its matrix and $`\rho(I)=\|K_I\|_{2\to2}`$. This is the largest eigenvalue by symmetry and nonnegative entries. Explicitly, for $m=|I|$,
+
+~~~math
+             K_I f(z)=\frac1{2(n-m)}
+                   \sum_{j\notin I}\big(f(z+x^j)+f(z-x^j)\big),
+             \qquad z\in V_I,
+~~~
+
+where functions are extended by zero. The matrix allows repeated steps, counted with multiplicity.
+
+**Theorem.** For $1\le m\le n/2$ the following bounds hold with absolute constants $c,C>0$.
+
+* For every $I$ of size $m$,
+  $\rho(I)^2\le 8m/d$.
+* For a uniform $m$-set $I$,
+
+~~~math
+      \boxed{\displaystyle
+       \mathbb E\exp\big(c m(1-\rho(I))-C d(I)\big)\le1 .}             \tag{11}
+~~~
+
+In particular if $\Pr(\rho(I)\le1-\epsilon)\ge a>0$, then
+
+~~~math
+        \ln|V_F|\ge d\ln2
+              \ge \frac{\ln2}{C}\big(c m\epsilon-\ln(1/a)\big).       \tag{12}
+~~~
+
+Thus even an event of probability $e^{-o(m)}$ suffices for growth exponential in $m$ at a fixed gap. The gap controls the norm on every subset of the sampled sums, since further killing can only reduce the norm.
+
+There is a stronger early bound that separates short representations. Write $q=m/n$. For $L\ge1$, obtain $K_{I,L}$ by removing every omitted label $j$ for which $x^j$ is a signed sum of **fewer than $L$ distinct sites of $I$**. Keep the original denominator. Write $`\rho_L(I)=\|K_{I,L}\|_{2\to2}`$, so $\rho_1=\rho$.
+
+For every fixed pair of positive integers $L,B$, there are constants depending only on $L,B$ such that, whenever $m\le d$, for all $u\ge0$,
+
+~~~math
+  \boxed{\begin{aligned}
+     \mathbb E\rho_L(I)&\ll_{L,B} q^L+(m/d)^B ,
+     \\ \rho_L(I)&\ll_{L,B} q^L+(m/d)^B+\sqrt{u/m}
+                        \quad\text{except with probability at most }2e^{-u}.
+  \end{aligned}}                                                      \tag{13}
+~~~
+
+In particular, at order greater than $2(n-1)$ we have $K_I=K_{I,2}$, so the bound for the original walk starts with $q^2$. This includes orders greater than $\sqrt p$ for all sufficiently large $n$.
+
+### Entropy of additional steps
+
+All entropies in the proof are in bits. Take any probability law $\mu$ on $V_I$, and define
+
+~~~math
+ a_j=\sum_z\sqrt{\mu(z)\mu(z+x^j)},\qquad
+ b_j=\sum_z\min(\mu(z),\mu(z+x^j)).
+~~~
+
+Then $a_j^2\le 2 b_j$ by Cauchy–Schwarz on the minimum and maximum. If a fair bit with step $x^j$ is added to independent noise of law $\mu$, its conditional entropy given the result is at least $b_j$. Indeed the two conditional laws have common mass $b_j$ on which the output can be sampled independently of the bit.
+
+For a set $T$ of omitted indices take independent fair bits $B_T$ and an independent $Y$ of law $\mu$. Put $Z=Y+\sum_{j\in T}B_jx^j$. The chain rule, disclosing all other new bits in each lower bound, gives
+
+~~~math
+                    \mathsf H(B_T\mid Z)\ge\tfrac12\sum_{j\in T}a_j^2.
+                                                                         \tag{14}
+~~~
+
+If $T$ has distinct binary sums then $B_T$ is determined by $Z,Y$, so (14) is at most $\mathsf H(Y)\le m$. Take a maximizing $D$ for $d$. Apply this to $T=(D+h)\cap(F\setminus I)$ for $|h|<n$. Dilation preserves distinct sums, and each omitted position occurs exactly $d$ times. Thus $d\sum_{j\notin I}a_j^2\le 2m(2n-1)$. Taking $\mu=f^2$ for a nonnegative unit eigenvector of $K_I$ gives $\rho(I)=(n-m)^{-1}\sum_{j\notin I}a_j$. This proves the deterministic bound.
+
+### After sampling many positions
+
+For $J\subseteq F$ let $h(J)$ be the entropy of the sum of fair bits on $J$. Write $`w_j(J)=h(J\cup\{j\})-h(J)`$ for $j\notin J$. It is the mutual information about bit $j$ after addition to the noise on $J$, so it lies in $[0,1]$ and decreases under inclusion by adding independent noise. Use the noise law on $J$ in the definition of the affinities $a_j$.
+
+If $v$ is the posterior sign mean of the added bit, then $a_j=\mathbb E\sqrt{1-v^2}$ and
+
+~~~math
+           \frac{1-a_j}{2\ln2}\le
+           \frac{\mathbb E v^2}{2\ln2}\le w_j(J)\le\mathbb E v^2 .
+~~~
+
+The middle and upper bounds follow from the even-power series for the binary entropy deficit. The Rayleigh quotient on the square root of this noise law gives
+
+~~~math
+          \sum_{j\notin I} w_j(I)
+                    \ge (n-m)(1-\rho(I))/(2\ln2).                     \tag{15}
+~~~
+
+In the other direction the [total prediction bound (3)](../2026-12-19/binary-entropy-up-to-the-size-of-a-dissociated-set.md#total-predictability) gives $`\sum_{j\in J}w_j(J\setminus\{j\})\le C_0 d(J)`$ for every $J$.
+
+Expose a random permutation up to step $m$. Over its last $m-\lfloor m/2\rfloor$ steps let $G$ be the sum of the realized increments $w_j$, and $P$ the sum of their means conditional on the preceding draws. At every such step the sum over available positions dominates the left side of (15), since every ultimately omitted index is available and its increment can only decrease. Hence $P\ge m(1-\rho(I))/(8\ln2)$. Conditional on the final set $I$, run the order backwards. At size $k$ the next deletion is uniform, so its mean cost is at most $C_0 d(I)/k$. Summing gives $\mathbb E[G\mid I]\le C_1 d(I)$.
+
+For $0\le w\le1$, $e^{-w}\le1-(1-e^{-1})w$. Iterating conditional expectation in forward order gives $\mathbb E\exp((1-e^{-1})P-G)\le1$. Condition on $I$ and apply Jensen to prove (11). The same proof of (11) works for every list in a finite abelian group.
+
+### The steps without short representations
+
+First fix $A\ge4$. For $m\le d/2$ we claim
+
+~~~math
+             \boxed{\displaystyle
+       \ln\mathbb E \exp(c_A m\rho_{A-1}(I)^2)
+                         \le C_A d(m/d)^A.}                           \tag{16}
+~~~
+
+Join two positions of $F$ if they occur together in a primitive signed return of size below $A$. A primitive return has sum zero and no proper nonempty zero subsum with the given signs. By (3) there are $O_A(1)$ such returns through each site. Indeed fix its exponent and sign, and apply (3) to the other terms with the negative of that signed power as target. Greedy coloring therefore uses $r_A=O_A(1)$ colors.
+
+Condition on $I$. Among the labels still used by $K_{I,A-1}$ take one uniformly random color, then retain each of its labels independently with probability $q$ to give $T$. Use (14) with $\mu=f^2$ for a nonnegative unit vector attaining $\rho_{A-1}(I)$. By Cauchy–Schwarz, averaging (14) over $T$ gives
+
+~~~math
+       \mathbb E_T\mathsf H(B_T\mid Z)
+           \ge \frac q{2r_A}\sum_{j\ {\rm still\ used}}a_j^2
+           \ge \frac{q(n-m)}{2r_A}\rho_{A-1}(I)^2 .
+~~~
+
+Here entropy is computed at fixed $I,T$. To bound it above, at each output $Z$ fix one compatible target pattern. Compare every other compatible pattern with this one, using binary representations on $I$ for the two corresponding noise values. Subtracting gives a signed return on $I\cup T$. Erase zero subsums supported on $I$ until none remain. Its restriction to $T$ still recovers the other target pattern.
+
+Every remaining primitive part of size below $A$ would use a target. Two or more targets contradict the coloring. Exactly one would express its power by fewer than $A-1$ sites of $I$, contrary to retention. Thus the number of possible target patterns is bounded by the number $R(I,T)$ of signed returns on $I\cup T$ with no nonempty returning subword of size below $A$, including the empty word. In particular $\mathsf H(B_T\mid Z)\le\log_2 R(I,T)$.
+
+A fixed support of size $k$ is contained in $I\cup T$ with probability at most $(2q)^k$. For each of at most $2^k$ splits the required $s$ base sites have inclusion probability at most $q^s$, and conditional on $I$ the required target sites have probability at most $q^{k-s}$. Jensen over $T$, followed by the [bound (1) after removing short returns](short-equations-with-arbitrary-coefficients-at-every-prime.md#removing-short-returns-at-every-input-and-every-target) with signed alphabet and weight $2q\le d/n$, gives
+
+~~~math
+        \mathbb E_I e^{c_A m\rho_{A-1}(I)^2}
+                 \le \mathbb E_{I,T} R(I,T)
+                 \le \exp(C_A d(m/d)^A).
+~~~
+
+The choice of eigenvector may depend on the entire mask. In particular (16) controls the walk on every subset of $V_I$ simultaneously.
+
+### Restoring steps of intermediate length
+
+Choose $A\ge\max(4,L+2,2B+1)$. Each label counted by $K_{I,L}$ but removed from $K_{I,A-1}$ has a shortest representation of length $l$ with $L\le l<A-1$. Together with the target it gives a primitive signed return. Let $H$ count all such primitive candidates with the $l$ representing sites in $I$, allowing the target to be anywhere in $F$.
+
+There are $O_A(n)$ candidates and each site belongs to $O_A(1)$ of them, by (3) again. Split them into $O_A(1)$ colors with disjoint supports within each color. For one color the probability that any $h$ prescribed candidates all occur is at most $q^{Lh}$. Expanding the product for the exponential moment of the count of that color and using Hölder over colors gives
+
+~~~math
+                   \mathbb E H\ll_A n q^L,\qquad
+                   \ln\mathbb E e^H\ll_A n q^L .
+~~~
+
+Each removed label costs at most $1/(n-m)$ in norm. Use $\rho_L\le\rho_{A-1}+H/(n-m)$, Jensen and (16) to obtain the mean in (13). The two exponential bounds and Markov give the tail, using $u/n\le\sqrt{u/m}$ for $u\le m$ and the trivial norm bound otherwise. For $d/2<m\le d$ the trivial bound suffices as well.
+
+### How long the remaining representations must be
+
+Here we **renormalize** the walk after omitting short steps. This avoids charging their frequency to the gap. Put $q=m/n$. At order greater than $2(n-1)$, take $q$ sufficiently small and set $L=\lfloor q^{-\eta}\rfloor$ for a sufficiently small absolute $\eta>0$. Call a sample good when at least half the omitted labels survive the length cutoff $L$. On a good sample, choose uniformly from those surviving labels and let $\widehat\rho_L$ be the top eigenvalue of this walk killed on leaving $V_I$. Then
+
+~~~math
+ \boxed{\begin{aligned}
+    \Pr(I\ \text{is good})&\ge 1-O(q^2),
+    \\ \mathbb E\left[\exp\left(\tfrac c2 m(1-\widehat\rho_L)-C d(I)\right)
+                            \mid I\ \text{is good}\right]&\le 1+O(q^2).
+ \end{aligned}}                                                       \tag{17}
+~~~
+
+Indeed no omitted step is a single signed sampled power. For any omitted $j$, a shortest signed representation of length $l$ gives a nondegenerate equation with target $x^j$. By (3), including the signs, there are at most $(2l)^{C_2 l}$ choices for an absolute $C_2\ge1$. The expected fraction of omitted labels removed is bounded by
+
+~~~math
+                2\sum_{l=2}^{L-1}(2l)^{C_2 l} q^l\ll q^2.
+~~~
+
+For example take $\eta=1/(8C_2)$. The term $l=2$ is $O(q^2)$ and for $l\ge3$ the summands are at most $q^{3l/4}$ at small $q$. Markov gives the first estimate.
+
+For any retained fraction $b>0$, the original operator is a convex combination of the retained walk with weight $b$ and a contraction with weight $1-b$. Hence $b(1-\widehat\rho_L)\le1-\rho$. This holds for every selection of labels, even after inspecting the graph. Take $b\ge1/2$ on the good event, restrict (11) to that event and divide by its probability. This proves (17).
+
+If $d/n\to0$ at orders above $\sqrt p$, choose $m=\lceil\sqrt{nd}\rceil$. On a set of masks of probability tending to one, the renormalized walk has gap $O(\sqrt{d/n})$ and **every surviving edge requires at least a constant times $(n/d)^{\eta/2}$ bit changes** between any words representing its endpoints. Indeed $d\to\infty$ by distinctness of the powers and the [binary Sauer bound](../2026-12-21/when-one-power-becomes-hard-to-detect-in-random-order.md#the-late-tail). Apply (17) with a sufficiently large constant times $d/m$ as the gap threshold. Shorter changes would supply a forbidden signed representation.
+
+### The fixed sampling fraction
+
+For all sufficiently small fixed $q_0>0$ take $m=\lfloor q_0 n\rfloor$. If at orders above $\sqrt p$ the conditional probability on good masks of $1-\widehat\rho_L\ge\epsilon$ is at least $e^{-o(n)}$ uniformly, for some fixed $\epsilon>0$, then (17) gives $\ln|V_F|\gg q_0\epsilon n$. Conversely a uniform positive rate implies $d\gg n$ by the binary Sauer bound. Then $\widehat\rho_L\le2\rho\le 2\sqrt{8m/d}$ on good masks, so every sufficiently small fixed sampling fraction works.
+
+This still leaves the fixed-fraction gap open. The [all-prime rank bound (2)](../2026-12-20/linear-additive-dimension-in-an-ordinary-power-window.md#one-algebraic-lift-controls-all-choices-of-positions) gives $\widehat\rho_L\le1/2$ on every good mask of size at most $c_0 n(\ln\ln n/\ln n)^3$ at sufficiently large $n$ and small enough absolute $c_0$. This fraction tends to zero.
