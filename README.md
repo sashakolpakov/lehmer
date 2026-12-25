@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Two choices of half the slots.** Draw a uniform returning signed list of $m$ positions and forget the signs, as defined [here](notes/2026-12-24/the-cost-of-choosing-the-free-slots-after-seeing-the-list.md#a-sharp-exponent-for-a-choice-made-on-each-list). Pick two sets of $m/2$ slots differing in at least $2\lfloor m/4\rfloor$ slots. For each set ask for at least $\exp((\ln2-5/12)m/2)$ returning signings agreeing everywhere outside it. Both sets can be chosen after seeing the list.
+
+The [exact cost under failure](notes/2026-12-24/the-cost-of-choosing-the-free-slots-after-seeing-the-list.md#two-different-sets-of-free-slots), on the minimizing sequence with $m$ nearest even to the log subset count, is
+
+~~~math
+             -\frac1m\ln\Pr(\text{two such sets exist})
+                   \longrightarrow \frac{\ln12-5/3}{4}
+                   = 0.20456\ldots .
+~~~
+
+Thus a [uniform lower bound](notes/2026-12-24/the-cost-of-choosing-the-free-slots-after-seeing-the-list.md#a-single-inequality-in-the-prime-cycle) of $e^{-m/5}$ for all sufficiently large even $m\le\eta n$ with some fixed $\eta>0$ would prove uniform exponential growth. This lower bound is open. The proof also gives the [exact cost for families with many triple products](notes/2026-12-24/the-cost-of-choosing-the-free-slots-after-seeing-the-list.md#the-exact-cost-for-a-family-with-many-triple-products) at dyadic parameters.
+
 **How rarely the signings may occur.** For a prime $p$ of bit length $n$ and a multiplier $x$ of order at least $n$, draw an ordered list of $m$ positions from $[0,n)$ together with signs, uniformly among pairs whose signs sum to zero and whose signed powers sum to zero modulo $p$. Forget the signs. Let $A$ be the set of all signings satisfying both equations on this same list.
 
 The [rare-list criterion](notes/2026-12-24/weighted-partitions-of-a-return-and-cubes-of-signings.md#a-condition-allowing-exponentially-rare-lists) reduces uniform exponential growth to proving the following statement for some $\eta>0$ and $`m_0`$, at every such input and every even $`m_0\le m\le\eta n`$. With probability at least $e^{-m}$ there is a subfamily $F\subseteq A$ such that
