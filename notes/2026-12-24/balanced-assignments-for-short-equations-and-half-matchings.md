@@ -458,3 +458,212 @@ If $d/n\to0$ at orders above $\sqrt p$, choose $m=\lceil\sqrt{nd}\rceil$. On a s
 For all sufficiently small fixed $q_0>0$ take $m=\lfloor q_0 n\rfloor$. If at orders above $\sqrt p$ the conditional probability on good masks of $1-\widehat\rho_L\ge\epsilon$ is at least $e^{-o(n)}$ uniformly, for some fixed $\epsilon>0$, then (17) gives $\ln|V_F|\gg q_0\epsilon n$. Conversely a uniform positive rate implies $d\gg n$ by the binary Sauer bound. Then $\widehat\rho_L\le2\rho\le 2\sqrt{8m/d}$ on good masks, so every sufficiently small fixed sampling fraction works.
 
 This still leaves the fixed-fraction gap open. The [all-prime rank bound (2)](../2026-12-20/linear-additive-dimension-in-an-ordinary-power-window.md#one-algebraic-lift-controls-all-choices-of-positions) gives $\widehat\rho_L\le1/2$ on every good mask of size at most $c_0 n(\ln\ln n/\ln n)^3$ at sufficiently large $n$ and small enough absolute $c_0$. This fraction tends to zero.
+
+## How many translates support a prescribed number of eigenvalues?
+
+Now take $n=\lceil\log_2 p\rceil$. Keep the order assumption and the sets $F,V_I$ above. For a vertex set $U$ let $P_U$ be the walk with **all** $2n$ steps, killed on leaving $U$. Write $N_\lambda(U)$ for the number of eigenvalues of $P_U$ at least $\lambda$, counted with multiplicity. Omitting the labels in $I$ and renormalizing changes the operator norm by at most $2|I|/n$.
+
+Use the [local cutoff](../2026-12-20/the-largest-fiber-after-choosing-the-digits-on-a-random-set.md#the-largest-mass)
+
+~~~math
+ \gamma=\min\big(\{1/100\}\cup
+   \{\ln M(\beta):\ \beta\text{ a nontorsion algebraic unit},
+      \ \deg\beta\le n/20,\ P_\beta(x)=0\bmod p\}\big),
+ \qquad 0<\sigma\le\gamma,\quad \sigma\to0,\quad M=n\sigma\to\infty .
+~~~
+
+Here $P_\beta$ is the minimal polynomial and $M(\beta)$ its Mahler measure. The letter $M$ alone denotes the scale $n\sigma$. Another allowed setting is a reduction of a nontorsion unit preserving all equalities of binary sums on $F$, with $\sigma=\ln M(\beta)\to0$ and $M\to\infty$.
+
+Fix $0\le a<1$, $0<\lambda<1$ and $h\ge0$. Let $I$ be uniform of size $k=\lfloor aM/\ln2\rfloor$. After seeing $I$ one can choose any nonempty set of translation centers $B$ in the prime field. Define
+
+~~~math
+       C_I(\lambda,h)=\min\{\ln |B|: N_\lambda(V_I+B)\ge e^{hM}\},
+~~~
+
+with the empty minimum infinite. Then for every fixed $\delta>0$,
+
+~~~math
+ \boxed{\displaystyle
+    \Pr\left\{C_I(\lambda,h)<
+           M\big(\max\{(1-a)\lambda,\ h+\lambda-a\}-\delta\big)\right\}
+                \le e^{-\Omega_\delta(M)} .}                         \tag{18}
+~~~
+
+Constants may also depend on the fixed parameters. The first term controls even one eigenvalue. The second charges for multiplicity. At $a=0$ this is a deterministic lower bound for **arbitrary vertex sets**.
+
+In particular one can take $M\sim(9/4)n(\ln\ln n/\ln n)^3$ at every eligible prime, by the [Dobrowolski bound with Louboutin's constant](https://arxiv.org/pdf/1211.3110#page=2) and positivity in bounded degree. For any fixed $\epsilon>0$ at
+
+~~~math
+          k\le (1-\epsilon)\frac{9n}{4\ln2}
+                         \left(\frac{\ln\ln n}{\ln n}\right)^3
+~~~
+
+the norm on $V_I$ tends to zero in probability. For smaller sizes couple by inclusion, using the full walk first. The same holds for the omitted walk by the norm comparison. This strengthens the constant-gap conclusion at a shrinking sampling fraction.
+
+**Sharpness.** In the reduction setting suppose the unit degree $D$ satisfies $D\ln(6n)=o(M)$. Then $\ln |V_F|\sim M$ and
+
+~~~math
+       \boxed{\displaystyle
+          \frac{C_I(\lambda,h)}M\ \longrightarrow
+                      \ \max\{(1-a)\lambda,\ h+\lambda-a\}
+                        \quad\text{in probability}.}                 \tag{19}
+~~~
+
+In fact fixed positive errors have exponentially small probability in $M$. [Such reductions would exist if uniform growth failed](../2026-12-20/an-exponential-upper-bound-on-the-cost-of-finding-a-common-signing.md#returning-to-the-single-experiment). Thus even the exact spectral tradeoff at this scale allows a vanishing fraction $M/n$. The estimate needed for uniform exponential growth must exclude that regime.
+
+### A peak estimate with two different digit laws
+
+Sample disjoint uniform sets $I_1,I_2$ of prescribed sizes $k_c=O(M)$ with $K=k_1+k_2\asymp M$. At positions of color $c$ use independent digits of a fixed finitely supported integer law $\mu_c$. Put $u_c=\max_b\mu_c(b)$ and let $L$ be the largest probability of any sum of the digits times their respective powers, conditional on the sets. For every fixed $t>0$,
+
+~~~math
+   \ln\mathbb E L^t\le
+       \max_{0\le z\le1}
+        \left\{\sum_c k_c\ln\big(z+(1-z)u_c^t\big)-tMz\right\}+o(M).
+                                                                      \tag{20}
+~~~
+
+Consequently, except with probability $e^{-\Omega_\delta(M)}$,
+
+~~~math
+              -\ln L\ge \min\left(M,\sum_c k_c\ln(1/u_c)\right)
+                                -\delta M .                            \tag{21}
+~~~
+
+Indeed expand at small fixed $t$, with error $O(t^2 K)$, then use Markov. The single minimum after adding the two costs matters when the two laws have very different largest atoms.
+
+Here are the changes to the [largest fiber proof (5)–(7)](../2026-12-20/the-largest-fiber-after-choosing-the-digits-on-a-random-set.md#many-words-in-one-fiber). Fix an integer $q>\max(1,t)$, $\tau=t/q$, tilt the sets by $L^t$ and choose a maximizing target deterministically. Draw $q$ independent words conditioned on this target and order the sites uniformly. Let $W_0$ record the ordered positions with colors and $W$ also record the digit tuples. For each letter write $w=\prod_{j=1}^q\mu_c(b_j)$. With $\mathcal N=(n)_K\binom K{k_1}$ the number of ordered colored samples, the exact identity is
+
+~~~math
+  \ln(\mathcal N\,\mathbb E L^t)
+    =(1-\tau)\mathsf H(W_0)
+          +\tau\left(\mathsf H(W)+\mathbb E\sum_{\rm letters}\ln w\right).
+~~~
+
+Entropies here are in nats. Given the sample each conditioned word has log probability equal to its original log weight minus $\ln L$. This gives the identity. Also $\prod_c u_c^{k_c}\le L\le1$, so the tilt costs $O_t(K)$ in entropy with the laws fixed.
+
+Use the same exchangeable prefix of length $b\le\kappa K$, next-letter law $\pi$ given that prefix, and marginal $\nu$ on position and color. Mark letters of conditional mass at least $\alpha/n$. At position $i$ let $d_i$ be the rank of the vectors $(b_2-b_1,\ldots,b_q-b_1)$ of marked letters of either color. The block entropy deduction (6)–(7) in the cited proof applies unchanged. In detail, the conditional letter entropies through half the word are between $\ln n-O_q(1)$ and $\ln n+O_q(1)$ by the sample entropy bound, distinct sites and exchangeability. The block sum uses just the displayed difference vectors times $x^i$, which still sum to zero. Colors are extra finite letter labels and the probe comparison uses one marked representative per direction at a site. Thus the right side of the identity is at most
+
+~~~math
+  K\mathbb E\left[(1-\tau)\mathsf H(\nu)
+       +\tau(\mathsf H(\pi)+\mathbb E_\pi\ln w)\right]
+           -\tau\sigma\mathbb E\sum_i d_i
+           +O_q(\kappa K)+\tau\eta M+o(M)
+~~~
+
+at arbitrary fixed probe tolerance $\eta>0$ and sufficiently small $\kappa$ for the chosen cutoff $\alpha$. Exchangeability gives the log weight term exactly.
+
+At a fixed position and color the marked tuples lie in a space of dimension at most $d_i+1$. Project injectively to at most that many coordinates. Summing the weights of the projected digits costs at most one and every other coordinate costs at most $u_c$. Hence the marked weight is at most $u_c^{q-1-d_i}$. Given the color, apply the entropy inequality against these weights to the tuples and then optimize over the position. With $f_c=(k_c-b_c)/(K-b)$, where $b_c$ counts the prefix letters of color $c$, the bracket is at most
+
+~~~math
+       \mathsf H(f)+\sum_c f_c\ln\sum_i u_c^{\tau(q-1-d_i)}
+                         +O_q(\alpha\ln(1/\alpha)).
+~~~
+
+The omitted letters have total mass $O_q(\alpha)$, bounded digit entropy given position and color, and nonpositive log weight. The cost of the omission flag is included in the error. Put $z=\sum_i d_i/(nq)$. The chord bound for the exponential gives
+
+~~~math
+       n^{-1}\sum_i u_c^{\tau(q-1-d_i)}
+                     \le u_c^{-\tau}\big(z+(1-z)u_c^t\big).
+~~~
+
+Use $f_c=k_c/K+O(\kappa)$ after taking out the common $\ln n$, and
+$\ln\mathcal N=K\ln n+K\mathsf H((k_c/K)_c)+o(M)$.
+Maximize over $z$, take the fixed errors arbitrarily small for each $q$, then let $q$ grow to absorb $-\tau\ln u_c$. This proves (20), including an absent color.
+
+### From a largest atom to the first eigenvalue
+
+Write $P$ for the unrestricted walk and $P_j$ for one symmetric step at label $j$. Choose $0<v<1/4$ fixed and sample an additional uniform set $T$ outside $I$ of size
+
+~~~math
+            l=\left\lceil\frac{M-k\ln2}{v}\right\rceil,
+ \qquad    Q_T=\prod_{j\in T}\big((1-v)\mathrm{Id}+vP_j\big).
+~~~
+
+The two laws are fair bits on $I$ and digits $0,1,-1$ of probabilities $1-v,v/2,v/2$ on $T$. Since $-\ln(1-v)\ge v$, (21) bounds the largest atom of their combined sum by $e^{-M+\delta M}$. Except for an exponentially small fraction of $I$, this holds for all but an exponentially small conditional fraction of $T$, by Markov.
+
+Fix such an $I$ and **any** $B$. Take a nonnegative unit top eigenvector $f$ on $U=V_I+B$ with eigenvalue $r$. On the whole group the steps commute and have Fourier symbols in $[-1,1]$. Jensen with the squared Fourier coefficients of $f$ as probabilities gives
+
+~~~math
+ \ln\langle f,Q_T f\rangle
+       \ge -v\sum_{j\in T}(1-\langle f,P_j f\rangle)-O(lv^2).
+~~~
+
+Indeed $\ln(1-v(1-y))\ge-v(1-y)-O(v^2)$ on that interval. The mean over $T$ of the average step quotient is at least $r-O(k/n)$. We may therefore pick a good $T$ with average at least $r-o(1)$. This choice can be made separately for every $B$.
+
+Every row sum of $Q_T$ restricted to $U$ is at most $|B|2^k e^{-M+\delta M}$. Sum over all centers and all binary words representing vertices, allowing overcounting, and use symmetry of the lazy sum. The row bound controls the Rayleigh quotient. Comparing and using $lv=M-k\ln2+O(v)$ gives
+
+~~~math
+           (M-k\ln2)r\le\ln|B|+(\delta+O(v)+o(1))M .                \tag{22}
+~~~
+
+We can take $v,\delta$ arbitrarily small before the sequence limit.
+
+### Allowing arbitrary information about the translate
+
+In fact, on the same good samples, let $Y,Z$ have any joint law with $Y-Z\in V_I$ almost surely. For $f=\sqrt{\Pr(Y=\cdot)}$ we have, in nats,
+
+~~~math
+        \mathsf I(Y;Z)\ge (M-k\ln2)\langle f,Pf\rangle-o(M).
+~~~
+
+Here and below an $o(M)$ random error means that exceeding any fixed positive multiple of $M$ has exponentially small probability. The estimate is uniform over the joint laws.
+
+To prove it let $\pi$ be a strictly positive probability on centers and put $r(y)=\pi(y-V_I)$. For a good $T$ as in (22), averaging the one-translate row bound gives $Q_T r\le c\mathbf1$ with $c=2^k e^{-M+\delta M}$. Let $R$ be the diagonal matrix of $r$. The nonnegative matrix $R^{1/2}Q_T R^{1/2}$ takes the positive vector $\sqrt r$ to at most $c\sqrt r$, so its top eigenvalue is at most $c$ by diagonal similarity and the row sum bound. Thus $Q_T\le cR^{-1}$ in quadratic form order. Taking matrix logarithms preserves this order, directly by integrating $(1+u)^{-1}\mathrm{Id}-(A+u\mathrm{Id})^{-1}$ over $u>0$ and using order reversal of the inverse on positive definite matrices.
+
+Choose a good $T$ for $f$ as before. The same Fourier estimate now bounds $\langle f,(\ln Q_T)f\rangle$ from below. The matrix upper bound gives
+$(M-k\ln2)\langle f,Pf\rangle\le\mathbb E[-\ln r(Y)]+(\delta+O(v)+o(1))M$.
+Take $\pi$ tending to the marginal of $Z$. For each $y$ of positive mass, the relative entropy of the conditional law of $Z$ given $Y=y$ with respect to its marginal is at least $-\ln\Pr(Z\in y-V_I)$ by support. Averaging proves the claim. In the sharpness setting this lower bound for a quotient at least $\lambda$ is attained to $o(M)$ by (19) at $h=0$, choosing one compatible center at each vertex of the squared top eigenvector law.
+
+### Paying for multiplicity
+
+Use the same lazy product with $I$ empty and $l=\lceil M/v\rceil$. Fix an arbitrary vertex set $U$ with $J=N_\lambda(U)>0$. Take an orthonormal family of $J$ eigenvectors with eigenvalues at least $\lambda$. Averaging over $T$ now gives a good $T$ with **family average** step quotient at least $\lambda-o(1)$. Jensen again, also over the family, gives
+
+~~~math
+       J\exp\{-lv(1-\lambda+o(1))-O(lv^2)\}
+                \le \mathrm{tr}((Q_T)_{U,U})\le |U|e^{-M+\delta M}.
+~~~
+
+The full product is positive semidefinite, so the family contributes at most this trace. Each diagonal entry is the return probability. Sending the tolerances to zero proves the deterministic bound
+$\ln J\le\ln|U|-\lambda M+o(M)$ uniformly in $U$.
+For $U=V_I+B$ use $|U|\le 2^k|B|$ and combine with (22) to get (18).
+
+### Constructing the eigenvalues
+
+Work at the stated reductions with $D\ln(6n)=o(M)$. A block of length $w\sim t n$, for fixed $0<t\le1$, has log binary count at most $tM+o(M)$ by the [embedding count](../2026-12-19/sparse-poisson-digits-carry-the-full-entropy.md#the-entropy-budget). On a uniform sample of $j=O(M)$ labels of this block, the negative log peak of a fair sum is at least
+
+~~~math
+                  \min(j\ln2,tM)-\eta M
+~~~
+
+except with probability $e^{-\Omega_\eta(M)}$, by the [single-law bound (2)](../2026-12-20/the-largest-fiber-after-choosing-the-digits-on-a-random-set.md#the-largest-mass) applied to that interval. Translation of the positions is a dilation. This proves $\ln|V_F|\sim M$ by taking $t=1$.
+
+For any fixed $\zeta>0$ take a uniform sample of $\lceil(1+\zeta)tM/\ln2\rceil$ sites of the block. Its binary sums support a nonnegative unit vector of block walk quotient at least $1-\eta$ except with probability $e^{-\Omega_{\eta,\zeta,t}(M)}$. To see this, expose the sites in order. By the peak bound at $\lfloor tM/\ln2\rfloor$ the Shannon entropy in bits is already at least $(t-\xi)M/\ln2-O(1)$ except with exponentially small probability, for any fixed $\xi>0$. From then on its total realized increase $G$ is at most $(\xi+o(1))M/\ln2$. The [forward estimate after (15)](#after-sampling-many-positions) bounds the predictable sum by $O(\xi M)$ except with exponentially small probability. Each conditional mean dominates the final sum of increments over the remaining sites divided by $w$. Thus the square root of the final law has average step quotient at least $1-O_t(\xi/\zeta)-o(1)$ by the affinity estimate preceding (15). The sampled sites are $o(w)$ in number. Choose $\xi$ sufficiently small.
+
+Fix $\lambda<t<1$ and split $F$ after $w=\lfloor tn\rfloor$ sites. Write $I_1,I_2$ for the two parts of $I$. With exponentially small exceptions $\big||I_1|-tk\big|\le\eta M$. This follows by comparing sampling without replacement to independent block labels, at likelihood ratio at most $e^{O_t(k^2/n)}=e^{o(M)}$, then applying the binomial tail bound. The case $k=0$ is immediate. Complete $I_1$ by a random set $T$ up to the sample size of the preceding paragraph. Conditional on the split sizes the completed sample is uniform. For $\eta$ sufficiently small there is room to complete, and with exponentially small exceptions in $I$ at least one completion works. For that completion put $A=V_{I_1\cup T}$ and $E=V_{I_2}$. Then
+
+~~~math
+  \begin{aligned}
+    \ln|V_T|&\le (t(1-a)+O(\eta+\zeta))M+O(1),
+    \\ \ln|E|&\ge ((1-t)a-O(\eta))M-O(1).
+  \end{aligned}
+~~~
+
+The second inequality uses the single-law bound on the last block. There is a nonnegative unit vector on $A$ with **full** quotient at least $t(1-\eta)-o(1)$, since the other labels contribute nonnegatively. Choose $\eta$ so this exceeds $\lambda$ by a fixed margin.
+
+Each vertex lies in at most $e^{o(M)}$ of the sets $A+e$, $e\in E$. Indeed two representations give an equality of binary words on disjoint blocks, hence an equality at the unit. Subtract one fixed representation. Each possible difference of early sums, divided by $\beta^w$, is an algebraic integer. At an embedding with $|\beta|\ge1$ its modulus is at most $n$ by the early expression, and at $|\beta|<1$ the same holds by the late expression. The embedding count gives at most $(6(n+1))^D=e^{o(M)}$ differences. Each difference fixes the early value and then the late value in the prime field.
+
+Translate the trial vector by every $e\in E$. For their rank-one projections let $R$ be the sum. We have $`\|R\|\le e^{o(M)}`$ by Cauchy–Schwarz on each support and the multiplicity bound. Let $\Pi$ project onto the eigenvalues at least $\lambda$ on $A+E$. Each trial vector has squared projection at least a fixed positive constant, since all eigenvalues are at most one and its quotient exceeds $\lambda$ by a fixed margin. Hence
+
+~~~math
+       |E|\ll\mathrm{tr}(\Pi R)
+                  \le \|R\| N_\lambda(A+E).
+~~~
+
+Finally take $L$ disjoint translates of $A+E$, with no edges between them. We can do this for $\ln L=O(M)$ since each previous copy rules out at most $(2n+1)|A+E|^2=e^{o(n)}$ centers and $\ln p\asymp n$. The counts add. Taking $L=\lceil e^{hM}/N_\lambda(A+E)\rceil$ and using the $L$ translates of $V_T$ as centers gives
+
+~~~math
+ \frac{C_I(\lambda,h)}M
+    \le t(1-a)+\big(h-(1-t)a\big)_++O(\eta+\zeta)+o(1).
+~~~
+
+First choose $t$ close to $\lambda$ from above, then take the two tolerances small. This proves (19). The use of the two blocks accounts for the transition at $h=(1-\lambda)a$. Below it the unused part of the sample already supplies the required multiplicity.
