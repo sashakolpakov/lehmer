@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Short prefixes at the fourth root scale.** Let $p>2^{mt-1}$ be prime and $x$ have order at least $mt$. Suppose the first $m\ge2$ powers give distinct sums for digits $0,\ldots,m^4$. Write $S_v$ for the natural log of the number of ordinary binary subset sums on the first $v$ powers. Put $L=\ln(2t)$ and $X=m t^{1/4}L^{3/4}$. If $S_{mt}\le KX$ for fixed $K$ and large $t$, the [new prefix bound](notes/2026-12-25/the-binary-count-at-the-fourth-root-scale-and-on-masked-layers.md#the-prefix-estimate) gives
+
+~~~math
+ \begin{aligned}
+   S_{\lceil X\rceil}&\gg_K X(\ln L/L)^{3/7},
+   \\ S_v&\asymp_K X\qquad(X(L/\ln L)^3\le v\le mt).
+ \end{aligned}
+~~~
+
+The [proof](notes/2026-12-25/a-short-prefix-bound-from-inverse-roots-and-degree-drops.md#the-bound) counts inverse roots across many primes, then uses generating pairs of cyclic groups to control simultaneous degree drops. The [bound for different selections of sites](notes/2026-12-25/the-binary-count-at-the-fourth-root-scale-and-on-masked-layers.md#different-selections-in-each-row) allows an independent nonzero multiplier for each row. The uniform positive rate at the full length remains open.
+
 **A bound at two lengths.** Let $p>2^{mt-1}$ be prime and take $x$ of order at least $mt$. Suppose the first $m\ge2$ powers have distinct sums with digits $0,\ldots,m^4$. Let $S_v$ be the natural log of the number of ordinary binary subset sums on the first $v$ powers. For each fixed $\delta>0$ the [two-length inequality](notes/2026-12-24/two-separated-lengths-cannot-both-have-small-binary-counts.md#the-two-length-bound) gives
 
 ~~~math
