@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A larger lower bound on the whole word.** At an odd prime $p$, let $n\le\lceil\log_2 p\rceil$ and let $x$ have order at least $n$ modulo $p$. Write $g$ for the log number of subset sums on the first $n$ powers divided by $n$. Put $t=\ln n$, $Z=t/\ln t$ and $`\rho_*=4tZ^3/27`$. With the same [finite maximum over primes](notes/2026-12-24/the-degree-correction-in-the-finite-prime-bound.md#a-lower-bound-at-every-multiplier) as before, [adding the powers indexed by prime squares](notes/2026-12-25/the-prime-square-term-in-the-ordinary-binary-count.md#a-bound-for-the-whole-word) gives
+
+~~~math
+             \rho_*(g-F(t))\ge
+        \frac8{135}\sqrt{\ln Z}+\ln(4\pi)+\gamma+1+\delta-o(1)
+~~~
+
+for some absolute $\delta>0$. The scaled difference must therefore tend to infinity. The same correction holds for log Mahler measure at degree $d$, using $t=\ln d$ and the degree maximum $F_0(t)$. Both lower bounds still tend to zero before scaling.
+
 **Many strides at the inverse rate.** At an $N$-bit prime take a multiplier of order at least $N$. Write $S$ for the log number of subset sums on its first $N$ powers, $s=S/N$ and $L=\ln(1/s)$. Suppose $S$ is within a fixed factor of the fourth root lower bound specified below. For any two prefix lengths $v<w\le N$ separated by at least $C N/L$, [the log count increases](notes/2026-12-25/binary-growth-on-masked-strides-with-one-exceptional-integer.md#increases-between-any-two-prefixes) by at least $c(w-v)s$. The constants depend only on the fixed factor.
 
 There is one integer $a$ for this input such that for
