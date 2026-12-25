@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An exponential bound from a grid of positions.** Let $x$ have order at least the bit length $n$ of an odd prime $p$. Let $D$ be the first length where the powers starting at one have a collision with digits from $0$ to $n$. Take a fixed number $k$ of blocks of length $b$, with starts spaced $q$ apart. Require $b\le q\le KD$ for fixed $K$ and $`b\ln^4(2b)\le\gamma_k D`$ for a constant $`\gamma_k>0`$.
+
+If the binary sums on this grid lose a fixed positive fraction of their bits, [every subset of the original positions has exponentially many sums](notes/2026-12-24/a-grid-of-binary-positions-with-arbitrary-even-corrections.md#a-positive-exponent-from-one-compressed-set). The result allows arbitrary even corrections from a comparable number of other positions. It uses a [basis theorem at every prime](notes/2026-12-24/a-uniform-height-gap-for-regular-grids-at-every-prime.md#a-direct-summand-from-a-fixed-number-of-intervals). The proof leaves open the case where no such grid loses a fixed fraction of its bits.
+
+**Intersections of independent returns.** Draw $k$ independent uniform returning signed lists of $m$ positions. Count the residues that are subset sums of every signed list, counting each residue once. Under failure of uniform exponential growth, on the retained minimizing sequence with $m$ nearest even to the log subset count, [the exponential rate of this expectation](notes/2026-12-24/common-subset-sums-of-independent-returns.md#an-intersection-in-the-prime-cycle) is
+
+~~~math
+                \max(0,\ln 2-k(\ln2-1-\ln\ln2)).
+~~~
+
+For two lists a uniform upper bound $e^{m/2}$ on the expectation for all sufficiently large even $m\le\eta n$ with some $\eta>0$ would prove uniform growth. This estimate is open. A separate [bound for signed Poisson sums](notes/2026-12-24/signed-poisson-sums-on-parts-of-an-endpoint-functional.md#a-weaker-fourth-moment-hypothesis) proves the Gaussian transition under a weaker fourth moment hypothesis on the conjugates.
+
 **Two choices of half the slots.** Draw a uniform returning signed list of $m$ positions and forget the signs, as defined [here](notes/2026-12-24/the-cost-of-choosing-the-free-slots-after-seeing-the-list.md#a-sharp-exponent-for-a-choice-made-on-each-list). Pick two sets of $m/2$ slots differing in at least $2\lfloor m/4\rfloor$ slots. For each set ask for at least $\exp((\ln2-5/12)m/2)$ returning signings agreeing everywhere outside it. Both sets can be chosen after seeing the list.
 
 The [exact cost under failure](notes/2026-12-24/the-cost-of-choosing-the-free-slots-after-seeing-the-list.md#two-different-sets-of-free-slots), on the minimizing sequence with $m$ nearest even to the log subset count, is
