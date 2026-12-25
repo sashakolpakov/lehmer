@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A test on four signings of one list.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. On each ordered list $I$ of $m$ positions from $[0,n)$ with repetition, let $`N_I`$ count the balanced signings for which the signed powers sum to zero modulo $p$. Let $`E_I`$ count the ordered quadruples of these signings whose product is $+1$ in every slot. For even $m$ put
+
+~~~math
+       R_m=\frac{\sum_I\sqrt[3]{E_I}}{\sum_I N_I}.
+~~~
+
+The [cube root estimate](notes/2026-12-24/the-cube-root-of-the-number-of-four-signing-relations.md#a-test-without-reciprocal-weights) gives a fixed target. Proving $`R_m^{3/m}\ge0.76`$ for all sufficiently large $m$ with $m/n$ sufficiently small would prove uniform exponential growth. Under uniform growth this root tends to one on every sparse sequence. Under failure it tends to $3/4$ at retained minima with $m=2\lfloor3S/2\rfloor$, where $S$ is the natural log of the full binary sum count. The elementary bounds $`E_I\ge\max(N_I^2,N_I^4/2^m)`$ give only $1/\sqrt2$ for this root. The needed improvement remains open.
+
+**How often a fourth signing exists.** Sample a list with probability proportional to $`N_I`$. Multiply three independent uniform valid signings of this list. The probability given $I$ that the result is another valid signing is $`Q_I=E_I/N_I^3`$. If uniform growth fails, the [exact limit](notes/2026-12-24/a-test-using-four-signings-of-the-same-list.md#the-probability-given-the-list) at retained minima with $S/m\to a\in(0,\ln2)$ is
+
+~~~math
+      Q_I^{1/m}\ \longrightarrow
+                       \ \max\{e^{-a},3/4,e^a/2\}
+~~~
+
+in probability, with exponentially small tails at every fixed tolerance. The constant $3/4$ comes from a [weighted count of pairs](notes/2026-12-24/a-test-using-four-signings-of-the-same-list.md#a-weighted-count-of-pairs). For two zero subrelations on the original signing there is a [sharp change in the number of residues needed to cover their intersections](notes/2026-12-24/the-threshold-for-intersections-of-zero-subrelation-sums.md#a-transition-at-the-log-base-two-of-the-ordinary-count) at $m/S=1/\ln2$.
+
+**Other bounds.** A [spectral correction at finite primes](notes/2026-12-24/a-spectral-correction-to-the-finite-prime-bound.md#a-lower-bound-from-simultaneous-power-sums) increases the lower bound on $S/n$ when the conjugate power sums fail to cancel at prime multiples. Under failure, on a signed return with $m/S\to t>0$, the residue sums at [one sufficiently large prime period](notes/2026-12-24/recovering-the-signed-positions-from-a-growing-number-of-residue-sums.md#recovery-for-every-selection-from-one-return) or [several smaller periods](notes/2026-12-24/simultaneous-recovery-from-shorter-prime-periods.md#reading-several-periods-on-the-same-word) leave $o(S)$ nats of uncertainty in the signed position counts. For $t\le1$, the [ternary matching construction](notes/2026-12-24/ternary-relations-with-large-multiplicity-on-two-equal-sums.md#a-count-on-a-second-list-given-the-first) gives $\exp((\ln3-1)m+o(S))$ distinct common values of disjoint signed sums with probability at least $\exp(-o(S))$.
+
 **Even positions separate zero subrelations.** Write $S$ for the natural logarithm of the binary sum count. At a retained minimizing input under failure of uniform exponential growth, condition two lists of $\lfloor S/4\rfloor$ positions on having equal sums. Give the lists opposite signs. In each zero subrelation read just the signed sum on even positions. Except with probability $\exp(-\Omega(S))$, any two giving the same reading differ in fewer than $\delta S$ slots, for every fixed $\delta>0$. More generally, for $k\ge\delta S$ the difference of readings on two zero subrelations differing in $k$ slots [avoids any prescribed set](notes/2026-12-24/how-much-a-periodic-reading-reveals-about-a-zero-subrelation.md#uniformity-over-all-selected-subrelations) of at most $\exp(k-\epsilon S)$ residues simultaneously, for fixed $`0<\epsilon<\delta`$. The [rank formula](notes/2026-12-24/how-much-a-periodic-reading-reveals-about-a-zero-subrelation.md#the-rank-for-an-arbitrary-fixed-period) handles every fixed period. Proving enough concentration to contradict these bounds remains open.
 
 **Intersections of zero subrelations.** In the same experiment a single list of $\exp(o(S))$ residues chosen in advance covers [all signed sums on overlaps](notes/2026-12-24/the-sums-on-overlaps-of-two-selected-parts-of-a-return.md#closing-the-family-of-small-sets-of-sums-under-intersections) with probability tending to one. The proof uses a [finite entropy inequality](notes/2026-12-24/the-sums-on-overlaps-of-two-selected-parts-of-a-return.md#a-finite-inequality) on any finite abelian group. There is also a [family of partitions of the positions](notes/2026-12-24/how-a-zero-subrelation-partitions-the-positions-of-a-return.md#one-dictionary-for-all-choices-of-labels) of size $\exp(o(S))$ that predicts the slots of each zero subrelation with $o(S)$ errors.
