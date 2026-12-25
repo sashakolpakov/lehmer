@@ -51,7 +51,7 @@ There is a direct consequence for counts alone. Whenever $`D=D_0(x)\mathop{\math
              \ln|x^d U_1-U_2|=s|A_1\cup(A_2-d)|+o(S).                \tag{4}
 ~~~
 
-The rank substitution here is for a prescribed sequence. The simultaneous assertion in (1) uses the actual conditional entropy for each matrix.
+The [simultaneous column estimate](linear-independence-over-the-multipliers-retaining-a-full-deficit.md#simultaneous-ranks-for-all-column-shifts) strengthens (4) to all shifts in any fixed linear range on one event of probability tending to one.
 
 ## What holds before choosing a matrix
 

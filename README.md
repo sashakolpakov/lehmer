@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A graph test on two lists with equal sums.** Write $Y$ for the full binary count and condition two lists of $\lfloor(\ln Y)/4\rfloor$ positions on equal sums. Mark a position if it is more likely than uniform as the first slot of a list with that sum. The [finite test (13)](notes/2026-12-24/the-rank-of-projections-with-several-moving-powers-in-each-entry.md#a-test-with-only-counts-in-the-prime-cycle) compares signed sum counts on the two lists with counts of paths between consecutive marks. If uniform growth fails, the maximum normalized discrepancy over all $n^2$ choices of shifts tends to zero in mean at the retained minima. Forcing a positive discrepancy remains open.
+
+**Several moving powers in the same matrix entry.** If uniform growth fails, take one of the equal-sum experiments below, with predicting center $A$ and signed sumset $U$. For a fixed matrix $P$ whose entries are sums of a bounded number of moving powers of $x$, the [two finite rank bounds](notes/2026-12-24/the-rank-of-projections-with-several-moving-powers-in-each-entry.md#two-finite-rank-bounds) determine $`\ln|P(U^m)|/S`$ to arbitrarily small limiting error. Here $m$ is the number of columns. The bounds also allow coefficients $c$ satisfying $`\ln|U+cU|=\ln|U|+o(S)`$.
+
+When all exponents in $P(T)$ are on a common progression of step tending to infinity and the coefficients are fixed rationals, the [rank can be taken over the rationals using only positions](notes/2026-12-24/the-rank-of-projections-with-several-moving-powers-in-each-entry.md#a-rational-rank-using-just-the-positions). For columns $`P_j(T)`$ this gives
+
+~~~math
+     \ln|P(x)(U^m)|=s\dim_{\mathbb Q}\mathop{\mathrm{span}}
+                    \{T^iP_j(T):i\in A,\ 1\le j\le m\}+o(S).
+~~~
+
+For all integer shifts $`|u|,|v|\le Cn`$ at once, the quantity $`2t-\ln|U+(x^u+x^v)U|/S`$ equals the [normalized count of paths](notes/2026-12-24/the-rank-of-projections-with-several-moving-powers-in-each-entry.md#a-path-count-for-two-powers) joining consecutive points of $A$ along step $v-u$ using edges starting in $A+u$, up to $o(1)$. Truncating at length $L$ costs at most $t/(L+1)$ in the limit. Any two fixed nonzero rational coefficients give the same answer unless the multiplier vanishes.
+
+For two centers of equal size up to $o(n)$, any multiplier keeping the joint log count at $tS+o(S)$ must [align their densities on every interval](notes/2026-12-24/the-shift-and-height-of-a-projection-retaining-the-full-deficit.md#a-necessary-shift-even-for-different-centers). For rational expressions in moving powers with coefficients as above, the [separation inequality](notes/2026-12-24/the-rank-of-projections-with-several-moving-powers-in-each-entry.md#when-a-rational-expression-acts-between-two-centers) forces agreement of the centers themselves up to a shift and $o(n)$ exceptions. The [field and cancellation rule](notes/2026-12-24/linear-independence-over-the-multipliers-retaining-a-full-deficit.md#the-field-and-the-cancellation-rule) identifies exactly which terms cancel. A uniform lower bound for $s$ remains open.
+
 **Counting signed sums for every linear projection.** Suppose uniform growth fails, and use the retained widths and notation below. Run two experiments. In each one condition two lists of $r$ positions on equal sums, where $2r/S\to t\in(0,1)$. Let $`U_j`$ be the sums on the concatenated lists of experiment $j$ with fresh digits $-1,0,1$. If the experiments have the same predicting center, then with high probability, for each fixed $`0<\eta<t`$,
 
 ~~~math
