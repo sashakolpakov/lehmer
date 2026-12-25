@@ -4,6 +4,21 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How rarely the signings may occur.** For a prime $p$ of bit length $n$ and a multiplier $x$ of order at least $n$, draw an ordered list of $m$ positions from $[0,n)$ together with signs, uniformly among pairs whose signs sum to zero and whose signed powers sum to zero modulo $p$. Forget the signs. Let $A$ be the set of all signings satisfying both equations on this same list.
+
+The [rare-list criterion](notes/2026-12-24/weighted-partitions-of-a-return-and-cubes-of-signings.md#a-condition-allowing-exponentially-rare-lists) reduces uniform exponential growth to proving the following statement for some $\eta>0$ and $`m_0`$, at every such input and every even $`m_0\le m\le\eta n`$. With probability at least $e^{-m}$ there is a subfamily $F\subseteq A$ such that
+
+~~~math
+             |F|\ge e^{m/4},\qquad
+             \Pr_{b,c,d\in F}(bcd\in F)\ge e^{-m/512}.
+~~~
+
+The three draws are independent and uniform, with product taken coordinatewise. An upper bound $`|F F|\le e^{m/512}|F|`$ also suffices. Under failure, at the minimizing inputs and $m$ the nearest even integer to the log count $S$ of ordinary binary sums, the probability of such a family is at most $\exp(-1.07m+o(m))$. The proof counts [partitions with a separate zero sum in every color](notes/2026-12-24/weighted-partitions-of-a-return-and-cubes-of-signings.md#counting-colors-at-fixed-positions).
+
+There is also an [exact calculation of the optimal fourth moment](notes/2026-12-24/high-girth-contractions-for-all-returning-signings.md#the-exact-rate-up-to-the-first-moment) under failure. The minimum limiting $`m`$th root is $3/4$ at $S/m\to1/3$, even after optimizing over real weights on each list. A uniform lower bound strictly above $3/4$ at sparse lengths would settle the problem. Neither sufficient lower bound has been proved.
+
+For algebraic units, a [bound for sparse congruences](notes/2026-12-24/a-height-bound-for-sparse-relations-modulo-two.md#a-bound-uniform-in-the-modulus) forces every nonzero multiple of the minimal polynomial modulo two of span at most $Ad$ to satisfy $k^4\ln(2k)\gg1/(AH)$, where $k$ is its number of terms, $d$ the degree of the unit and $H$ its log Mahler measure. A [Galois criterion](notes/2026-12-24/when-the-infinite-real-past-forces-reciprocal-matching.md#a-galois-criterion) explains when the infinite recurrence with an integer at the center forces matching under reflection.
+
 **How much a finite block costs.** Let $P$ be monic, irreducible and reciprocal of degree $d$ over the integers, $`0<H=\ln M(P)\le1`$. Suppose $`P*b=F`$ on a finite interval, where $F$ is integral, $P\nmid F$, and the support of $F$ has at least $\lceil C d/H^3\rceil$ zero rows on each side for a sufficiently large absolute $C$. For a span of $a$ positions from the first nonzero index to the last, with $a\le d/H^3$, the [finite inverse Gram bound](notes/2026-12-24/a-finite-inverse-gram-bound-for-dense-blocks.md#what-one-isolated-block-costs) gives
 
 ~~~math
