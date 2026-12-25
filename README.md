@@ -4,6 +4,23 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A residue test in the original prime cycle.** At each bit length $n$, choose a prime $p$ and multiplier $x$ of order at least $n$ minimizing the number of ordinary binary sums. Write $`S_v`$ for the log count on the first $v$ positions, $`s=S_n/n`$ and $L=\ln(1/s)$. Take any set $A$ of positions on which one value has at least $`2^{|A|}\exp(-S_{|A|})`$ representations. This includes all sets with no more sums than an interval of the same size.
+
+If uniform exponential growth fails, the [discrepancy theorem](notes/2026-12-24/a-residue-test-for-slow-binary-growth-throughout-dyadic-bands.md#a-statement-using-only-ordinary-sums-in-prime-cycles) gives, for every $1\le q\le s^{-2}$,
+
+~~~math
+       \frac1n\sum_{b\bmod q}
+            \left|\#\{i\in A:i\equiv b\bmod q\}-\frac{|A|}{q}\right|
+                   \ll_\epsilon
+                 \frac{s^{1/3}}{L}\sqrt{(1+qs)\ln(2+qs)} .
+~~~
+
+For every fixed $\epsilon>0$ this holds for all widths $`2^j\le n<2^{j+1}`$ on bands $j$ of lower logarithmic density at least $1-\epsilon$. In particular the discrepancy tends to zero uniformly through $q=s^{-5/3}$. The same holds for intersections with intervals and fixed Boolean combinations of cyclic translates. It remains open to force a discrepancy contradicting this test.
+
+The [binary estimate](notes/2026-12-24/how-many-residue-classes-can-a-low-cost-binary-word-miss.md#the-bound-for-arbitrary-positions) uses the [prime row argument](notes/2026-12-24/a-binary-count-at-growing-periods-by-averaging-over-prime-rows.md#combining-the-rows-in-fourier-inversion) for a single Fourier coefficient. Counting [large Gaussian determinant increments](notes/2026-12-24/how-many-residue-classes-can-a-low-cost-binary-word-miss.md#an-integer-counting-the-large-increments) on the original rows removes a logarithmic loss. A separate [lower tail bound](notes/2026-12-24/how-many-residue-classes-can-a-low-cost-binary-word-miss.md#underrepresented-classes-in-the-prime-cycle) limits how many residue classes can contain too few sites.
+
+A second result constrains [primitive signed relations near the inverse linear height bound](notes/2026-12-24/the-rank-and-span-of-a-signed-relation-near-the-inverse-linear-bound.md#from-the-height-to-a-single-integer-direction). For a relation of $k$ signed terms, span $D$ and exponent gcd of differences $g$ at a nontorsion unit $\alpha$, if $D h(\alpha)\asymp1/k$ then $\ln(D/g)\asymp k\ln k$, where $h$ is absolute logarithmic height. A positive fraction of the normalized positive positions have no nontrivial integer dependence even with coefficients bounded by a small positive power of $k$.
+
 **A partition of the original positions by prime strides.** For an odd prime $p$, let $`n=\lceil\log_2 p\rceil`$, let $x$ have order at least $n$ modulo $p$ and write $`s=n^{-1}\ln|\sum_{i=0}^{n-1}\{0,x^i\}|`$. When $s$ is sufficiently small, one integer $1\le e\ll ns/\ln(1/s)$ works for every $2\le r\le\exp(c\ln(1/s)/s)$. Write $i=b+ej$ with $`0\le b<e`$ and color position $i$ by $j\bmod q$. The [prime stride theorem](notes/2026-12-24/a-quadratic-prime-stride-for-all-short-relations.md#a-partition-at-the-original-prime) shows that no color contains a nonzero integer relation among the powers of $x$ of total absolute coefficient sum at most $r$ whenever
 
 ~~~math
