@@ -4,6 +4,15 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Growth after a small prefix.** Take a prime $p>2^{N-1}$ and $x$ of order at least $N$ modulo $p$. Let $S_j$ be the log number of subset sums of the first $j$ powers. Take $1\le m\le N$ for which the first $m$ powers give distinct sums with digits $0,\ldots,m^4$. Put $t=N/m$, $L=\ln(2t)$, $R=m t^{1/4}L^{3/4}$ and $\rho=(\ln L/L)^{3/7}$. For large $t$, if $S_N\ll R$ and $S_{\lceil R\rceil}\ll R\rho$, the [three-length bound](notes/2026-12-25/a-three-length-bound-for-binary-sums-at-the-original-prime.md#a-consequence-for-ordinary-subset-sums) gives
+
+~~~math
+       S_w\gg R\min\{1,\rho(w/R)^{1/5}\}
+                            \qquad(\lceil R\rceil\le w\le N).
+~~~
+
+Thus a count close to the known lower bound at the first length forces growth to order $R$ by $R(L/\ln L)^{15/7}$. The [general inequality](notes/2026-12-25/a-three-length-bound-for-binary-sums-at-the-original-prime.md#a-bound-with-three-lengths) compares the losses from joining consecutive blocks at three lengths. The [proof by squaring](notes/2026-12-25/forcing-nontorsion-roots-in-every-short-multiple-by-squaring.md#the-bound-on-the-short-polynomial) forces many nontorsion roots in every short multiple of small determinant. Those roots persist at the earlier lengths.
+
 **Overlap at many prime strides.** Let $S$ be the log count on $N$ powers, $T=2S-S_{2N}$, $s=S/N$ and $L=\ln(1/s)$. For each prime $q\le s^{-4/7}L^{6/7}$ put $w=\lfloor N/q\rfloor$. Write $U_q$ for the log count on $w$ powers of $x^q$ and $D_q$ for twice this count minus the log count on $2w$ powers of $x^q$. Under the prime, order and digit conditions below, for small $s$ the [reciprocal sum estimate](notes/2026-12-25/a-reciprocal-sum-of-binary-overlap-losses-at-prime-strides.md#the-finite-inequality) gives
 
 ~~~math
