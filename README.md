@@ -13,6 +13,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 for some absolute $\delta>0$. The scaled difference must therefore tend to infinity. The same correction holds for log Mahler measure at degree $d$, using $t=\ln d$ and the degree maximum $F_0(t)$. Both lower bounds still tend to zero before scaling.
 
+The [time spent at each minimizing degree](notes/2026-12-25/the-time-between-changes-at-the-prime-square-bound.md#a-count-and-an-averaged-degree-bound) gives a further test. If uniform exponential growth fails and the averaged excess $A(0)$ defined there is finite, the entropy minimum must visit at least order $T^2/\sqrt{\ln T}$ **distinct reduced degrees** as log word length runs from $T$ to $2T$, for every sufficiently large $T$. The proof allows arbitrarily brief excursions above the comparison degree.
+
 **Many strides at the inverse rate.** At an $N$-bit prime take a multiplier of order at least $N$. Write $S$ for the log number of subset sums on its first $N$ powers, $s=S/N$ and $L=\ln(1/s)$. Suppose $S$ is within a fixed factor of the fourth root lower bound specified below. For any two prefix lengths $v<w\le N$ separated by at least $C N/L$, [the log count increases](notes/2026-12-25/binary-growth-on-masked-strides-with-one-exceptional-integer.md#increases-between-any-two-prefixes) by at least $c(w-v)s$. The constants depend only on the fixed factor.
 
 There is one integer $a$ for this input such that for
