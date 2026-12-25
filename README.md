@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Choosing any subfamily of returning signings.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. For each ordered list $I$ of $m$ positions in $[0,n)$ with repetitions, let $`A_I`$ be the signings whose signs sum to zero and whose signed powers sum to zero modulo $p$. Let $E(F)$ count quadruples in $F^4$ with product one in every slot. A [sufficient finite inequality](notes/2026-12-24/the-fourth-moment-of-arbitrary-weights-on-the-returning-signings.md#a-test-allowing-any-subfamily-on-each-list) for uniform exponential growth is
+
+~~~math
+    \sum_{I:A_I\ne\varnothing}\max_{\varnothing\ne F\subseteq A_I}
+                       \frac{E(F)}{|F|^2}
+             \ \ge\ (0.81)^m\sum_I|A_I|
+~~~
+
+for all sufficiently large even $m$ with $m/n$ sufficiently small. Write $`C(A_I)`$ for each maximum, assigning zero to an empty family. This inequality remains open. If uniform growth fails, at retained minima with $S/m\to193/807$ the $`m`$th root of the ratio $`(\sum_I C(A_I))/(\sum_I|A_I|)`$ has upper limit at most $0.807$, even allowing arbitrary normalized weights on every list. Here $S$ is the natural log of the full binary sum count. For $S/m\to a$ with $`0<a\le193/1000`$ the root tends to $e^{-a}$ even when every subfamily is required to be the entire set.
+
+The proof bounds a [positive tensor contraction](notes/2026-12-24/the-fourth-moment-of-arbitrary-weights-on-the-returning-signings.md#a-positive-contraction) using the [rank of sign patterns](notes/2026-12-24/the-rank-of-sign-patterns-in-a-butterfly-network.md#an-entropy-bound-for-arbitrary-sign-laws) and a [joint entropy bound on four wires](notes/2026-12-24/a-joint-potential-on-four-wires-at-the-entropy-threshold.md#a-bound-for-varying-rank-prices). A [ring of copies](notes/2026-12-24/longer-cycles-in-the-four-signing-contraction.md#girth-and-the-entropy-of-sign-patterns) eliminates four-cycles and improves the rank estimate at low rank. Related results give [the exact half moment for the full signing sets](notes/2026-12-24/replicas-of-a-quadruple-of-signings-over-a-common-list.md#an-exact-half-moment-and-a-strict-bound-for-the-full-moment) and [simultaneous arithmetic corrections to the finite prime bound](notes/2026-12-24/dilating-the-spectral-correction-at-several-powers.md#arithmetic-tests-for-the-finite-prime-bound).
+
 **A test on four signings of one list.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. On each ordered list $I$ of $m$ positions from $[0,n)$ with repetition, let $`N_I`$ count the balanced signings for which the signed powers sum to zero modulo $p$. Let $`E_I`$ count the ordered quadruples of these signings whose product is $+1$ in every slot. For even $m$ put
 
 ~~~math
