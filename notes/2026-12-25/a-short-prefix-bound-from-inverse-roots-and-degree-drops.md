@@ -1,15 +1,15 @@
 # A short prefix bound from inverse roots and degree drops
 
-For a nontorsion algebraic unit $\alpha$ of degree $d$ let
+For a nontorsion algebraic unit $\alpha$ of degree $d$ and an upper bound $Y$ on the log count at length $N$, put
 
 ~~~math
  S_v(\alpha)=\ln\left|\sum_{i=0}^{v-1}\{0,\alpha^i\}\right|,\qquad
- L=\ln Z,\qquad X=d Z L,\qquad B=X/\sqrt L .
+ L=\ln(N/Y),\qquad Z=\frac{\sqrt{N d L}}Y,\qquad X=d Z L,\qquad B=X/\sqrt L .
 ~~~
 
 ## The bound
 
-**Theorem.** Suppose $Z$ is sufficiently large, $N\asymp d Z^4 L$ and $S_N(\alpha)\le C X$. For every $1\le v\le N$,
+**Theorem.** Fix $\delta>0$. Suppose $S_N(\alpha)\le Y$, $L$ is sufficiently large and $Z\ge e^{\delta L}$. For every $1\le v\le N$,
 
 ~~~math
  \boxed{\displaystyle
@@ -17,7 +17,15 @@ For a nontorsion algebraic unit $\alpha$ of degree $d$ let
   \min\{v,\ X,\ B(v/B)^{1/7}\ln^{3/7}(2+v/B)\}.}                       \tag{1}
 ~~~
 
-Constants may depend on $C$ and the constants in the comparison for $N$. The hypothesis concerns the number of binary sums at the longer length. There is no assumption on the relation of $Z$ to $\ln d$, on minimality among units, or on ratios of conjugates. The [earlier three sevenths estimate](../2026-12-24/a-three-sevenths-bound-for-binary-prefixes.md#two-consequences-for-subset-sums) used a bound on the measure in terms of the degree. See also the [consequence at the original prime](the-binary-count-at-the-fourth-root-scale-and-on-masked-layers.md#the-prefix-estimate).
+If $s=S_v(\alpha)/v$ is sufficiently small and $\lambda=\ln(1/s)$, we have the more direct form
+
+~~~math
+           S_v(\alpha)\gg X\min\{1,\sqrt{\lambda/(Ls^{1/3})}\}.        \tag{1a}
+~~~
+
+The constants may depend on $\delta$. In particular, if $N\asymp d z^4\ln z$ and $S_N(\alpha)\ll d z\ln z$ for large $z$, one can take $Y$ a fixed multiple of $d z\ln z$ and obtain $Z\asymp z$, $L\asymp\ln z$. Thus (1) includes the [fourth root case at a prime](the-binary-count-at-the-fourth-root-scale-and-on-masked-layers.md#the-prefix-estimate). Varying $Y$ gives an [unconditional product estimate at a prime](an-unconditional-product-bound-for-two-binary-counts-at-one-prime.md#the-product-bound).
+
+There is no assumption on the relation of $Z$ to $\ln d$, on minimality among units, or on ratios of conjugates. The [earlier three sevenths estimate](../2026-12-24/a-three-sevenths-bound-for-binary-prefixes.md#two-consequences-for-subset-sums) used a bound on the measure in terms of the degree.
 
 The proof uses two observations. If many distinct roots of one short relation polynomial power to $\alpha$ at different prime exponents, their factors can be tested together. If instead many prime powers of $\alpha$ have smaller degree, the relevant conjugates can overlap. We count the overlaps using pairs of generators of cyclic groups. A repeated group lets us divide the lengths by a product of primes while preserving the short rate.
 
@@ -45,22 +53,34 @@ When $\mu=\ln(w/S)$ is large we also use
  S\gg f\min\{U\ell,\ U\sqrt{\ell\mu},\ U^{4/3}\mu\}.                    \tag{3}
 ~~~
 
-These hold if $G\mid F$. They also hold if $G,F$ merely share one irreducible factor of degree at least $\kappa f$, with constants depending on fixed $0<\kappa\le1$.
+These hold if $G\mid F$. In that case the two-width theorem also allows $G$ to contain torsion roots provided $2d_G\le W$, using for $f$ the total nontorsion degree. In both estimates we can decrease $f$ in the definition of $U$ and on both sides by monotonicity.
 
-Here are details for the latter extension, in the [notation of that proof](../2026-12-24/a-two-width-bound-from-all-the-nontorsion-roots.md#parameters-for-a-contradiction). On the shared factor $1\le b_x\le1/\kappa$, $c_x\ge1$, and $f\le D/\kappa$. Take $J=\lceil10\sqrt{T_F/(\kappa f)}\rceil$. The mass $\sum b_x$ where $c_x>J b_x/2$ is at most $\kappa f/10$ by summing $4c_x^2/J^2$. Use $V=\lceil10aD/\kappa\rceil+3Mf$ and replace $F^{3a}$ by $F^{\lceil3a/\kappa\rceil}$. The width and cost bounds (4)–(7) there still hold with constants depending on $\kappa$. The comparison with $[G^J,F]$ costs $O_\kappa(J^2 Y)$ since $Jf$ shifts of $F$ cost $O_\kappa(JS)$ by $f\le D/\kappa$. Take the fixed constant $A$ there large enough for (9) to discard mass at most $\kappa f/10$. Restrict the final valuation lower bound to the shared factor. Mass at least $4\kappa f/5$ remains, with at least $a b_x$ copies after deletion since $\lceil3a/\kappa\rceil c_x\ge3a b_x$. This gives the same contradiction, proving (2). The deduction of (3) uses $\mu\ll_\kappa S/f$ from $D\ge\kappa f$, and is otherwise unchanged.
+We will also use (2)–(3) when $G$ is purely nontorsion and the polynomials share a factor of degree at least $n$, possibly a vanishing fraction of $d_G$. Suppose $S\ll Y$, $d_G\ll Y$, $d_G+d_F\le w$ and
+
+~~~math
+             \ln(w/d_G)\gg\ln(W/n)\to\infty .
+~~~
+
+Put $J=\gcd(G,F)$. The [gcd and lcm inequality (3)](../2026-12-18/a-degree-uniform-fourth-root-bound-by-sorting-the-rotated-shifts.md#sorting-the-rotations) gives $t_w(J)\ll Y$. Since $WH_J\le WH_G\le2Y$, the [comparison of shift excesses (8)](../2026-12-18/a-tauberian-cutoff-for-the-angular-frequencies-of-the-gram-determinant.md#comparing-widths-with-no-accumulated-degree-error) gives
+
+~~~math
+           t_W(J)\ll t_w(J)+d_J+WH_J\ll Y .
+~~~
+
+Indeed $\ln(W/d_J)/\ln(w/d_J)$ is bounded. Use (2)–(3) with $J\mid F$, a constant multiple of $Y$ as budget and $n$ in place of $f$. This proves the comparisons with no factor $d_G/n$ in the cost.
 
 ## Setting up a failed bound
 
-It suffices to exclude any sequence with $Z\to\infty$ and, for $S=S_v(\alpha)$, $s=S/v$, $\lambda=\ln(1/s)$,
+It suffices to exclude any sequence with $L\to\infty$ and, for $S=S_v(\alpha)$, $s=S/v$, $\lambda=\ln(1/s)$,
 
 ~~~math
             s\to0,\qquad S=o(X),\qquad
             S^2 s^{1/3}=o(d^2 Z^2 L\lambda).                           \tag{4}
 ~~~
 
-Indeed on a violation of (1) by a factor tending to zero the first two conditions hold. For $v>2B$ the violation implies $S\le\sqrt{vB}$ eventually, so $\ln(2+v/B)\ll\lambda$. For $v\le2B$ this comparison is automatic. Raising the third term of (1) to power $7/3$ then gives (4).
+Indeed on a violation of (1) by a factor tending to zero the first two conditions hold. For $v>2B$ the violation implies $S\le\sqrt{vB}$ eventually, so $\ln(2+v/B)\ll\lambda$. For $v\le2B$ this comparison is automatic. Raising the third term of (1) to power $7/3$ then gives (4). A failure of (1a) with $s\to0$ gives (4) directly.
 
-If the minimal polynomial is $P_0(T^u)$ with $u$ maximal, replace $\alpha$ by $\alpha^u$, $d$ by $d/u$, and the two lengths by their integer parts after division by $u$. The log counts at these lengths are bounded by the old ones divided by $u$ because $1,\ldots,\alpha^{u-1}$ are independent over $\mathbb Q(\alpha^u)$. The first $\min(v,d)$ positions are independent over $\mathbb Q$, so $v/d\to\infty$. Floors have negligible relative effect. Keep $S/u$ as an upper budget, and relabel. Thus (4) still holds with $S$ an upper bound. From now on the minimal polynomial $P$ of $\alpha$ has no pure substitution $P_0(T^u)$ with $u>1$.
+If the minimal polynomial is $P_0(T^u)$ with $u$ maximal, replace $\alpha$ by $\alpha^u$, $d$ by $d/u$, and the two lengths by their integer parts after division by $u$. The log counts at these lengths are bounded by the old ones divided by $u$ because $1,\ldots,\alpha^{u-1}$ are independent over $\mathbb Q(\alpha^u)$. The first $\min(v,d)$ positions are independent over $\mathbb Q$, so $v/d\to\infty$. Floors have negligible relative effect. Keep $S/u,Y/u$ as the two budgets, and relabel. The new $L$ differs by $o(1)$, the ratio of the new $Z$ to the old tends to one and we may decrease $\delta$ by a factor of two. Thus (4) still holds with $S$ an upper bound. From now on the minimal polynomial $P$ of $\alpha$ has no pure substitution $P_0(T^u)$ with $u>1$.
 
 We explain the polynomial bounds used below. At a length $w$ with binary log count at most $D_0=o(w)$, set $\rho=D_0/w$, $\lambda_0=\ln(1/\rho)$. The [binary kernel estimates](../2026-12-24/linear-growth-through-a-shorter-width-from-the-powered-lists.md#choosing-the-prime-interval), [quadratic multiplicity estimate](../2026-12-18/a-quadratic-cost-for-repeated-roots-in-binary-return-lattices.md#iteration-with-several-marked-roots) and [total nontorsion bound](../2026-12-24/the-total-nontorsion-degree-without-counting-heights.md#a-bound-for-the-entire-nontorsion-part) give a multiple $F$ of the minimal polynomial with
 
@@ -71,13 +91,26 @@ We explain the polynomial bounds used below. At a length $w$ with binary log cou
 
 where $f_F$ counts nontorsion roots with multiplicity. The [log number of binary remainders modulo this whole polynomial](../2026-12-22/the-volume-of-a-recurrence-zonotope-from-the-shift-excess.md#a-uniform-bound-at-every-width) is $O(D_0)$ since $wH_F\ll D_0$.
 
-Use (5) at $v$ with budget $S$ to get $F$, and at $N$ with budget $C X$ to get a polynomial of nontorsion degree $O(d)$. In the latter use [removal of torsion with a marked divisor](../2026-12-24/removing-torsion-by-minimizing-over-marked-divisors.md#the-degree-after-removing-torsion) to obtain $G$ with only nontorsion roots,
+Use (5) at $v$ with budget $S$ to get $F$, and at $N$ with budget $Y$ to get $`G_*`$. Take in each case the primitive gcd of the rows of the greatest-rank minimizing lattice at price $\ln\sqrt2$, as in the [native kernel estimates (3)](../2026-12-19/two-blocks-suffice-for-the-loss-at-a-single-multiplier.md#the-volume-to-be-kept). Then $`G_*\mid F`$ by nesting under zero padding. With $`f_*`$ the nontorsion degree of $`G_*`$, (5) gives
 
 ~~~math
-          P\mid G,\qquad d_G\asymp d,\quad t_N(G)\ll X .
+ d\le f_*\ll Ye^{-L/3}/L,\qquad
+ Z^2=e^L dL/Y\ll e^{2L/3},\qquad X\ll Y .
 ~~~
 
-We have $\lambda=O(L)$ since $S\gg d$. Applying (3) to $G,F$ gives $S\gg d Z\sqrt{L\lambda}$, as $\ell\asymp L$, $U\asymp Z$ and the third entry of (3) is larger than the second for large $Z$. Thus (4) implies
+Thus $\ln Z\asymp L$, and $\ln(N/d)=2L+\ln L-2\ln Z\asymp L$. We have $\lambda=O(L)$ since $S\gg d$. Apply (3) to $`G_*\mid F`$ with full nontorsion degree $`f_*`$. Here $\ell\asymp L$, $`U\asymp Z\sqrt{f_*/d}`$ and the third entry of (3) is larger than the second. We obtain
+
+~~~math
+                 S\gg (f_*/d)^{3/2}d Z\sqrt{L\lambda}.
+~~~
+
+Thus (4) gives $\lambda=o(L)$ and $`f_*/d\ll(L/\lambda)^{1/3}`$. Apply [removal of torsion with a marked divisor](../2026-12-24/removing-torsion-by-minimizing-over-marked-divisors.md#the-degree-after-removing-torsion) to $`G_*`$ keeping $P$. The cost factor there is bounded since $`(f_*/d)\ln(2f_*/d)\ll L`$ and $`N/d_{G_*}\gg e^L`$. We have obtained a purely nontorsion $G$ satisfying
+
+~~~math
+                P\mid G,\qquad d\le d_G\ll d L^{1/3},\qquad t_N(G)\ll Y.
+~~~
+
+In particular $d_G/d=Z^{o(1)}$. The parameters satisfy
 
 ~~~math
   \lambda=o(L),\quad v/d=Z^{1+o(1)},\quad
@@ -89,15 +122,20 @@ We have $\lambda=O(L)$ since $S\gg d$. Applying (3) to $G,F$ gives $S\gg d Z\sqr
 Take the primes $r$ in $[T,2T]$, where $T=c\lambda/s$ for a sufficiently small absolute $c>0$. Their number is $\asymp 1/s$ by the prime number theorem, and $T=Z^{o(1)}$. We will use the following calculation twice.
 
 For the calculation let $\beta$ be a nontorsion algebraic unit of degree $n$ with minimal polynomial $P_\beta$. Use parameters
-$1\le a=Z^{o(1)}$, $X_0=nZL$ and
+$1\le a=Z^{o(1)}$, $Y_0=nY/d$ and
 
 ~~~math
- W\asymp n Z^4L/a,\quad u/n=Z^{1+o(1)},\quad
+ W\asymp nN/(ad),\quad u/n=Z^{1+o(1)},\quad
  S_0/u\asymp s,\qquad
  S_0\ll nS/(ad).
 ~~~
 
-Assume we have polynomials $G_0,F_0$ divisible by $P_\beta$, with $G_0$ purely nontorsion, $d_{G_0}\asymp n$, $t_W(G_0)\ll X_0$, and $F_0$ satisfying (5) at $u$ with budget $S_0$. In the first application use $\beta=\alpha$, $n=d$, $a=1$, $W=N$, $u=v$, $S_0=S$. In the second application the implicit constants for $S_0/u$ and (5) are bounded independently of $c$.
+Assume we have polynomials $G_0,F_0$ divisible by $P_\beta$, with $G_0$ purely nontorsion, $n\le d_{G_0}\le n Z^{o(1)}$, $t_W(G_0)\ll Y_0$, and $F_0$ satisfying (5) at $u$ with budget $S_0$. In the first application use $\beta=\alpha$, $n=d$, $a=1$, $W=N$, $u=v$, $S_0=S$. In the second application the implicit constants for $S_0/u$ and (5) are bounded independently of $c$. In both applications
+
+~~~math
+ \ln(W/Y_0)\asymp L,\qquad \sqrt{WnL}/Y_0\asymp Z/\sqrt a,\qquad
+            S_0\ll Y_0/a .
+~~~
 
 Write $`F_i^*`$ and $`G_i^*`$ for the powered layers at $r$ of $F_0,G_0$. For any polynomial $J$ the multiplicity at $z$ in $`J_i^*`$ is the $i$-th largest multiplicity among the $r$ preimages of $z$. These are monic integral polynomials, the degrees sum to $d_J$, and [interleaving (7)](../2026-12-18/interleaving-the-local-depths-at-a-powered-multiplier.md#distributing-the-excess-over-all-powered-polynomials) gives
 
@@ -122,7 +160,7 @@ Every torsion root of $F_0$ is covered with full multiplicity by $I$. At an orde
              d_A\ll S_0 s^{1/3}/\lambda,\qquad T_A\ll S_0/\lambda .
 ~~~
 
-If $P_\beta\mid A$, apply (2) to $G_0,A$ with budgets $O(X_0),O(S_0)$ at $W,w$. Indeed $S_0/(wL)\ll\lambda/L=o(1)$. This yields
+If $P_\beta\mid A$, apply (2) to $G_0,A$ with budgets $O(Y_0),O(S_0)$ at $W,w$ using the shared degree $n$. Indeed $S_0/(wL)\ll\lambda/L=o(1)$ and $\ln(w/d_{G_0})\asymp L\asymp\ln(W/n)$. The lcm fits since $d_A\ll S_0 s^{1/3}/\lambda=o(w)$ and $d_{G_0}=o(w)$. This yields
 
 ~~~math
  \min\left\{\frac Z{\sqrt a},\frac{Z^2 n\lambda}{a S_0s^{1/3}}\right\}
@@ -138,7 +176,7 @@ The square root is at most $Z^{1/2+o(1)}$ while both entries on the left are at 
  \end{aligned}
 ~~~
 
-If $[\mathbb Q(\beta):\mathbb Q(\beta^r)]=1$, (II) is impossible. In fact $`G_1^*,F_j^*`$ then share a factor of degree $n$. Use (3) at $\lfloor W/r\rfloor,w$ with budgets $O(X_0),O(S_0/r)$ respectively by (7). Here $U\asymp Z/\sqrt{ar}$, $\ell\asymp L$ and $\mu\asymp\lambda$. This gives
+If $[\mathbb Q(\beta):\mathbb Q(\beta^r)]=1$, (II) is impossible. In fact $`G_1^*,F_j^*`$ then share a factor of degree $n$. Use (3) at $\lfloor W/r\rfloor,w$ with budgets $O(Y_0),O(S_0/r)$ respectively by (7) and the shared-factor comparison. The same width checks hold since $`d_{G_1^*}\le d_{G_0}`$ and $`d_{F_j^*}\le d_{F_0}/j`$. Here $U\asymp Z/\sqrt{ar}$, $\ell\asymp L$ and $\mu\asymp\lambda$. This gives
 
 ~~~math
       S_0\gg n Z\sqrt{r L\lambda/a},\qquad b\gg ar ,
@@ -162,7 +200,7 @@ No root above $\beta$ in $K_r$ is deleted. Above each root $z$ of $G_0$ at most 
                       H_{J_r}\le (k_r/r) H_{G_0}.                      \tag{9}
 ~~~
 
-At width $u$ all lcms fit with ample room, since $r d_{F_0}\ll c u$ and $r d_{G_0}=o(u)$. The substituted polynomials cost $O(r X_0)$ and $O(r S_0)$ respectively by splitting residues and using (7) at $\lceil u/r\rceil$ for the latter. The gcd and quotient estimates give $t_u(J_r)\ll r X_0$.
+At width $u$ all lcms fit with ample room, since $r d_{F_0}\ll c u$ and $r d_{G_0}=o(u)$. The substituted polynomials cost $O(r Y_0)$ and $O(r S_0)$ respectively by splitting residues and using (7) at $\lceil u/r\rceil$ for the latter. The gcd and quotient estimates give $t_u(J_r)\ll r Y_0$.
 
 For any such polynomial we can increase the width to $w'\ge u$ with $\ln(w'/d_{J_r})=O(L)$ at a cost bounded by
 
@@ -172,13 +210,13 @@ For any such polynomial we can increase the width to $w'\ge u$ with $\ln(w'/d_{J
 
 This is the [comparison of shift excesses (8)](../2026-12-18/a-tauberian-cutoff-for-the-angular-frequencies-of-the-gram-determinant.md#comparing-widths-with-no-accumulated-degree-error), since $\ln(u/d_{J_r})\asymp L$ by (9). We use it also for other polynomials with the same logarithmic comparisons.
 
-Group the primes by $k\le k_r<2k$ for dyadic $k$. In a nonempty group of $M$ primes take the lcm $J$ of their $J_r$ at width $W'=\lfloor T^2 W/k\rfloor$. Equations (9)–(10) and $W H_{G_0}\ll X_0$ give
+Group the primes by $k\le k_r<2k$ for dyadic $k$. In a nonempty group of $M$ primes take the lcm $J$ of their $J_r$ at width $W'=\lfloor T^2 W/k\rfloor$. Equations (9)–(10) and $W H_{G_0}\ll Y_0$ give
 
 ~~~math
-          d_J\asymp kMn,\qquad t_{W'}(J)\ll M T X_0 .
+          kMn\le d_J\le kMn Z^{o(1)},\qquad t_{W'}(J)\ll M T Y_0 .
 ~~~
 
-The lower degree comes from the roots above the conjugates of $\beta$, since their positive absolute logarithmic heights are divided by distinct primes. All the degrees fit since $k,M,T=Z^{o(1)}$. Now $J\mid F_0$ and all roots of $J$ are nontorsion. Apply (3) at $W',u$. We have $U\asymp Z/\sqrt{aM}$, so
+The lower degree comes from the roots above the conjugates of $\beta$, since their positive absolute logarithmic heights are divided by distinct primes. All the degrees fit since $k,M,T=Z^{o(1)}$. Now $J\mid F_0$ and all roots of $J$ are nontorsion. Use $kMn$ for the degree in (3) at $W',u$. We have $U\asymp Z/\sqrt{aM}$, so
 
 ~~~math
         S_0\gg k n Z\sqrt{M L\lambda/a},\qquad M\ll b/(a k^2).
@@ -225,7 +263,7 @@ The unit-index twists in $\alpha\mu_r$ correspond to $C_r$, with each label occu
 
 ### Controlling the number of different groups
 
-At each such $r$, choose a layer $`G_i^*`$ with $\lceil e_r/2\rceil\le i\le e_r$ and $`t_{\lfloor N/r\rfloor}(G_i^*)\ll X/e_r`$ by (7). It vanishes at $\alpha^r$, has degree $O(d/e_r)$ and log measure $O(rX/(e_r N))$. Put
+At each such $r$, choose a layer $`G_i^*`$ with $\lceil e_r/2\rceil\le i\le e_r$ and $`t_{\lfloor N/r\rfloor}(G_i^*)\ll Y/e_r`$ by (7). It vanishes at $\alpha^r$, has degree $O(d_G/e_r)$ and log measure $O(rY/(e_r N))$. Put
 
 ~~~math
                       B_r=\gcd(F,G_i^*(T^r)).
@@ -234,12 +272,12 @@ At each such $r$, choose a layer $`G_i^*`$ with $\lceil e_r/2\rceil\le i\le e_r$
 This includes every label of $D_r$. We have
 
 ~~~math
-                d_{B_r}\asymp a_r d,\qquad t_N(B_r)\ll a_r X .          \tag{12}
+            a_r d\ll d_{B_r}\ll a_r d_G,\qquad t_N(B_r)\ll a_r Y .     \tag{12}
 ~~~
 
-The degree follows from the conjugacy description and the degree of the substitution. For the volume first take the gcd at $v$ where both polynomials fit with room to spare. The substitution costs $O(rX/e_r)$ by splitting the shifts, and $F$ costs $O(S)$. Then use (10) with $\ln(v/d_{B_r})\asymp L$ and $NH_{B_r}\ll rX/e_r$.
+The degree follows from the conjugacy description and the degree of the substitution. For the volume first take the gcd at $v$ where both polynomials fit with room to spare. The substitution costs $O(rY/e_r)$ by splitting the shifts, and $F$ costs $O(S)=O(Y)$. Then use (10) with $\ln(v/d_{B_r})\asymp L$ and $NH_{B_r}\ll rY/e_r$.
 
-Starting with an empty set $D$, add a prime and adjoin $D_r$ to $D$ whenever $|D_r\setminus D|\ge a_r/20$. Stop when no such prime remains. Put $h=\sum a_r$ over the selected primes and take the lcm $J$ of their $B_r$. Its degree is $\asymp hd$ by the new labels, each representing a distinct degree-$`d`$ polynomial. Also $t_N(J)\ll h X$ by (12), with $h=Z^{o(1)}$ so all the lcms fit. Apply (3) to $J\mid F$ at $N,v$ with $U\asymp Z/\sqrt h$ to obtain
+Starting with an empty set $D$, add a prime and adjoin $D_r$ to $D$ whenever $|D_r\setminus D|\ge a_r/20$. Stop when no such prime remains. Put $h=\sum a_r$ over the selected primes and take the lcm $J$ of their $B_r$. Its degree is between $c_1 hd$ and $C_1 h d_G$ for absolute positive constants by the new labels, each representing a distinct degree-$`d`$ polynomial. Also $t_N(J)\ll h Y$ by (12), with $h=Z^{o(1)}$ so all the lcms fit. Apply (3) to $J\mid F$ at $N,v$ using degree $c_1 hd$ and $U\asymp Z/\sqrt h$ to obtain
 
 ~~~math
              S\gg d Z\sqrt{h L\lambda},\qquad |D|\le h\ll b .         \tag{13}
@@ -299,15 +337,15 @@ Using only one conjugacy class here could lose the unbounded factor $a$.
 
 ### The long polynomial after taking the power
 
-Put $W=\lfloor N/R\rfloor\asymp n Z^4 L/a$. We need a polynomial $G_0$ containing the minimal polynomial of $\eta$, of degree $O(n)$ and cost $O(X/e_R)$ at $W$. The product $R$ can be too large for direct interleaving. Adjoin its primes one at a time. At a partial product $Q$ maintain a purely nontorsion polynomial $J$ vanishing at $\alpha^Q$ with
+Put $W=\lfloor N/R\rfloor\asymp nN/(ad)$. We need a polynomial $G_0$ containing the minimal polynomial of $\eta$, of degree at most $n Z^{o(1)}$ and cost $O(Y/e_R)$ at $W$. The product $R$ can be too large for direct interleaving. Adjoin its primes one at a time. At a partial product $Q$ maintain a purely nontorsion polynomial $J$ vanishing at $\alpha^Q$ with
 
 ~~~math
-       e_Q\left(\frac{d_J}{d}+\frac{t_{\lfloor N/Q\rfloor}(J)}{X}\right)
-                           \le d_G/d+t_N(G)/X .
+       e_Q\left(\frac{d_J}{d_G}+\frac{t_{\lfloor N/Q\rfloor}(J)}{Y}\right)
+                           \le 1+t_N(G)/Y .
 ~~~
 
-Start with $G$. For the next prime $r$, $\lfloor N/(Qr)\rfloor>d_J$ because $Q/e_Q\ll a$ and $ar=Z^{o(1)}$. The first $e_{Qr}/e_Q$ layers at $r$ all vanish at $\alpha^{Qr}$. Among these take the one minimizing the sum inside parentheses at the next width. Its value is at most $e_Q/e_{Qr}$ times the previous one by (7) and the degree sum. This preserves the displayed bound with no loss at each step. The last polynomial is the required $G_0$.
+Start with $G$. For the next prime $r$, $\lfloor N/(Qr)\rfloor>d_J$ because $Q/e_Q\ll a$ and $ar d_G/d=Z^{o(1)}$. The first $e_{Qr}/e_Q$ layers at $r$ all vanish at $\alpha^{Qr}$. Among these take the one minimizing the sum inside parentheses at the next width. Its value is at most $e_Q/e_{Qr}$ times the previous one by (7) and the degree sum. This preserves the displayed bound with no loss at each step. The last polynomial is the required $G_0$.
 
 Apply (5) at $u$ to $\eta$ using a sufficiently large fixed multiple $S_0$ of $S/R$ as budget, by (16). This supplies $F_0$ for the second application of (11). We have $S_0/u\asymp s$ and $S_0\ll nS/(ad)$ by (15). The constants in these comparisons come from the fixed fraction of labels, the bound on $\varphi(R)/R$, and the original remainder estimate, all independent of $c$. Thus the original choice of $c$ can serve both applications.
 
-Every prime of $\mathcal R$ preserves the degree of $\eta$. Equation (11) gives $|\mathcal R|\ll b/a$, contradicting (14). This excludes (4) and proves (1).
+Every prime of $\mathcal R$ preserves the degree of $\eta$. Equation (11) gives $|\mathcal R|\ll b/a$, contradicting (14). This excludes (4) and proves (1) and (1a).
