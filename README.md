@@ -4,6 +4,17 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A longer range of periods in the prime cycle.** In the residue test below, if uniform exponential growth fails, the [new estimate](notes/2026-12-24/removing-the-logarithmic-loss-at-typical-periods.md#a-bound-in-the-original-prime-cycle) forces vanishing discrepancy through $X=o(s^{-5/3}\ln^2(1/s))$ at all powers of two and outside a vanishing fraction of the moduli up to $X$. It bounds every moment of order strictly between zero and two, allowing each modulus its own minimizing pair and test. The proof uses the larger weight in the phase integral on [separate rows](notes/2026-12-24/independent-tests-on-the-rows-of-an-odd-stride.md#independent-tests-on-the-rows). A [single set of primes](notes/2026-12-24/one-set-of-primes-for-the-degree-and-exponent-gcd-of-every-power.md#simultaneous-control-on-a-multiplicatively-closed-set) controls degree loss and row splitting for every power. For positions predicted from sparse draws, a [phase estimate also gives ordinary binary entropy and support bounds on rows](notes/2026-12-24/from-coarse-phase-tests-to-ordinary-binary-entropy-on-rows.md#ordinary-support-sizes-on-the-rows).
+
+A separate [first-collision argument](notes/2026-12-24/a-strip-of-distinct-binary-sums-at-a-first-collision.md#the-prime-bound-and-the-rate) gives the following for every odd prime and eligible multiplier. If $D$ is the first span of a signed collision and $k$ its number of nonzero terms, the full log count per position satisfies
+
+~~~math
+           s\gg\min\left\{k^{-3},
+                    \frac1{(k\ln(2k))^{3/5}\ln(2D)}\right\}.
+~~~
+
+This still depends on the collision. The residue test still needs a qualifying set with a discrepancy bounded away from zero.
+
 **A residue test in the original prime cycle.** At each bit length $n$, choose a prime $p$ and multiplier $x$ of order at least $n$ minimizing the number of ordinary binary sums. Write $`S_v`$ for the log count on the first $v$ positions, $`s=S_n/n`$ and $L=\ln(1/s)$. Take any set $A$ of positions on which one value has at least $`2^{|A|}\exp(-S_{|A|})`$ representations. This includes all sets with no more sums than an interval of the same size.
 
 If uniform exponential growth fails, the [discrepancy theorem](notes/2026-12-24/a-residue-test-for-slow-binary-growth-throughout-dyadic-bands.md#a-statement-using-only-ordinary-sums-in-prime-cycles) gives, for every $1\le q\le s^{-2}$,
