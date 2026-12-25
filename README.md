@@ -4,6 +4,24 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**An exponential gain for disjoint blocks.** At an odd prime of bit length $n$, take $x$ of order at least $n$. Suppose the first $m$ powers give distinct sums with digits from $0$ through $m^4$. Form ordinary binary subset sums on $t$ disjoint intervals of length $m$ among the first $n$ powers. For all sufficiently large $m$ and every $t\ge3$, the [number of sums](notes/2026-12-24/an-exponential-surplus-for-disjoint-intervals-of-powers.md#a-uniform-gain-in-the-block-length) is at least
+
+~~~math
+                          (1+t)^m e^{cm}
+~~~
+
+with an absolute $c>0$. For two intervals let $D$ count powers of the second absent up to sign in the first. The [two-block count](notes/2026-12-24/a-linear-cost-for-the-displacement-of-two-binary-blocks.md#the-number-of-unmatched-directions) is between $3^m e^{cD}$ and $3^m(4/3)^D$. The proof uses [a large overlap with a translated cube](notes/2026-12-24/near-minimal-expansion-by-a-binary-cube-forces-an-overlap.md#a-translated-cube-containing-many-points) and control of its affine dimension.
+
+If $t\ge(\ln\ln(4tm))^9$ and the count is at most $(C(1+t))^m$ for fixed $C\ge1$, then all but at most $C-1+o(1)$ starts [lie in one interval](notes/2026-12-24/concentration-of-starts-when-the-binary-sum-count-is-small.md#an-inverse-statement-at-every-prime) of length $m^{1+o(1)}$. This allows consecutive blocks. The exponent per site in the lower bound is $(\ln(1+t)+c)/t$ and the uniform positive exponent remains open.
+
+**A bound without the digit condition.** For any nonempty set $J$ of $N$ permitted positions and positive integer step $b$, put $t=|(J+b)\setminus J|$ and $R=\ln(2N)/\ln\ln(4N)$. With independent fair bits, the [largest probability of any sum](notes/2026-12-24/a-single-long-coordinate-in-the-height-bound-for-progressions.md#an-arbitrary-selection-with-small-boundary-in-one-direction) is at most
+
+~~~math
+                        \exp(-cN\min\{R^{-3},\sqrt R/t\}).
+~~~
+
+The proof combines [a short list of generating shifts](notes/2026-12-24/separated-intervals-with-few-sums-have-few-generating-shifts.md#a-short-list-of-generators) with [counting sums of starts](notes/2026-12-24/counting-the-starts-of-progressions-instead-of-all-the-positions.md#counting-sums-of-starts-with-the-step-available) and [a projective embedding for one long coordinate](notes/2026-12-24/a-single-long-coordinate-in-the-height-bound-for-progressions.md#degree-and-chow-height-in-the-long-coordinate). For $t$ disjoint progressions of common length $m$ and common step, at most $(1+t)^{Km}$ sums imply $t\ll_K(\ln(2m))^3/(\ln\ln(4m))^2$ independently of the gaps.
+
 **An exact bound for ordinary binary sums.** At an odd prime $p$ of bit length $n$, take $x$ of order at least $n$. Put $m=D-1$, where $D$ is the first length $l$ giving a collision on the first $l$ powers with digits $0,\ldots,l^4$. For any $t$ disjoint intervals of length $m$ among the first $n$ positions, their union gives at least $(t+1)^m$ [distinct binary sums](notes/2026-12-24/an-exact-sumset-bound-for-disjoint-blocks-at-the-first-collision.md#ordinary-sums-at-every-prime) once $tm$ is sufficiently large. The inequality is strict for $t\ge3$. The proof works for arbitrary disjoint sets of positions admitting the separate digit boxes, using an [exact expansion inequality in an abelian group](notes/2026-12-24/an-exact-sumset-bound-for-disjoint-blocks-at-the-first-collision.md#addition-of-a-cube-with-a-large-injective-box). The exponent per position is $\ln(t+1)/t$, which still tends to zero.
 
 **Adding independent choices with fixed parity counts.** Let $D$ be the first length $l$ at which two different words with digits $0,\ldots,l^4$ give the same sum on the first $l$ powers. Put $m=\lfloor8D/9\rfloor$. Along a hypothetical sequence with vanishing minimum growth rate, choose two blocks with $m$ free binary digits each after fixing the permitted parity counts. They give at least $3m/2-o(D)$ bits when added. Each block may use a separate rule for its signs and even corrections, and the intervals may overlap. The [many-block estimate](notes/2026-12-24/adding-several-binary-classes-through-successive-parities.md#independent-choices-at-the-original-prime) gives at least $(1-o(1))m\log_2(2+(t-1)(\ln2)/2)$ bits from $t$ independent choices.
