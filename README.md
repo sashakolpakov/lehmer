@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How much a finite block costs.** Let $P$ be monic, irreducible and reciprocal of degree $d$ over the integers, $`0<H=\ln M(P)\le1`$. Suppose $`P*b=F`$ on a finite interval, where $F$ is integral, $P\nmid F$, and the support of $F$ has at least $\lceil C d/H^3\rceil$ zero rows on each side for a sufficiently large absolute $C$. For a span of $a$ positions from the first nonzero index to the last, with $a\le d/H^3$, the [finite inverse Gram bound](notes/2026-12-24/a-finite-inverse-gram-bound-for-dense-blocks.md#what-one-isolated-block-costs) gives
+
+~~~math
+                    \sum_i |b_i|^2\gg H^{-3} e^{-2aH/d}.
+~~~
+
+This includes roots on the unit circle. With arbitrary gaps, [ordering the gaps by size](notes/2026-12-24/a-finite-inverse-gram-bound-for-dense-blocks.md#using-every-width-on-the-same-finite-remainder) gives a lower bound on $`1+H\sum_i|b_i|^2`$ of order at least $\ln(1/H)$ for two nonzero terms and $\ln\ln(1/H)$ for three, with one further logarithm per additional term. On the full circle the [sparse numerator bound](notes/2026-12-24/the-inverse-integral-with-a-sparse-integer-numerator.md#a-bound-independent-of-the-exponent-span) gives $`\int |F/P|^2\,dm\ge H^{-3}e^{-C'k}`$ for $k$ terms and normalized measure $m$.
+
+In the other direction, [splitting an integral trace](notes/2026-12-24/an-upper-bound-for-the-cost-of-an-integer-remainder.md#three-costs) gives a finite remainder at half-width $d^2$ with squared cost $O(d\ln d/H)$ as $H\to0$. The factor depending on degree remains. For words of squared cost $O(1/H)$, [one cyclotomic recurrence](notes/2026-12-24/extending-the-common-cyclotomic-recurrence-to-larger-energies.md#one-polynomial-before-choosing-the-phase) now governs the interior integer carries simultaneously for every phase at the stated widths.
+
 **How close a recurrence can stay to integers.** Let $P$ be the monic minimal polynomial of a nontorsion algebraic unit of degree $d$, write $H=\ln M(P)$ and set $n=d^2$. Let $y$ be any real solution of $`\sum_{k=0}^d P_k y_{i-k}=0`$ on all complete windows of $[-n,n)$, where $`P_k`$ are the coefficients of $P$. If $H\to0$, the [one-sided estimate](notes/2026-12-24/a-real-past-and-a-future-modulo-one.md#a-one-sided-estimate-for-every-real-recurrence) gives
 
 ~~~math
