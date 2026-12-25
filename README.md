@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Square root growth for every number of classes.** At an $n$-bit prime take any multiplier $x$ of order at least $n$ minimizing the [lattice cost at price one eighth](notes/2026-12-24/a-square-root-bound-without-a-cutoff-on-the-number-of-classes.md#the-binary-estimate). Fix $`0<\eta<1`$. For every integer $\exp((\ln n)^\eta)\le q\le n$, take **any** $1\le m\le q$ classes modulo $q$ and any nonempty subset $J$ of the first $n$ positions in those classes. For independent fair bits,
+
+~~~math
+    -\ln\max_{y\bmod p}\Pr\left(\sum_{i\in J}B_i x^i=y\bmod p\right)
+          \ge \left(\frac1{2\sqrt2}-o_\eta(1)\right)
+                       |J|\frac{\ln m}{\sqrt m}\qquad(m\to\infty).
+~~~
+
+The [proof by conditioning on a sum](notes/2026-12-24/grouping-arbitrary-labels-by-conditioning-on-a-sum.md) groups labels whose noisy observations have a large overlap, then uses the groups to reduce the number of free coordinates. At **every** eligible multiplier the [individual-position estimate](notes/2026-12-24/a-square-root-bound-without-a-cutoff-on-the-number-of-classes.md#transfer-and-arbitrary-multipliers) holds outside at most $`n^{o_\eta(1)}`$ strides. A [weighted version](notes/2026-12-24/a-square-root-bound-without-a-cutoff-on-the-number-of-classes.md#charging-the-classes-by-their-individual-occupancies) also counts how often each class occurs and allows biased bits. The rate for $m=q$ still tends to zero.
+
+**What would happen if uniform growth failed?** At minimizing pairs on the retained bands let $S$ be the full binary log count. Draw $(t+o(1))S$ positions independently and uniformly, with half of each sign and fixed $`0<t<1`$. Conditional on their powers summing to zero with these signs, [any prescribed proper positive fraction](notes/2026-12-24/what-a-partial-word-reveals-about-a-return.md#reading-a-list-of-actual-powers) has sum entropy $tS+o(S)$. It also [predicts a set of positions](notes/2026-12-24/predicting-the-positions-of-a-return-from-a-fraction-of-its-draws.md#a-family-of-sets-in-the-original-prime-cycle) of density $t+o(1)$ containing almost all the draws. For each such set [many frequencies in the prime cycle](notes/2026-12-24/predicting-the-positions-of-a-return-from-a-fraction-of-its-draws.md#joint-phase-statistics-in-the-prime-cycle) have phases close to one on the set and joint uniform phase statistics off it.
+
+A separate [degree descent by averaging primitive directions](notes/2026-12-24/degree-descent-by-averaging-primitive-directions.md#a-finite-lattice-test-at-every-decay-rate) gives a test at successive records of small relative drops. On those widths any set whose lattice cost at price $\ln\sqrt2$ is at most that of an interval of the same size has vanishing normalized Fourier coefficients at frequencies tending away from zero. Finding sets that contradict this test remains open.
+
 **Square root growth through nearly the fourth power of the logarithm.** At any $n$-bit prime $p$ take $x$ of order at least $n$ minimizing the [lattice cost at price one eighth](notes/2026-12-24/arbitrary-rows-at-every-large-integer-stride.md#all-strides-on-a-minimizing-multiplier). Fix $`0<\eta,\epsilon<1`$. For **every integer** $n^\eta\le q\le n$, take any $1\le m\le q$ classes and any subset $J$ of the first $n$ positions in those classes. For independent fair bits,
 
 ~~~math
