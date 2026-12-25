@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Signed returns on two long blocks.** For an odd prime $p$ of bit length $n$ take $x$ of order at least $n$. Define $D$ as the first length $l$ with a collision using digits $0,\ldots,l^4$ on the first $l$ powers. Put $m=\lfloor3D/4\rfloor$. Fix $K\ge1$ and $\epsilon>0$. If for one $1\le q\le KD$, $q+m\le n$, at least $e^{\epsilon m}$ different subsets $A\subseteq[0,m)$ admit signs with
+
+~~~math
+                   \sum_{i\in A}(\sigma_i x^i+\tau_i x^{q+i})=0\bmod p ,
+~~~
+
+then [every nonempty selection of the original positions has exponentially many subset sums](notes/2026-12-24/signed-returns-on-two-copies-of-the-same-subset.md#a-test-on-long-blocks-in-the-prime-cycle). The exponent depends only on $K,\epsilon$. The sign choices may vary with the subset. The proof leaves open the case with few such supports at every allowed shift.
+
+The arithmetic argument needs a [common divisor of positive relative degree](notes/2026-12-24/a-height-gap-from-a-fraction-of-the-residual-roots.md#a-modular-common-divisor) modulo just one prime, allowing repeated roots. It extends to [growing numbers of blocks and multiple primes](notes/2026-12-24/integral-bases-on-a-growing-grid-of-intervals.md#combining-primes-on-the-same-grid). A separate [lifting argument for large primes](notes/2026-12-24/lifting-a-grid-congruence-to-an-equation-on-nearly-the-same-grid.md#linear-width-for-large-primes) gives a rational equation on blocks of nearly the original width. For the pressure estimates a [Vandermonde bound on the fourth moment](notes/2026-12-24/a-radial-threshold-for-the-fourth-moment-from-vandermonde-determinants.md#a-bound-for-any-selection-of-roots) now allows direct tests on the radial distances of the conjugates.
+
 **An exponential bound from a grid of positions.** Let $x$ have order at least the bit length $n$ of an odd prime $p$. Let $D$ be the first length where the powers starting at one have a collision with digits from $0$ to $n$. Take a fixed number $k$ of blocks of length $b$, with starts spaced $q$ apart. Require $b\le q\le KD$ for fixed $K$ and $`b\ln^4(2b)\le\gamma_k D`$ for a constant $`\gamma_k>0`$.
 
 If the binary sums on this grid lose a fixed positive fraction of their bits, [every subset of the original positions has exponentially many sums](notes/2026-12-24/a-grid-of-binary-positions-with-arbitrary-even-corrections.md#a-positive-exponent-from-one-compressed-set). The result allows arbitrary even corrections from a comparable number of other positions. It uses a [basis theorem at every prime](notes/2026-12-24/a-uniform-height-gap-for-regular-grids-at-every-prime.md#a-direct-summand-from-a-fixed-number-of-intervals). The proof leaves open the case where no such grid loses a fixed fraction of its bits.
