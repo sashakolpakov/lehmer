@@ -4,6 +4,25 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A bound at two lengths.** Let $p>2^{mt-1}$ be prime and take $x$ of order at least $mt$. Suppose the first $m\ge2$ powers have distinct sums with digits $0,\ldots,m^4$. Let $S_v$ be the natural log of the number of ordinary binary subset sums on the first $v$ powers. For each fixed $\delta>0$ the [two-length inequality](notes/2026-12-24/two-separated-lengths-cannot-both-have-small-binary-counts.md#the-two-length-bound) gives
+
+~~~math
+                S_v S_{mt}\gg_\delta m^2\sqrt t\ln^{3/2}(2t)
+                    \qquad(mt^{1/4+\delta}\le v\le mt).
+~~~
+
+In particular two lengths at which the fourth-root bound is attained within a fixed factor must have bounded ratio, once both block counts exceed a fixed cutoff. If $S_{mr}\le c mr$ at any fixed $r$ with sufficiently small absolute $c$, then $S_{mt}\gg_r m\sqrt{t\ln(2t)}$ for every $t\ge r$. The [determinant proof](notes/2026-12-24/a-two-width-bound-from-all-the-nontorsion-roots.md#the-inequality) counts all nontorsion roots with multiplicity.
+
+Suppose $S_{mt}\le K m t^{1/4}\ln^{3/4}(2t)$ with $K$ fixed. Then every selection of $j$ sites within an interval of length $m(t\ln(2t))^{1/4}$ gives [at least exponentially many sums in the number of sites](notes/2026-12-24/two-separated-lengths-cannot-both-have-small-binary-counts.md#binary-subsets-in-short-intervals), with exponent depending only on $K$. With digits through $t$, a [prefix of length comparable to](notes/2026-12-24/short-prefixes-with-large-digits-and-arbitrary-dilations.md#where-the-full-binary-count-is-reached) $m(t/\ln(2t))^{1/4}$ already attains the full binary log count up to constants. Repeated lists also [minimize the lattice cost over dilations](notes/2026-12-24/the-minimum-over-dilations-and-the-cost-of-consecutive-powers.md#an-exact-comparison). The [extra term for consecutive blocks](notes/2026-12-24/the-minimum-over-dilations-and-the-cost-of-consecutive-powers.md#returning-to-the-original-prime) depends explicitly on the moduli of the roots.
+
+**Cayley balls at the same multiplier.** For any prime and nonzero $x$ let $S$ be the log count on $N$ binary positions, $s=S/N$ and $L=\ln(1/s)$. For small $s$, the [ball](notes/2026-12-24/cayley-balls-and-arbitrary-digit-budgets-at-the-original-prime.md#a-comparison-at-every-radius) of radius $N$ with generators $\pm x^i$ for $0\le i<N$ has log size
+
+~~~math
+                   S+O(S\ln L/L).
+~~~
+
+The estimate allows repeated steps and either sign. The same additive error compares every ball of radius $Nh$ with the log count for digits $0,\ldots,h$ simultaneously. For any fixed allocation of caps totaling $Nh$, the log count exceeds that for equal caps by at most $O(S/L)$. The uniform positive rate for the full binary list remains open.
+
 **Growth under arbitrary dilations.** At an odd prime $p>2^{n-1}$, take $x$ of order at least $n$ and let $A$ be the ordinary subset sums of the first $m\le n$ powers of $x$. Write $S=\ln |A|$, $s=S/m$, and suppose $s$ is sufficiently small. For all $t\ge2$ with $tm\le n$ and **any** nonzero multipliers $y_i$ modulo $p$,
 
 ~~~math
