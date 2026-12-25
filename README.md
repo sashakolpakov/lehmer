@@ -4,6 +4,20 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A lower bound from the first binary collision.** Let $p$ be an odd prime of bit length $n$ and $x$ a multiplier of order at least $n$. Let $M$ be the shortest span of a collision of two different subset sums of the first $n$ powers. Cancel positions common to the two subsets and let $k$ be the number of positions left. For every such shortest collision,
+
+~~~math
+       \boxed{\displaystyle
+         \ln\left|\sum_{i=0}^{n-1}\{0,x^i\}\right|
+                         \gg \frac{n}{k\ln(2M)} .}
+~~~
+
+The [proof in the prime cycle](notes/2026-12-24/an-inverse-linear-bound-for-sparse-signed-relations-at-any-unit.md#what-this-forces-in-a-prime-cycle) uses a [bound for every nontorsion unit](notes/2026-12-24/an-inverse-linear-bound-for-sparse-signed-relations-at-any-unit.md#a-bound-for-each-individual-root). A signed relation of span $M$ with $k$ terms at a unit of degree $d$ forces log Mahler measure at least $c d/(kM)$ for an absolute $c>0$. This also works with sum of absolute coefficients at most $k^{5/4-\epsilon}$ with a constant depending on $\epsilon>0$.
+
+The key is to [count primes](notes/2026-12-24/how-many-prime-powers-of-a-root-are-roots-of-the-same-sparse-polynomial.md#a-bound-for-the-primes) for which the same relation holds after multiplying all exponents by that prime. A [bound on the last lattice minimum](notes/2026-12-24/a-polynomial-bound-on-the-last-lattice-minimum.md) controls the size of a derivative. A [mean square estimate](notes/2026-12-24/a-mean-square-bound-for-dilates-of-a-sparse-relation.md#coefficient-concentration-at-a-relation) then turns the divisibility at the remaining primes into the height bound. The [test for repeated collisions](notes/2026-12-24/an-inverse-linear-bound-for-sparse-signed-relations-at-any-unit.md#one-collision-repeated-at-prime-dilations) also applies directly modulo $p$.
+
+**Consequences of failure of uniform growth.** At retained minimizing inputs, any set of positions whose binary log count is asymptotic to its size times the full rate must be [equidistributed in total variation](notes/2026-12-24/equidistribution-of-predicted-positions-at-all-powers-of-bounded-measure.md#ordinary-binary-sums) simultaneously modulo every $q\le\ln(1/H)/(2H)$, where $H$ is the log measure of the fitted unit. At successive record lows of the relative drop in the rate, [common cyclic quotients](notes/2026-12-24/separation-of-cyclic-quotients-at-record-widths.md#frobenius-orbits-at-almost-every-prime-order) force a specified share of the prime factorization of certain resultants onto short Frobenius orbits. At [orders with a power of two as a factor](notes/2026-12-24/prime-divisors-at-orders-with-a-dyadic-factor.md#a-restriction-on-every-prime-divisor), a congruence restricts every prime divisor outside a controlled set of orders. The uniform positive rate remains open.
+
 **A nearly linear lower bound for every choice of positions.** At any odd prime $p$ of bit length $n$, take **any** multiplier $x$ of order at least $n$. For every $t$-element set $J\subseteq[0,n)$ and independent fair bits $`B_i`$, the following holds with an absolute constant $K$.
 
 ~~~math
