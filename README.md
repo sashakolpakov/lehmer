@@ -4,6 +4,16 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**A partition of the original positions by prime strides.** For an odd prime $p$, let $`n=\lceil\log_2 p\rceil`$, let $x$ have order at least $n$ modulo $p$ and write $`s=n^{-1}\ln|\sum_{i=0}^{n-1}\{0,x^i\}|`$. When $s$ is sufficiently small, one integer $1\le e\ll ns/\ln(1/s)$ works for every $2\le r\le\exp(c\ln(1/s)/s)$. Write $i=b+ej$ with $`0\le b<e`$ and color position $i$ by $j\bmod q$. The [prime stride theorem](notes/2026-12-24/a-quadratic-prime-stride-for-all-short-relations.md#a-partition-at-the-original-prime) shows that no color contains a nonzero integer relation among the powers of $x$ of total absolute coefficient sum at most $r$ whenever
+
+~~~math
+                       q\text{ is prime},\qquad q\ge C r^2\ln(2r).
+~~~
+
+For [unions of short arithmetic progressions](notes/2026-12-24/counting-rotations-of-a-short-relation-in-a-progression.md#prime-strides-for-unions-of-arithmetic-progressions) the same conclusion on every such union holds already for $`q\ge C_A r\ln(2r)/\ln\ln(3r)`$, provided there are $l$ progressions of at most $r^A$ terms each and $8l^3\ln\ln(3r)\le r$. The proof counts [distinct rotations of an irreducible factor](notes/2026-12-24/counting-rotations-of-a-short-relation-in-a-progression.md#a-rotation-that-changes-a-factor) using a [measure estimate over prime cyclotomic fields](notes/2026-12-24/a-relative-measure-bound-over-a-prime-cyclotomic-field.md#the-bound-in-one-degree). The resulting lower bounds still depend on the cost of the relations.
+
+Two other estimates concern possible low-growth inputs. [Random translates of periodic masks](notes/2026-12-24/covering-periodic-masks-by-translates-of-their-relations.md#a-bound-beyond-the-inverse-of-the-log-measure) bound the residue bias of positions with small excess lattice cost, even at moduli larger than the inverse log Mahler measure. For a degree $d$ nontorsion unit, weighting the Frobenius orbits by their contributions to cyclotomic resultants gives mean orbit length $O(\sqrt{d\ln N})$ for [prime orders](notes/2026-12-24/frobenius-orbits-after-summing-over-the-prime-orders.md#the-weighted-order-bound) in $(N/2,N]$ and $O(\sqrt d)$ for [all integer orders](notes/2026-12-24/mean-frobenius-order-over-all-integer-orders.md#the-bounds) there, when $N\ge C d\ln N(1+1/H)$ and $H$ is the log Mahler measure.
+
 **A lower bound from the first binary collision.** Let $p$ be an odd prime of bit length $n$ and $x$ a multiplier of order at least $n$. Let $M$ be the shortest span of a collision of two different subset sums of the first $n$ powers. Cancel positions common to the two subsets and let $k$ be the number of positions left. For every such shortest collision,
 
 ~~~math
