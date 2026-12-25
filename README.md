@@ -4,6 +4,8 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Changing one sum while fixing the others.** Read the same binary word at $x^K,\ldots,x^{2K-1}$ in a prime field. If uniform growth fails, then for every fixed $K\ge2$ there are arbitrarily large primes and multipliers where [at least half the sums can be changed one at a time](notes/2026-12-25/changing-one-power-sum-at-a-time-after-deleting-binary-words.md#a-question-about-consecutive-powers-in-one-prime-field), keeping the other selected sums fixed. Even after retaining any fraction at least $e^{-n/8192}$ of the words, a nonempty set of tuples survives with at least $e^{n/(8192K)}$ choices in every selected direction at every point. Excluding the full property (1) for one fixed $K$ would give a positive lower bound of order $1/K^2$ for the log count per bit. That exclusion remains open.
+
 **A larger lower bound on the whole word.** At an odd prime $p$, let $n\le\lceil\log_2 p\rceil$ and let $x$ have order at least $n$ modulo $p$. Write $g$ for the log number of subset sums on the first $n$ powers divided by $n$. Put $t=\ln n$, $Z=t/\ln t$ and $`\rho_*=4tZ^3/27`$. With the same [finite maximum over primes](notes/2026-12-24/the-degree-correction-in-the-finite-prime-bound.md#a-lower-bound-at-every-multiplier) as before, [adding the powers indexed by prime squares](notes/2026-12-25/the-prime-square-term-in-the-ordinary-binary-count.md#a-bound-for-the-whole-word) gives
 
 ~~~math
