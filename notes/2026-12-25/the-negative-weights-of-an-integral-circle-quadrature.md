@@ -230,4 +230,159 @@ A cyclotomic winner has root order at least the order of $x$, hence at least $n$
 
 For clarity, nonreciprocity alone precludes this last limit. If $`P^*`$ is not proportional to $P$, the multiplication matrix of $`P^*/P`$ modulo $X^{2d}$ has diagonal $\pm1$ and first nonzero subdiagonal at offset at most $d$. By the Gram–Schmidt bound following (6) above applied to its transpose, the product of its singular values above one is at least $(5/4)^{d/2}$. Multiplying the ratio by the Blaschke product on the interior roots of $P$ gives an analytic function of boundary modulus one. As in (8) with length $2d$, the product is at most $e^{2dH}$. A proportional reversal with negative sign forces a root at one. Thus the winner is eventually reciprocal. The joint bound after omissions now gives $6H\ge\eta/2$, contradicting $H\to0$. This proves the first inequality of (9), and the support bound follows by summing the probabilities.
 
-The unresolved step is to exclude simultaneous failure for both signs along a sequence of slow multipliers. Even in the Salem case the proof gives no general upper bound on the negative circle weights.
+## A separating line on an inner circle
+
+There is a second way to obtain (9) which uses no quadrature weights and no count of roots off the unit circle. It works for arbitrary signatures. The key fact is that a long common coefficient prefix makes a matrix of angular averages have small rank.
+
+Use polynomials $Q,A$ with constant coefficient one and $Q-A$ divisible by $X^t$, $t\ge1$. Here they may have complex coefficients. Write $H=\ln M(Q)$, $s=\ln M(A)$, $a=\deg A$. For $\delta>0$ put
+
+~~~math
+    r=e^{-\delta/t},\qquad
+    \Delta=\mathop{\mathrm{dist}}\left(0,\mathop{\mathrm{conv}}
+       \left\{\frac{Q(z)}{A(z)}:|z|=r\right\}\right),
+    \qquad g=s-\frac{a\delta}{t}-H .
+~~~
+
+Take a radius on which neither polynomial vanishes. If $H<\delta$ and $g>0$, then
+
+~~~math
+             \boxed{\displaystyle
+                   \Delta\le\frac{12H}{\delta g\min(g,1)}.}            \tag{10}
+~~~
+
+Thus if $s$ stays positive and $a/t$ stays bounded, separation by a line at a fixed distance on just one suitable circle forces a positive lower bound on $H$. The quotient may have arbitrarily large modulus.
+
+### The rank bound
+
+Let $V$ be rational with no pole at zero or on the unit circle, with $m$ poles inside it counted with multiplicity. Assume $V(X)=O(X^T)$ at zero. Write $\widehat V(h)$ for Fourier coefficients of the boundary values, with the sign convention $\widehat{X^j}(h)=\mathbf1_{h=j}$. Then
+
+~~~math
+    \mathop{\mathrm{rank}}\big(\widehat V(i-j)\big)_{0\le i,j\lt T}\le m,
+          \qquad
+       \left|\int V\right|\le\frac mT\max_{|z|=1}|V(z)|.             \tag{11}
+~~~
+
+All circle integrals are normalized angular averages. To see the rank, subtract the principal parts at the interior poles. The remainder is analytic on the closed disk and its first $T$ Taylor coefficients cancel those of the subtracted terms. For a term $c(X-\lambda)^{-j}$ the resulting contribution at every signed index $h<T$ is
+
+~~~math
+        (-1)^{j+1} c\binom{h+j-1}{j-1}\lambda^{-h-j}.
+~~~
+
+For nonnegative $h$ this is the negative Taylor coefficient. For negative $h$ it follows from the exterior expansion, taking the binomial as a polynomial in $h$. At a pole of order $b$ the contributions together are $\lambda^{-h}$ times a polynomial of degree at most $b-1$. Its matrix has rank at most $b$ by expanding in the row index. This proves the first assertion. The matrix is a compression of multiplication by $V$ on the circle, and its trace is $T\int V$. This proves the second.
+
+### Proof of the separating line bound
+
+Suppose $\Delta>0$ and let $u$ be the closest point of the convex hull to zero. With $\lambda=2u$ define
+
+~~~math
+             Y(X)=A(rX)/Q(rX),\qquad F(X)=1-\lambda Y(X),
+                  \qquad c=1-\lambda .
+~~~
+
+The supporting line gives $\Re(\bar u/Y)\ge |u|^2$, so $|F|\le1$ on the unit circle. The number $m$ of roots of $Q$ inside radius $r$ satisfies $m\delta/t\le H$ by Jensen at zero. In particular $m<t$. Since $F-c$ vanishes to order at least $t$, (11) shows that the length-$`t`$ compression of $F$ equals $cI$ on a nonzero subspace. Its norm is at most one, hence $|c|\le1$ and $\Delta\le1$.
+
+For $k\ge1$ apply (11) to $F^k-c^k$, with at most $km$ interior poles and the same delay $t$. This gives $|\int F^k-c^k|\le 2km/t$. For $0<\rho<1$, use $|1-F|\le 2|1-\rho F|/(1+\rho)$ on the closed unit disk in the $F$ variable. This inequality follows by the maximum principle, with the largest ratio attained at $F=-1$. Expanding the logarithm with $\rho<1$ gives
+
+~~~math
+ \begin{aligned}
+       \int\ln|Y|
+        &\le \ln\frac{2}{1+\rho}
+            +\ln\frac{|1-\rho c|}{|\lambda|}
+            +\frac{2m}{t}\frac{\rho}{1-\rho}
+        \\ &\le \frac{3(1-\rho)}{2\Delta}
+                         +\frac{2H}{\delta(1-\rho)} .
+ \end{aligned}
+~~~
+
+For the last step use $|c|\le1$ and $|1-c|=2\Delta$. On the other hand the left side is at least $g$ by Jensen, since shrinking the radius costs $A$ at most $a\delta/t$ and cannot increase the log mean of $Q$. Choose $1-\rho=\Delta\min(g,1)/3$ to obtain (10).
+
+### A sharper test for domination in modulus
+
+Use the same circle and put $R=(Q-A)/A$. If $q=\max_{|z|=r}|R(z)|<1$, then
+
+~~~math
+          \boxed{\displaystyle
+           H\left(1+\frac{\ln(1/(1-q))}{\delta}\right)
+                       \ge s-\frac{a\delta}t .}                     \tag{12}
+~~~
+
+Indeed $A$ and $Q$ have the same number $m$ of roots inside by Rouché's theorem. The function $R(rX)^k$ has delay $kt$ and at most $km$ poles. Thus $|\int R(rX)^k|\le(m/t)q^k$. Integrating the log series of $1+R$ and using Jensen proves (12). In particular, when $g>0$ and $H>0$, the maximum modulus is at least $1-\exp(-\delta g/H)$ even if it is less than one.
+
+The trace bound also works without a strict margin. Suppose $|R|\le1$ on the circle. Order $|R|$ in decreasing order as $R^\downarrow$ on $(0,1)$ for normalized angular measure. Then
+
+~~~math
+    s-\frac{a\delta}{t}-H
+           \le \int_0^{\min(1,H/\delta)}
+                       \ln\frac{1}{1-R^\downarrow(v)}\,dv .          \tag{13}
+~~~
+
+Indeed the $m$ roots of $A$ inside the radius still give at least $m$ roots of $Q$ in the closed disk, by using $A+\rho(Q-A)$ and letting $\rho$ increase to one. In the trace argument for $R(rX)^k$, take an orthonormal basis of the range of the compression and complete it orthonormally. Only the first set contributes to the trace. The sum of squared moduli of the corresponding basis polynomials divided by $kt$ is bounded by one pointwise, since the complete sum divided by $kt$ equals one. Its integral is at most $m/t$. Thus the absolute mean of the power is at most the integral of $(R^\downarrow)^k$ on $(0,\min(1,m/t))$. Sum with weights $\rho^k/k$ and pass to the limit using nonvanishing of $Q$ on the circle. This proves (13), allowing an infinite right side. For instance, a uniform bound $C u^\beta$ with $\beta>0$ on the fraction where $|R|>1-u$ for $0<u<1$ bounds the integral by $v(1+\ln(C/v))/\beta$ at $v=\min(1,H/\delta)$, taking $C\ge1$.
+
+## Applying the circle tests to equal sums
+
+Take the [factor chosen by the binary pairs](#one-test-selected-by-binary-coincidences-in-the-prime-cycle). As before the empty, cyclotomic and nonreciprocal cases already give exponential growth. For a reciprocal winner $P$, fix $K\ge1$ and $0<\kappa\le1$, and put $s_0=\ln(5/4)/4$. Allow
+
+* $Q=P U$ with $U$ any integral polynomial of constant coefficient one and Mahler measure one, including $U=1$,
+* any integral $A$ agreeing with $Q$ in its first $t$ coefficients, of degree $a\le Kt$, whose ordinary reversal is not proportional to $A$.
+
+For the second condition, $s\ge s_0$ by the same triangular matrix proof used for nonreciprocity above, or by the leading coefficient if it has magnitude at least two. No irreducibility of $A$ is required.
+
+**If one such choice has $\Delta\ge\kappa$ for some $s_0/(8K)\le\delta\le s_0/(4K)$, then (9) holds with a positive constant depending only on $K,\kappa$.** Indeed $H=\ln M(P)$, and (10) gives
+
+~~~math
+                  H\ge \kappa\delta s_0^2/48 .
+~~~
+
+Otherwise $H<\delta$ and $g\ge s_0/2$, contradicting (10). The voting argument in (9) now applies. Only one circle and one separating direction are needed. Neither the degree nor the signature enters the rate.
+
+For a finite family of choices, take every odd $1\le j<d$, either sign and $Q=(1\pm X^j)P$. Take $t=(d+j+1)/2$ and $A$ its first $t$ coefficients. Then $a<t$ and $Q=A\pm X^{d+j-a} A^\natural$. Proportional reversal of $A$ would again force $P$ to divide $A$ or a torsion binomial, both impossible. Hence we may take $K=1$ throughout.
+
+### A condition on the angular distribution of the half polynomial
+
+In the preceding finite family let $0<\epsilon<1$. An alternative sufficient condition for (9), with a constant depending only on $\epsilon$, is
+
+~~~math
+       \boxed{\displaystyle
+          \sup_{|\zeta|=1}\sum_{\substack{A(\alpha)=0\\|\alpha|<1}}
+                 \frac{1-|\alpha|^2}{|\zeta-\alpha|^2}
+                          \le(1-\epsilon)t .}                       \tag{14}
+~~~
+
+Count roots with multiplicity. To prove this choose $\delta=\min(s_0/4,\epsilon/8)$. Each interior root has $1-|\alpha|\ge1/t$ by taking its own direction in (14). For $|z|=r=e^{-\delta/t}$, exterior roots of $A$ give factors of modulus at most one in $A^\natural/A$, pairing by complex conjugation. Circle roots give modulus one. For an interior root, at $z=r\zeta$ the logarithm of its factor satisfies
+
+~~~math
+ \ln\left|\frac{1-\bar\alpha z}{z-\alpha}\right|
+   =\tfrac12\ln\left(1+
+       \frac{(1-r^2)(1-|\alpha|^2)}{|z-\alpha|^2}\right)
+   \le \frac{\delta}{t(1-\delta)^2}
+                   \frac{1-|\alpha|^2}{|\zeta-\alpha|^2} .
+~~~
+
+Here $|z-\alpha|\ge(1-\delta)|\zeta-\alpha|$. Since the power prefactor has exponent at least $t$, (14) implies $q\le e^{-\epsilon\delta/2}$. In particular neither polynomial vanishes on this circle. Use (12). The condition controls clustering as well as the number of roots. The [comparison for widely separated blocks](../2026-12-09/following-the-exterior-roots-of-a-moving-reciprocal-packet.md) does not require (14) when the power prefactor is a sufficiently large multiple of the block degree. Here the two degrees can differ by just one.
+
+### An exact check of the radius test
+
+For $P=1+X-X^3-X^4-X^5-X^6-X^7+X^9+X^{10}$ take
+
+~~~math
+       Q=(1-X)P=A-X^8 A^\natural,\qquad A=1-X^2-X^3 .
+~~~
+
+At $r=599/600$ the ratio in (12) has $q<999/1000$. Indeed put $z=r e^{i\theta}$ and $y=1-\cos\theta$. The expression
+
+~~~math
+             10^4\left(|A(z)|^2-
+                   (1000/999)^2 r^{16}|A^\natural(z)|^2\right)
+~~~
+
+is a cubic in $y$. Rounding its coefficients **down** gives $13+y(6216-6926y+1941y^2)$, a lower bound since $y\ge0$. The coefficients follow by substituting $\cos(2\theta)=2(1-y)^2-1$ and $\cos(3\theta)=4(1-y)^3-3(1-y)$. The quadratic is positive since $4\cdot1941\cdot6216-6926^2=291548$. The identical calculation applies on replacing $X$ by $X^k$ throughout and taking radius $r^{1/k}$, with $t=8k$ and $\delta=-8\ln r$ independent of $k$.
+
+## What the vote can and cannot exclude
+
+Every fixed monic irreducible nontorsion unit polynomial $P$ with $H=\ln M(P)<\ln2$ occurs as the **unique** winner at arbitrarily large eligible primes. In fact this holds at every sufficiently large prime with a root $x$ of $P$, for each such root. The threshold may depend on $P$.
+
+Take a complex root $\alpha$. Primes dividing values of $P$ are unbounded, since at multiples of any finite product of primes the values are $\pm1$ modulo each listed prime and unbounded in magnitude. At any resulting mark, if $x$ has order $l<n$, the nonzero norm of $\alpha^l-1$ is divisible by $p$ and bounded by $2^d e^{lH}<p$ for large $n$. Likewise a binary difference not vanishing at $\alpha$ has absolute norm at most $n^d e^{(n-1)H}<p$. Thus every vote pair gives an identity at $\alpha$.
+
+Choose one fixed nonzero binary difference $F$ vanishing at $\alpha$. It exists because the [embedding count](../2026-12-19/sparse-poisson-digits-carry-the-full-entropy.md#the-entropy-budget) bounds the log number of sums at length $m$ by $mH+d\ln(6(m+1))<m\ln2$ for large $m$. At sufficiently large primes this pair fits. Any other tied factor must divide $F$ and vanish at $x$, making the prime divide one of finitely many fixed nonzero resultants with $P$. This proves uniqueness.
+
+Consequently a general argument cannot assume extra favorable properties just from winning the vote. Along any sequence with prime negative log peak $o(n)$ the winning factors must satisfy $\Delta\to0$ for **all** the bounded-ratio choices above with fixed $K$, at all allowed radii where the quotients are defined. In particular both signs at every odd shift in the finite family would have to fail (14) for every fixed $\epsilon>0$ eventually. Proving that at least one choice escapes these constraints remains open.
