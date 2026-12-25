@@ -13,7 +13,7 @@ The signs are assigned once before any subsets are chosen. Write $`H_2(X)`$ for 
         \ge\ \frac{n}{C_k}\Pr(R_n\lt k).                                    \tag{1}
 ~~~
 
-In particular, a probability bounded below at one fixed $`k`$ would give the required exponential rate at any family of multipliers where it holds. If the rate vanishes, the random packing at the last power tends to infinity in probability. The bound even allows $`k`$ to grow. With $`g=(\ln Y_n)/n`$ one has $`\Pr(R_n\lt k)\le C_k g/\ln2`$. The first-fit packing bound allows free choice of signs in each representation. Equation (1) also controls failure after a fair assignment of the signs. Establishing a positive failure probability uniformly at a fixed $`k`$ on the required primes remains open. [First-fit packing for one prescribed power](../2026-12-13/disjoint-one-sided-representations-of-one-in-a-slow-power-list.md)
+In particular, a probability bounded below at one fixed $`k`$ would give the required exponential rate at any family of multipliers where it holds. If the rate vanishes, the random packing at the last power tends to infinity in probability. The bound even allows $`k`$ to grow. With $`g=(\ln Y_n)/n`$ one has $`\Pr(R_n\lt k)\le C_k g/\ln2`$. The first-fit packing bound allows free choice of signs in each representation. Equation (1) also controls failure after a fair assignment of the signs. A [full-cycle counterexample](#a-counterexample-to-uniform-failure-on-the-full-word) below rules out a positive lower bound on this probability at any fixed threshold over all eligible inputs. [First-fit packing for one prescribed power](../2026-12-13/disjoint-one-sided-representations-of-one-in-a-slow-power-list.md)
 
 ## Switches at one fixed word in a prescribed fiber
 
@@ -319,4 +319,69 @@ When $\alpha$ is sufficiently small, $Q\gg\ln(1/\alpha)$, $v\le n$ and the [shor
 
 Thus at this width $K\gg1/\alpha$ and each correction in (16) uses $O(Q)$ sites. For example one can prescribe all the first $\lfloor c/\alpha\rfloor$ bits of a fair word independently while preserving its sum, except with probability $\exp(-\Omega(1/\alpha))$. Use stride one, the signs $1-2B_j$ on the suffix and one request for each initial bit. The corrections for the different bits are disjoint. They are all in the first $\lceil Q/\alpha\rceil$ positions, so later positions are unchanged. Here $c>0$ is a sufficiently small absolute constant.
 
-These estimates force many exact coincidences if the rate tends to zero. They do not establish that a failed request has positive probability bounded away from zero at fixed parameters, and the uniform growth bound remains open.
+These estimates force many exact coincidences if the rate tends to zero. The next example shows why the position and stride restrictions matter.
+
+## A counterexample to uniform failure on the full word
+
+For every fixed positive integer $a$, the proposed bound $\Pr(R_n\lt a)\ge c_a>0$ is false over all primes and multipliers of order at least the bit length. For (17) with stride one on the full word and fixed $t,B$, the failure probability can likewise tend to zero. The examples have exponential subset growth.
+
+Let $q_i$ be the $`i`$th prime, $n_i=\prod_{h=1}^i q_h$, $j\ge 11$, $n=n_j$, and $M=2^{j-10}$. Take any field element $x$ of order $n$. Assign one independent fair sign to each of the $n$ sites of the cycle. **With probability at least $1-2^{-39M}$, the following holds simultaneously** for every set $D$ of forbidden sites and every list of $b$ requests with
+
+~~~math
+                         |D|+b\le M/2.
+~~~
+
+Each request specifies a target $\eta x^v$, with $\eta=\pm1$ and $0\le v<n$. Repetitions are allowed. The requests have pairwise disjoint representations by subsets of the signed sites outside $D$. In particular, forbid the last site and ask repeatedly for $-\sigma_{n-1}x^{n-1}$. Then
+
+~~~math
+                   \Pr(R_n\lt 2^{j-11}-1)\le 2^{-39M}.               \tag{18}
+~~~
+
+### The first ten coordinates
+
+Index the powers by a product of cyclic groups of sizes $q_1,\ldots,q_j$, writing each power uniquely as a product of powers of $x^{n/q_i}$. Every coordinate line has sum zero. A target in a slice can therefore be replaced by the opposite targets at the corresponding points of all other slices along one coordinate. This changes the requests only. All available signs stay fixed.
+
+Fix the coordinates after $i$. Let $f_i$ be the maximum probability that a single specified target in this slice has no representation there, allowing even its own site. Split along coordinate $i$. One may use the home slice of the target or use all other slices with reversed orientation. The slices are independent. Hence
+
+~~~math
+          f_0=\tfrac12,\qquad
+          f_i\le f_{i-1}\big(1-(1-f_{i-1})^{q_i-1}\big)
+              \le (q_i-1)f_{i-1}^2.
+~~~
+
+The first bound gives $f_1\le1/4$, $f_2\le7/64$. The second gives
+
+~~~math
+    f_7\le(7/64)^{32}\cdot4^{16}\cdot6^8\cdot10^4\cdot12^2\cdot16<2^{-25},
+    \qquad f_8<2^{-45},\quad f_9<2^{-85},\quad f_{10}<2^{-165}.
+~~~
+
+Give each slice of the first ten coordinates capacity one if it can serve any one request in it, and zero otherwise. Since $2n_{10}<2^{34}$, the probability of zero capacity is at most $2n_{10} f_{10}<2^{-128}$. Capacities of distinct such slices are independent.
+
+### Combining slices with unequal capacities
+
+For each $i>10$, assign an $i$-coordinate slice capacity equal to the sum of its two smallest child capacities, splitting along coordinate $i$. This guarantees disjoint representations for every list up to that size. Indeed write $c_h,d_h$ for the capacity and number of requests in child $h$. Their total demand is at most $c_h+c_l$ for every pair of distinct children. At most one child can be overloaded. If $d_h=c_h+e$ with $e>0$, then $d_l+e\le c_l$ for every $l\ne h$. Replace the $e$ excess requests by their opposite copies in every other child. Serve the resulting lists recursively and unite the pieces for each original request. This preserves disjointness.
+
+The final capacity is the minimum over trees selecting two distinct children at every split. Each tree has $M$ distinct bottom slices. By Bertrand's postulate $q_i\le2^i$, so the logarithm to base two of the number of trees is at most
+
+~~~math
+       \sum_{i=11}^j 2^{j-i}\log_2\binom{q_i}{2}
+       \le M\sum_{u\ge1}2^{-u}2(10+u)=24M.
+~~~
+
+For a fixed tree the probability that at least half its bottom slices have capacity zero is at most $2^M(2^{-128})^{M/2}$. The union bound gives the stated exception probability. Now set to zero the capacity of every bottom slice meeting $D$. Every tree loses at most $|D|$, even when $D$ is chosen after seeing the signs. This proves the simultaneous assertion.
+
+### Actual primes and the size of the failure probability
+
+Take $2^{n-1}<p<2^n$ with $p\equiv1\pmod n$. Such primes exist for every sufficiently large $j$ by [Siegel–Walfisz, Theorem 10.11](https://kskedlaya.org/ant/chap-errorbounds2.html), since the modulus is logarithmic in the endpoint. The group of nonzero residues has an element of order $n$. For every such element the [original-width estimate](../2026-12-16/original-width-binary-subset-sums-at-primorial-orders.md) gives $\ln Y_n\ge(1/5-o(1))n$. Thus even the ability to meet the entire family of requests above is compatible with a positive rate.
+
+For a proportion tending to one of the primes in this progression and interval, uniformly over their order-$`n`$ elements, one also has
+
+~~~math
+                  2^{1-2^j}\le\Pr(R_n=0)\le 2^{-39M}
+                  \qquad (j\ge12).                                    \tag{19}
+~~~
+
+Indeed the same original-width result says every binary equality at such a prime lifts to the complex primitive root of unity. Any signed zero sum on distinct sites is a binary equality by splitting its positive and negative terms. Choose two values in each coordinate, including the value of the last site. The [tensor product of the coordinate functionals](../2026-12-18/the-exact-ball-in-the-signed-difference-set-at-primorial-orders.md#two-points-outside-the-complex-difference-set) gives a rational linear functional taking values $\pm1$ on the resulting box of $2^j$ sites and zero elsewhere. Each factor takes opposite signs on its two chosen powers and vanishes off them, respecting the unique prime-cycle relation. Choose the overall sign to give value one at the last site. Conditional on the last sign, with probability $2^{1-2^j}$ every other signed site in the box has the same functional value as the signed last site. No sum containing that site can vanish. This proves (19).
+
+These examples use the full cycle. They leave open a failure bound restricted to orders greater than $\sqrt p$, as well as the uniform exponential growth problem.
