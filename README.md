@@ -4,6 +4,10 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Parity counts at many periods.** Let $p$ have bit length $n$, take $x$ of order at least $n$, and let $D$ be the first length $l$ giving a collision on the first $l$ powers with digits $0,\ldots,l^4$. For a word of length at most $KD$ within the first $n$ positions, prescribe the parity of the number of selected positions in each residue class for each of several periods. The periods may include every $2^j-1$ and $2^j+1$ with $j\ge1$ and $2^j\le D$. Write $M$ for the number of free binary digits after these linear constraints.
+
+If more than $2^{(M-8D/9)_++\epsilon D}$ different supports in one such class can be signed to have the same sum, [every nonempty selection of positions has exponential subset growth](notes/2026-12-24/simultaneous-parity-counts-at-a-growing-list-of-periods.md#a-finite-test-with-no-prescribed-pairing). The theorem specifies the allowed lists of periods and permits additional even corrections. Its [bound on factors over finite fields](notes/2026-12-24/simultaneous-parity-counts-at-a-growing-list-of-periods.md#factors-of-many-different-degrees-over-a-finite-field) handles many degrees simultaneously, including repeated factors up to explicit multiplicity limits. It remains open whether small growth forces enough collisions within one class.
+
 **Signed returns on two long blocks.** For an odd prime $p$ of bit length $n$ take $x$ of order at least $n$. Define $D$ as the first length $l$ with a collision using digits $0,\ldots,l^4$ on the first $l$ powers. Put $m=\lfloor3D/4\rfloor$. Fix $K\ge1$ and $\epsilon>0$. If for one $1\le q\le KD$, $q+m\le n$, at least $e^{\epsilon m}$ different subsets $A\subseteq[0,m)$ admit signs with
 
 ~~~math
