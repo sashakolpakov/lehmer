@@ -4,6 +4,14 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Overlap at many prime strides.** Let $S$ be the log count on $N$ powers, $T=2S-S_{2N}$, $s=S/N$ and $L=\ln(1/s)$. For each prime $q\le s^{-4/7}L^{6/7}$ put $w=\lfloor N/q\rfloor$. Write $U_q$ for the log count on $w$ powers of $x^q$ and $D_q$ for twice this count minus the log count on $2w$ powers of $x^q$. Under the prime, order and digit conditions below, for small $s$ the [reciprocal sum estimate](notes/2026-12-25/a-reciprocal-sum-of-binary-overlap-losses-at-prime-strides.md#the-finite-inequality) gives
+
+~~~math
+                  \sum_q\frac{(U_q/S)^2}{D_q}\ll\frac{T}{m^2 L^2}.
+~~~
+
+Thus few strides can simultaneously retain a large share of the ordinary log count and have very small loss when two consecutive blocks are joined along that stride. The proof uses one determinant with multiplicities chosen inversely to the losses.
+
 **A product bound at every prefix.** Let $p>2^{N-1}$ be prime and let $x$ have order at least $N$. Write $S_v$ for the log number of ordinary binary subset sums on the first $v$ powers. Take $1\le m\le N$ such that the first $m$ powers have distinct sums for digits $0,\ldots,m^4$. Set $t=N/m$, $L=\ln(2t)$ and $R=m t^{1/4}L^{3/4}$. For large $t$, the [product estimate](notes/2026-12-25/an-unconditional-product-bound-for-two-binary-counts-at-one-prime.md#the-product-bound) gives
 
 ~~~math
