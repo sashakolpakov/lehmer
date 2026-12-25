@@ -4,6 +4,18 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Counting signed sums for every linear projection.** Suppose uniform growth fails, and use the retained widths and notation below. Run two experiments. In each one condition two lists of $r$ positions on equal sums, where $2r/S\to t\in(0,1)$. Let $`U_j`$ be the sums on the concatenated lists of experiment $j$ with fresh digits $-1,0,1$. If the experiments have the same predicting center, then with high probability, for each fixed $`0<\eta<t`$,
+
+~~~math
+ \#\left\{\lambda\in\mathbb F_p^\times:
+       \ln|\lambda U_1-U_2|\le (t+\eta)S\right\}
+                         \le \exp((2\eta+o(1))S).
+~~~
+
+The [simultaneous formula](notes/2026-12-24/all-prime-field-projections-of-the-lists-in-a-return.md#a-count-with-coefficients-chosen-after-sampling) gives the entropy of every linear image of the associated frequencies, including matrices chosen after seeing the lists. For each prescribed shift $`|d|=O(n)`$ the [rank calculation](notes/2026-12-24/the-entropy-of-linear-images-of-return-frequencies.md#a-rank-formula-at-the-prime) gives $`\ln|x^d U_1-U_2|=s|A\cup(A-d)|+o(S)`$ for common center $A$. A contradiction would follow from more than $\exp((2\eta+\epsilon)S)$ such small projections for some fixed $`0<\eta<t`$ and $\epsilon>0$ with probability bounded away from zero. That lower bound remains open.
+
+Separately, the [bounded-degree realization theorem](notes/2026-12-24/realizing-all-short-primitive-collisions-at-one-bounded-degree.md#which-data-are-preserved) preserves the whole ordered list of primitive collisions with at most $K$ signed terms, up to relabeling gaps. At retained minimizing pairs, a nonempty list determining all ratios of gaps uniquely is excluded for $K\le s^{-1/C}$ with an absolute $C$.
+
 **All periods and two lists with equal sums.** Take an $n$-bit prime and a multiplier of order at least $n$ minimizing the number of ordinary binary sums. Let $S$ be the log count, $s=S/n$ and $L=\ln(1/s)$. If uniform exponential growth fails, the [residue test](notes/2026-12-24/a-residue-bound-without-the-logarithmic-loss-at-every-period.md#the-two-cutoffs-in-a-prime-cycle) now forces vanishing discrepancy at **every** modulus up to $o(s^{-5/3}L^2)$ throughout bands of lower logarithmic density arbitrarily close to one. For powers of two and outside a vanishing fraction of periods it reaches $o(s^{-5/3}L^4)$. The [proof for the lattice cost](notes/2026-12-24/covering-the-pivots-in-a-cyclic-family-of-relation-spaces.md#a-logarithmic-improvement-for-all-periods) covers a prescribed set of pivots and bounds the chance that the remaining equations lose rank on an overlap.
 
 For a different test take two lists of $r$ independent uniform positions with replacement and condition on equal sums, with $2r/S\to t\in(0,1)$. On the retained bands the following are necessary.
