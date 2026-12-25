@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Many strides at the inverse rate.** At an $N$-bit prime take a multiplier of order at least $N$. Write $S$ for the log number of subset sums on its first $N$ powers, $s=S/N$ and $L=\ln(1/s)$. Suppose $S$ is within a fixed factor of the fourth root lower bound specified below. For any two prefix lengths $v<w\le N$ separated by at least $C N/L$, [the log count increases](notes/2026-12-25/binary-growth-on-masked-strides-with-one-exceptional-integer.md#increases-between-any-two-prefixes) by at least $c(w-v)s$. The constants depend only on the fixed factor.
+
+There is one integer $a$ for this input such that for
+
+~~~math
+                 \gg \frac{1}{s\ln L}
+                  \qquad\text{integers }1/s\le q\le 2/s
+~~~
+
+we have [positive exponential growth](notes/2026-12-25/removing-rotation-symmetries-together-at-the-inverse-rate.md#integer-strides-at-the-scale-of-the-log-count) on every subset of the following positions. In each class $i\bmod a$ choose any single residue of $j\bmod q$ and take positions $i+aj$. The choices can retain at least $S/2$ positions. When $a=1$ these are the usual arithmetic progressions. A [Fourier projection on root multiplicities](notes/2026-12-25/removing-rotation-symmetries-together-at-the-inverse-rate.md#projecting-away-rotations) treats all prime factors of a stride together.
+
+For each fixed $A>0$, on at least a fraction $\tfrac12\min(A,1)-o(1)$ of the integers in $[L^A/s,2L^A/s]$, [the log count per selected position approaches its maximum](notes/2026-12-25/how-often-masked-strides-give-almost-all-binary-sums.md#the-proportion-of-strides). The [general bound on selected positions](notes/2026-12-25/binary-growth-on-masked-strides-with-one-exceptional-integer.md#a-bound-in-the-original-prime-field) also covers larger full counts. The estimates leave open the positive rate for the whole list.
+
 **Growth after a small prefix.** Take a prime $p>2^{N-1}$ and $x$ of order at least $N$ modulo $p$. Let $S_j$ be the log number of subset sums of the first $j$ powers. Take $1\le m\le N$ for which the first $m$ powers give distinct sums with digits $0,\ldots,m^4$. Put $t=N/m$, $L=\ln(2t)$, $R=m t^{1/4}L^{3/4}$ and $\rho=(\ln L/L)^{3/7}$. For large $t$, if $S_N\ll R$ and $S_{\lceil R\rceil}\ll R\rho$, the [three-length bound](notes/2026-12-25/a-three-length-bound-for-binary-sums-at-the-original-prime.md#a-consequence-for-ordinary-subset-sums) gives
 
 ~~~math
