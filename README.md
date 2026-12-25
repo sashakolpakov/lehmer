@@ -4,6 +4,19 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**How close a recurrence can stay to integers.** Let $P$ be the monic minimal polynomial of a nontorsion algebraic unit of degree $d$, write $H=\ln M(P)$ and set $n=d^2$. Let $y$ be any real solution of $`\sum_{k=0}^d P_k y_{i-k}=0`$ on all complete windows of $[-n,n)$, where $`P_k`$ are the coefficients of $P$. If $H\to0$, the [one-sided estimate](notes/2026-12-24/a-real-past-and-a-future-modulo-one.md#a-one-sided-estimate-for-every-real-recurrence) gives
+
+~~~math
+        H\min_{y_0\in\mathbb Z\setminus\{0\}}
+        \left(\sum_{i=-n}^{-1}|y_i|^2+
+                      \sum_{i=1}^{n-1}\mathop{\mathrm{dist}}(y_i,\mathbb Z)^2\right)
+                   \longrightarrow\infty .
+~~~
+
+The least cost of the past alone is asymptotic to $1/(2H)$. Thus a uniform upper bound of order $1/H$ for the combined cost at small $H$ would prove the gap. This upper bound remains open. The [rational matrix test](notes/2026-12-24/a-real-past-and-a-future-modulo-one.md#a-test-with-rational-numbers-only) expresses the minimum without finding the roots of $P$.
+
+The proof uses [parity checks on lists of powers](notes/2026-12-24/quarter-period-checks-on-a-returning-list.md#independent-parity-checks). It also gives [recovery of the initial coefficients of an integer quotient](notes/2026-12-24/a-real-past-and-a-future-modulo-one.md#recovering-an-integer-quotient-before-seeing-its-end). A separate [integral estimate for reciprocal polynomials](notes/2026-12-24/a-derivative-obstruction-from-the-integral-of-the-reciprocal.md#an-inverse-gram-bound) gives $`\int_0^1 |P(e^{2\pi\mathrm i t})|^{-2}dt\gg H^{-3}`$ for $`0<H\le1`$. For the signing experiment below, [two intervals](notes/2026-12-24/what-two-intervals-contribute-to-the-four-signing-probability.md#a-lower-bound-at-and-around-three-times-the-log-count) identify ranges where exponentially rare lists contribute almost all the probability.
+
 **Choosing any subfamily of returning signings.** Let $p$ be an $n$-bit prime and $x$ have order at least $n$. For each ordered list $I$ of $m$ positions in $[0,n)$ with repetitions, let $`A_I`$ be the signings whose signs sum to zero and whose signed powers sum to zero modulo $p$. Let $E(F)$ count quadruples in $F^4$ with product one in every slot. A [sufficient finite inequality](notes/2026-12-24/the-fourth-moment-of-arbitrary-weights-on-the-returning-signings.md#a-test-allowing-any-subfamily-on-each-list) for uniform exponential growth is
 
 ~~~math
