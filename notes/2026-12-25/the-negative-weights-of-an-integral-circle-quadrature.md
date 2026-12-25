@@ -377,6 +377,216 @@ At $r=599/600$ the ratio in (12) has $q<999/1000$. Indeed put $z=r e^{i\theta}$ 
 
 is a cubic in $y$. Rounding its coefficients **down** gives $13+y(6216-6926y+1941y^2)$, a lower bound since $y\ge0$. The coefficients follow by substituting $\cos(2\theta)=2(1-y)^2-1$ and $\cos(3\theta)=4(1-y)^3-3(1-y)$. The quadratic is positive since $4\cdot1941\cdot6216-6926^2=291548$. The identical calculation applies on replacing $X$ by $X^k$ throughout and taking radius $r^{1/k}$, with $t=8k$ and $\delta=-8\ln r$ independent of $k$.
 
+## Counting the negative weights without measuring them
+
+Use any odd $1\le j<d$ and either sign. Write $D=d+j$, $t=(D+1)/2$,
+$Q=(1\pm X^j)P$, and let $A$ be the lower $t$ coefficients of $Q$.
+Put $Y=A/Q$, $s=\ln M(A)$ and $H=\ln M(P)$. As proved above,
+$s\ge s_0=\ln(5/4)/4$. Form a set $\Lambda$ from
+
+* the roots of $Q$ in the open unit disk,
+* the unit roots $\zeta$ of $Q$ with $w_\zeta=-A(\zeta)/(\zeta Q'(\zeta))<0$.
+
+All roots of $Q$ are simple. Put $m=|\Lambda|$. Then
+
+~~~math
+    \boxed{\displaystyle
+       m=\#\{\alpha:A(\alpha)=0,\ |\alpha|<1\},\qquad
+       s-H\le 5m^2/t .}                                             \tag{15}
+~~~
+
+Count the roots of $A$ with multiplicity. There is also a bound sensitive to the distribution of $\Lambda$. For any $L\ge1$ put $\rho=e^{-L/t}$. Then
+
+~~~math
+    \boxed{\displaystyle
+    \sup_{|\zeta|=1}\sum_{\lambda\in\Lambda}
+           \frac{1-|\rho\lambda|^2}{|\zeta-\rho\lambda|^2}
+            \le t/10
+            \quad\Longrightarrow\quad s-H\le 24Lm/t .}              \tag{16}
+~~~
+
+In particular (9) holds with an absolute positive constant if **one** split has $5m^2/t\le s_0/2$, or satisfies the hypothesis of (16) with $24Lm/t\le s_0/2$. Either gives $H\ge s_0/2$. The weights in this test can be arbitrarily large. For a Salem polynomial just one root in $\Lambda$ is inside the circle.
+
+### The exact count
+
+Write $F=(Q-A)/A$. Its numerator is $\pm X^D A(1/X)$, so $|F|=1$ on the circle after cancellation. The circle roots of $A$ are simple because their multiplicities also occur in $Q-A$ and $Q$ is squarefree. At each of these $h$ roots, $F$ after cancellation cannot equal $-1$ since that would give a multiple root of $Q$. The winding number of $F$ is $D-h-2m_A$ by counting numerator and denominator roots in the disk, with $m_A$ the interior count for $A$.
+
+All other circle roots of $Q$ are simple preimages of $-1$. At such a point the angular derivative of the argument of $F$ equals $1/w_\zeta$. Thus the same winding number is $D-h-2m$ by the signed count of preimages, using reciprocity of $Q$ for the off-circle roots. This proves the equality in (15), in particular $m\le\deg A<t$.
+
+### Cancelling only the adverse poles
+
+Let $W$ be a nonzero Laurent polynomial of degree less than $t$ in both directions with $0\le W\le1$ on the circle, vanishing on $\Lambda$. We claim
+
+~~~math
+                     s-H\le -\int\ln W .                            \tag{17}
+~~~
+
+Indeed $G=1+W(Y-1)$ is analytic in the open disk and $G(0)=1$ by the common prefix of length $t$. On the circle $\Re Y=1/2$ away from the poles, so $\Re G=1-W/2$. The rational function
+
+~~~math
+     G(z)-\frac12\sum_{w_\zeta>0} W(\zeta)w_\zeta
+                                      \frac{\zeta+z}{\zeta-z}
+~~~
+
+is regular on the closed disk by the residues. Its real part on the circle is at least $1/2$ by continuity. The subtracted terms have nonnegative real part inside. Thus $G$ has no zero in the disk, and $\int\ln|G|=0$ by Jensen, valid also for boundary poles by factoring. On the circle $|G|^2-W^2|Y|^2=1-W$. Integrating the log inequality proves (17).
+
+### A bound with no spacing requirement
+
+For $m=0$ take $W=1$. Otherwise set $q=\lceil t/m\rceil\ge2$ and
+
+~~~math
+     K_q(z)=q^{-2}\left(\sum_{i=0}^{q-1} z^i\right)
+                        \left(\sum_{i=0}^{q-1} z^{-i}\right),\qquad
+     W(z)=\prod_{\lambda=a e^{i\phi}\in\Lambda}
+                  \left(1-\frac{K_q(e^{-i\phi}z)}{K_q(a)}\right).
+~~~
+
+Here $a>0$, $K_q(a)\ge1$ by Cauchy–Schwarz, and $0\le K_q\le1$ on the circle. The degree is at most $m(q-1)<t$. The log cost of each factor is at most $\int-\ln(1-K_q)<5/q$. In detail, for $0\le\theta\le\pi/q$, average $1-\cos((i-j)\theta)\ge 2(i-j)^2\theta^2/\pi^2$ over the two indices to get
+
+~~~math
+        1-K_q(e^{i\theta})\ge (q^2-1)\theta^2/(3\pi^2)
+                               \ge q^2\theta^2/(4\pi^2) .
+~~~
+
+For $\pi/q\le\theta\le\pi$, the geometric sum gives $K_q(e^{i\theta})\le\pi^2/(q\theta)^2$. After substituting $x=q\theta/\pi$, the two integrals are bounded in sum by
+
+~~~math
+    \frac1q\left(\int_0^1\ln(4/x^2)\,dx+
+              \int_1^\infty -\ln(1-x^{-2})\,dx\right)
+        =\frac{2+2\ln4}{q}<\frac5q .
+~~~
+
+Now (17) gives (15). This construction also gives $\int(1-W)\le m/q$ by the union bound and the constant coefficient of $K_q$.
+
+### A bound that accounts for clusters
+
+We prove the estimate on $W$ for any multiset of $m$ nonzero nodes in the closed disk satisfying the hypothesis of (16). In particular $m\le t/10$ by integration. Take an orthonormal basis $p_i$ of the polynomials of degree less than $t$ vanishing at the nodes, with multiplicities, using the circle norm. Take $W$ to be the Laurent extension of
+
+~~~math
+               W(\zeta)=t^{-1}\sum_i|p_i(\zeta)|^2 .
+~~~
+
+It vanishes at the nodes with at least the required orders. Completing the basis gives $0\le W\le1$ and $\int(1-W)=m/t$. We prove $-\int\ln W\le24Lm/t$ in three steps.
+
+**Contract the nodes.** For the nodes $\mu=\rho\lambda$ denote the corresponding function by $W_\rho$. We show $W_\rho\ge1/2$. We can assume $m>0$. Put
+
+~~~math
+   B(z)=\prod_\mu\frac{z-\mu}{1-\bar\mu z},\qquad
+   \mathcal K=\left\{\frac{R(z)}{\prod_\mu(1-\bar\mu z)}:
+                                              \deg R\lt m\right\}.
+~~~
+
+Truncations to the first $t$ coefficients of functions in $\mathcal K$ span the orthogonal complement of the constrained polynomials for these nodes. Indeed the representers of evaluation and successive derivatives are truncations of $l!z^l/(1-\bar\mu z)^{l+1}$, and the $m$ conditions are independent by polynomial division. For $g\in\mathcal K$ one has
+
+~~~math
+                 |g(\zeta)|^2\le |B'(\zeta)|\,\|g\|_2^2
+                                  \le (t/10)\|g\|_2^2 .
+~~~
+
+For the first inequality, the evaluation kernel at $u$ inside the disk is $(1-\overline{B(u)}B(z))/(1-\bar u z)$. It belongs to $\mathcal K$ by cancellation and reproduces since $B$ times an analytic polynomial is orthogonal to the derivative representers. Its squared norm is its value at $u$. Let $u$ tend radially to $\zeta$. The second inequality follows by logarithmic differentiation, since $|B'|$ on the circle is the sum in (16).
+
+On the circle $`h=B\bar\zeta\,\bar g`$ belongs to $\mathcal K$ by reversing the numerator. Differentiating there and integrating gives
+
+~~~math
+       \sum_{n\ge0}n(|g_n|^2+|h_n|^2)
+                =\int (|B'|-1)|g|^2\le(t/10)\|g\|_2^2 ,
+~~~
+
+where subscripts denote Taylor coefficients. Indeed the angular derivative divided by $i$ counts the powers, with the two terms from differentiating $g$ and its conjugate cancelling after integration. Thus the tail $v=\sum_{n\ge0}g_{n+t}z^n$ has norm at most $`\|g\|_2/\sqrt{10}`$ and still belongs to $\mathcal K$ by invariance under $(g-g(0))/z$. For the truncation $u=g-z^tv$ we obtain
+
+~~~math
+     |u(\zeta)|^2\le (t/10)(1+1/\sqrt{10})^2\|g\|_2^2
+                         \le (t/2)\|u\|_2^2 .
+~~~
+
+This bounds the squared norm of evaluation on the complementary space by $t/2$, as required.
+
+**Transfer the bound to a log average.** Write $\mathcal P_r$ for convolution with the Poisson kernel of radius $r$ and $f=-\ln W$. If $p_i'$ denotes a basis for the contracted nodes, the map sending $p_i'$ to $p_i'(\rho z)$ is a contraction into the original constrained space. Therefore evaluation at $\zeta/\rho$ gives
+
+~~~math
+          t^{-1}\sum_i|p_i(\zeta/\rho)|^2\ge W_\rho(\zeta)\ge1/2 .
+~~~
+
+Reverse and conjugate the $p_i$ in degree $t-1$. At $\rho\zeta$ their sum of squares divided by $t$ is at least $\rho^{2(t-1)}/2$, and on the circle it equals $W$. The log of this sum is subharmonic, so
+
+~~~math
+                    \mathcal P_\rho f\le 2L+\ln 2 .                 \tag{18}
+~~~
+
+At any endpoint $\zeta$ with $W(\zeta)=1/5$ there is also a short-scale bound. Choose a unit polynomial in the original space attaining squared value $t/5$ there. Reflect its interior roots to obtain a polynomial $p$ with no interior zeros and the same boundary modulus. Then $|p|^2/t\le W$ on the circle. For $0<r<1$, $|p(r\zeta)|^2\ge r^{t-1}|p(\zeta)|^2$ by $|1-ra|^2\ge r|1-a|^2$ for $|a|\le1$. The Poisson formula for $\ln|p|$ gives
+
+~~~math
+              (\mathcal P_r f)(\zeta)\le (t-1)\ln(1/r)+\ln5 .
+~~~
+
+**Integrate on the exceptional arcs.** For $h>0$ and $|\theta|\le h$ the Poisson kernel of radius $e^{-h}$ is at least $1/h$. Indeed $h\sinh h\ge\cosh h-\cos h$ by the series, and for $h\ge\pi$ use $h\tanh(h/2)\ge1$. Thus a bound $C$ on the Poisson average at a point gives an upper bound $hC$ on the integral of $f$ with normalized measure within angular distance $h$ of that point.
+
+For a component of $`\{W<1/5\}`$ of length $\ell<L/t$ in radians, the endpoint bound with $r=e^{-\ell}$ costs at most $\ell(L+\ln5)$. For $\ell\ge L/t$ cover the component by at most $\lceil\ell t/(2L)\rceil\le\ell t/L$ arcs of radius $L/t$. By (18) the cost is at most $\ell(2L+\ln2)$, which also bounds the short case. These components have total length at most $(5\pi/2)m/t$. On the rest $f\le(5\ln5/4)(1-W)$. Hence
+
+~~~math
+      \int f\le\left(\frac{5\pi}2(2L+\ln2)+\frac{5\ln5}4\right)
+                   \frac mt\le24L\frac mt .
+~~~
+
+This proves (16).
+
+### What a sparse set of negative weights must look like
+
+Along a sequence with $H\to0$, (15) implies
+
+~~~math
+                   \liminf m/\sqrt t\ge\sqrt{s_0/5}.
+~~~
+
+Suppose also that the number of roots off the circle is $o(\sqrt t)$ and $m=o(t)$. Then **even after deleting any $\lfloor c\sqrt t\rfloor$ negative weights, some arc of length $C/m$ contains at least $c' t/m$ remaining negative weights**, with positive absolute constants. In particular a bound of $O(1)$ negative weights in every arc of that length rules out this regime. The extra roots from the multiplier are included.
+
+To see this, split $t=t_1+t_2$ as evenly as possible. Put all the interior nodes and the deleted nodes in a first group of size $k$, choosing $c$ so small that $5k^2/t_1\le s_0/4$ eventually. Use the product of the two Laurent polynomials constructed above, with respective lengths $t_1,t_2$. For the remaining circle nodes take
+
+~~~math
+                L=\frac{s_0 t_2}{96m},\qquad h=L/t_2 .
+~~~
+
+Here $L\ge1$ eventually. If their Poisson sum at radius $e^{-h}$ is at most $t_2/10$, the combined cost is at most $5k^2/t_1+24Lm/t_2\le s_0/2$, impossible by (17). If every arc of length $h$ contains at most $B$ remaining nodes, the Poisson sum is at most $100 B/h$. Indeed for $0<h\le1$ the kernel at angular distance $|\theta|\le\pi$ is bounded by $10h/(h^2+\theta^2)$ from its hyperbolic formula. Sum over the two sides in intervals of length $h$ using $\sum_{j\ge0}(1+j^2)^{-1}<3$. Thus some arc has more than $L/1000$ nodes, proving the assertion.
+
+## An inner circle needs many crossings in one direction
+
+There is a version of (15) on inner circles which dispenses with any separation margin. In the same finite family take $r=e^{-\delta/t}$ with $0<\delta\le s_0/4$ avoiding the root moduli of $A$ and $Q$. Write $Y_r(z)=A(rz)/Q(rz)$. Fix $\gamma\ge0$ and a real angle $\beta$. Count
+
+* the interior poles of $Y_r$ with multiplicity,
+* points on the circle where $V=1+e^{i\beta}(Y_r-1)$ is real and less than $-\gamma$ and its imaginary part changes from positive to negative as the angle increases.
+
+Let the sum of these counts be $k$. If $k<t$, put $u=5k^2/t$. Then
+
+~~~math
+      \boxed{\displaystyle s-H-\delta\le u+\ln(1+\gamma)
+               +3\ln\left(1+(u+\gamma+|\beta|)^{1/3}\right).}       \tag{19}
+~~~
+
+In particular for any sequence with $H\to0$, at **every** such radius and for all $|\beta|,\gamma$ below a sufficiently small absolute constant, $k\gg\sqrt t$. For a Salem factor at most one of these is a pole. Taking $\beta=0$ counts just the downward crossings of the real axis below $-\gamma$. A bounded number of arbitrarily large excursions cannot supply this count.
+
+**Proof.** The imaginary part of $V$ on the circle is not identically zero. Otherwise reflection would pair its poles by inversion in the circle, giving product of pole moduli one. The poles of $A/Q$ have product of moduli one since only unit roots of $Q$ can cancel, and at least one pole remains since $\deg P>\deg A$. Scaling by $r$ makes their product strictly greater than one. Hence there are only finitely many real-axis contacts.
+
+Apply the product construction in (15) to the $k$ points, using repetitions as needed, to obtain $W_0$. Take $W=W_0/(1+\gamma)$ and
+
+~~~math
+              G=1+W(V-1)=1+e^{i\beta}W(Y_r-1).
+~~~
+
+Again $G$ is analytic on the closed disk and $G(0)=1$. At a circle point with $G<0$ we have $W>0$ and $V<-\gamma$, so no such point crosses the real axis downwards. For any negative target outside the finite set of real boundary values of $G$, the winding number around it is nonpositive by counting crossings of the ray to its left. Tangencies give zero. By the argument principle this number is nonnegative, hence zero. The open mapping theorem now excludes every nonpositive value in the open disk, including the exceptional targets. The constant case is immediate.
+
+Consequently $\int\ln|G|=0$, and the analytic branch $G^{-1/2}$ taking value one at zero has positive real part. Put $b=|1-e^{i\beta}W|$ and $v=\int b\le u+\gamma+|\beta|$. Almost everywhere, for any $q>0$,
+
+~~~math
+       \frac{W|Y_r|}{|G|}\le 1+\frac b{|G|}
+                \le (1+b/q)|1+\sqrt q\,G^{-1/2}|^2 .
+~~~
+
+The last factor has log mean at most $2\ln(1+\sqrt q)$ by the mean value formula inside the disk and Fatou's lemma for the nonnegative log. The first factor on the right costs at most $\ln(1+v/q)$ by concavity. Take $q=v^{2/3}$, using a limit for $v=0$. Finally $-\int\ln W\le u+\ln(1+\gamma)$ and $\int\ln|Y_r|\ge s-\delta-H$ by Jensen. This proves (19).
+
+The same proof allows any construction of $W_0$ with $0\le W_0\le1$, the prescribed zeros and degree less than $t$, replacing $u$ by an upper bound on $-\int\ln W_0$ since $1-W_0\le-\ln W_0$. Thus (16) can be used for these points too.
+
+These estimates prove (9) for inputs passing the indicated count or distribution bounds. They do not exclude a growing, concentrated set of adverse crossings for every split of the same polynomial.
+
 ## What the vote can and cannot exclude
 
 Every fixed monic irreducible nontorsion unit polynomial $P$ with $H=\ln M(P)<\ln2$ occurs as the **unique** winner at arbitrarily large eligible primes. In fact this holds at every sufficiently large prime with a root $x$ of $P$, for each such root. The threshold may depend on $P$.
