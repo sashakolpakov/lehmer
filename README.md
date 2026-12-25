@@ -4,6 +4,31 @@ This is the home for ongoing work on Lehmer’s conjecture. The question is whet
 
 ## Current work
 
+**Growth under arbitrary dilations.** At an odd prime $p>2^{n-1}$, take $x$ of order at least $n$ and let $A$ be the ordinary subset sums of the first $m\le n$ powers of $x$. Write $S=\ln |A|$, $s=S/m$, and suppose $s$ is sufficiently small. For all $t\ge2$ with $tm\le n$ and **any** nonzero multipliers $y_i$ modulo $p$,
+
+~~~math
+             |y_1 A+\cdots+y_t A|\ge |A|(t e^{-Cs})^d .
+~~~
+
+Here $d$ is the least degree of a factor vanishing at $x$ modulo $p$ in the common lift at width $n$. The [arbitrary-dilation bound](notes/2026-12-24/adding-arbitrary-dilates-of-the-same-power-list.md#the-growth-relative-to-one-complete-summand) allows repetitions. For [disjoint binary intervals](notes/2026-12-24/adding-binary-intervals-by-erasing-one-basis-in-a-common-quotient.md#uniformity-in-the-number-and-locations-of-the-intervals), one quotient works for every placement. The proof reserves one set of independent columns at each addition and changes coordinates for the Brunn–Minkowski inequality.
+
+For repeated sums on one list take $d_m$ from width $m$. At every digit cap $h\ge1$ and every integer $k\ge2$, the [log count](notes/2026-12-24/a-lower-bound-at-every-doubling-before-the-prime-cycle-fills.md#the-slope-of-the-digit-counts) at cap $kh$ is at least
+
+~~~math
+           \min\left\{\ln|hA|+d_m(\ln k-Cs),
+                     \ \ln p-\frac{C S}{\ln(1/s)}\right\}.
+~~~
+
+All residues occur by $h\gg p^{1/d_m}$. The [lattice estimate at every cap](notes/2026-12-24/a-larger-price-at-every-digit-cap-by-separating-cyclotomic-directions.md#an-approximation-by-the-lattice-minimum) has additive error $O(S/\ln(1/s))$.
+
+**Consecutive binary blocks.** Suppose instead that the first $m$ powers give distinct readings with digits $0,\ldots,m^4$. For $tm\le n$ the [log count](notes/2026-12-24/a-power-gain-for-dense-blocks-and-a-spacing-law-for-sparse-ones.md#a-bound-using-every-gap-at-once) on the first $tm$ powers is at least
+
+~~~math
+                           c m t^{1/4}\ln^{3/4}(2t).
+~~~
+
+This excludes any fixed multiple of $m\ln(1+t)$ as an upper bound along $t\to\infty$. If the displayed order of growth is attained within a constant factor, [the counts at every larger digit cap](notes/2026-12-24/the-digit-count-at-every-scale-after-a-small-consecutive-block-count.md#counting-digits-and-the-most-frequent-residue) are comparable on the log scale to the binary log count plus $m\ln h$, capped at $\ln p$. The proof uses [removal of cyclotomic factors](notes/2026-12-24/removing-torsion-by-minimizing-over-marked-divisors.md#the-degree-after-removing-torsion). A uniform positive lower bound for the log count per binary position remains open.
+
 **An exponential gain for disjoint blocks.** At an odd prime of bit length $n$, take $x$ of order at least $n$. Suppose the first $m$ powers give distinct sums with digits from $0$ through $m^4$. Form ordinary binary subset sums on $t$ disjoint intervals of length $m$ among the first $n$ powers. For all sufficiently large $m$ and every $t\ge3$, the [number of sums](notes/2026-12-24/an-exponential-surplus-for-disjoint-intervals-of-powers.md#a-uniform-gain-in-the-block-length) is at least
 
 ~~~math
